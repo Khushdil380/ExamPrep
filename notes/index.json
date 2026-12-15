@@ -1,0 +1,26 @@
+{
+  "_comment": "Generated catalog of study PDFs. Add PDFs under notes/<subject>/<chapter>/ and run scripts/sync_notes_index.py.",
+  "_howToAdd": "Create notes/<subject>/<chapter>/<note-name>.pdf. Edit subjectName, chapterName, or title below to customize display names; the sync script preserves them.",
+  "subjects": [
+    {
+      "subjectId": "operating-system",
+      "subjectName": "Operating System",
+      "order": 1,
+      "chapters": [
+        {
+          "chapterId": "intro-to-os",
+          "chapterName": "Intro To OS",
+          "order": 1,
+          "notes": [
+            {
+              "title": "Notes 01 Operatingsystem",
+              "file": "notes/operating-system/intro-to-os/Notes-01-OperatingSystem.pdf",
+              "sizeBytes": 22484546,
+              "order": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
