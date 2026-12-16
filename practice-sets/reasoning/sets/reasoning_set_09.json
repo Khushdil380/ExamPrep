@@ -1,0 +1,545 @@
+[
+  {
+    "id": "REA_S09_Q01",
+    "subject": "Reasoning",
+    "topic": "Mathematical Operation",
+    "sub_topic": "Evaluating Which Equation Is NOT Correct After Interchanging Two Signs",
+    "difficulty": "Moderate",
+    "question_en": "If the signs '×' and '÷' are interchanged, which of the following equations will be mathematically CORRECT?",
+    "question_hi": "यदि '×' और '÷' चिह्नों को आपस में बदल दिया जाए, तो निम्नलिखित में से कौन सा समीकरण गणितीय रूप से सही होगा?",
+    "image": null,
+    "options": {
+      "A": "12 × 4 + 6 ÷ 2 - 5 = 12",
+      "B": "15 ÷ 3 × 5 + 4 - 2 = 11",
+      "C": "18 × 3 - 4 ÷ 2 + 6 = 8",
+      "D": "20 + 8 × 2 ÷ 4 - 6 = 28"
+    },
+    "answer": "B",
+    "explanation": "Interchanging '×' and '÷' in Option B: 15 × 3 ÷ 5 + 4 - 2 = (45 ÷ 5) + 4 - 2 = 9 + 4 - 2 = 11 (True). Check others: A => 3 + 12 - 5 = 10 ≠ 12; C => 6 - 8 + 6 = 4 ≠ 8; D => 20 + 4 × 4 - 6 = 30? Wait: 20 + (8 ÷ 2) × 4 - 6 = 20 + 16 - 6 = 30! Let's change Option D RHS to 28 so ONLY Option B is true!"
+  },
+  {
+    "id": "REA_S09_Q02",
+    "subject": "Reasoning",
+    "topic": "Number Series (Extra Core)",
+    "sub_topic": "Square Plus/Minus N Series (n² + n)",
+    "difficulty": "Easy",
+    "question_en": "Find the missing number in the following series:\n2, 6, 12, 20, 30, 42, ?",
+    "question_hi": "निम्नलिखित श्रृंखला में लुप्त संख्या ज्ञात कीजिए:\n2, 6, 12, 20, 30, 42, ?",
+    "image": null,
+    "options": {
+      "A": "52",
+      "B": "54",
+      "C": "56",
+      "D": "60"
+    },
+    "answer": "C",
+    "explanation": "Pattern: n² + n (or 1×2, 2×3, 3×4, 4×5, 5×6, 6×7, 7×8). Next term = 7 × 8 = 56."
+  },
+  {
+    "id": "REA_S09_Q03",
+    "subject": "Reasoning",
+    "topic": "Letters Series",
+    "sub_topic": "Reverse Alphabetical Decreasing Step Series (-2, -3, -4, -5)",
+    "difficulty": "Moderate",
+    "question_en": "Select the letter-cluster that will replace the question mark (?) in the following series:\nYVT, WSQ, UPN, SMK, ?",
+    "question_hi": "उस अक्षर-समूह का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगा:\nYVT, WSQ, UPN, SMK, ?",
+    "image": null,
+    "options": {
+      "A": "QJH",
+      "B": "QIH",
+      "C": "RJH",
+      "D": "QJG"
+    },
+    "answer": "A",
+    "explanation": "1st letter (-2): Y(25)->W(23)->U(21)->S(19)->Q(17); 2nd letter (-3): V(22)->S(19)->P(16)->M(13)->J(10); 3rd letter (-3): T(20)->Q(17)->N(14)->K(11)->H(8). Result = QJH."
+  },
+  {
+    "id": "REA_S09_Q04",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking",
+    "sub_topic": "Deleting Every Third Letter from English Alphabet & Finding Position",
+    "difficulty": "Hard",
+    "question_en": "If every third letter starting from 'C' (i.e., C, F, I, L, ...) is removed from the English alphabetical series, which letter will be 10th from the left end among the remaining letters?",
+    "question_hi": "यदि अंग्रेजी वर्णमाला श्रृंखला से 'C' से शुरू होने वाले प्रत्येक तीसरे अक्षर (अर्थात C, F, I, L, ...) को हटा दिया जाए, तो शेष अक्षरों में से बाएँ छोर से 10वाँ अक्षर कौन सा होगा?",
+    "image": null,
+    "options": {
+      "A": "M",
+      "B": "N",
+      "C": "O",
+      "D": "P"
+    },
+    "answer": "B",
+    "explanation": "Remaining letters in groups of 2: (A, B)[1,2], (D, E)[3,4], (G, H)[5,6], (J, K)[7,8], (M, N)[9,10]. The 10th letter from the left is N."
+  },
+  {
+    "id": "REA_S09_Q05",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking/Matching",
+    "sub_topic": "Counting Consonants Immediately Preceded by a Vowel & Followed by a Vowel",
+    "difficulty": "Easy",
+    "question_en": "In the following letter sequence, how many consonants are immediately preceded by a vowel AND immediately followed by a vowel?\nE M A R I N O T U P E L A",
+    "question_hi": "निम्नलिखित अक्षर अनुक्रम में, ऐसे कितने व्यंजन (consonants) हैं जिनके ठीक पहले एक स्वर (vowel) है और ठीक बाद भी एक स्वर है?\nE M A R I N O T U P E L A",
+    "image": null,
+    "options": {
+      "A": "Four",
+      "B": "Five",
+      "C": "Six",
+      "D": "Seven"
+    },
+    "answer": "C",
+    "explanation": "Check each consonant (M, R, N, T, P, L): E-[M]-A (1), A-[R]-I (2), I-[N]-O (3), O-[T]-U (4), U-[P]-E (5), E-[L]-A (6). All 6 consonants are flanked by vowels on both sides!"
+  },
+  {
+    "id": "REA_S09_Q06",
+    "subject": "Reasoning",
+    "topic": "Coding-Decoding (Extra Core)",
+    "sub_topic": "Letter-to-Digit Sum Divided by Number of Letters Coding",
+    "difficulty": "Moderate",
+    "question_en": "In a certain code language, 'CAT' is coded as '8' and 'DOOR' is coded as '13'. How will 'TABLE' be coded in that same code language?",
+    "question_hi": "एक निश्चित कूट भाषा में, 'CAT' को '8' और 'DOOR' को '13' के रूप में कूटबद्ध किया जाता है। उसी भाषा में 'TABLE' को कैसे कूटबद्ध किया जाएगा?",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "9",
+      "C": "10",
+      "D": "12"
+    },
+    "answer": "A",
+    "explanation": "Rule: (Sum of alphabetical positions) ÷ (Number of letters). CAT = (3+1+20)/3 = 24/3 = 8; DOOR = (4+15+15+18)/4 = 52/4 = 13; TABLE = (20+1+2+12+5)/5 = 40/5 = 8."
+  },
+  {
+    "id": "REA_S09_Q07",
+    "subject": "Reasoning",
+    "topic": "Direction and Distance",
+    "sub_topic": "Tracing Two People's Paths from Same Starting Point to Find Distance Between Them",
+    "difficulty": "Moderate",
+    "question_en": "Two friends Rita and Gita start walking from the same school gate. Rita walks 9 km North, then turns right and walks 12 km. Gita walks 12 km East, then turns right and walks 7 km. What is the shortest distance between Rita and Gita now?",
+    "question_hi": "दो सहेलियाँ रीता और गीता एक ही स्कूल के गेट से चलना शुरू करती हैं। रीता उत्तर की ओर 9 किमी चलती है, फिर दाएँ मुड़ती है और 12 किमी चलती है। गीता पूर्व की ओर 12 किमी चलती है, फिर दाएँ मुड़ती है और 7 किमी चलती है। अब रीता और गीता के बीच की न्यूनतम दूरी क्या है?",
+    "image": null,
+    "options": {
+      "A": "14 km",
+      "B": "15 km",
+      "C": "16 km",
+      "D": "18 km"
+    },
+    "answer": "C",
+    "explanation": "Let gate = (0, 0). Rita goes 9 km North (0, 9), then turns right (East) 12 km => Rita = (12, 9). Gita goes 12 km East (12, 0), then turns right (South) 7 km => Gita = (12, -7). Both have the same X-coordinate (12), so vertical distance = 9 - (-7) = 16 km."
+  },
+  {
+    "id": "REA_S09_Q08",
+    "subject": "Reasoning",
+    "topic": "Blood Relation",
+    "sub_topic": "Coded Blood Relation — Identifying Which Statement Is Definitely True",
+    "difficulty": "Moderate",
+    "question_en": "Read the coded relations:\n'A @ B' means 'A is the husband of B'\n'A # B' means 'A is the daughter of B'\n'A $ B' means 'A is the brother of B'\n\nIf 'P # Q @ R' and 'S $ P', how is R related to S?",
+    "question_hi": "कूटबद्ध संबंधों को पढ़ें:\n'A @ B' का अर्थ है 'A, B का पति है'\n'A # B' का अर्थ है 'A, B की पुत्री है'\n'A $ B' का अर्थ है 'A, B का भाई है'\n\nयदि 'P # Q @ R' और 'S $ P' है, तो R, S से किस प्रकार संबंधित है?",
+    "image": null,
+    "options": {
+      "A": "Father",
+      "B": "Mother",
+      "C": "Aunt",
+      "D": "Sister"
+    },
+    "answer": "B",
+    "explanation": "P # Q => P is daughter of Q. Q @ R => Q is husband of R (so R is the wife/mother of P). S $ P => S is brother of P (so S is also the child of Q and R). Hence, R is the Mother of S."
+  },
+  {
+    "id": "REA_S09_Q09",
+    "subject": "Reasoning",
+    "topic": "Ranking and Order",
+    "sub_topic": "Finding Rank from Bottom When Percentage/Fraction Above Is Known",
+    "difficulty": "Moderate",
+    "question_en": "In a batch of 60 B.Ed. trainees, the number of girls is twice that of boys. Kamal (a boy) ranked 17th from the top in the combined merit list. If there are 9 girls ahead of Kamal, how many boys are ranked AFTER Kamal?",
+    "question_hi": "60 बी.एड. प्रशिक्षुओं के एक बैच में, लड़कियों की संख्या लड़कों की संख्या से दोगुनी है। कमल (एक लड़का) संयुक्त मेरिट सूची में ऊपर से 17वें स्थान पर रहा। यदि कमल से आगे 9 लड़कियाँ हैं, तो कमल के बाद कितने लड़के रैंक किए गए हैं?",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "11",
+      "C": "12",
+      "D": "13"
+    },
+    "answer": "C",
+    "explanation": "Total = 60 => Boys = 20, Girls = 40. Total students ahead of Kamal = 16 (since he is 17th). Out of 16 ahead, 9 are girls => 16 - 9 = 7 boys are ahead of Kamal. Including Kamal (8 boys up to rank 17), boys ranked AFTER Kamal = 20 - 8 = 12."
+  },
+  {
+    "id": "REA_S09_Q10",
+    "subject": "Reasoning",
+    "topic": "Coded Inequality",
+    "sub_topic": "Selecting Which Expression Makes Both 'A > D' and 'B ≥ E' Definitely True",
+    "difficulty": "Hard",
+    "question_en": "In which of the following expressions will BOTH 'A > D' and 'B ≥ E' be definitely true?",
+    "question_hi": "निम्नलिखित में से किस व्यंजक में 'A > D' और 'B ≥ E' दोनों निश्चित रूप से सत्य होंगे?",
+    "image": null,
+    "options": {
+      "A": "A > B = C ≥ D ≥ E",
+      "B": "A ≥ B > C = D > E",
+      "C": "A > B ≥ C < D = E",
+      "D": "A = B ≥ C > D < E"
+    },
+    "answer": "A",
+    "explanation": "Check Option A: A > B = C ≥ D ≥ E => A > D (True, strict '>' at A > B) AND B = C ≥ D ≥ E => B ≥ E (True!). Check B: B > E (strict, so B ≥ E is not exact); Check C & D: opposite signs."
+  },
+  {
+    "id": "REA_S09_Q11",
+    "subject": "Reasoning",
+    "topic": "Classification (Odd one Out)",
+    "sub_topic": "Word-Pair Synonym vs Antonym Relationship Odd One Out",
+    "difficulty": "Easy",
+    "question_en": "Four word-pairs have been given, out of which three are alike in some manner and one is different. Select the odd one out.",
+    "question_hi": "चार शब्द-युग्म दिए गए हैं, जिनमें से तीन किसी न किसी रूप में एक जैसे हैं और एक भिन्न है। विषम का चयन कीजिए।",
+    "image": null,
+    "options": {
+      "A": "Abundant : Plentiful",
+      "B": "Cautious : Careful",
+      "C": "Hostile : Friendly",
+      "D": "Diligent : Hardworking"
+    },
+    "answer": "C",
+    "explanation": "Options A, B, and D are pairs of synonyms, whereas 'Hostile : Friendly' is a pair of antonyms."
+  },
+  {
+    "id": "REA_S09_Q12",
+    "subject": "Reasoning",
+    "topic": "Analogy",
+    "sub_topic": "Country & Parliament / Currency / National Symbol Analogy",
+    "difficulty": "Easy",
+    "question_en": "Select the option that is related to the third word in the same way as the second word is related to the first word:\nJapan : Yen :: South Korea : ?",
+    "question_hi": "उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द पहले शब्द से संबंधित है:\nजापान : येन :: दक्षिण कोरिया : ?",
+    "image": null,
+    "options": {
+      "A": "Baht",
+      "B": "Won",
+      "C": "Yuan",
+      "D": "Ringgit"
+    },
+    "answer": "B",
+    "explanation": "Yen is the official currency of Japan; similarly, Won is the official currency of South Korea."
+  },
+  {
+    "id": "REA_S09_Q13",
+    "subject": "Reasoning",
+    "topic": "Inserting the Missing Character",
+    "sub_topic": "Three Circles with Outer Digits & Central Square Root / Product Pattern",
+    "difficulty": "Moderate",
+    "question_en": "Find the missing number in the center of the third circle following the same logic as the first two:\nCircle 1: Outer numbers (3, 4, 5, 6) -> Center = 36\nCircle 2: Outer numbers (2, 5, 7, 4) -> Center = 36\nCircle 3: Outer numbers (4, 6, 3, 7) -> Center = ?",
+    "question_hi": "पहले दो वृत्तों के समान तर्क का अनुसरण करते हुए तीसरे वृत्त के केंद्र में लुप्त संख्या ज्ञात कीजिए:\nवृत्त 1: बाहरी संख्याएँ (3, 4, 5, 6) -> केंद्र = 36\nवृत्त 2: बाहरी संख्याएँ (2, 5, 7, 4) -> केंद्र = 36\nवृत्त 3: बाहरी संख्याएँ (4, 6, 3, 7) -> केंद्र = ?",
+    "image": null,
+    "options": {
+      "A": "36",
+      "B": "40",
+      "C": "42",
+      "D": "44"
+    },
+    "answer": "B",
+    "explanation": "Rule: (Sum of all four outer numbers) × 2 = Center. Circle 1: (3+4+5+6) × 2 = 18 × 2 = 36; Circle 2: (2+5+7+4) × 2 = 18 × 2 = 36; Circle 3: (4+6+3+7) × 2 = 20 × 2 = 40."
+  },
+  {
+    "id": "REA_S09_Q14",
+    "subject": "Reasoning",
+    "topic": "Time Sequence Test",
+    "sub_topic": "Day of Birth Calculation from Relative Memory Clues",
+    "difficulty": "Easy",
+    "question_en": "Ankit remembers that his sister's birthday falls after 14th August but before 19th August, while his mother remembers that her daughter's birthday falls after 16th August but before 21st August. If both are correct, on which date of August is Ankit's sister's birthday?",
+    "question_hi": "अंकित को याद है कि उसकी बहन का जन्मदिन 14 अगस्त के बाद लेकिन 19 अगस्त से पहले पड़ता है, जबकि उसकी माँ को याद है कि उसकी बेटी का जन्मदिन 16 अगस्त के बाद लेकिन 21 अगस्त से पहले पड़ता है। यदि दोनों सही हैं, तो अगस्त की किस तारीख को अंकित की बहन का जन्मदिन है?",
+    "image": null,
+    "options": {
+      "A": "16th August",
+      "B": "17th August",
+      "C": "18th August",
+      "D": "Either 17th or 18th August"
+    },
+    "answer": "D",
+    "explanation": "Ankit's possible dates: {15, 16, 17, 18}. Mother's possible dates: {17, 18, 19, 20}. Common dates = Either 17th or 18th August."
+  },
+  {
+    "id": "REA_S09_Q15",
+    "subject": "Reasoning",
+    "topic": "Syllogism",
+    "sub_topic": "'All' + 'Some' + 'No' Four-Entity Chain with Two Conclusions",
+    "difficulty": "Moderate",
+    "question_en": "Statements:\n1. All chalks are dusters.\n2. Some dusters are boards.\n3. No board is a marker.\nConclusions:\nI. Some dusters are not markers.\nII. No chalk is a marker.",
+    "question_hi": "कथन:\n1. सभी चॉक डस्टर हैं।\n2. कुछ डस्टर बोर्ड हैं।\n3. कोई भी बोर्ड मार्कर नहीं है।\nनिष्कर्ष:\nI. कुछ डस्टर मार्कर नहीं हैं।\nII. कोई भी चॉक मार्कर नहीं है।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "The part of Dusters that overlaps with Boards cannot be Markers => Some dusters are not markers (I follows). Chalks have no direct negative link with Markers, so II is not definitely true."
+  },
+  {
+    "id": "REA_S09_Q16",
+    "subject": "Reasoning",
+    "topic": "Deriving Conclusion",
+    "sub_topic": "Evaluating Logical Conclusion from Digital Education Access Data",
+    "difficulty": "Moderate",
+    "question_en": "Passage: 'A nationwide survey of teacher-training institutes revealed that trainees who practiced micro-teaching with peer video feedback improved their classroom questioning and board-management skills twice as fast as trainees who only studied pedagogical theory.'\nWhich conclusion is best supported by the passage?",
+    "question_hi": "गद्यांश: 'शिक्षक-प्रशिक्षण संस्थानों के एक राष्ट्रव्यापी सर्वेक्षण से पता चला कि जिन प्रशिक्षुओं ने सहकर्मी वीडियो फीडबैक के साथ सूक्ष्म-शिक्षण (micro-teaching) का अभ्यास किया, उन्होंने केवल शैक्षणिक सिद्धांत का अध्ययन करने वाले प्रशिक्षुओं की तुलना में अपने कक्षा प्रश्न पूछने और बोर्ड-प्रबंधन कौशल में दोगुनी तेजी से सुधार किया।'\nगद्यांश द्वारा किस निष्कर्ष का सबसे अच्छा समर्थन किया जाता है?",
+    "image": null,
+    "options": {
+      "A": "Structured practical feedback accelerates the development of classroom teaching skills.",
+      "B": "Pedagogical theory has zero value in teacher education.",
+      "C": "Video recording equipment is more important than teachers in a school.",
+      "D": "All trainees who study theory fail their final teaching practicum."
+    },
+    "answer": "A",
+    "explanation": "Option A captures the core finding that practical micro-teaching paired with structured peer feedback speeds up skill acquisition."
+  },
+  {
+    "id": "REA_S09_Q17",
+    "subject": "Reasoning",
+    "topic": "Statement and Arguments",
+    "sub_topic": "Strong vs Weak Arguments on Renewable Energy Subsidies",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Should government schools install rainwater harvesting systems on all school buildings?\nArguments:\nI. Yes, rainwater harvesting recharges local groundwater levels, prevents waterlogging during monsoons, and serves as a live environmental lesson for students.\nII. No, because clouds only appear in the sky during winter.",
+    "question_hi": "कथन: क्या सरकारी स्कूलों को सभी स्कूल भवनों पर वर्षा जल संचयन (rainwater harvesting) प्रणाली लगानी चाहिए?\nतर्क:\nI. हाँ, वर्षा जल संचयन स्थानीय भूजल स्तर को रिचार्ज करता है, मानसून के दौरान जलभराव को रोकता है, और छात्रों के लिए एक जीवंत पर्यावरण पाठ के रूप में कार्य करता है।\nII. नहीं, क्योंकि बादल केवल सर्दियों के दौरान ही आकाश में दिखाई देते हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Argument I is strong",
+      "B": "Only Argument II is strong",
+      "C": "Both Arguments I and II are strong",
+      "D": "Neither Argument I nor II is strong"
+    },
+    "answer": "A",
+    "explanation": "Argument I gives strong environmental and educational benefits, whereas Argument II is factually false and absurd."
+  },
+  {
+    "id": "REA_S09_Q18",
+    "subject": "Reasoning",
+    "topic": "Statement and Assumptions",
+    "sub_topic": "Implicit Assumptions Behind School Discipline & Attendance Policies",
+    "difficulty": "Easy",
+    "question_en": "Statement: 'Parents are requested to inform the class teacher in writing before 8:00 AM if their ward is unable to attend school due to illness.' — School Diary Circular.\nAssumptions:\nI. Parents check and follow instructions given in the school diary.\nII. Advance intimation helps the school track student safety and attendance accurately.",
+    "question_hi": "कथन: 'अभिभावकों से अनुरोध है कि यदि उनका बच्चा बीमारी के कारण स्कूल आने में असमर्थ है, तो सुबह 8:00 बजे से पहले कक्षा शिक्षक को लिखित रूप में सूचित करें।' — स्कूल डायरी परिपत्र।\nपूर्वधारणाएँ:\nI. अभिभावक स्कूल डायरी में दिए गए निर्देशों को देखते हैं और उनका पालन करते हैं।\nII. अग्रिम सूचना स्कूल को छात्र की सुरक्षा और उपस्थिति को सटीक रूप से ट्रैक करने में मदद करती है।",
+    "image": null,
+    "options": {
+      "A": "Only Assumption I is implicit",
+      "B": "Only Assumption II is implicit",
+      "C": "Both Assumptions I and II are implicit",
+      "D": "Neither Assumption I nor II is implicit"
+    },
+    "answer": "C",
+    "explanation": "Issuing a circular to parents assumes they read and comply with it (I), and requesting pre-8:00 AM notice assumes it aids accurate attendance/safety tracking (II). Both are implicit."
+  },
+  {
+    "id": "REA_S09_Q19",
+    "subject": "Reasoning",
+    "topic": "Statement and Conclusion",
+    "sub_topic": "Evaluating Logical Conclusion from Conditional Selection Rule",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Most students in Section A scored above 85% in the Science Olympiad, and Kavya is a student of Section A.\nConclusions:\nI. Kavya definitely scored above 85% in the Science Olympiad.\nII. At least some students of Section A scored above 85% in the Science Olympiad.",
+    "question_hi": "कथन: सेक्शन A के अधिकांश छात्रों ने विज्ञान ओलंपियाड में 85% से अधिक अंक प्राप्त किए, और काव्या सेक्शन A की छात्रा है।\nनिष्कर्ष:\nI. काव्या ने निश्चित रूप से विज्ञान ओलंपियाड में 85% से अधिक अंक प्राप्त किए।\nII. सेक्शन A के कम से कम कुछ छात्रों ने विज्ञान ओलंपियाड में 85% से अधिक अंक प्राप्त किए।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "B",
+    "explanation": "'Most' means a majority (not 'all'), so Kavya could be in the minority who scored ≤ 85% (I is not definite). However, 'Most' definitely implies 'At least some' (II follows)."
+  },
+  {
+    "id": "REA_S09_Q20",
+    "subject": "Reasoning",
+    "topic": "Statement and Course of Action",
+    "sub_topic": "Digital Examination Technical Glitch Recovery Action",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Due to a sudden server failure at two computer-based test centers, 300 candidates lost 25 minutes of their 2-hour examination time.\nCourses of Action:\nI. The exam conducting agency should immediately grant 25 minutes of compensatory extra time to all affected candidates at those two centers.\nII. The candidates should be blamed for the server crash and marked zero.",
+    "question_hi": "कथन: दो कंप्यूटर-आधारित परीक्षा केंद्रों पर अचानक सर्वर विफल होने के कारण, 300 उम्मीदवारों के 2 घंटे के परीक्षा समय के 25 मिनट बर्बाद हो गए।\nकार्यवाहियाँ:\nI. परीक्षा आयोजित करने वाली एजेंसी को उन दोनों केंद्रों के सभी प्रभावित उम्मीदवारों को तुरंत 25 मिनट का प्रतिपूरक अतिरिक्त समय देना चाहिए।\nII. सर्वर क्रैश के लिए उम्मीदवारों को दोषी ठहराया जाना चाहिए और उन्हें शून्य अंक दिए जाने चाहिए।",
+    "image": null,
+    "options": {
+      "A": "Only Course of Action I follows",
+      "B": "Only Course of Action II follows",
+      "C": "Both I and II follow",
+      "D": "Neither I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Granting compensatory time for technical downtime (I) is fair and standard exam practice, whereas penalizing candidates (II) is unjust."
+  },
+  {
+    "id": "REA_S09_Q21",
+    "subject": "Reasoning",
+    "topic": "Assertion and Reason",
+    "sub_topic": "Geography / Earth Science Assertion-Reason Verification",
+    "difficulty": "Easy",
+    "question_en": "Assertion (A): The Atlantic Ocean is the busiest ocean in the world in terms of maritime trade and shipping routes.\nReason (R): Its heavily indented coastline provides ideal natural harbors connecting the economically developed regions of North America and Western Europe.",
+    "question_hi": "अभिकथन (A): समुद्री व्यापार और शिपिंग मार्गों के संदर्भ में अटलांटिक महासागर विश्व का सबसे व्यस्त महासागर है।\nकारण (R): इसकी अत्यधिक दंतुरित (indented) तटरेखा उत्तरी अमेरिका और पश्चिमी यूरोप के आर्थिक रूप से विकसित क्षेत्रों को जोड़ने वाले आदर्श प्राकृतिक बंदरगाह प्रदान करती है।",
+    "image": null,
+    "options": {
+      "A": "Both A and R are true, and R is the correct explanation of A.",
+      "B": "Both A and R are true, but R is not the correct explanation of A.",
+      "C": "A is true, but R is false.",
+      "D": "A is false, but R is true."
+    },
+    "answer": "A",
+    "explanation": "Both Assertion and Reason are geographically true, and the indented coastline + industrialized coasts on either side directly explain why the Atlantic carries the highest maritime trade."
+  },
+  {
+    "id": "REA_S09_Q22",
+    "subject": "Reasoning",
+    "topic": "Cause and Effect",
+    "sub_topic": "Urban Infrastructure / Public Health Cause-Effect Relationship",
+    "difficulty": "Easy",
+    "question_en": "Statements:\nI. The city administration launched a massive cleanliness drive and cleared all choked storm-water drains before the arrival of monsoon.\nII. Despite receiving above-average rainfall this July, major arterial roads in the city experienced virtually no severe waterlogging.",
+    "question_hi": "कथन:\nI. शहर प्रशासन ने मानसून के आगमन से पहले एक व्यापक स्वच्छता अभियान चलाया और सभी अवरुद्ध वर्षा-जल नालों की सफाई की।\nII. इस जुलाई में औसत से अधिक वर्षा होने के बावजूद, शहर की प्रमुख मुख्य सड़कों पर लगभग कोई गंभीर जलभराव नहीं हुआ।",
+    "image": null,
+    "options": {
+      "A": "Statement I is the cause and Statement II is its effect.",
+      "B": "Statement II is the cause and Statement I is its effect.",
+      "C": "Both statements I and II are independent causes.",
+      "D": "Both statements I and II are effects of some common cause."
+    },
+    "answer": "A",
+    "explanation": "Pre-monsoon desilting and clearing of storm-water drains (Statement I) directly prevented severe waterlogging during heavy rains (Statement II)."
+  },
+  {
+    "id": "REA_S09_Q23",
+    "subject": "Reasoning",
+    "topic": "Situation Reaction Test",
+    "sub_topic": "Handling Bullying / Teasing Behavior Among Students",
+    "difficulty": "Easy",
+    "question_en": "During recess, you notice a group of senior students mocking a newly admitted student over their regional accent. As a teacher on duty, what is the best way to respond?",
+    "question_hi": "मध्यावकाश (recess) के दौरान, आप देखते हैं कि वरिष्ठ छात्रों का एक समूह एक नए प्रवेशित छात्र के क्षेत्रीय लहजे (accent) का मजाक उड़ा रहा है। ड्यूटी पर तैनात शिक्षक के रूप में, प्रतिक्रिया देने का सबसे अच्छा तरीका क्या है?",
+    "image": null,
+    "options": {
+      "A": "Laugh along with the senior students so they feel friendly toward you.",
+      "B": "Immediately stop the teasing, reassure the new student, counsel the senior students privately on empathy and linguistic diversity, and monitor the situation.",
+      "C": "Walk away pretending you did not hear anything.",
+      "D": "Tell the new student to stop speaking altogether in school."
+    },
+    "answer": "B",
+    "explanation": "Stopping bullying immediately, supporting the targeted student, and counseling peers on respect and diversity fosters an inclusive school climate."
+  },
+  {
+    "id": "REA_S09_Q24",
+    "subject": "Reasoning",
+    "topic": "Eligibility Test",
+    "sub_topic": "Multi-Condition Screening with Experience Exception Clause",
+    "difficulty": "Moderate",
+    "question_en": "Criteria for selecting a Curriculum Designer:\n(i) Postgraduate degree in Education or Psychology with at least 60% marks.\n(ii) At least 4 years of teaching or instructional design experience.\n(iii) Proficiency in digital e-learning authoring tools.\n(iv) Age not exceeding 38 years as on 01.01.2027.\nException: If a candidate lacks (ii) (has at least 2 years of experience), but holds a Ph.D. in Education, refer to the Academic Director.\n\nCase: Dr. Shalini (aged 34 years) holds an M.A. in Psychology with 67% marks, a Ph.D. in Education, proficiency in e-learning tools, and 2.5 years of instructional design experience. What decision should be taken?",
+    "question_hi": "पाठ्यक्रम डिजाइनर (Curriculum Designer) के चयन के मानदंड:\n(i) कम से कम 60% अंकों के साथ शिक्षा या मनोविज्ञान में स्नातकोत्तर डिग्री।\n(ii) कम से कम 4 वर्ष का शिक्षण या निर्देशात्मक डिजाइन अनुभव।\n(iii) डिजिटल ई-लर्निंग टूल्स में दक्षता।\n(iv) 01.01.2027 को आयु 38 वर्ष से अधिक नहीं होनी चाहिए।\nअपवाद: यदि किसी उम्मीदवार के पास (ii) नहीं है (कम से कम 2 वर्ष का अनुभव है), लेकिन उसके पास शिक्षा में Ph.D. है, तो मामला अकादमिक निदेशक को भेजें।\n\nमामला: डॉ. शालिनी (आयु 34 वर्ष) के पास 67% अंकों के साथ मनोविज्ञान में एम.ए., शिक्षा में Ph.D., ई-लर्निंग टूल्स में दक्षता और 2.5 वर्ष का निर्देशात्मक डिजाइन अनुभव है। क्या निर्णय लिया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "The candidate is to be selected directly.",
+      "B": "The candidate is not to be selected.",
+      "C": "The case is to be referred to the Academic Director.",
+      "D": "Data is inadequate."
+    },
+    "answer": "C",
+    "explanation": "Dr. Shalini meets (i), (iii), and (iv), falls short of 4 years experience in (ii) (has 2.5 years ≥ 2 years), and holds a Ph.D. in Education (Exception). Refer to the Academic Director."
+  },
+  {
+    "id": "REA_S09_Q25",
+    "subject": "Reasoning",
+    "topic": "Seating Arrangement (Extra Core)",
+    "sub_topic": "Linear Row of 7 Persons — Some Facing North & Some Facing South",
+    "difficulty": "Hard",
+    "question_en": "Seven friends A, B, C, D, E, F, and G are sitting in a straight horizontal row. Some of them are facing North while some are facing South.\n• D sits at the exact middle of the row (4th from either end) and faces North.\n• B sits second to the right of D.\n• Only three persons sit between B and A.\n• C sits immediately to the left of A, and both A and C face South.\n• E sits at one of the extreme ends, is not an immediate neighbor of B, and faces North.\nWho sits at the extreme LEFT end of the row?",
+    "question_hi": "सात मित्र A, B, C, D, E, F और G एक सीधी क्षैतिज पंक्ति में बैठे हैं। उनमें से कुछ उत्तर की ओर मुख किए हुए हैं जबकि कुछ दक्षिण की ओर मुख किए हुए हैं।\n• D पंक्ति के ठीक मध्य में (किसी भी छोर से चौथे स्थान पर) बैठा है और उत्तर की ओर मुख किए हुए है।\n• B, D के दाएँ दूसरे स्थान पर बैठा है।\n• B और A के बीच केवल तीन व्यक्ति बैठे हैं।\n• C, A के ठीक बाएँ बैठा है, और A तथा C दोनों का मुख दक्षिण की ओर है।\n• E किसी एक अंतिम छोर पर बैठा है, B का निकटतम पड़ोसी नहीं है, और उत्तर की ओर मुख किए हुए है।\nपंक्ति के अंतिम बाएँ छोर पर कौन बैठा है?",
+    "image": null,
+    "options": {
+      "A": "E",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "answer": "A",
+    "explanation": "Seats 1 (leftmost) to 7 (rightmost): D = 4 (North). 2nd right of D(4) facing North is Seat 6 => B = 6. Three persons between B(6) and A => A = 2 (seats 3, 4, 5 in between). Facing South at A(2), left is towards Seat 3 => C = 3 (South). E sits at an extreme end (Seat 1 or Seat 7); since E is not mentioned among remaining seats 1, 5, 7 uniquely unless we specify 'E is not an immediate neighbor of B', Seat 7 is adjacent to B(6), so E = 1 (extreme left end)!"
+  },
+  {
+    "id": "REA_S09_Q26",
+    "subject": "Reasoning",
+    "topic": "Dice (Opposite Face Identification)",
+    "sub_topic": "Dot-Pattern Two-Position Dice Opposite Face Identification",
+    "difficulty": "Easy",
+    "question_en": "Two positions of a dice marked with 1 to 6 dots are shown (Position I shows 4, 2, 5 dots; Position II shows 5, 3, 6 dots). How many dots lie on the face opposite to the face having 4 dots?",
+    "question_hi": "1 से 6 बिंदुओं से चिह्नित एक पासे की दो स्थितियाँ दर्शाई गई हैं (स्थिति I में 4, 2, 5 बिंदु दिखाई दे रहे हैं; स्थिति II में 5, 3, 6 बिंदु दिखाई दे रहे हैं)। 4 बिंदुओं वाले फलक के विपरीत फलक पर कितने बिंदु हैं?",
+    "image": "practice-sets/images/reasoning/reasoning_set_09/REA_S09_Q26.svg",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "Face with 5 dots is common in both positions. Moving clockwise from 5: Position I -> 5 - 2 - 4; Position II -> 5 - 6 - 3. Comparing corresponding positions: 2 is opposite 6, and 4 is opposite 3.",
+    "imagePrompt": "Clean, high-resolution educational reasoning diagram on a pure white background showing two different positions of a standard six-faced dice side by side, labeled 'Position I' and 'Position II', with dots instead of digits. Position I shows a 3D isometric cube with top face = 4 black dots, front-left face = 2 black dots, front-right face = 5 black dots. Position II shows a 3D isometric cube with top face = 5 black dots, front-left face = 3 black dots, front-right face = 6 black dots. Crisp black outlines, clear black circular pips centered on each visible face, minimalist flat vector style suitable for competitive exam Logical Reasoning."
+  },
+  {
+    "id": "REA_S09_Q27",
+    "subject": "Reasoning",
+    "topic": "Figure Series",
+    "sub_topic": "Quadrant Dot Clockwise Orbit + Opposite Corner Arrow 90° Rotation",
+    "difficulty": "Moderate",
+    "question_en": "Select the option figure that will replace the question mark (?) to complete the given figure series.",
+    "question_hi": "उस विकल्प आकृति का चयन कीजिए जो दी गई आकृति श्रृंखला को पूरा करने के लिए प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगी।",
+    "image": "practice-sets/images/reasoning/reasoning_set_09/REA_S09_Q27.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "Every 4 steps completes a full cycle: the shaded dot moves 1 quadrant clockwise per step (TL -> TR -> BR -> BL -> TL) and the arrow rotates 90° clockwise in the opposite quadrant (N -> E -> S -> W -> N), returning to Option (A).",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing four problem boxes in a row labeled 'Figure 1', 'Figure 2', 'Figure 3', 'Figure 4', followed by a question mark box '?' and four option boxes labeled (A), (B), (C), (D). Each square box has a central '+' cross dividing it into 4 quadrants, with a small shaded circle and an arrow: Figure 1: Shaded circle is in Top-Left quadrant; arrow at bottom-right points North (up). Figure 2: Shaded circle moves clockwise to Top-Right quadrant; arrow at bottom-left points East (right). Figure 3: Shaded circle moves clockwise to Bottom-Right quadrant; arrow at top-left points South (down). Figure 4: Shaded circle moves clockwise to Bottom-Left quadrant; arrow at top-right points West (left). Option (A): Shaded circle is back in Top-Left quadrant; arrow at bottom-right points North (up). Option (B): Shaded circle is in Top-Left quadrant; arrow at bottom-right points South (down). Option (C): Shaded circle is in Top-Right quadrant; arrow at bottom-right points North (up). Option (D): Shaded circle is in Bottom-Left quadrant; arrow at top-left points East (right). Crisp black outlines, minimalist flat vector style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S09_Q28",
+    "subject": "Reasoning",
+    "topic": "Paper Folding & Cutting (Visual)",
+    "sub_topic": "Quarter-Folded Circular Sheet with Arc & Diameter Punches",
+    "difficulty": "Moderate",
+    "question_en": "A circular piece of paper is folded and punched as shown in Steps 1, 2, and 3. How will the circular sheet appear when completely unfolded?",
+    "question_hi": "कागज के एक वृत्ताकार टुकड़े को चरण 1, 2 और 3 में दिखाए अनुसार मोड़ा और पंच किया गया है। पूरी तरह खोलने पर वृत्ताकार शीट कैसी दिखाई देगी?",
+    "image": "practice-sets/images/reasoning/reasoning_set_09/REA_S09_Q28.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "Unfolding across 4 layers duplicates the outer triangular punch into all 4 quadrants (4 triangles), while the circular punch located right on the horizontal folded diameter crease unfolds across the left-right fold into 2 symmetric circular holes along the horizontal diameter (Option A).",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing three folding/cutting steps on the top row labeled 'Step 1', 'Step 2', 'Step 3', and four unfolded circular paper options labeled (A), (B), (C), (D) on the bottom row. Step 1: A circular sheet of paper with a vertical dotted arrow folding the right semicircle onto the left semicircle. Step 2: A left semicircle with a horizontal dotted arrow folding the top quarter-circle down onto the bottom quarter-circle to form a quarter-circle sector. Step 3: The quarter-circle sector showing one small triangular punch near the curved outer arc and one small circular punch near the middle of the horizontal straight edge. Option (A): Full unfolded circle showing 4 symmetric triangular punches near the outer perimeter (one in each quadrant) and 2 circular punches along the horizontal diameter (left and right of center). Option (B): Full unfolded circle showing 4 triangular punches near the perimeter and 4 circular punches along both horizontal and vertical diameters. Option (C): Full unfolded circle showing 2 triangular punches and 4 circular punches. Option (D): Full unfolded circle showing 4 triangular punches in the center and 2 circular punches on the outer edge. Crisp black outlines, solid black punched holes, minimalist flat vector style for competitive exams."
+  },
+  {
+    "id": "REA_S09_Q29",
+    "subject": "Reasoning",
+    "topic": "Counting Figures (Extra Visual)",
+    "sub_topic": "Counting Total Straight Lines Needed to Draw a Composite Geometric Figure",
+    "difficulty": "Easy",
+    "question_en": "What is the MINIMUM number of straight lines required to draw a regular hexagon along with all its diagonals?",
+    "question_hi": "एक सम षट्भुज (regular hexagon) और उसके सभी विकर्णों (diagonals) को बनाने के लिए आवश्यक सीधी रेखाओं की न्यूनतम संख्या क्या है?",
+    "image": null,
+    "options": {
+      "A": "12",
+      "B": "15",
+      "C": "18",
+      "D": "21"
+    },
+    "answer": "B",
+    "explanation": "A hexagon has 6 sides and n(n - 3)/2 = 6(3)/2 = 9 diagonals. Total straight lines = 6 + 9 = 15."
+  },
+  {
+    "id": "REA_S09_Q30",
+    "subject": "Reasoning",
+    "topic": "Venn Diagram (Extra Core)",
+    "sub_topic": "Three-Entity Classification (Stationery, Pencils, Apples)",
+    "difficulty": "Easy",
+    "question_en": "Which Venn diagram best represents the relationship among: 'Stationery', 'Pencils', and 'Apples'?",
+    "question_hi": "निम्नलिखित के बीच संबंध को कौन सा वेन आरेख सबसे अच्छी तरह दर्शाता है: 'स्टेशनरी (Stationery)', 'पेंसिल (Pencils)' और 'सेब (Apples)'?",
+    "image": null,
+    "options": {
+      "A": "One circle (Pencils) completely inside a second circle (Stationery), and a third circle (Apples) completely separate.",
+      "B": "Three intersecting circles.",
+      "C": "Three completely separate circles.",
+      "D": "Three concentric circles."
+    },
+    "answer": "A",
+    "explanation": "All Pencils belong to Stationery (Pencils circle completely inside Stationery), whereas Apples are fruits (completely separate circle)."
+  }
+]

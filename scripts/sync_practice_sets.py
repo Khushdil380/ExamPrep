@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate practice sets, render chart SVGs, and rebuild their catalog."""
 
+import html
 import json
 import os
 from pathlib import Path, PurePosixPath
@@ -10,8 +11,10 @@ import tempfile
 
 try:
     from .practice_charts import render_chart
+    from .practice_diagrams import render_reasoning_diagram
 except ImportError:
     from practice_charts import render_chart
+    from practice_diagrams import render_reasoning_diagram
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -110,6 +113,7 @@ def _safe_asset_path(image_path, source_path, root_dir, practice_dir):
 def _image_assets(subject_id, set_id, path, questions, root_dir, practice_dir):
     changed = False
     paths_by_prompt = {}
+    assets_by_path = {}
     for question in questions:
         image = question.get("image")
         if image is None:
@@ -123,6 +127,25 @@ def _image_assets(subject_id, set_id, path, questions, root_dir, practice_dir):
 
         if image.startswith(IMAGE_PREFIX):
             _safe_asset_path(image, path, root_dir, practice_dir)
+            prompt = question.get("imagePrompt")
+            if subject_id.casefold() == "reasoning" and isinstance(prompt, str):
+                local_path = root_dir / Path(*PurePosixPath(image).parts)
+                existing_svg = local_path.read_text(encoding="utf-8", errors="replace")
+                generated_description = (
+                    f'<desc id="diagram-desc">{html.escape(prompt, quote=True)}</desc>'
+                )
+                if (
+                    'data-generator="practice-diagrams"' in existing_svg
+                    or generated_description in existing_svg
+                ):
+                    try:
+                        svg = render_reasoning_diagram(prompt)
+                    except ValueError as error:
+                        raise ValueError(
+                            f"{path} question '{question['id']}' has a generated reasoning "
+                            f"diagram whose prompt can no longer be rendered: {error}"
+                        ) from error
+                    assets_by_path[image] = (local_path, svg)
             continue
 
         if image.startswith("http:") or image.startswith("https:") or image.startswith("data:"):
@@ -138,16 +161,32 @@ def _image_assets(subject_id, set_id, path, questions, root_dir, practice_dir):
             )
             try:
                 svg = render_chart(prompt)
-            except ValueError as error:
-                raise ValueError(
-                    f"{path} question '{question['id']}' image prompt is not a supported "
-                    f"chart. Add a generated image in '{IMAGE_PREFIX}{subject_id}/{set_id}/', "
-                    f"set image to that relative path, and retain the prompt in imagePrompt. "
-                    f"Details: {error}"
-                ) from error
+            except ValueError as chart_error:
+                if subject_id.casefold() == "reasoning":
+                    try:
+                        svg = render_reasoning_diagram(prompt)
+                    except ValueError as diagram_error:
+                        raise ValueError(
+                            f"{path} question '{question['id']}' image prompt is not a "
+                            f"supported chart or reasoning diagram. Add a generated image in "
+                            f"'{IMAGE_PREFIX}{subject_id}/{set_id}/', set image to that "
+                            f"relative path, and retain the prompt in imagePrompt. "
+                            f"Chart: {chart_error} Diagram: {diagram_error}"
+                        ) from diagram_error
+                else:
+                    raise ValueError(
+                        f"{path} question '{question['id']}' image prompt is not a supported "
+                        f"chart. Add a generated image in '{IMAGE_PREFIX}{subject_id}/{set_id}/', "
+                        f"set image to that relative path, and retain the prompt in imagePrompt. "
+                        f"Details: {chart_error}"
+                    ) from chart_error
             paths_by_prompt[prompt] = (asset_path, svg)
 
         asset_path, _ = paths_by_prompt[prompt]
+        assets_by_path[asset_path] = (
+            root_dir / Path(*PurePosixPath(asset_path).parts),
+            paths_by_prompt[prompt][1],
+        )
         if question.get("imagePrompt") != prompt:
             question["imagePrompt"] = prompt
             changed = True
@@ -155,10 +194,7 @@ def _image_assets(subject_id, set_id, path, questions, root_dir, practice_dir):
             question["image"] = asset_path
             changed = True
 
-    return changed, [
-        (root_dir / Path(*PurePosixPath(path).parts), svg)
-        for path, svg in paths_by_prompt.values()
-    ]
+    return changed, list(assets_by_path.values())
 
 
 def _humanize(value):

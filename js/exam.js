@@ -136,7 +136,9 @@ const Exam = (() => {
       figure.className = 'question-visual-card';
       const image = document.createElement('img');
       image.src = question.image;
-      image.alt = 'Question chart or diagram';
+      image.alt = question.topic
+        ? `Question diagram for ${question.topic}`
+        : 'Question chart or diagram';
       image.loading = 'lazy';
       image.addEventListener('error', () => {
         image.hidden = true;

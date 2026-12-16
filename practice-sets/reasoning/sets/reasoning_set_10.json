@@ -1,0 +1,545 @@
+[
+  {
+    "id": "REA_S10_Q01",
+    "subject": "Reasoning",
+    "topic": "Mathematical Operation",
+    "sub_topic": "Evaluating Dual-Side Equation After Simultaneous Sign & Digit Swap",
+    "difficulty": "Moderate",
+    "question_en": "If '+' and '×' are interchanged, and digits '3' and '6' are also interchanged, which of the following equations becomes mathematically TRUE?",
+    "question_hi": "यदि '+' और '×' को आपस में बदल दिया जाए, और अंकों '3' और '6' को भी आपस में बदल दिया जाए, तो निम्नलिखित में से कौन सा समीकरण गणितीय रूप से सत्य हो जाता है?",
+    "image": null,
+    "options": {
+      "A": "6 + 4 × 3 - 5 = 14",
+      "B": "3 × 5 + 6 - 4 = 17",
+      "C": "12 ÷ 3 + 6 - 2 = 16",
+      "D": "18 ÷ 6 × 3 + 2 = 24"
+    },
+    "answer": "B",
+    "explanation": "Test Option B (swap '+' <-> '×' and '3' <-> '6'): 6 + 5 × 3 - 4 = 6 + 15 - 4 = 17 (True). Check others: A => 3 × 4 + 6 - 5 = 13 ≠ 14; C => 12 ÷ 6 × 3 - 2 = 4 ≠ 16; D => 18 ÷ 3 + 6 × 2 = 18 ≠ 24."
+  },
+  {
+    "id": "REA_S10_Q02",
+    "subject": "Reasoning",
+    "topic": "Number Series (Extra Core)",
+    "sub_topic": "Multiplicative Decimal / Half-Step Series (×0.5, ×1, ×1.5, ×2, ×2.5)",
+    "difficulty": "Hard",
+    "question_en": "Find the missing number in the following series:\n16, 8, 8, 12, 24, ?",
+    "question_hi": "निम्नलिखित श्रृंखला में लुप्त संख्या ज्ञात कीजिए:\n16, 8, 8, 12, 24, ?",
+    "image": null,
+    "options": {
+      "A": "48",
+      "B": "54",
+      "C": "60",
+      "D": "72"
+    },
+    "answer": "C",
+    "explanation": "Pattern: ×0.5, ×1, ×1.5, ×2, ×2.5. 16×0.5=8; 8×1=8; 8×1.5=12; 12×2=24; 24×2.5 = 60."
+  },
+  {
+    "id": "REA_S10_Q03",
+    "subject": "Reasoning",
+    "topic": "Letters Series",
+    "sub_topic": "3-Letter Cluster Series with Opposite Pair + Constant Increment",
+    "difficulty": "Moderate",
+    "question_en": "Select the letter-cluster that will replace the question mark (?) in the following series:\nEVB, GTG, IRL, KPQ, ?",
+    "question_hi": "उस अक्षर-समूह का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगा:\nEVB, GTG, IRL, KPQ, ?",
+    "image": null,
+    "options": {
+      "A": "MNV",
+      "B": "MNW",
+      "C": "NMV",
+      "D": "MMV"
+    },
+    "answer": "A",
+    "explanation": "1st letter (+2): E(5)->G(7)->I(9)->K(11)->M(13); 2nd letter (-2 / opposite of 1st): V(22)->T(20)->R(18)->P(16)->N(14); 3rd letter (+5): B(2)->G(7)->L(12)->Q(17)->V(22). Result = MNV."
+  },
+  {
+    "id": "REA_S10_Q04",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking",
+    "sub_topic": "Counting Letters Between Two Specific Letters in Reverse Alphabet",
+    "difficulty": "Easy",
+    "question_en": "In the English alphabetical series, how many letters lie strictly between the 5th letter from the left end and the 8th letter from the right end?",
+    "question_hi": "अंग्रेजी वर्णमाला श्रृंखला में, बाएँ छोर से 5वें अक्षर और दाएँ छोर से 8वें अक्षर के ठीक बीच में कितने अक्षर स्थित हैं?",
+    "image": null,
+    "options": {
+      "A": "11",
+      "B": "12",
+      "C": "13",
+      "D": "14"
+    },
+    "answer": "C",
+    "explanation": "Total letters = 26. Letters from left = 5, letters from right = 8. Letters strictly between them = 26 - (5 + 8) = 26 - 13 = 13."
+  },
+  {
+    "id": "REA_S10_Q05",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking/Matching",
+    "sub_topic": "Arranging Word Letters in Reverse Alphabetical Order & Tracking Position",
+    "difficulty": "Easy",
+    "question_en": "If all the letters of the word 'ALGORITHM' are arranged in reverse English alphabetical order (Z to A) from left to right, which letter will be 4th from the left end?",
+    "question_hi": "यदि शब्द 'ALGORITHM' के सभी अक्षरों को बाएँ से दाएँ विपरीत अंग्रेजी वर्णमाला क्रम (Z से A) में व्यवस्थित किया जाए, तो बाएँ छोर से चौथा अक्षर कौन सा होगा?",
+    "image": null,
+    "options": {
+      "A": "M",
+      "B": "O",
+      "C": "R",
+      "D": "T"
+    },
+    "answer": "A",
+    "explanation": "Letters of ALGORITHM: A(1), G(7), H(8), I(9), L(12), M(13), O(15), R(18), T(20). Reverse alphabetical order (Z to A): 1st=T, 2nd=R, 3rd=O, 4th=M."
+  },
+  {
+    "id": "REA_S10_Q06",
+    "subject": "Reasoning",
+    "topic": "Coding-Decoding (Extra Core)",
+    "sub_topic": "Condition-Based Letter-to-Symbol/Digit Table Coding",
+    "difficulty": "Moderate",
+    "question_en": "Based on the following letter-to-code key and conditions, find the code for 'EAGLE':\nKey: E = 5, A = @, G = 7, L = #, R = 9, T = %\nConditions:\n(i) If both the first and last letters are vowels, both are coded as '*'.\n(ii) If the first letter is a consonant and the last letter is a vowel, their codes are interchanged.",
+    "question_hi": "निम्नलिखित अक्षर-से-कूट कुंजी और शर्तों के आधार पर, 'EAGLE' के लिए कूट ज्ञात कीजिए:\nकुंजी: E = 5, A = @, G = 7, L = #, R = 9, T = %\nशर्तें:\n(i) यदि पहला और अंतिम दोनों अक्षर स्वर (vowels) हैं, तो दोनों को '*' के रूप में कूटबद्ध किया जाता है।\n(ii) यदि पहला अक्षर व्यंजन है और अंतिम अक्षर स्वर है, तो उनके कूट आपस में बदल दिए जाते हैं।",
+    "image": null,
+    "options": {
+      "A": "5@7#5",
+      "B": "*@7#*",
+      "C": "*@7#5",
+      "D": "5@7#*"
+    },
+    "answer": "B",
+    "explanation": "In 'EAGLE', both the 1st letter ('E') and last letter ('E') are vowels, triggering Condition (i): both become '*'. Middle letters A=@, G=7, L=# => *@7#*."
+  },
+  {
+    "id": "REA_S10_Q07",
+    "subject": "Reasoning",
+    "topic": "Direction and Distance",
+    "sub_topic": "Finding Starting Facing Direction Given Final Direction & Turns",
+    "difficulty": "Moderate",
+    "question_en": "After walking 10 m straight from her home, Priya turns left and walks 15 m, then turns right and walks 20 m, and finally turns right again and finds herself walking towards the South. In which direction did Priya start walking initially from her home?",
+    "question_hi": "अपने घर से 10 मीटर सीधा चलने के बाद, प्रिया बाएँ मुड़ती है और 15 मीटर चलती है, फिर दाएँ मुड़ती है और 20 मीटर चलती है, और अंत में फिर से दाएँ मुड़ती है और खुद को दक्षिण (South) की ओर चलते हुए पाती है। प्रिया ने शुरुआत में अपने घर से किस दिशा में चलना शुरू किया था?",
+    "image": null,
+    "options": {
+      "A": "North",
+      "B": "South",
+      "C": "East",
+      "D": "West"
+    },
+    "answer": "C",
+    "explanation": "Turns taken: Left + Right + Right = Net 1 Right turn (90° clockwise). Since Initial Direction + 90° clockwise = South, the Initial Direction was East."
+  },
+  {
+    "id": "REA_S10_Q08",
+    "subject": "Reasoning",
+    "topic": "Blood Relation",
+    "sub_topic": "Puzzle-Based Blood Relation with Generation & Sibling Count",
+    "difficulty": "Moderate",
+    "question_en": "P is the brother of Q. R is the mother of P. S is the father of R. T is the son of Q. How is S related to T?",
+    "question_hi": "P, Q का भाई है। R, P की माता है। S, R का पिता है। T, Q का पुत्र है। S, T से किस प्रकार संबंधित है?",
+    "image": null,
+    "options": {
+      "A": "Grandfather",
+      "B": "Great-grandfather",
+      "C": "Uncle",
+      "D": "Father"
+    },
+    "answer": "B",
+    "explanation": "T is child of Q; R is mother of Q (so R is T's grandmother); S is father of R (so S is T's Great-grandfather)."
+  },
+  {
+    "id": "REA_S10_Q09",
+    "subject": "Reasoning",
+    "topic": "Ranking and Order",
+    "sub_topic": "Age / Height / Salary Ordering with Reference Anchor",
+    "difficulty": "Easy",
+    "question_en": "Among five teachers P, Q, R, S, and T: R is older than P and Q, but younger than S. T is older than S. Who is the OLDEST among all five teachers?",
+    "question_hi": "पाँच शिक्षकों P, Q, R, S और T में से: R, P और Q से बड़ा है, लेकिन S से छोटा है। T, S से बड़ा है। सभी पाँच शिक्षकों में सबसे बड़ा कौन है?",
+    "image": null,
+    "options": {
+      "A": "S",
+      "B": "T",
+      "C": "R",
+      "D": "P"
+    },
+    "answer": "B",
+    "explanation": "Order from oldest to youngest: T > S > R > (P, Q). Clearly, T is the oldest."
+  },
+  {
+    "id": "REA_S10_Q10",
+    "subject": "Reasoning",
+    "topic": "Coded Inequality",
+    "sub_topic": "Reverse-Coded Symbols Inequality with Two Conclusions",
+    "difficulty": "Moderate",
+    "question_en": "In a certain code:\n'A * B' means 'A is not smaller than B' (A ≥ B)\n'A $ B' means 'A is neither smaller than nor equal to B' (A > B)\n'A @ B' means 'A is not greater than B' (A ≤ B)\n'A # B' means 'A is neither greater than nor equal to B' (A < B)\n'A % B' means 'A is neither greater than nor smaller than B' (A = B)\n\nStatements: J $ K, K * L, L % M\nConclusions:\nI. J $ M\nII. K * M",
+    "question_hi": "एक निश्चित कूट में:\n'A * B' का अर्थ है 'A, B से छोटा नहीं है' (A ≥ B)\n'A $ B' का अर्थ है 'A, B से न तो छोटा है और न ही बराबर है' (A > B)\n'A @ B' का अर्थ है 'A, B से बड़ा नहीं है' (A ≤ B)\n'A # B' का अर्थ है 'A, B से न तो बड़ा है और न ही बराबर है' (A < B)\n'A % B' का अर्थ है 'A, B से न तो बड़ा है और न ही छोटा है' (A = B)\n\nकथन: J $ K, K * L, L % M\nनिष्कर्ष:\nI. J $ M\nII. K * M",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "C",
+    "explanation": "Decoded statements: J > K ≥ L = M. Conclusion I: J > M => J $ M (True). Conclusion II: K ≥ M => K * M (True). Both follow."
+  },
+  {
+    "id": "REA_S10_Q11",
+    "subject": "Reasoning",
+    "topic": "Classification (Odd one Out)",
+    "sub_topic": "Scientific Instrument vs Measuring Unit / Phenomenon Odd One Out",
+    "difficulty": "Easy",
+    "question_en": "Four terms have been given, out of which three are alike in some manner and one is different. Select the odd one out.",
+    "question_hi": "चार पद दिए गए हैं, जिनमें से तीन किसी न किसी रूप में एक जैसे हैं और एक भिन्न है। विषम का चयन कीजिए।",
+    "image": null,
+    "options": {
+      "A": "Ammeter",
+      "B": "Voltmeter",
+      "C": "Galvanometer",
+      "D": "Ohm"
+    },
+    "answer": "D",
+    "explanation": "Ammeter, Voltmeter, and Galvanometer are electrical measuring instruments, whereas Ohm is the SI unit of electrical resistance."
+  },
+  {
+    "id": "REA_S10_Q12",
+    "subject": "Reasoning",
+    "topic": "Analogy",
+    "sub_topic": "Number Analogy (Cube + N Pattern: n : n³ + n)",
+    "difficulty": "Moderate",
+    "question_en": "Select the option that is related to the third number in the same way as the second number is related to the first number:\n4 : 68 :: 5 : ?",
+    "question_hi": "उस विकल्प का चयन कीजिए जो तीसरी संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है:\n4 : 68 :: 5 : ?",
+    "image": null,
+    "options": {
+      "A": "125",
+      "B": "130",
+      "C": "135",
+      "D": "150"
+    },
+    "answer": "B",
+    "explanation": "Pattern: n : n³ + n. 4³ + 4 = 64 + 4 = 68. Similarly, 5³ + 5 = 125 + 5 = 130."
+  },
+  {
+    "id": "REA_S10_Q13",
+    "subject": "Reasoning",
+    "topic": "Inserting the Missing Character",
+    "sub_topic": "3x3 Number Matrix — Row Sum Equal / Constant Total Pattern",
+    "difficulty": "Easy",
+    "question_en": "Find the missing number in the following 3×3 magic-sum matrix (every row has the exact same sum):\nRow 1:  19  |  24  |  17\nRow 2:  22  |  15  |  23\nRow 3:  18  |   ?  |  26",
+    "question_hi": "निम्नलिखित 3×3 मैजिक-योग आव्यूह (matrix) में लुप्त संख्या ज्ञात कीजिए (प्रत्येक पंक्ति का योग बिल्कुल समान है):\nपंक्ति 1:  19  |  24  |  17\nपंक्ति 2:  22  |  15  |  23\nपंक्ति 3:  18  |   ?  |  26",
+    "image": null,
+    "options": {
+      "A": "14",
+      "B": "15",
+      "C": "16",
+      "D": "17"
+    },
+    "answer": "C",
+    "explanation": "Row 1 sum = 19 + 24 + 17 = 60. Row 2 sum = 22 + 15 + 23 = 60. Row 3 sum = 18 + ? + 26 = 60 => ? = 60 - 44 = 16."
+  },
+  {
+    "id": "REA_S10_Q14",
+    "subject": "Reasoning",
+    "topic": "Time Sequence Test",
+    "sub_topic": "Day of the Week for a Specific Historical / Constitutional Date (15 August 1947)",
+    "difficulty": "Hard",
+    "question_en": "What day of the week was 15th August 1947 (India's first Independence Day)?",
+    "question_hi": "15 अगस्त 1947 (भारत के पहले स्वतंत्रता दिवस) को सप्ताह का कौन सा दिन था?",
+    "image": null,
+    "options": {
+      "A": "Wednesday",
+      "B": "Thursday",
+      "C": "Friday",
+      "D": "Saturday"
+    },
+    "answer": "C",
+    "explanation": "1600 years = 0 odd days; 300 years = 1 odd day; 46 completed years (1901–1946) = 11 leap + 35 ordinary = 57 days ≡ 1 odd day. Days in 1947 up to Aug 15 = 31(Jan) + 28(Feb) + 31(Mar) + 30(Apr) + 31(May) + 30(Jun) + 31(Jul) + 15 = 227 days ≡ 3 odd days. Total odd days = 0 + 1 + 1 + 3 = 5 => Friday."
+  },
+  {
+    "id": "REA_S10_Q15",
+    "subject": "Reasoning",
+    "topic": "Syllogism",
+    "sub_topic": "'All' + 'No' Two-Statement Universal Negative Syllogism",
+    "difficulty": "Easy",
+    "question_en": "Statements:\n1. All roses are flowers.\n2. No flower is a stone.\nConclusions:\nI. No rose is a stone.\nII. Some flowers are roses.",
+    "question_hi": "कथन:\n1. सभी गुलाब फूल हैं।\n2. कोई भी फूल पत्थर नहीं है।\nनिष्कर्ष:\nI. कोई भी गुलाब पत्थर नहीं है।\nII. कुछ फूल गुलाब हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "C",
+    "explanation": "All roses lie inside flowers, and no flower touches stone => No rose is a stone (I follows). From 'All roses are flowers', 'Some flowers are roses' directly follows (II follows). Both follow."
+  },
+  {
+    "id": "REA_S10_Q16",
+    "subject": "Reasoning",
+    "topic": "Deriving Conclusion",
+    "sub_topic": "Evaluating Logical Conclusion from Early Childhood Nutrition Study",
+    "difficulty": "Moderate",
+    "question_en": "Passage: 'States that expanded hot, nutritious midday meals to include protein-rich pulses and millets witnessed a 22% improvement in classroom attentiveness and cognitive test scores among primary school children within one academic year.'\nWhich conclusion can be validly derived from this passage?",
+    "question_hi": "गद्यांश: 'जिन राज्यों ने प्रोटीन युक्त दालों और बाजरे (millets) को शामिल करने के लिए गर्म, पौष्टिक मध्याह्न भोजन (midday meals) का विस्तार किया, वहां एक शैक्षणिक वर्ष के भीतर प्राथमिक विद्यालय के बच्चों में कक्षा की सतर्कता और संज्ञानात्मक परीक्षण अंकों में 22% सुधार देखा गया।'\nइस गद्यांश से कौन सा निष्कर्ष वैध रूप से निकाला जा सकता है?",
+    "image": null,
+    "options": {
+      "A": "Balanced nutritional support in schools positively enhances children's cognitive engagement.",
+      "B": "Primary school children do not need teachers if they eat nutritious meals.",
+      "C": "Millets alone cure all visual and hearing impairments in children.",
+      "D": "States without midday meals have zero primary school enrollment."
+    },
+    "answer": "A",
+    "explanation": "Option A accurately reflects the direct link between nutritious midday meals and improved cognitive attentiveness reported in the passage."
+  },
+  {
+    "id": "REA_S10_Q17",
+    "subject": "Reasoning",
+    "topic": "Statement and Arguments",
+    "sub_topic": "Strong vs Weak Arguments on Mandatory Teacher Training & Workshops",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Should in-service school teachers attend at least 50 hours of continuous professional development workshops every year?\nArguments:\nI. Yes, periodic upskilling keeps teachers updated with modern pedagogy, inclusive classroom strategies, and educational technology.\nII. No, because workshops require teachers to sit on chairs.",
+    "question_hi": "कथन: क्या सेवारत स्कूल शिक्षकों को हर साल कम से कम 50 घंटे की सतत व्यावसायिक विकास (continuous professional development) कार्यशालाओं में भाग लेना चाहिए?\nतर्क:\nI. हाँ, समय-समय पर कौशल उन्नयन शिक्षकों को आधुनिक शिक्षाशास्त्र, समावेशी कक्षा रणनीतियों और शैक्षिक प्रौद्योगिकी से अपडेट रखता है।\nII. नहीं, क्योंकि कार्यशालाओं में शिक्षकों को कुर्सियों पर बैठना पड़ता है।",
+    "image": null,
+    "options": {
+      "A": "Only Argument I is strong",
+      "B": "Only Argument II is strong",
+      "C": "Both Arguments I and II are strong",
+      "D": "Neither Argument I nor II is strong"
+    },
+    "answer": "A",
+    "explanation": "Argument I provides a sound educational rationale (strong), whereas Argument II is trivial and nonsensical (weak)."
+  },
+  {
+    "id": "REA_S10_Q18",
+    "subject": "Reasoning",
+    "topic": "Statement and Assumptions",
+    "sub_topic": "Implicit Assumptions Behind Environmental Conservation Drives",
+    "difficulty": "Easy",
+    "question_en": "Statement: 'Plant one sapling on your birthday and nurture it throughout the year.' — School Eco-Club Campaign Slogan.\nAssumptions:\nI. Students celebrate their birthdays and can be motivated to link personal milestones with environmental care.\nII. Planting and caring for saplings helps improve green cover and ecological awareness.",
+    "question_hi": "कथन: 'अपने जन्मदिन पर एक पौधा लगाएं और पूरे साल उसकी देखभाल करें।' — स्कूल इको-क्लब अभियान का नारा।\nपूर्वधारणाएँ:\nI. छात्र अपना जन्मदिन मनाते हैं और व्यक्तिगत अवसरों को पर्यावरण देखभाल से जोड़ने के लिए प्रेरित हो सकते हैं।\nII. पौधे लगाना और उनकी देखभाल करना हरित आवरण और पारिस्थितिक जागरूकता बढ़ाने में मदद करता है।",
+    "image": null,
+    "options": {
+      "A": "Only Assumption I is implicit",
+      "B": "Only Assumption II is implicit",
+      "C": "Both Assumptions I and II are implicit",
+      "D": "Neither Assumption I nor II is implicit"
+    },
+    "answer": "C",
+    "explanation": "Both assumptions are naturally implied by the Eco-Club's birthday plantation campaign."
+  },
+  {
+    "id": "REA_S10_Q19",
+    "subject": "Reasoning",
+    "topic": "Statement and Conclusion",
+    "sub_topic": "Evaluating Logical Conclusion from Statistical Trend Statement",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Every year, over 70% of the applicants who qualify for the Central Teacher Eligibility Test (CTET) solve at least 15 full-length mock tests before the exam.\nConclusions:\nI. Practicing full-length mock tests is a common preparation habit among successful CTET candidates.\nII. Anyone who solves 15 mock tests is guaranteed to top the CTET exam.",
+    "question_hi": "कथन: हर साल, केंद्रीय शिक्षक पात्रता परीक्षा (CTET) के लिए अर्हता प्राप्त करने वाले 70% से अधिक आवेदक परीक्षा से पहले कम से कम 15 पूर्ण-लंबाई वाले मॉक टेस्ट हल करते हैं।\nनिष्कर्ष:\nI. पूर्ण-लंबाई वाले मॉक टेस्ट का अभ्यास करना सफल CTET उम्मीदवारों के बीच एक सामान्य तैयारी की आदत है।\nII. जो कोई भी 15 मॉक टेस्ट हल करता है, उसका CTET परीक्षा में शीर्ष स्थान प्राप्त करना गारंटीकृत है।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Over 70% doing mock tests directly supports that it is a common preparation habit (I follows), whereas 'guaranteed to top' (II) is an unwarranted extreme claim."
+  },
+  {
+    "id": "REA_S10_Q20",
+    "subject": "Reasoning",
+    "topic": "Statement and Course of Action",
+    "sub_topic": "School Bus Safety & Student Commute Action",
+    "difficulty": "Easy",
+    "question_en": "Statement: Parents have complained that several private school vans are carrying more children than their permitted seating capacity.\nCourses of Action:\nI. The school administration and transport department should enforce strict capacity limits, deploy female attendants, and conduct surprise inspections of school vans.\nII. Parents should be asked to stop sending their children to school.",
+    "question_hi": "कथन: अभिभावकों ने शिकायत की है कि कई निजी स्कूल वैन अपनी अनुमत बैठने की क्षमता से अधिक बच्चों को ले जा रही हैं।\nकार्यवाहियाँ:\nI. स्कूल प्रशासन और परिवहन विभाग को सख्त क्षमता सीमा लागू करनी चाहिए, महिला परिचारिकाओं को तैनात करना चाहिए और स्कूल वैन का औचक निरीक्षण करना चाहिए।\nII. अभिभावकों को अपने बच्चों को स्कूल भेजना बंद करने के लिए कहा जाना चाहिए।",
+    "image": null,
+    "options": {
+      "A": "Only Course of Action I follows",
+      "B": "Only Course of Action II follows",
+      "C": "Both I and II follow",
+      "D": "Neither I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Enforcing safety regulations and conducting inspections (I) protects student safety, whereas stopping schooling (II) is absurd."
+  },
+  {
+    "id": "REA_S10_Q21",
+    "subject": "Reasoning",
+    "topic": "Assertion and Reason",
+    "sub_topic": "Physics / Sound Waves Assertion-Reason Verification",
+    "difficulty": "Easy",
+    "question_en": "Assertion (A): Astronauts on the surface of the Moon cannot hear each other speak directly without radio communication.\nReason (R): Sound waves are mechanical waves that require a material medium (such as air) to travel, and the Moon has virtually no atmosphere.",
+    "question_hi": "अभिकथन (A): चंद्रमा की सतह पर अंतरिक्ष यात्री रेडियो संचार के बिना सीधे एक-दूसरे की बात नहीं सुन सकते।\nकारण (R): ध्वनि तरंगें यांत्रिक तरंगें हैं जिन्हें यात्रा करने के लिए एक भौतिक माध्यम (जैसे हवा) की आवश्यकता होती है, और चंद्रमा पर लगभग कोई वायुमंडल नहीं है।",
+    "image": null,
+    "options": {
+      "A": "Both A and R are true, and R is the correct explanation of A.",
+      "B": "Both A and R are true, but R is not the correct explanation of A.",
+      "C": "A is true, but R is false.",
+      "D": "A is false, but R is true."
+    },
+    "answer": "A",
+    "explanation": "Both Assertion and Reason are scientifically true, and the absence of an atmosphere/medium on the Moon directly explains why sound cannot propagate."
+  },
+  {
+    "id": "REA_S10_Q22",
+    "subject": "Reasoning",
+    "topic": "Cause and Effect",
+    "sub_topic": "Direct Academic / Administrative Cause & Effect",
+    "difficulty": "Easy",
+    "question_en": "Statements:\nI. The State Public Service Commission introduced a transparent online answer-key challenge window and published model solutions within 48 hours of the exam.\nII. Court petitions and administrative disputes regarding alleged evaluation errors in the exam dropped by over 80%.",
+    "question_hi": "कथन:\nI. राज्य लोक सेवा आयोग ने एक पारदर्शी ऑनलाइन उत्तर-कुंजी चुनौती विंडो शुरू की और परीक्षा के 48 घंटों के भीतर मॉडल समाधान प्रकाशित किए।\nII. परीक्षा में कथित मूल्यांकन त्रुटियों के संबंध में अदालती याचिकाओं और प्रशासनिक विवादों में 80% से अधिक की गिरावट आई।",
+    "image": null,
+    "options": {
+      "A": "Statement I is the cause and Statement II is its effect.",
+      "B": "Statement II is the cause and Statement I is its effect.",
+      "C": "Both statements I and II are independent causes.",
+      "D": "Both statements I and II are effects of some common cause."
+    },
+    "answer": "A",
+    "explanation": "Transparency and timely resolution of answer-key objections (Statement I) directly reduced legal and administrative disputes (Statement II)."
+  },
+  {
+    "id": "REA_S10_Q23",
+    "subject": "Reasoning",
+    "topic": "Situation Reaction Test",
+    "sub_topic": "Handling Sudden Power Outage During an Important Digital Lesson",
+    "difficulty": "Easy",
+    "question_en": "You are explaining a geometry lesson using a digital projector when a sudden power outage shuts down the smart board for the rest of the period. What is the best course of action?",
+    "question_hi": "आप एक डिजिटल प्रोजेक्टर का उपयोग करके ज्यामिति का पाठ समझा रहे हैं, तभी अचानक बिजली गुल हो जाने से शेष पीरियड के लिए स्मार्ट बोर्ड बंद हो जाता है। सबसे अच्छी कार्रवाई क्या है?",
+    "image": null,
+    "options": {
+      "A": "Dismiss the class early and tell students to sit idle.",
+      "B": "Seamlessly switch to the traditional blackboard/whiteboard and physical geometry instruments to continue the lesson interactively.",
+      "C": "Spend the entire remaining period complaining about the electricity department.",
+      "D": "Tell students to copy textbook pages silently without explanation."
+    },
+    "answer": "B",
+    "explanation": "Adapting seamlessly to traditional board teaching ensures uninterrupted learning and demonstrates resourcefulness."
+  },
+  {
+    "id": "REA_S10_Q24",
+    "subject": "Reasoning",
+    "topic": "Eligibility Test",
+    "sub_topic": "Direct Selection Case After Verifying Four Criteria",
+    "difficulty": "Moderate",
+    "question_en": "Criteria for appointing a Special Educator in a Government School:\n(i) Graduation with at least 50% marks.\n(ii) B.Ed. in Special Education recognized by RCI (Rehabilitation Council of India).\n(iii) Qualified Central/State Teacher Eligibility Test (TET).\n(iv) Age not more than 35 years as on 01.01.2027.\nException: If a candidate lacks (ii), but holds a 2-year Diploma in Special Education (D.Ed.) with 5 years of teaching experience, refer to the Directorate of Education.\n\nCase: Pooja (born on 20.08.1995) holds a B.Sc. degree with 64% marks, an RCI-recognized B.Ed. in Special Education, and has qualified CTET. What decision should be taken?",
+    "question_hi": "एक सरकारी स्कूल में विशेष शिक्षक (Special Educator) की नियुक्ति के मानदंड:\n(i) कम से कम 50% अंकों के साथ स्नातक।\n(ii) RCI (भारतीय पुनर्वास परिषद) द्वारा मान्यता प्राप्त विशेष शिक्षा में बी.एड. (B.Ed.)।\n(iii) केंद्रीय/राज्य शिक्षक पात्रता परीक्षा (TET) उत्तीर्ण।\n(iv) 01.01.2027 को आयु 35 वर्ष से अधिक नहीं होनी चाहिए।\nअपवाद: यदि किसी उम्मीदवार के पास (ii) नहीं है, लेकिन उसके पास 5 वर्ष के शिक्षण अनुभव के साथ विशेष शिक्षा में 2-वर्षीय डिप्लोमा (D.Ed.) है, तो मामला शिक्षा निदेशालय को भेजें।\n\nमामला: पूजा (जन्म तिथि 20.08.1995) के पास 64% अंकों के साथ बी.एससी. की डिग्री, RCI-मान्यता प्राप्त विशेष शिक्षा में बी.एड. है, और उसने CTET उत्तीर्ण किया है। क्या निर्णय लिया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "The candidate is to be selected directly.",
+      "B": "The candidate is not to be selected.",
+      "C": "The case is to be referred to the Directorate of Education.",
+      "D": "Data is inadequate."
+    },
+    "answer": "A",
+    "explanation": "Pooja satisfies all four conditions: (i) B.Sc. 64% ≥ 50%, (ii) RCI B.Ed. Special Education, (iii) CTET qualified, (iv) Age on 01.01.2027 = 31 yrs 4 mos ≤ 35 yrs. Direct selection."
+  },
+  {
+    "id": "REA_S10_Q25",
+    "subject": "Reasoning",
+    "topic": "Seating Arrangement (Extra Core)",
+    "sub_topic": "8 Persons Around a Circular Table Facing Center (Diagonal Opposite & Neighbor Clues)",
+    "difficulty": "Hard",
+    "question_en": "Eight friends P, Q, R, S, T, U, V, and W are sitting around a circular table facing the center.\n• P sits opposite to T.\n• R sits third to the right of P.\n• V sits immediately to the left of R.\n• Q sits opposite to V.\n• U sits between P and Q.\n• W is not an immediate neighbor of T.\nWho sits immediately to the right of T?",
+    "question_hi": "आठ मित्र P, Q, R, S, T, U, V और W केंद्र की ओर मुख करके एक वृत्ताकार मेज के चारों ओर बैठे हैं।\n• P, T के विपरीत बैठा है।\n• R, P के दाएँ तीसरे स्थान पर बैठा है।\n• V, R के ठीक बाएँ बैठा है।\n• Q, V के विपरीत बैठा है।\n• U, P और Q के बीच बैठा है।\n• W, T का निकटतम पड़ोसी नहीं है।\nT के ठीक दाएँ कौन बैठा है?",
+    "image": null,
+    "options": {
+      "A": "Q",
+      "B": "V",
+      "C": "S",
+      "D": "W"
+    },
+    "answer": "C",
+    "explanation": "Number seats 1 to 8 clockwise around the circle. Place P at 1 => T (opposite P) is at 5. Facing center, right is anti-clockwise: 3rd right of P(1) is Seat 6 => R = 6. Left is clockwise: immediately left of R(6) is Seat 7 => V = 7. Opposite V(7) is Seat 3 => Q = 3. U sits between P(1) and Q(3) => U = 2. Since W is not a neighbor of T(5), W cannot sit at 4, so W = 8 and S = 4. Facing center at T(5), immediately to the right (anti-clockwise) is Seat 4 = S."
+  },
+  {
+    "id": "REA_S10_Q26",
+    "subject": "Reasoning",
+    "topic": "Dice (Opposite Face Identification)",
+    "sub_topic": "Z-Shaped Open Dice Net — Valid Folded Cube Selection",
+    "difficulty": "Moderate",
+    "question_en": "Select the cube from the given options that can be formed by folding the given Z-shaped open dice net along the lines.",
+    "question_hi": "दिए गए विकल्पों में से उस घन का चयन कीजिए जिसे दिए गए Z-आकार के खुले पासे के जाल को रेखाओं के अनुदिश मोड़कर बनाया जा सकता है।",
+    "image": "practice-sets/images/reasoning/reasoning_set_10/REA_S10_Q26.svg",
+    "options": {
+      "A": "Only Option (A)",
+      "B": "Only Option (B)",
+      "C": "Only Option (C)",
+      "D": "Only Option (D)"
+    },
+    "answer": "A",
+    "explanation": "In this Z-shaped net, opposite pairs are: (1 opposite 3), (2 opposite 4), and (6 opposite 5). Options B (1, 3), C (2, 4), and D (6, 5) show opposite faces adjacent. Only Option (A) (2, 6, 3) displays three mutually adjacent faces.",
+    "imagePrompt": "Clean, high-resolution educational reasoning diagram on a pure white background showing a Z-shaped unfolded open cube net on the left and four folded 3D isometric dice options labeled (A), (B), (C), (D) on the right. The Z-shaped open net consists of: top horizontal row of 2 squares ('1' on left, '2' on right), connected downward from '2' to a middle vertical column of 2 squares ('3' below '2', '4' below '3'), and extending right from '4' to a bottom horizontal row of 2 squares ('4' on left, '5' on right), plus a square attached to the left of '3' labeled '6'. Option (A): A 3D isometric cube showing top face = '2', front-left face = '6', front-right face = '3' (valid adjacent faces). Option (B): A 3D isometric cube showing top face = '1', front-left face = '3', front-right face = '5' (invalid, 1 and 3 are opposite). Option (C): A 3D isometric cube showing top face = '2', front-left face = '4', front-right face = '6' (invalid, 2 and 4 are opposite). Option (D): A 3D isometric cube showing top face = '6', front-left face = '5', front-right face = '3' (invalid, 6 and 5 are opposite). Crisp black outlines, bold black numbers centered on each square/face, minimalist flat vector style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S10_Q27",
+    "subject": "Reasoning",
+    "topic": "Mirror Image and Water Image",
+    "sub_topic": "Vertical Mirror Image of Shaded Semicircle, Letter 'G' & Star Circle",
+    "difficulty": "Moderate",
+    "question_en": "Select the correct mirror image of the given figure when a vertical mirror is placed at line M-N to the right of the circle.",
+    "question_hi": "जब वृत्त के दाईं ओर रेखा M-N पर एक ऊर्ध्वाधर दर्पण रखा जाता है, तो दी गई आकृति के सही दर्पण प्रतिबिंब का चयन कीजिए।",
+    "image": "practice-sets/images/reasoning/reasoning_set_10/REA_S10_Q27.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "In a vertical mirror image (left-right flip), the left shaded semicircle moves to the right half, the top-right 'G' moves to the top-left horizontally mirrored, and the bottom-right star moves to the bottom-left (Option A).",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a main problem figure on the left and a vertical dotted mirror line labeled 'M - N' to its right, followed by four answer options labeled (A), (B), (C), (D). The problem figure is a large circle containing a vertical diameter line, a shaded black semicircle on the left half, the letter 'G' in the top-right quarter, and a small star in the bottom-right quarter. Option (A): Exact horizontal mirror reflection across vertical line M-N (shaded black semicircle is now on the right half, horizontally mirrored letter 'G' is in the top-left quarter, and the small star is in the bottom-left quarter). Option (B): Vertical water reflection (shaded semicircle stays on left half, 'G' is inverted in bottom-right quarter). Option (C): Shaded semicircle on right half, star in bottom-left, but letter 'G' is unmirrored in top-left. Option (D): Shaded semicircle on right half, horizontally mirrored 'G' in bottom-left, and star in top-left. Crisp black vector lines on pure white background, minimalist flat style for competitive exams."
+  },
+  {
+    "id": "REA_S10_Q28",
+    "subject": "Reasoning",
+    "topic": "Embedded Figure",
+    "sub_topic": "Finding Hidden Vertical Hourglass / Bow-Tie in Geometric Grid (No Rotation)",
+    "difficulty": "Moderate",
+    "question_en": "Select the option figure in which Question Figure (X) is embedded (rotation is NOT allowed).",
+    "question_hi": "उस विकल्प आकृति का चयन कीजिए जिसमें प्रश्न आकृति (X) अंतर्निहित है (घुमाने की अनुमति नहीं है)।",
+    "image": "practice-sets/images/reasoning/reasoning_set_10/REA_S10_Q28.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "Option (A) contains the top horizontal segment, bottom horizontal segment, and the two intersecting diagonals forming the upright vertical hourglass without rotation.",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a 'Question Figure (X)' on the left and four option figures labeled (A), (B), (C), (D) on the right (rotation is NOT allowed). Question Figure (X) is an hourglass / bow-tie geometric shape formed by two triangles meeting apex-to-apex vertically (a top downward-pointing triangle and a bottom upward-pointing triangle sharing a single central vertex, with flat horizontal top and bottom bases). Option (A): A complex geometric mandala/star-in-square grid containing a square with diagonals and horizontal top/bottom edges where the exact vertical hourglass (two triangles meeting apex-to-apex with flat top and bottom bases) is clearly embedded without rotation. Option (B): A horizontal bow-tie (triangles meeting side-to-side horizontally, not vertically). Option (C): Concentric circles crossed by a single diagonal line. Option (D): A staircase zig-zag line inside a triangle. Crisp black vector lines on pure white background, minimalist flat style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S10_Q29",
+    "subject": "Reasoning",
+    "topic": "Cube & Cuboid Painting (Extra Core)",
+    "sub_topic": "Painted Cuboid (4×3×2 cm) Cut into 1 cm Cubes — Counting 3-Face & 0-Face Cubes",
+    "difficulty": "Moderate",
+    "question_en": "A solid wooden cuboid of dimensions 4 cm × 3 cm × 2 cm is painted red on all six faces and then cut into 24 smaller cubes of side 1 cm each. How many smaller cubes have NO face painted at all?",
+    "question_hi": "4 सेमी × 3 सेमी × 2 सेमी विमाओं वाले एक ठोस लकड़ी के घनाभ (cuboid) के सभी छह फलकों को लाल रंग से रंगा जाता है और फिर इसे 1 सेमी भुजा वाले 24 छोटे घनों में काटा जाता है। ऐसे कितने छोटे घन हैं जिनका कोई भी फलक रंगा हुआ नहीं है?",
+    "image": null,
+    "options": {
+      "A": "0",
+      "B": "2",
+      "C": "4",
+      "D": "6"
+    },
+    "answer": "A",
+    "explanation": "Unpainted inner cubes in an l × b × h cuboid = (l - 2)(b - 2)(h - 2) = (4 - 2)(3 - 2)(2 - 2) = 2 × 1 × 0 = 0 (since height is 2 cm, every layer touches either the top or bottom painted face)."
+  },
+  {
+    "id": "REA_S10_Q30",
+    "subject": "Reasoning",
+    "topic": "Venn Diagram (Extra Core)",
+    "sub_topic": "Three-Entity Classification (Males, Fathers, Brothers)",
+    "difficulty": "Easy",
+    "question_en": "Which Venn diagram best represents the relationship among: 'Males', 'Fathers', and 'Brothers'?",
+    "question_hi": "निम्नलिखित के बीच संबंध को कौन सा वेन आरेख सबसे अच्छी तरह दर्शाता है: 'पुरुष (Males)', 'पिता (Fathers)' और 'भाई (Brothers)'?",
+    "image": null,
+    "options": {
+      "A": "Two partially intersecting circles (Fathers and Brothers) both enclosed inside one large circle (Males).",
+      "B": "Three concentric circles.",
+      "C": "Three completely separate circles.",
+      "D": "Two completely separate circles inside one large circle."
+    },
+    "answer": "A",
+    "explanation": "All Fathers and all Brothers are Males (both circles lie completely inside the Males circle), and some Fathers are also Brothers (so the Fathers and Brothers circles partially intersect each other)."
+  }
+]

@@ -1,0 +1,545 @@
+[
+  {
+    "id": "REA_S08_Q01",
+    "subject": "Reasoning",
+    "topic": "Mathematical Operation",
+    "sub_topic": "Evaluating Bracketed Expression with Interchanged Numbers & Signs",
+    "difficulty": "Moderate",
+    "question_en": "If the signs '+' and '÷' are interchanged, and the numbers '4' and '8' are also interchanged, what will be the value of the following expression?\n(24 + 4) × 3 - 8 ÷ 5",
+    "question_hi": "यदि '+' और '÷' चिह्नों को आपस में बदल दिया जाए, और संख्याओं '4' और '8' को भी आपस में बदल दिया जाए, तो निम्नलिखित व्यंजक का मान क्या होगा?\n(24 + 4) × 3 - 8 ÷ 5",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "14",
+      "D": "16"
+    },
+    "answer": "A",
+    "explanation": "Interchange '+' <-> '÷' and '4' <-> '8': (24 ÷ 8) × 3 - 4 + 5 = 3 × 3 - 4 + 5 = 9 - 4 + 5 = 10."
+  },
+  {
+    "id": "REA_S08_Q02",
+    "subject": "Reasoning",
+    "topic": "Number Series (Extra Core)",
+    "sub_topic": "Cube Minus / Plus Constant Number Series (n³ - 1)",
+    "difficulty": "Easy",
+    "question_en": "Find the missing number in the following series:\n0, 7, 26, 63, 124, ?",
+    "question_hi": "निम्नलिखित श्रृंखला में लुप्त संख्या ज्ञात कीजिए:\n0, 7, 26, 63, 124, ?",
+    "image": null,
+    "options": {
+      "A": "214",
+      "B": "215",
+      "C": "216",
+      "D": "217"
+    },
+    "answer": "B",
+    "explanation": "Pattern: n³ - 1 for n = 1, 2, 3, 4, 5, 6. 1³-1=0, 2³-1=7, 3³-1=26, 4³-1=63, 5³-1=124, 6³-1 = 216 - 1 = 215."
+  },
+  {
+    "id": "REA_S08_Q03",
+    "subject": "Reasoning",
+    "topic": "Letters Series",
+    "sub_topic": "3-Letter Cluster Series with Forward (+4) & Backward (-3) Pattern",
+    "difficulty": "Moderate",
+    "question_en": "Select the letter-cluster that will replace the question mark (?) in the following series:\nDMP, HJS, LGV, PDY, ?",
+    "question_hi": "उस अक्षर-समूह का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगा:\nDMP, HJS, LGV, PDY, ?",
+    "image": null,
+    "options": {
+      "A": "TAB",
+      "B": "TBB",
+      "C": "SAB",
+      "D": "TAC"
+    },
+    "answer": "A",
+    "explanation": "1st letter (+4): D(4)->H(8)->L(12)->P(16)->T(20); 2nd letter (-3): M(13)->J(10)->G(7)->D(4)->A(1); 3rd letter (+3): P(16)->S(19)->V(22)->Y(25)->B(2). Result = TAB."
+  },
+  {
+    "id": "REA_S08_Q04",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking",
+    "sub_topic": "Alternating Letter Deletion (Dropping Every Even-Positioned Letter) from Alphabet",
+    "difficulty": "Moderate",
+    "question_en": "If every alternate letter starting from 'B' (i.e., B, D, F, H, ...) is deleted from the English alphabet, which letter will be 8th from the left end among the remaining letters?",
+    "question_hi": "यदि अंग्रेजी वर्णमाला से 'B' से शुरू होने वाले प्रत्येक वैकल्पिक अक्षर (अर्थात B, D, F, H, ...) को हटा दिया जाए, तो शेष अक्षरों में से बाएँ छोर से 8वाँ अक्षर कौन सा होगा?",
+    "image": null,
+    "options": {
+      "A": "M",
+      "B": "N",
+      "C": "O",
+      "D": "P"
+    },
+    "answer": "C",
+    "explanation": "Deleting even-positioned letters leaves only odd-positioned letters (A=1, C=3, E=5, ...). The nth remaining letter has original position (2n - 1). For n = 8: 2(8) - 1 = 15th letter = O."
+  },
+  {
+    "id": "REA_S08_Q05",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking/Matching",
+    "sub_topic": "Counting Vowels Immediately Preceded by a Consonant & Followed by a Consonant",
+    "difficulty": "Easy",
+    "question_en": "In the following letter sequence, how many vowels are immediately preceded by a consonant AND immediately followed by a consonant?\nB A K E R I N G O U T P A L",
+    "question_hi": "निम्नलिखित अक्षर अनुक्रम में, ऐसे कितने स्वर (vowels) हैं जिनके ठीक पहले एक व्यंजन (consonant) है और ठीक बाद भी एक व्यंजन है?\nB A K E R I N G O U T P A L",
+    "image": null,
+    "options": {
+      "A": "Two",
+      "B": "Three",
+      "C": "Four",
+      "D": "Five"
+    },
+    "answer": "C",
+    "explanation": "Check each vowel (A, E, I, O, U): B-[A]-K (Yes, 1); K-[E]-R (Yes, 2); R-[I]-N (Yes, 3); G-[O]-U (followed by vowel U, No); O-[U]-T (preceded by vowel O, No); P-[A]-L (Yes, 4). Total = Four."
+  },
+  {
+    "id": "REA_S08_Q06",
+    "subject": "Reasoning",
+    "topic": "Coding-Decoding (Extra Core)",
+    "sub_topic": "Reverse Alphabet Position Coding (Z = 1, Y = 2, ..., A = 26)",
+    "difficulty": "Moderate",
+    "question_en": "In a certain code language, if 'CAT' is coded as '24-26-7' and 'DOG' is coded as '23-12-20', how will 'FOX' be coded in that language?",
+    "question_hi": "एक निश्चित कूट भाषा में, यदि 'CAT' को '24-26-7' और 'DOG' को '23-12-20' के रूप में कूटबद्ध किया जाता है, तो उसी भाषा में 'FOX' को कैसे कूटबद्ध किया जाएगा?",
+    "image": null,
+    "options": {
+      "A": "21-12-3",
+      "B": "6-15-24",
+      "C": "21-15-3",
+      "D": "20-12-4"
+    },
+    "answer": "A",
+    "explanation": "Each letter is coded by its reverse alphabetical rank (27 - standard position): F(6) -> 27-6 = 21; O(15) -> 27-15 = 12; X(24) -> 27-24 = 3 => 21-12-3."
+  },
+  {
+    "id": "REA_S08_Q07",
+    "subject": "Reasoning",
+    "topic": "Direction and Distance",
+    "sub_topic": "Two Friends Starting from Opposite Points & Walking Towards Each Other",
+    "difficulty": "Moderate",
+    "question_en": "Two friends Aman and Bharat start walking towards each other from two towns 100 km apart. Aman walks 30 km straight, turns left and walks 10 km, then turns right and walks 20 km, and finally turns right again and walks 10 km to return to the main highway. Meanwhile, Bharat walks 35 km straight along the main highway. How far apart are Aman and Bharat now?",
+    "question_hi": "दो मित्र अमन और भरत 100 किमी दूर स्थित दो कस्बों से एक-दूसरे की ओर चलना शुरू करते हैं। अमन 30 किमी सीधा चलता है, बाएँ मुड़ता है और 10 किमी चलता है, फिर दाएँ मुड़ता है और 20 किमी चलता है, और अंत में फिर से दाएँ मुड़ता है और मुख्य राजमार्ग पर लौटने के लिए 10 किमी चलता है। इस बीच, भरत मुख्य राजमार्ग के साथ 35 किमी सीधा चलता है। अमन और भरत अब एक-दूसरे से कितनी दूर हैं?",
+    "image": null,
+    "options": {
+      "A": "10 km",
+      "B": "15 km",
+      "C": "20 km",
+      "D": "25 km"
+    },
+    "answer": "B",
+    "explanation": "Aman's net horizontal progress along the highway = 30 + 20 = 50 km (since 10 km left and 10 km right cancel out vertically). Bharat covered 35 km from the opposite end. Remaining distance between them = 100 - (50 + 35) = 15 km."
+  },
+  {
+    "id": "REA_S08_Q08",
+    "subject": "Reasoning",
+    "topic": "Blood Relation",
+    "sub_topic": "Family Puzzle with Equal Males & Females Identification",
+    "difficulty": "Moderate",
+    "question_en": "In a family of seven members A, B, C, D, E, F, and G, there are two married couples. D is the sister of B. B is the son of C. C is married to A, who is the father of B. E is the daughter-in-law of A. F is the son of B, and G is the daughter of E. How is F related to D?",
+    "question_hi": "सात सदस्यों A, B, C, D, E, F और G के एक परिवार में दो विवाहित जोड़े हैं। D, B की बहन है। B, C का पुत्र है। C का विवाह A से हुआ है, जो B का पिता है। E, A की पुत्रवधू है। F, B का पुत्र है, और G, E की पुत्री है। F, D से किस प्रकार संबंधित है?",
+    "image": null,
+    "options": {
+      "A": "Son",
+      "B": "Nephew",
+      "C": "Brother",
+      "D": "Cousin"
+    },
+    "answer": "B",
+    "explanation": "A (father) and C (mother) are parents of B (son) and D (daughter). E is married to B, and F is the son of B. Since D is B's sister, F is D's Nephew."
+  },
+  {
+    "id": "REA_S08_Q09",
+    "subject": "Reasoning",
+    "topic": "Ranking and Order",
+    "sub_topic": "Merit List Rank Calculation (Passed vs Failed Students Ratio & Rank)",
+    "difficulty": "Hard",
+    "question_en": "In a class, all students appeared for an exam. Among the students who PASSED the exam, Rohit ranked 14th from the top and 29th from the bottom. If 6 students failed the exam and 3 students were absent, what was the total strength of the class?",
+    "question_hi": "एक कक्षा में सभी छात्रों ने एक परीक्षा दी। परीक्षा उत्तीर्ण (PASS) करने वाले छात्रों में, रोहित ऊपर से 14वें और नीचे से 29वें स्थान पर रहा। यदि 6 छात्र परीक्षा में अनुत्तीर्ण (fail) हो गए और 3 छात्र अनुपस्थित थे, तो कक्षा की कुल छात्र संख्या क्या थी?",
+    "image": null,
+    "options": {
+      "A": "48",
+      "B": "50",
+      "C": "51",
+      "D": "52"
+    },
+    "answer": "C",
+    "explanation": "Passed students = 14 + 29 - 1 = 42. Total class strength = Passed + Failed + Absent = 42 + 6 + 3 = 51."
+  },
+  {
+    "id": "REA_S08_Q10",
+    "subject": "Reasoning",
+    "topic": "Coded Inequality",
+    "sub_topic": "Four-Variable Inequality with Either-Or & Definite Conclusions",
+    "difficulty": "Moderate",
+    "question_en": "Statements: W ≥ X > Y = Z; P ≤ Y < Q\nConclusions:\nI. W > P\nII. Q > X\nIII. Z ≥ P",
+    "question_hi": "कथन: W ≥ X > Y = Z; P ≤ Y < Q\nनिष्कर्ष:\nI. W > P\nII. Q > X\nIII. Z ≥ P",
+    "image": null,
+    "options": {
+      "A": "Only I and II follow",
+      "B": "Only I and III follow",
+      "C": "Only II and III follow",
+      "D": "All I, II, and III follow"
+    },
+    "answer": "B",
+    "explanation": "I: W ≥ X > Y ≥ P => W > P (True). II: X > Y < Q has opposite signs, so Q > X is not definite (False). III: Z = Y ≥ P => Z ≥ P (True). Only I and III follow."
+  },
+  {
+    "id": "REA_S08_Q11",
+    "subject": "Reasoning",
+    "topic": "Classification (Odd one Out)",
+    "sub_topic": "Meaningful Word vs Jumbled / Non-Instrument / Measurement Unit Odd One Out",
+    "difficulty": "Easy",
+    "question_en": "Four terms have been given, out of which three are alike in some manner and one is different. Select the odd one out.",
+    "question_hi": "चार पद दिए गए हैं, जिनमें से तीन किसी न किसी रूप में एक जैसे हैं और एक भिन्न है। विषम का चयन कीजिए।",
+    "image": null,
+    "options": {
+      "A": "Kilogram",
+      "B": "Quintal",
+      "C": "Tonne",
+      "D": "Litre"
+    },
+    "answer": "D",
+    "explanation": "Kilogram, Quintal, and Tonne are units of mass/weight, whereas Litre is a unit of volume/liquid capacity."
+  },
+  {
+    "id": "REA_S08_Q12",
+    "subject": "Reasoning",
+    "topic": "Analogy",
+    "sub_topic": "Disease & Deficiency / Causative Agent Analogy",
+    "difficulty": "Easy",
+    "question_en": "Select the option that is related to the third word in the same way as the second word is related to the first word:\nRickets : Vitamin D :: Goitre : ?",
+    "question_hi": "उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द पहले शब्द से संबंधित है:\nरिकेट्स : विटामिन D :: घेंघा (Goitre) : ?",
+    "image": null,
+    "options": {
+      "A": "Iron",
+      "B": "Iodine",
+      "C": "Calcium",
+      "D": "Vitamin A"
+    },
+    "answer": "B",
+    "explanation": "Rickets is caused by the deficiency of Vitamin D; similarly, Goitre is caused by the deficiency of Iodine."
+  },
+  {
+    "id": "REA_S08_Q13",
+    "subject": "Reasoning",
+    "topic": "Inserting the Missing Character",
+    "sub_topic": "3x3 Number Matrix — Column Average / Sum Constant Pattern",
+    "difficulty": "Moderate",
+    "question_en": "Find the missing number in the following 3×3 matrix (each column follows the same arithmetic rule):\nRow 1:  18  |  24  |  15\nRow 2:  12  |  16  |  10\nRow 3:  15  |  20  |   ?",
+    "question_hi": "निम्नलिखित 3×3 आव्यूह (matrix) में लुप्त संख्या ज्ञात कीजिए (प्रत्येक स्तंभ समान अंकगणितीय नियम का पालन करता है):\nपंक्ति 1:  18  |  24  |  15\nपंक्ति 2:  12  |  16  |  10\nपंक्ति 3:  15  |  20  |   ?",
+    "image": null,
+    "options": {
+      "A": "11.5",
+      "B": "12",
+      "C": "12.5",
+      "D": "13"
+    },
+    "answer": "C",
+    "explanation": "In each column, Row 3 = (Row 1 + Row 2) / 2 (average of top two numbers). Col 1: (18+12)/2 = 15; Col 2: (24+16)/2 = 20; Col 3: (15+10)/2 = 12.5."
+  },
+  {
+    "id": "REA_S08_Q14",
+    "subject": "Reasoning",
+    "topic": "Time Sequence Test",
+    "sub_topic": "Exact Time When Clock Hands Coincide (0° Overlap) Between H and H+1",
+    "difficulty": "Moderate",
+    "question_en": "At what exact time between 3 o'clock and 4 o'clock will the hour hand and the minute hand of a clock coincide (overlap each other)?",
+    "question_hi": "3 बजे और 4 बजे के बीच किस सटीक समय पर घड़ी की घंटे की सुई और मिनट की सुई एक-दूसरे के ऊपर (संपाती/coincide) होंगी?",
+    "image": null,
+    "options": {
+      "A": "3 : 15",
+      "B": "3 : 16 (4/11)",
+      "C": "3 : 17 (3/11)",
+      "D": "3 : 18 (2/11)"
+    },
+    "answer": "B",
+    "explanation": "Hands coincide at M = (60/11) × H minutes past H. For H = 3: M = (60 × 3) / 11 = 180 / 11 = 16 (4/11) minutes past 3."
+  },
+  {
+    "id": "REA_S08_Q15",
+    "subject": "Reasoning",
+    "topic": "Syllogism",
+    "sub_topic": "'All' + 'All' Reverse & Direct Conclusions Verification",
+    "difficulty": "Easy",
+    "question_en": "Statements:\n1. All sparrows are birds.\n2. All birds are vertebrates.\nConclusions:\nI. All sparrows are vertebrates.\nII. All vertebrates are sparrows.",
+    "question_hi": "कथन:\n1. सभी गौरैया (sparrows) पक्षी हैं।\n2. सभी पक्षी कशेरुकी (vertebrates) हैं।\nनिष्कर्ष:\nI. सभी गौरैया कशेरुकी हैं।\nII. सभी कशेरुकी गौरैया हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Sparrows ⊂ Birds ⊂ Vertebrates => All sparrows are vertebrates (I follows). Converse 'All vertebrates are sparrows' (II) does not follow."
+  },
+  {
+    "id": "REA_S08_Q16",
+    "subject": "Reasoning",
+    "topic": "Deriving Conclusion",
+    "sub_topic": "Evaluating Logical Inference from Workplace Productivity Study",
+    "difficulty": "Moderate",
+    "question_en": "Passage: 'A pilot study across 20 IT companies found that shifting from a 6-day workweek to a 5-day workweek with structured daily focus blocks maintained 100% project output while reducing employee burnout and sick leave by 38%.'\nWhich conclusion can be validly drawn from the passage?",
+    "question_hi": "गद्यांश: '20 आईटी कंपनियों में किए गए एक पायलट अध्ययन में पाया गया कि 6-दिवसीय कार्यसप्ताह से संरचित दैनिक फोकस ब्लॉकों के साथ 5-दिवसीय कार्यसप्ताह में बदलने से 100% परियोजना उत्पादन बना रहा, जबकि कर्मचारियों की थकान (burnout) और बीमारी की छुट्टियों में 38% की कमी आई।'\nगद्यांश से कौन सा निष्कर्ष वैध रूप से निकाला जा सकता है?",
+    "image": null,
+    "options": {
+      "A": "Shorter workweeks paired with structured focus can sustain productivity while improving employee well-being.",
+      "B": "Employees never fall sick in a 5-day workweek.",
+      "C": "All manufacturing factories must immediately adopt a 3-day workweek.",
+      "D": "Project output doubles automatically when employees take more sick leave."
+    },
+    "answer": "A",
+    "explanation": "Option A accurately synthesizes the empirical results of the pilot study without unwarranted exaggeration."
+  },
+  {
+    "id": "REA_S08_Q17",
+    "subject": "Reasoning",
+    "topic": "Statement and Arguments",
+    "sub_topic": "Strong vs Weak Arguments on Academic Grading & Board Exams",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Should board examinations allow students to choose between Standard Mathematics and Basic Mathematics in Class 10?\nArguments:\nI. Yes, students who do not intend to pursue engineering or higher mathematics can avoid unnecessary failure stress while still learning essential everyday numeracy.\nII. No, because Basic Mathematics books have fewer pages than Standard Mathematics books.",
+    "question_hi": "कथन: क्या बोर्ड परीक्षाओं में छात्रों को कक्षा 10 में मानक गणित (Standard Mathematics) और बुनियादी गणित (Basic Mathematics) के बीच चयन करने की अनुमति दी जानी चाहिए?\nतर्क:\nI. हाँ, जो छात्र इंजीनियरिंग या उच्च गणित की पढ़ाई करने का इरादा नहीं रखते हैं, वे अनावश्यक असफलता के तनाव से बच सकते हैं और साथ ही आवश्यक रोजमर्रा की संख्यात्मकता भी सीख सकते हैं।\nII. नहीं, क्योंकि बुनियादी गणित की किताबों में मानक गणित की किताबों की तुलना में कम पृष्ठ होते हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Argument I is strong",
+      "B": "Only Argument II is strong",
+      "C": "Both Arguments I and II are strong",
+      "D": "Neither Argument I nor II is strong"
+    },
+    "answer": "A",
+    "explanation": "Argument I presents a sound student-centric academic rationale (strong), while Argument II focuses on an irrelevant physical detail (weak)."
+  },
+  {
+    "id": "REA_S08_Q18",
+    "subject": "Reasoning",
+    "topic": "Statement and Assumptions",
+    "sub_topic": "Implicit Assumptions in Consumer & Banking Advisories",
+    "difficulty": "Moderate",
+    "question_en": "Statement: 'Please check your currency notes and coins before leaving the cash counter; the bank will not be responsible for any discrepancy afterward.' — Notice at a bank teller window.\nAssumptions:\nI. Customers are capable of counting and verifying their cash at the counter before leaving.\nII. Disputes regarding short cash can arise if customers verify money only after leaving the counter.",
+    "question_hi": "कथन: 'कैश काउंटर छोड़ने से पहले कृपया अपने करेंसी नोटों और सिक्कों की जांच कर लें; इसके बाद किसी भी विसंगति के लिए बैंक जिम्मेदार नहीं होगा।' — बैंक टेलर खिड़की पर सूचना।\nपूर्वधारणाएँ:\nI. ग्राहक जाने से पहले काउंटर पर अपनी नकदी गिनने और सत्यापित करने में सक्षम हैं।\nII. यदि ग्राहक काउंटर छोड़ने के बाद ही पैसे की जांच करते हैं तो कम नकदी को लेकर विवाद उत्पन्न हो सकते हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Assumption I is implicit",
+      "B": "Only Assumption II is implicit",
+      "C": "Both Assumptions I and II are implicit",
+      "D": "Neither Assumption I nor II is implicit"
+    },
+    "answer": "C",
+    "explanation": "Both assumptions are directly embedded in the bank's notice: customers can verify cash on the spot (I), and post-exit claims create unresolvable disputes (II)."
+  },
+  {
+    "id": "REA_S08_Q19",
+    "subject": "Reasoning",
+    "topic": "Statement and Conclusion",
+    "sub_topic": "Evaluating Cause-Policy Logical Conclusion",
+    "difficulty": "Moderate",
+    "question_en": "Statement: The municipal water supply in Zone B will remain suspended on Sunday from 9:00 AM to 5:00 PM due to urgent pipeline valve replacement work.\nConclusions:\nI. Residents of Zone B should store sufficient water on Saturday evening for Sunday's daytime needs.\nII. Residents of Zone B will never receive municipal water again.",
+    "question_hi": "कथन: तत्काल पाइपलाइन वाल्व बदलने के कार्य के कारण रविवार को सुबह 9:00 बजे से शाम 5:00 बजे तक जोन B में नगरपालिका की जलापूर्ति निलंबित रहेगी।\nनिष्कर्ष:\nI. जोन B के निवासियों को रविवार के दिन की जरूरतों के लिए शनिवार शाम को पर्याप्त पानी जमा कर लेना चाहिए।\nII. जोन B के निवासियों को फिर कभी नगरपालिका का पानी नहीं मिलेगा।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "An 8-hour daytime maintenance shutdown logically implies residents need to store water beforehand (I), whereas II is a false exaggeration."
+  },
+  {
+    "id": "REA_S08_Q20",
+    "subject": "Reasoning",
+    "topic": "Statement and Course of Action",
+    "sub_topic": "Food Safety / Public Health Inspection Action",
+    "difficulty": "Easy",
+    "question_en": "Statement: Several students fell ill after consuming stale snacks sold by unlicensed street vendors outside the school campus.\nCourses of Action:\nI. Local municipal health authorities should remove unlicensed vendors from the school perimeter and inspect food hygiene standards.\nII. The school should educate students on healthy eating habits and strengthen hygienic canteen facilities inside the campus.",
+    "question_hi": "कथन: स्कूल परिसर के बाहर बिना लाइसेंस वाले स्ट्रीट वेंडरों द्वारा बेचे गए बासी स्नैक्स खाने के बाद कई छात्र बीमार पड़ गए।\nकार्यवाहियाँ:\nI. स्थानीय नगरपालिका स्वास्थ्य अधिकारियों को स्कूल परिधि से बिना लाइसेंस वाले विक्रेताओं को हटाना चाहिए और खाद्य स्वच्छता मानकों का निरीक्षण करना चाहिए।\nII. स्कूल को छात्रों को स्वस्थ खाने की आदतों के बारे में शिक्षित करना चाहिए और परिसर के अंदर स्वच्छ कैंटीन सुविधाओं को मजबूत करना चाहिए।",
+    "image": null,
+    "options": {
+      "A": "Only Course of Action I follows",
+      "B": "Only Course of Action II follows",
+      "C": "Both I and II follow",
+      "D": "Neither I nor II follows"
+    },
+    "answer": "C",
+    "explanation": "Both regulatory enforcement outside the school (I) and preventive health education + safe campus canteen options (II) are constructive actions."
+  },
+  {
+    "id": "REA_S08_Q21",
+    "subject": "Reasoning",
+    "topic": "Assertion and Reason",
+    "sub_topic": "Biology / Plant Physiology Assertion-Reason",
+    "difficulty": "Easy",
+    "question_en": "Assertion (A): Green plants are called autotrophs.\nReason (R): Green plants synthesize their own organic food from carbon dioxide and water in the presence of sunlight and chlorophyll.",
+    "question_hi": "अभिकथन (A): हरे पौधों को स्वपोषी (autotrophs) कहा जाता है।\nकारण (R): हरे पौधे सूर्य के प्रकाश और क्लोरोफिल की उपस्थिति में कार्बन डाइऑक्साइड और पानी से अपना स्वयं का कार्बनिक भोजन संश्लेषित करते हैं।",
+    "image": null,
+    "options": {
+      "A": "Both A and R are true, and R is the correct explanation of A.",
+      "B": "Both A and R are true, but R is not the correct explanation of A.",
+      "C": "A is true, but R is false.",
+      "D": "A is false, but R is true."
+    },
+    "answer": "A",
+    "explanation": "Both A and R are biologically true, and photosynthesis (making their own food) is the exact definition/reason why plants are termed autotrophs."
+  },
+  {
+    "id": "REA_S08_Q22",
+    "subject": "Reasoning",
+    "topic": "Cause and Effect",
+    "sub_topic": "Technology / Education Cause-Effect Relationship",
+    "difficulty": "Easy",
+    "question_en": "Statements:\nI. High-speed broadband internet and low-cost data plans became widely accessible in rural towns over the past three years.\nII. Enrollment of rural learners in online competitive exam courses and digital skill platforms has surged dramatically.",
+    "question_hi": "कथन:\nI. पिछले तीन वर्षों में ग्रामीण कस्बों में हाई-स्पीड ब्रॉडबैंड इंटरनेट और कम लागत वाले डेटा प्लान व्यापक रूप से सुलभ हो गए हैं।\nII. ऑनलाइन प्रतियोगी परीक्षा पाठ्यक्रमों और डिजिटल कौशल प्लेटफार्मों में ग्रामीण शिक्षार्थियों के नामांकन में नाटकीय रूप से वृद्धि हुई है।",
+    "image": null,
+    "options": {
+      "A": "Statement I is the cause and Statement II is its effect.",
+      "B": "Statement II is the cause and Statement I is its effect.",
+      "C": "Both statements I and II are independent causes.",
+      "D": "Both statements I and II are effects of some common cause."
+    },
+    "answer": "A",
+    "explanation": "Affordable, widespread internet connectivity in rural areas (Statement I) directly enabled rural students to enroll in online learning platforms (Statement II)."
+  },
+  {
+    "id": "REA_S08_Q23",
+    "subject": "Reasoning",
+    "topic": "Situation Reaction Test",
+    "sub_topic": "Maintaining Fairness & Objectivity While Evaluating Answer Scripts",
+    "difficulty": "Easy",
+    "question_en": "While grading board exam answer scripts, you recognize the handwriting of your close relative's child on one of the coded booklets. What is the most ethical course of action?",
+    "question_hi": "बोर्ड परीक्षा की उत्तर पुस्तिकाओं का मूल्यांकन करते समय, आप एक कोडित पुस्तिका पर अपने करीबी रिश्तेदार के बच्चे की लिखावट पहचान लेते हैं। सबसे नैतिक कार्रवाई क्या है?",
+    "image": null,
+    "options": {
+      "A": "Award full marks on every question to help your relative's child top the exam.",
+      "B": "Deliberately deduct marks so nobody suspects favoritism.",
+      "C": "Declare the conflict of interest to the Head Examiner immediately and recuse yourself from grading that script (or follow strict rubric impartiality).",
+      "D": "Discuss the student's answers with their parents over the phone."
+    },
+    "answer": "C",
+    "explanation": "Declaring a conflict of interest and recusing oneself from evaluating a relative's script upholds complete institutional integrity."
+  },
+  {
+    "id": "REA_S08_Q24",
+    "subject": "Reasoning",
+    "topic": "Eligibility Test",
+    "sub_topic": "Direct Rejection When Multiple Core Criteria Fail",
+    "difficulty": "Moderate",
+    "question_en": "Criteria for selecting a Hostel Warden for a Residential School:\n(i) Graduate in any discipline with at least 50% marks.\n(ii) At least 3 years of experience managing a student hostel or residential facility.\n(iii) Must be willing to reside inside the school campus.\n(iv) Age between 30 and 45 years as on 01.12.2026.\nException: If a candidate lacks (ii) (has at least 1 year of experience), but is an ex-serviceman from the Armed Forces, refer to the School Board.\n\nCase: Manoj (aged 27 years) is a B.A. graduate with 58% marks, is willing to live on campus, and is an ex-serviceman with 2 years of hostel experience. What decision should be taken?",
+    "question_hi": "एक आवासीय विद्यालय के लिए छात्रावास वार्डन (Hostel Warden) के चयन के मानदंड:\n(i) किसी भी विषय में कम से कम 50% अंकों के साथ स्नातक।\n(ii) छात्र छात्रावास या आवासीय सुविधा के प्रबंधन का कम से कम 3 वर्ष का अनुभव।\n(iii) स्कूल परिसर के अंदर रहने के लिए इच्छुक होना चाहिए।\n(iv) 01.12.2026 को आयु 30 से 45 वर्ष के बीच होनी चाहिए।\nअपवाद: यदि किसी उम्मीदवार के पास (ii) नहीं है (कम से कम 1 वर्ष का अनुभव है), लेकिन वह सशस्त्र बलों का पूर्व सैनिक है, तो मामला स्कूल बोर्ड को भेजें।\n\nमामला: मनोज (आयु 27 वर्ष) 58% अंकों के साथ बी.ए. स्नातक है, परिसर में रहने के लिए इच्छुक है, और 2 साल के छात्रावास अनुभव के साथ एक पूर्व सैनिक है। क्या निर्णय लिया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "The candidate is to be selected directly.",
+      "B": "The candidate is NOT to be selected.",
+      "C": "The case is to be referred to the School Board.",
+      "D": "Data is inadequate."
+    },
+    "answer": "B",
+    "explanation": "Even though Manoj meets the exception for experience (ii), he fails criterion (iv) because his age is 27 years (below the mandatory minimum age of 30 years), and there is no exception for age. Hence, he is NOT to be selected."
+  },
+  {
+    "id": "REA_S08_Q25",
+    "subject": "Reasoning",
+    "topic": "Seating Arrangement (Extra Core)",
+    "sub_topic": "Circular Table of 6 Persons All Facing OUTWARD (Away from Center)",
+    "difficulty": "Hard",
+    "question_en": "Six friends J, K, L, M, N, and O are sitting around a circular table facing OUTWARD (away from the center).\n• J sits second to the right of M.\n• L sits opposite to M.\n• K sits immediately to the right of L.\n• N is not an immediate neighbor of J.\nWho sits immediately to the right of M?",
+    "question_hi": "छह मित्र J, K, L, M, N और O बाहर की ओर (केंद्र से दूर) मुख करके एक वृत्ताकार मेज के चारों ओर बैठे हैं।\n• J, M के दाएँ दूसरे स्थान पर बैठा है।\n• L, M के विपरीत बैठा है।\n• K, L के ठीक दाएँ बैठा है।\n• N, J का निकटतम पड़ोसी नहीं है।\nM के ठीक दाएँ कौन बैठा है?",
+    "image": null,
+    "options": {
+      "A": "K",
+      "B": "N",
+      "C": "O",
+      "D": "J"
+    },
+    "answer": "C",
+    "explanation": "Number seats 1 to 6 clockwise around the circle. Place M at Seat 1 (facing outward). Facing outward, right is clockwise: 1st right = Seat 2, 2nd right = Seat 3 => J = 3. Opposite M(1) is Seat 4 => L = 4. Clockwise (right) of L(4) is Seat 5 => K = 5. Since N is not a neighbor of J(3), N cannot sit at Seat 2, so N = 6 and O = 2 (immediately right of M)."
+  },
+  {
+    "id": "REA_S08_Q26",
+    "subject": "Reasoning",
+    "topic": "Dice (Opposite Face Identification)",
+    "sub_topic": "Cross-Shaped Open Dice Net — Valid Folded Cube Identification",
+    "difficulty": "Moderate",
+    "question_en": "Select the cube from the given options that can be formed by folding the given cross-shaped open dice net along the lines.",
+    "question_hi": "दिए गए विकल्पों में से उस घन का चयन कीजिए जिसे दिए गए क्रॉस-आकार के खुले पासे के जाल को रेखाओं के अनुदिश मोड़कर बनाया जा सकता है।",
+    "image": "practice-sets/images/reasoning/reasoning_set_08/REA_S08_Q26.svg",
+    "options": {
+      "A": "Only Option (A)",
+      "B": "Only Option (B)",
+      "C": "Only Option (C)",
+      "D": "Only Option (D)"
+    },
+    "answer": "A",
+    "explanation": "In the cross-shaped net, opposite pairs are: (1 opposite 3), (2 opposite 6), and (4 opposite 5). Options B (1, 3), C (2, 6), and D (4, 5) show opposite faces adjacent. Only Option (A) (1, 2, 4) shows three mutually adjacent faces.",
+    "imagePrompt": "Clean, high-resolution educational reasoning diagram on a pure white background showing an unfolded cross-shaped open cube net on the left and four folded 3D isometric dice options labeled (A), (B), (C), (D) on the right. The cross-shaped open net has a central square labeled '2', top square = '1', bottom square = '3', left square = '4', right square = '5', and an extra square attached below '3' labeled '6'. Option (A): A 3D isometric cube showing top face = '1', front-left face = '2', front-right face = '4' (valid adjacent faces). Option (B): A 3D isometric cube showing top face = '1', front-left face = '3', front-right face = '5' (invalid, 1 and 3 are opposite). Option (C): A 3D isometric cube showing top face = '2', front-left face = '6', front-right face = '4' (invalid, 2 and 6 are opposite). Option (D): A 3D isometric cube showing top face = '4', front-left face = '5', front-right face = '3' (invalid, 4 and 5 are opposite). Crisp black outlines, bold black numbers centered on each square/face, minimalist flat vector style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S08_Q27",
+    "subject": "Reasoning",
+    "topic": "Analogy (Non-Verbal Figure Analogy)",
+    "sub_topic": "Vertex Dots Shifting from Outside to Inside Corners of Polygon",
+    "difficulty": "Easy",
+    "question_en": "Select the option figure that is related to Figure 3 in the same way as Figure 2 is related to Figure 1.",
+    "question_hi": "उस विकल्प आकृति का चयन कीजिए जो आकृति 3 से उसी प्रकार संबंधित है जिस प्रकार आकृति 2 आकृति 1 से संबंधित है।",
+    "image": "practice-sets/images/reasoning/reasoning_set_08/REA_S08_Q27.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "From Figure 1 to Figure 2, the polygon remains identical while the vertex dots move from outside the vertices to inside the corners. Applying this to Figure 3 (square with 4 outer dots) yields a square with 4 inner corner dots (Option A).",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a Figure Analogy problem: 'Figure 1 : Figure 2 :: Figure 3 : ?' on the left, and four option boxes labeled (A), (B), (C), (D) on the right. Figure 1: A large unshaded triangle with 3 small black circles placed at its 3 outer vertices. Figure 2: A large unshaded triangle with 3 small black circles placed inside near its 3 inner corners (dots move from outside vertices to inside corners). Figure 3: A large unshaded square with 4 small black circles placed at its 4 outer vertices. Option (A): A large unshaded square with 4 small black circles placed inside near its 4 inner corners. Option (B): A large shaded black square with 4 white dots outside. Option (C): A large unshaded square with 2 small black circles inside. Option (D): A large unshaded pentagon with 5 small black circles outside. Crisp black vector lines on pure white background, minimalist flat style for competitive exams."
+  },
+  {
+    "id": "REA_S08_Q28",
+    "subject": "Reasoning",
+    "topic": "Embedded Figure",
+    "sub_topic": "Finding Hidden 'Y'-Stem on Flat Stand in Geometric Blueprint (No Rotation)",
+    "difficulty": "Moderate",
+    "question_en": "Select the option figure in which Question Figure (X) is embedded (rotation is NOT allowed).",
+    "question_hi": "उस विकल्प आकृति का चयन कीजिए जिसमें प्रश्न आकृति (X) अंतर्निहित है (घुमाने की अनुमति नहीं है)।",
+    "image": "practice-sets/images/reasoning/reasoning_set_08/REA_S08_Q28.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "Option (A) contains the exact vertical stem, top V-shaped fork, and horizontal bottom base bar in the same upright orientation without rotation.",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a 'Question Figure (X)' on the left and four option figures labeled (A), (B), (C), (D) on the right (rotation is NOT allowed). Question Figure (X) consists of a vertical stem with a V-shaped fork at the top and a horizontal base bar at the bottom (resembling a stylized wine-glass or 'Y' on a flat stand). Option (A): A complex geometric blueprint made of intersecting squares, triangles, and vertical lines where the exact vertical stem, top V-fork, and flat horizontal bottom base are clearly hidden inside without rotation. Option (B): A circle divided into 6 pie sectors with curved arcs only. Option (C): Two overlapping diamonds with no vertical line segment. Option (D): A horizontal zig-zag wave with no flat base or V-fork. Crisp black vector lines on pure white background, minimalist flat style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S08_Q29",
+    "subject": "Reasoning",
+    "topic": "Cube & Cuboid Painting (Extra Core)",
+    "sub_topic": "Painted Cube Cut into 216 Smaller Cubes — Counting 1-Face Painted Cubes",
+    "difficulty": "Moderate",
+    "question_en": "A solid cube of side 6 cm is painted yellow on all six faces and then cut into 216 smaller cubes of side 1 cm each. How many smaller cubes have ONLY ONE face painted yellow?",
+    "question_hi": "6 सेमी भुजा वाले एक ठोस घन के सभी छह फलकों को पीले रंग से रंगा जाता है और फिर इसे 1 सेमी भुजा वाले 216 छोटे घनों में काटा जाता है। ऐसे कितने छोटे घन हैं जिनका केवल एक फलक पीले रंग से रंगा हुआ है?",
+    "image": null,
+    "options": {
+      "A": "64",
+      "B": "72",
+      "C": "96",
+      "D": "108"
+    },
+    "answer": "C",
+    "explanation": "n = 6 / 1 = 6. Cubes with 1 face painted lie in the center of the 6 faces = 6 × (n - 2)² = 6 × (6 - 2)² = 6 × 16 = 96."
+  },
+  {
+    "id": "REA_S08_Q30",
+    "subject": "Reasoning",
+    "topic": "Venn Diagram (Extra Core)",
+    "sub_topic": "Three-Entity Classification (Furniture, Tables, Chairs)",
+    "difficulty": "Easy",
+    "question_en": "Which Venn diagram best represents the relationship among: 'Furniture', 'Tables', and 'Chairs'?",
+    "question_hi": "निम्नलिखित के बीच संबंध को कौन सा वेन आरेख सबसे अच्छी तरह दर्शाता है: 'फर्नीचर (Furniture)', 'मेज (Tables)' और 'कुर्सियाँ (Chairs)'?",
+    "image": null,
+    "options": {
+      "A": "Two completely separate circles (Tables and Chairs) both enclosed inside one large circle (Furniture).",
+      "B": "Three concentric circles.",
+      "C": "Three intersecting circles.",
+      "D": "One circle inside another, and a third separate circle."
+    },
+    "answer": "A",
+    "explanation": "Both Tables and Chairs are distinct types of Furniture, so they are represented by two non-overlapping circles inside the larger Furniture circle."
+  }
+]

@@ -1,0 +1,545 @@
+[
+  {
+    "id": "REA_S11_Q01",
+    "subject": "Reasoning",
+    "topic": "Mathematical Operation",
+    "sub_topic": "Operator Substitution with Nested Parentheses & Square/Root Terms",
+    "difficulty": "Easy",
+    "question_en": "If '@' means '+', '#' means '-', '$' means '×', and '%' means '÷', what is the value of:\n(48 % 6) $ 4 @ (15 # 9)",
+    "question_hi": "यदि '@' का अर्थ '+' है, '#' का अर्थ '-' है, '$' का अर्थ '×' है, और '%' का अर्थ '÷' है, तो निम्नलिखित का मान क्या है:\n(48 % 6) $ 4 @ (15 # 9)",
+    "image": null,
+    "options": {
+      "A": "34",
+      "B": "36",
+      "C": "38",
+      "D": "42"
+    },
+    "answer": "C",
+    "explanation": "Substitute operators: (48 ÷ 6) × 4 + (15 - 9) = 8 × 4 + 6 = 32 + 6 = 38."
+  },
+  {
+    "id": "REA_S11_Q02",
+    "subject": "Reasoning",
+    "topic": "Number Series (Extra Core)",
+    "sub_topic": "Square Minus Constant / Alternating Step Series (n² - 2)",
+    "difficulty": "Easy",
+    "question_en": "Find the missing number in the following series:\n2, 7, 14, 23, 34, 47, ?",
+    "question_hi": "निम्नलिखित श्रृंखला में लुप्त संख्या ज्ञात कीजिए:\n2, 7, 14, 23, 34, 47, ?",
+    "image": null,
+    "options": {
+      "A": "60",
+      "B": "62",
+      "C": "64",
+      "D": "66"
+    },
+    "answer": "B",
+    "explanation": "Differences increase by +2 each step: +5, +7, +9, +11, +13. Next difference is +15 => 47 + 15 = 62 (also n² - 2 for n = 2 to 8: 8² - 2 = 62)."
+  },
+  {
+    "id": "REA_S11_Q03",
+    "subject": "Reasoning",
+    "topic": "Letters Series",
+    "sub_topic": "Cyclic Vowel-Consonant Shift Letter-Cluster Series",
+    "difficulty": "Moderate",
+    "question_en": "Select the letter-cluster that will replace the question mark (?) in the following series:\nKLP, NOR, QRT, TUV, ?",
+    "question_hi": "उस अक्षर-समूह का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगा:\nKLP, NOR, QRT, TUV, ?",
+    "image": null,
+    "options": {
+      "A": "WXY",
+      "B": "WXX",
+      "C": "VXX",
+      "D": "WXZ"
+    },
+    "answer": "B",
+    "explanation": "1st letter (+3): K(11)->N(14)->Q(17)->T(20)->W(23); 2nd letter (+3): L(12)->O(15)->R(18)->U(21)->X(24); 3rd letter (+2): P(16)->R(18)->T(20)->V(22)->X(24). Result = WXX."
+  },
+  {
+    "id": "REA_S11_Q04",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking",
+    "sub_topic": "Both Halves of English Alphabet Reversed — Position from Left/Right",
+    "difficulty": "Hard",
+    "question_en": "If both the first half (A to M) and the second half (N to Z) of the English alphabet are written in reverse order separately, which letter will be 16th from the left end?",
+    "question_hi": "यदि अंग्रेजी वर्णमाला के पहले आधे भाग (A से M) और दूसरे आधे भाग (N से Z) दोनों को अलग-अलग विपरीत क्रम में लिखा जाए, तो बाएँ छोर से 16वाँ अक्षर कौन सा होगा?",
+    "image": null,
+    "options": {
+      "A": "W",
+      "B": "X",
+      "C": "Y",
+      "D": "Z"
+    },
+    "answer": "B",
+    "explanation": "First 13 positions are M down to A. Positions 14 to 26 are Z down to N: 14th=Z, 15th=Y, 16th=X."
+  },
+  {
+    "id": "REA_S11_Q05",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking/Matching",
+    "sub_topic": "Counting Pairs of Digits Having Same Numerical Gap as in Number Line",
+    "difficulty": "Moderate",
+    "question_en": "How many such pairs of digits are there in the number '5834926' (both forward and backward directions) each of which has as many digits between them in the number as in the standard numerical series (0 to 9)?",
+    "question_hi": "संख्या '5834926' में अंकों के ऐसे कितने जोड़े हैं (आगे और पीछे दोनों दिशाओं में) जिनमें से प्रत्येक के बीच संख्या में उतने ही अंक हैं जितने मानक संख्यात्मक श्रृंखला (0 से 9) में होते हैं?",
+    "image": null,
+    "options": {
+      "A": "Two",
+      "B": "Three",
+      "C": "Four",
+      "D": "Five"
+    },
+    "answer": "B",
+    "explanation": "Digits in 5834926: Matching numerical gap pairs (both forward and backward): (5, 3) [1 digit '8' between them], (3, 4) [adjacent, 0 digits between], and (4, 2) [1 digit '9' between them]. Total = Three pairs."
+  },
+  {
+    "id": "REA_S11_Q06",
+    "subject": "Reasoning",
+    "topic": "Coding-Decoding (Extra Core)",
+    "sub_topic": "Vowel-Consonant Separate Shift Coding (Vowels +2, Consonants -1)",
+    "difficulty": "Moderate",
+    "question_en": "In a certain code language, 'APPLE' is written as 'COOKG'. How will 'GRAPE' be written in that same code language?",
+    "question_hi": "एक निश्चित कूट भाषा में, 'APPLE' को 'COOKG' लिखा जाता है। उसी कूट भाषा में 'GRAPE' को कैसे लिखा जाएगा?",
+    "image": null,
+    "options": {
+      "A": "FQCOG",
+      "B": "FQCPG",
+      "C": "HQCOG",
+      "D": "FQCQG"
+    },
+    "answer": "A",
+    "explanation": "Rule: Vowels move +2 (A->C, E->G) and Consonants move -1 (P->O, L->K). Applying to GRAPE: G(-1)=F, R(-1)=Q, A(+2)=C, P(-1)=O, E(+2)=G => FQCOG."
+  },
+  {
+    "id": "REA_S11_Q07",
+    "subject": "Reasoning",
+    "topic": "Direction and Distance",
+    "sub_topic": "Relative Position Grid with Diagonal & Cardinal Bearings",
+    "difficulty": "Moderate",
+    "question_en": "Village Q is to the North of Village P. Village R is to the East of Village Q. Village S is to the Left of Village P (when facing North). In which direction is Village S with respect to Village R?",
+    "question_hi": "गाँव Q, गाँव P के उत्तर में है। गाँव R, गाँव Q के पूर्व में है। गाँव S, गाँव P के बाईं ओर (उत्तर की ओर मुख करने पर) है। गाँव R के सापेक्ष गाँव S किस दिशा में है?",
+    "image": null,
+    "options": {
+      "A": "North-East",
+      "B": "North-West",
+      "C": "South-East",
+      "D": "South-West"
+    },
+    "answer": "D",
+    "explanation": "Place P at origin (0,0). Q is North (0,+y), R is East of Q (+x,+y), and S is West (left when facing North) of P (-x,0). Looking from R(+x,+y) toward S(-x,0), the direction is South-West."
+  },
+  {
+    "id": "REA_S11_Q08",
+    "subject": "Reasoning",
+    "topic": "Blood Relation",
+    "sub_topic": "Indirect Maternal / Paternal Uncle-Niece Identification",
+    "difficulty": "Easy",
+    "question_en": "Ravi is the son of Aman's father's sister. Sahil is the son of Divya who is the mother of Gaurav and grandmother of Aman. Ashok is the father of Tanya and grandfather of Ravi. Divya is the wife of Ashok. How is Ravi related to Divya?",
+    "question_hi": "रवि, अमन के पिता की बहन का पुत्र है। साहिल, दिव्या का पुत्र है जो गौरव की माता और अमन की दादी है। अशोक, तान्या का पिता और रवि का दादा/नाना है। दिव्या, अशोक की पत्नी है। रवि, दिव्या से किस प्रकार संबंधित है?",
+    "image": null,
+    "options": {
+      "A": "Nephew",
+      "B": "Grandson",
+      "C": "Son",
+      "D": "Brother"
+    },
+    "answer": "B",
+    "explanation": "Divya is the grandmother of Aman (daughter of Ashok & Divya is Aman's father's sister, Tanya). Ravi is Tanya's son, making Ravi the Grandson of Divya."
+  },
+  {
+    "id": "REA_S11_Q09",
+    "subject": "Reasoning",
+    "topic": "Ranking and Order",
+    "sub_topic": "Comparison of Marks / Speed with Specific Numerical Value Deduction",
+    "difficulty": "Moderate",
+    "question_en": "Among five students A, B, C, D, and E who took a mock test: B scored more than D but less than A. C scored more than A. E scored less than D. If the student who scored the second-highest marks got 88 marks and the one who scored the second-lowest got 64 marks, who scored 88 marks?",
+    "question_hi": "मॉक टेस्ट देने वाले पाँच छात्रों A, B, C, D और E में से: B ने D से अधिक लेकिन A से कम अंक प्राप्त किए। C ने A से अधिक अंक प्राप्त किए। E ने D से कम अंक प्राप्त किए। यदि दूसरे सबसे अधिक अंक प्राप्त करने वाले छात्र को 88 अंक मिले और दूसरे सबसे कम अंक प्राप्त करने वाले को 64 अंक मिले, तो 88 अंक किसने प्राप्त किए?",
+    "image": null,
+    "options": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "answer": "B",
+    "explanation": "Descending order of scores: C > A > B > D > E. The second-highest scorer is A (88 marks), and the second-lowest scorer is D (64 marks)."
+  },
+  {
+    "id": "REA_S11_Q10",
+    "subject": "Reasoning",
+    "topic": "Coded Inequality",
+    "sub_topic": "Either-Or Complementary Pair ('>' and '=') Across Two Linked Statements",
+    "difficulty": "Moderate",
+    "question_en": "Statements: T ≤ U = V; W ≥ V > X\nConclusions:\nI. W > T\nII. W = T",
+    "question_hi": "कथन: T ≤ U = V; W ≥ V > X\nनिष्कर्ष:\nI. W > T\nII. W = T",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Either Conclusion I or II follows",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "C",
+    "explanation": "Combining statements: T ≤ U = V ≤ W => T ≤ W (i.e., W ≥ T). Thus, either W > T or W = T must be true (Either-Or case)."
+  },
+  {
+    "id": "REA_S11_Q11",
+    "subject": "Reasoning",
+    "topic": "Classification (Odd one Out)",
+    "sub_topic": "Prime Factorization / Perfect Square-Cube Hybrid Odd One Out",
+    "difficulty": "Easy",
+    "question_en": "Four numbers have been given, out of which three are alike in some manner and one is different. Select the odd one out.",
+    "question_hi": "चार संख्याएँ दी गई हैं, जिनमें से तीन किसी न किसी रूप में एक जैसी हैं और एक भिन्न है। विषम का चयन कीजिए।",
+    "image": null,
+    "options": {
+      "A": "64",
+      "B": "125",
+      "C": "216",
+      "D": "144"
+    },
+    "answer": "D",
+    "explanation": "64 (4³), 125 (5³), and 216 (6³) are perfect cubes, whereas 144 (12²) is a perfect square (not a cube)."
+  },
+  {
+    "id": "REA_S11_Q12",
+    "subject": "Reasoning",
+    "topic": "Analogy",
+    "sub_topic": "Invention / Discovery & Scientist Analogy",
+    "difficulty": "Easy",
+    "question_en": "Select the option that is related to the third word in the same way as the second word is related to the first word:\nPenicillin : Alexander Fleming :: Polio Vaccine : ?",
+    "question_hi": "उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द पहले शब्द से संबंधित है:\nपेनिसिलिन : अलेक्जेंडर फ्लेमिंग :: पोलियो वैक्सीन : ?",
+    "image": null,
+    "options": {
+      "A": "Louis Pasteur",
+      "B": "Jonas Salk",
+      "C": "Edward Jenner",
+      "D": "Robert Koch"
+    },
+    "answer": "B",
+    "explanation": "Penicillin was discovered by Alexander Fleming; similarly, the Polio Vaccine was developed by Jonas Salk."
+  },
+  {
+    "id": "REA_S11_Q13",
+    "subject": "Reasoning",
+    "topic": "Inserting the Missing Character",
+    "sub_topic": "2x3 Grid — Horizontal Product Divided by Constant Pattern",
+    "difficulty": "Moderate",
+    "question_en": "Find the missing number in the following 3×3 grid:\nRow 1:  12  |  15  |  30\nRow 2:  16  |  18  |  48\nRow 3:  14  |  21  |   ?",
+    "question_hi": "निम्नलिखित 3×3 ग्रिड में लुप्त संख्या ज्ञात कीजिए:\nपंक्ति 1:  12  |  15  |  30\nपंक्ति 2:  16  |  18  |  48\nपंक्ति 3:  14  |  21  |   ?",
+    "image": null,
+    "options": {
+      "A": "42",
+      "B": "45",
+      "C": "49",
+      "D": "56"
+    },
+    "answer": "C",
+    "explanation": "Pattern: (First × Second) ÷ 6 = Third. Row 1: (12 × 15) ÷ 6 = 180 ÷ 6 = 30; Row 2: (16 × 18) ÷ 6 = 288 ÷ 6 = 48; Row 3: (14 × 21) ÷ 6 = 294 ÷ 6 = 49."
+  },
+  {
+    "id": "REA_S11_Q14",
+    "subject": "Reasoning",
+    "topic": "Time Sequence Test",
+    "sub_topic": "Reflex Angle Between Hour & Minute Hands of a Clock",
+    "difficulty": "Moderate",
+    "question_en": "What is the REFLEX angle between the hour hand and the minute hand of a clock at 10:25?",
+    "question_hi": "10:25 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच प्रतिवर्ती कोण (reflex angle) क्या होता है?",
+    "image": null,
+    "options": {
+      "A": "162.5°",
+      "B": "192.5°",
+      "C": "197.5°",
+      "D": "202.5°"
+    },
+    "answer": "C",
+    "explanation": "Smaller angle = |30(10) - (11/2)(25)| = |300 - 137.5| = 162.5°. Reflex angle (> 180°) = 360° - 162.5° = 197.5°."
+  },
+  {
+    "id": "REA_S11_Q15",
+    "subject": "Reasoning",
+    "topic": "Syllogism",
+    "sub_topic": "'No' + 'No' Two Negative Statements Rule",
+    "difficulty": "Easy",
+    "question_en": "Statements:\n1. No table is a chair.\n2. No chair is a bed.\nConclusions:\nI. No table is a bed.\nII. Some beds are tables.",
+    "question_hi": "कथन:\n1. कोई भी मेज कुर्सी नहीं है।\n2. कोई भी कुर्सी बिस्तर नहीं है।\nनिष्कर्ष:\nI. कोई भी मेज बिस्तर नहीं है।\nII. कुछ बिस्तर मेज हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Either Conclusion I or II follows",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "C",
+    "explanation": "From two negative premises ('No A is B' and 'No B is C'), no definite conclusion follows between A (Tables) and C (Beds). However, 'No table is a bed' (I) and 'Some beds are tables' (II) form a complementary Either-Or pair."
+  },
+  {
+    "id": "REA_S11_Q16",
+    "subject": "Reasoning",
+    "topic": "Deriving Conclusion",
+    "sub_topic": "Evaluating Logical Conclusion from Teacher-Student Ratio Report",
+    "difficulty": "Moderate",
+    "question_en": "Passage: 'An educational audit of rural schools showed that classrooms with a pupil-teacher ratio below 25:1 completed 95% of individualized remedial plans on time, compared to only 48% completion in classrooms with ratios above 45:1.'\nWhich conclusion is best supported by this passage?",
+    "question_hi": "गद्यांश: 'ग्रामीण विद्यालयों के एक शैक्षिक ऑडिट से पता चला कि जिन कक्षाओं में छात्र-शिक्षक अनुपात 25:1 से कम था, उन्होंने व्यक्तिगत उपचारात्मक योजनाओं (remedial plans) का 95% समय पर पूरा किया, जबकि 45:1 से अधिक अनुपात वाली कक्षाओं में केवल 48% ही पूरा हो सका।'\nइस गद्यांश द्वारा किस निष्कर्ष का सबसे अच्छा समर्थन किया जाता है?",
+    "image": null,
+    "options": {
+      "A": "Lower pupil-teacher ratios enable teachers to deliver individualized academic support more effectively.",
+      "B": "Classrooms with 25 students never need remedial teaching.",
+      "C": "Teachers in large classrooms refuse to teach any subject.",
+      "D": "Pupil-teacher ratio has no impact on classroom instruction."
+    },
+    "answer": "A",
+    "explanation": "Option A accurately reflects the strong correlation between smaller class sizes and timely individualized remedial support."
+  },
+  {
+    "id": "REA_S11_Q17",
+    "subject": "Reasoning",
+    "topic": "Statement and Arguments",
+    "sub_topic": "Strong vs Weak Arguments on Financial Literacy in School Curriculum",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Should basic personal finance and budgeting be taught as a compulsory module in secondary schools?\nArguments:\nI. Yes, understanding savings, interest rates, banking safety, and budgeting prepares young adults for responsible financial decision-making.\nII. No, because currency notes are printed by the central bank.",
+    "question_hi": "कथन: क्या माध्यमिक विद्यालयों में बुनियादी व्यक्तिगत वित्त (personal finance) और बजट बनाना एक अनिवार्य मॉड्यूल के रूप में पढ़ाया जाना चाहिए?\nतर्क:\nI. हाँ, बचत, ब्याज दरों, बैंकिंग सुरक्षा और बजट को समझना युवा वयस्कों को जिम्मेदार वित्तीय निर्णय लेने के लिए तैयार करता है।\nII. नहीं, क्योंकि करेंसी नोट केंद्रीय बैंक द्वारा छापे जाते हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Argument I is strong",
+      "B": "Only Argument II is strong",
+      "C": "Both Arguments I and II are strong",
+      "D": "Neither Argument I nor II is strong"
+    },
+    "answer": "A",
+    "explanation": "Argument I gives a practical life-skill justification (strong), whereas Argument II is completely irrelevant (weak)."
+  },
+  {
+    "id": "REA_S11_Q18",
+    "subject": "Reasoning",
+    "topic": "Statement and Assumptions",
+    "sub_topic": "Implicit Assumptions in Public Health Vaccination Campaigns",
+    "difficulty": "Easy",
+    "question_en": "Statement: 'Get your children vaccinated against measles and rubella at the free school health camp this Saturday.' — Health Department Flyer.\nAssumptions:\nI. Parents want to protect their children from preventable infectious diseases.\nII. Free and accessible school-based health camps encourage higher vaccination turnout.",
+    "question_hi": "कथन: 'इस शनिवार को निःशुल्क स्कूल स्वास्थ्य शिविर में अपने बच्चों को खसरा (measles) और रूबेला का टीका लगवाएं।' — स्वास्थ्य विभाग का पर्चा।\nपूर्वधारणाएँ:\nI. माता-पिता अपने बच्चों को रोकथाम योग्य संक्रामक रोगों से बचाना चाहते हैं।\nII. निःशुल्क और सुलभ स्कूल-आधारित स्वास्थ्य शिविर उच्च टीकाकरण मतदान को प्रोत्साहित करते हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Assumption I is implicit",
+      "B": "Only Assumption II is implicit",
+      "C": "Both Assumptions I and II are implicit",
+      "D": "Neither Assumption I nor II is implicit"
+    },
+    "answer": "C",
+    "explanation": "Both assumptions directly underlie the public health outreach campaign."
+  },
+  {
+    "id": "REA_S11_Q19",
+    "subject": "Reasoning",
+    "topic": "Statement and Conclusion",
+    "sub_topic": "Evaluating Logical Conclusion from Conditional Exclusion Rule",
+    "difficulty": "Moderate",
+    "question_en": "Statement: None of the candidates who arrived after 9:30 AM were permitted to enter the examination center, and Vikram was permitted to enter the examination center.\nConclusions:\nI. Vikram arrived at or before 9:30 AM.\nII. Vikram was the first candidate to reach the examination center.",
+    "question_hi": "कथन: सुबह 9:30 बजे के बाद आने वाले किसी भी उम्मीदवार को परीक्षा केंद्र में प्रवेश करने की अनुमति नहीं दी गई, और विक्रम को परीक्षा केंद्र में प्रवेश करने की अनुमति दी गई।\nनिष्कर्ष:\nI. विक्रम सुबह 9:30 बजे या उससे पहले पहुँचा था।\nII. विक्रम परीक्षा केंद्र पहुँचने वाला पहला उम्मीदवार था।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Since latecomers (after 9:30 AM) were barred and Vikram was allowed in, he must have arrived at or before 9:30 AM (I follows). Being the first candidate (II) cannot be inferred."
+  },
+  {
+    "id": "REA_S11_Q20",
+    "subject": "Reasoning",
+    "topic": "Statement and Course of Action",
+    "sub_topic": "School Laboratory Safety & Equipment Maintenance Action",
+    "difficulty": "Easy",
+    "question_en": "Statement: During a routine inspection, several fire extinguishers in the school science block were found to be expired.\nCourses of Action:\nI. The school management should immediately refill or replace all expired fire extinguishers and schedule quarterly safety audits.\nII. The school should hide the expired cylinders inside a locked storeroom.",
+    "question_hi": "कथन: एक नियमित निरीक्षण के दौरान, स्कूल के विज्ञान ब्लॉक में कई अग्निशामक यंत्र (fire extinguishers) एक्सपायर पाए गए।\nकार्यवाहियाँ:\nI. स्कूल प्रबंधन को तुरंत सभी एक्सपायर अग्निशामक यंत्रों को रिफिल या बदलना चाहिए और त्रैमासिक सुरक्षा ऑडिट निर्धारित करना चाहिए।\nII. स्कूल को एक्सपायर सिलेंडरों को एक बंद स्टोररूम के अंदर छिपा देना चाहिए।",
+    "image": null,
+    "options": {
+      "A": "Only Course of Action I follows",
+      "B": "Only Course of Action II follows",
+      "C": "Both I and II follow",
+      "D": "Neither I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Replacing expired safety gear and setting periodic audits (I) ensures student safety, whereas hiding them (II) is negligent and dangerous."
+  },
+  {
+    "id": "REA_S11_Q21",
+    "subject": "Reasoning",
+    "topic": "Assertion and Reason",
+    "sub_topic": "Physics / Optics Assertion-Reason Verification",
+    "difficulty": "Easy",
+    "question_en": "Assertion (A): A clear sky appears blue to an observer on Earth during the daytime.\nReason (R): Molecules of air and fine particles in the atmosphere scatter shorter-wavelength blue light much more strongly than longer-wavelength red light (Rayleigh scattering).",
+    "question_hi": "अभिकथन (A): दिन के समय पृथ्वी पर एक पर्यवेक्षक को स्वच्छ आकाश नीला दिखाई देता है।\nकारण (R): वायुमंडल में हवा के अणु और सूक्ष्म कण लंबी तरंगदैर्ध्य वाले लाल प्रकाश की तुलना में छोटी तरंगदैर्ध्य वाले नीले प्रकाश का अधिक प्रकीर्णन (Rayleigh scattering) करते हैं।",
+    "image": null,
+    "options": {
+      "A": "Both A and R are true, and R is the correct explanation of A.",
+      "B": "Both A and R are true, but R is not the correct explanation of A.",
+      "C": "A is true, but R is false.",
+      "D": "A is false, but R is true."
+    },
+    "answer": "A",
+    "explanation": "Both Assertion and Reason are scientifically accurate, and preferential scattering of shorter wavelengths directly explains the blue color of the sky."
+  },
+  {
+    "id": "REA_S11_Q22",
+    "subject": "Reasoning",
+    "topic": "Cause and Effect",
+    "sub_topic": "Education Policy / Recruitment Cause-Effect Pair",
+    "difficulty": "Easy",
+    "question_en": "Statements:\nI. The State Education Board announced 25,000 permanent primary and secondary teacher vacancies after a gap of five years.\nII. Enrollments in B.Ed. and D.El.Ed. training colleges and TET coaching centers across the state rose sharply.",
+    "question_hi": "कथन:\nI. राज्य शिक्षा बोर्ड ने पाँच साल के अंतराल के बाद 25,000 स्थायी प्राथमिक और माध्यमिक शिक्षक रिक्तियों की घोषणा की।\nII. राज्य भर के बी.एड. और डी.एल.एड. प्रशिक्षण कॉलेजों तथा टीईटी कोचिंग केंद्रों में नामांकन में तेजी से वृद्धि हुई।",
+    "image": null,
+    "options": {
+      "A": "Statement I is the cause and Statement II is its effect.",
+      "B": "Statement II is the cause and Statement I is its effect.",
+      "C": "Both statements I and II are independent causes.",
+      "D": "Both statements I and II are effects of some common cause."
+    },
+    "answer": "A",
+    "explanation": "Large-scale teacher recruitment announcements (Statement I) directly motivated aspirants to enroll in teacher-training programs and test prep (Statement II)."
+  },
+  {
+    "id": "REA_S11_Q23",
+    "subject": "Reasoning",
+    "topic": "Situation Reaction Test",
+    "sub_topic": "Promoting Critical Thinking When a Student Questions a Textbook Answer",
+    "difficulty": "Easy",
+    "question_en": "While solving a science problem in class, a student politely points out an alternative valid method that differs from the textbook solution. How should you respond as a teacher?",
+    "question_hi": "कक्षा में विज्ञान की एक समस्या को हल करते समय, एक छात्र विनम्रतापूर्वक एक वैकल्पिक वैध विधि की ओर इशारा करता है जो पाठ्यपुस्तक के समाधान से भिन्न है। एक शिक्षक के रूप में आपको कैसे प्रतिक्रिया देनी चाहिए?",
+    "image": null,
+    "options": {
+      "A": "Reprimand the student for questioning the printed textbook.",
+      "B": "Appreciate the student's analytical thinking, verify the alternative method on the board, and encourage the class to explore multiple problem-solving approaches.",
+      "C": "Ignore the student and move quickly to the next chapter.",
+      "D": "Tell the student that alternative methods will be marked zero in exams."
+    },
+    "answer": "B",
+    "explanation": "Validating creative and rigorous alternative reasoning fosters conceptual depth and critical thinking in the classroom."
+  },
+  {
+    "id": "REA_S11_Q24",
+    "subject": "Reasoning",
+    "topic": "Eligibility Test",
+    "sub_topic": "Multi-Condition Selection with Age & Experience Exception Verification",
+    "difficulty": "Moderate",
+    "question_en": "Criteria for selecting a School Counselor:\n(i) Master's degree in Psychology with at least 60% marks.\n(ii) Postgraduate Diploma in Guidance & Counseling.\n(iii) At least 2 years of counseling experience in an educational institution.\n(iv) Age between 25 and 40 years as on 01.02.2027.\nException: If a candidate lacks (iii), but has 75% or above in M.A. Psychology, refer to the Chairperson.\n\nCase: Ananya (aged 29 years) scored 79% in M.A. Psychology and holds a PG Diploma in Guidance & Counseling. She is a fresher with zero years of counseling experience. What decision should be taken?",
+    "question_hi": "स्कूल काउंसलर के चयन के मानदंड:\n(i) कम से कम 60% अंकों के साथ मनोविज्ञान में स्नातकोत्तर डिग्री।\n(ii) मार्गदर्शन और परामर्श (Guidance & Counseling) में स्नातकोत्तर डिप्लोमा।\n(iii) किसी शैक्षणिक संस्थान में परामर्श का कम से कम 2 वर्ष का अनुभव।\n(iv) 01.02.2027 को आयु 25 से 40 वर्ष के बीच होनी चाहिए।\nअपवाद: यदि किसी उम्मीदवार के पास (iii) नहीं है, लेकिन एम.ए. मनोविज्ञान में 75% या उससे अधिक अंक हैं, तो मामला अध्यक्ष (Chairperson) को भेजें।\n\nमामला: अनन्या (आयु 29 वर्ष) ने एम.ए. मनोविज्ञान में 79% अंक प्राप्त किए हैं और उसके पास मार्गदर्शन और परामर्श में पीजी डिप्लोमा है। वह शून्य वर्ष के परामर्श अनुभव के साथ एक फ्रेशर है। क्या निर्णय लिया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "The candidate is to be selected directly.",
+      "B": "The candidate is not to be selected.",
+      "C": "The case is to be referred to the Chairperson.",
+      "D": "Data is inadequate."
+    },
+    "answer": "C",
+    "explanation": "Ananya meets (i), (ii), and (iv), lacks experience (iii), and qualifies for the Exception (M.A. Psychology 79% ≥ 75%). Refer to the Chairperson."
+  },
+  {
+    "id": "REA_S11_Q25",
+    "subject": "Reasoning",
+    "topic": "Scheduling Puzzle (Extra Core)",
+    "sub_topic": "6-Month Workshop Scheduling Puzzle (January to June)",
+    "difficulty": "Hard",
+    "question_en": "Six teacher-training workshops — Assessment, Inclusion, ICT, Numeracy, Literacy, and Art — are organized in six consecutive months from January to June (one workshop per month).\n• ICT is held in a month having 30 days.\n• Only two workshops are held between ICT and Assessment.\n• Numeracy is held immediately before Assessment.\n• Literacy is held in January.\n• Inclusion is held before Art.\nWhich workshop is held in May?",
+    "question_hi": "छह शिक्षक-प्रशिक्षण कार्यशालाएँ — मूल्यांकन (Assessment), समावेशन (Inclusion), आईसीटी (ICT), संख्यात्मकता (Numeracy), साक्षरता (Literacy), और कला (Art) — जनवरी से जून तक छह क्रमागत महीनों में आयोजित की जाती हैं (प्रति माह एक कार्यशाला)।\n• ICT 30 दिनों वाले महीने में आयोजित की जाती है।\n• ICT और Assessment के बीच केवल दो कार्यशालाएँ आयोजित की जाती हैं।\n• Numeracy, Assessment से ठीक पहले आयोजित की जाती है।\n• Literacy जनवरी में आयोजित की जाती है।\n• Inclusion, Art से पहले आयोजित की जाती है।\nमई में कौन सी कार्यशाला आयोजित की जाती है?",
+    "image": null,
+    "options": {
+      "A": "Inclusion",
+      "B": "Art",
+      "C": "ICT",
+      "D": "Numeracy"
+    },
+    "answer": "B",
+    "explanation": "Months: Jan(31), Feb(28/29), Mar(31), Apr(30), May(31), Jun(30). Literacy = Jan. 30-day months are April and June. Case 1: ICT = April => Two months between April and Assessment => Assessment = January (already Literacy, impossible!). Case 2: ICT = June => Two months between June and Assessment (May, April) => Assessment = March! Numeracy immediately before Assessment(March) => Numeracy = February! Remaining months April and May hold Inclusion (April) and Art (May). Thus, Art is held in May."
+  },
+  {
+    "id": "REA_S11_Q26",
+    "subject": "Reasoning",
+    "topic": "Dice (Opposite Face Identification)",
+    "sub_topic": "Roman Numeral Two-Position Dice Opposite Face",
+    "difficulty": "Easy",
+    "question_en": "Two positions of a dice marked with Roman numerals I, II, III, IV, V, and VI are shown (Position I shows II, IV, VI; Position II shows IV, I, III). Which Roman numeral lies on the face opposite to 'VI'?",
+    "question_hi": "रोमन अंकों I, II, III, IV, V और VI से चिह्नित एक पासे की दो स्थितियाँ दर्शाई गई हैं (स्थिति I में II, IV, VI दिखाई दे रहे हैं; स्थिति II में IV, I, III दिखाई दे रहे हैं)। 'VI' के विपरीत फलक पर कौन सा रोमन अंक स्थित है?",
+    "image": "practice-sets/images/reasoning/reasoning_set_11/REA_S11_Q26.svg",
+    "options": {
+      "A": "I",
+      "B": "III",
+      "C": "V",
+      "D": "II"
+    },
+    "answer": "A",
+    "explanation": "Face 'IV' is common in both positions. Moving clockwise from 'IV': Position I -> IV - VI - II; Position II -> IV - I - III. Comparing corresponding faces: VI is opposite I, and II is opposite III.",
+    "imagePrompt": "Clean, high-resolution educational reasoning diagram on a pure white background showing two different positions of a standard six-faced dice side by side, labeled 'Position I' and 'Position II', with Roman numerals I to VI. Position I shows a 3D isometric cube with top face = 'II', front-left face = 'IV', front-right face = 'VI'. Position II shows a 3D isometric cube with top face = 'IV', front-left face = 'I', front-right face = 'III'. Crisp black outlines, bold black Roman numerals centered on each visible face, minimalist flat vector style suitable for competitive exam Logical Reasoning."
+  },
+  {
+    "id": "REA_S11_Q27",
+    "subject": "Reasoning",
+    "topic": "Mirror Image and Water Image",
+    "sub_topic": "Horizontal Water Image of '5', Arrow & 'F' Compartments",
+    "difficulty": "Moderate",
+    "question_en": "Select the correct water image of the given figure when the water surface is placed horizontally at line A-B below the rectangle.",
+    "question_hi": "जब जल सतह को आयत के नीचे रेखा A-B पर क्षैतिज रूप से रखा जाता है, तो दी गई आकृति के सही जल प्रतिबिंब का चयन कीजिए।",
+    "image": "practice-sets/images/reasoning/reasoning_set_11/REA_S11_Q27.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "Across horizontal line A-B, each compartment stays in its left-to-right order while flipping vertically upside-down: '5' inverts vertically, the upward arrow points downward, and 'F' inverts vertically (Option A).",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a main problem figure on the top and a horizontal dotted water line labeled 'A - B' directly below it, followed by four answer options labeled (A), (B), (C), (D). The problem figure is a horizontal rectangle divided into 3 equal boxes: left box contains the digit '5', middle box contains an upward-pointing black arrow, and right box contains the letter 'F'. Option (A): Exact vertical water reflection across horizontal line A-B (left box has vertically inverted '5', middle box has downward-pointing black arrow, right box has vertically inverted 'F'). Option (B): Horizontal mirror reflection (order reversed 'F', arrow, '5' left-to-right). Option (C): Vertically inverted '5' and 'F', but the middle black arrow still points upward. Option (D): Downward arrow in middle, but '5' and 'F' remain upright. Crisp black vector lines on pure white background, minimalist flat style for competitive exams."
+  },
+  {
+    "id": "REA_S11_Q28",
+    "subject": "Reasoning",
+    "topic": "Figure Series",
+    "sub_topic": "Triangular Number Staircase Growth Series (1 -> 3 -> 6 -> 10 -> 15)",
+    "difficulty": "Moderate",
+    "question_en": "Select the option figure that will replace the question mark (?) to complete the given staircase pattern series.",
+    "question_hi": "उस विकल्प आकृति का चयन कीजिए जो दी गई सीढ़ी पैटर्न श्रृंखला को पूरा करने के लिए प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगी।",
+    "image": "practice-sets/images/reasoning/reasoning_set_11/REA_S11_Q28.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "Each step adds a new column of squares increasing by +1 height (1, 1+2=3, 1+2+3=6, 1+2+3+4=10), so the 5th figure has 5 columns of heights 5, 4, 3, 2, 1 (15 squares total) with only the bottom-left square shaded (Option A).",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing four problem boxes in a row labeled 'Figure 1', 'Figure 2', 'Figure 3', 'Figure 4', followed by a question mark box '?' and four option boxes labeled (A), (B), (C), (D). Inside each square box is a vertical staircase of small squares growing from bottom-left to top-right: Figure 1: 1 shaded black square at the bottom-left corner. Figure 2: A column of 2 squares at bottom-left (bottom shaded, top white) plus 1 white square to its right (L-shape of 3 squares). Figure 3: A staircase of 3 columns (heights 3, 2, 1 squares = 6 squares total, only bottom-left corner square shaded black). Figure 4: A staircase of 4 columns (heights 4, 3, 2, 1 squares = 10 squares total, only bottom-left corner square shaded black). Option (A): A staircase of 5 columns (heights 5, 4, 3, 2, 1 squares = 15 squares total, with only the bottom-left corner square shaded black). Option (B): A staircase of 5 columns where all 15 squares are shaded black. Option (C): A 4x4 full square grid of 16 squares. Option (D): A staircase of 6 columns (heights 6, 5, 4, 3, 2, 1). Crisp black outlines, minimalist flat vector style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S11_Q29",
+    "subject": "Reasoning",
+    "topic": "Counting Figures (Extra Visual)",
+    "sub_topic": "Counting Total Triangles in a Triangle Divided by Lines from One Vertex",
+    "difficulty": "Easy",
+    "question_en": "A large triangle ABC has 4 straight line segments drawn from vertex A to different points on the opposite base BC, dividing BC into 5 smaller segments. How many total triangles are formed in the entire figure?",
+    "question_hi": "एक बड़े त्रिभुज ABC के शीर्ष A से विपरीत आधार BC के विभिन्न बिंदुओं पर 4 सीधी रेखा खंड खींचे गए हैं, जो BC को 5 छोटे खंडों में विभाजित करते हैं। पूरी आकृति में कुल कितने त्रिभुज बने हैं?",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "15",
+      "D": "20"
+    },
+    "answer": "C",
+    "explanation": "Total triangles when base is divided into n parts from a single vertex = n(n + 1) / 2 = 5 × 6 / 2 = 15."
+  },
+  {
+    "id": "REA_S11_Q30",
+    "subject": "Reasoning",
+    "topic": "Venn Diagram (Extra Core)",
+    "sub_topic": "Three-Entity Classification (Females, Sisters, Wives)",
+    "difficulty": "Easy",
+    "question_en": "Which Venn diagram best represents the relationship among: 'Females', 'Sisters', and 'Wives'?",
+    "question_hi": "निम्नलिखित के बीच संबंध को कौन सा वेन आरेख सबसे अच्छी तरह दर्शाता है: 'महिलाएँ (Females)', 'बहनें (Sisters)' और 'पत्नियाँ (Wives)'?",
+    "image": null,
+    "options": {
+      "A": "Two partially intersecting circles (Sisters and Wives) both enclosed inside one large circle (Females).",
+      "B": "Three concentric circles.",
+      "C": "Three completely separate circles.",
+      "D": "Two separate circles inside one large circle."
+    },
+    "answer": "A",
+    "explanation": "All Sisters and all Wives are Females (both circles lie completely inside the Females circle), and some Sisters are also Wives (partially intersecting circles)."
+  }
+]

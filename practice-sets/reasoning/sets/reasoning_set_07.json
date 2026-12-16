@@ -1,0 +1,545 @@
+[
+  {
+    "id": "REA_S07_Q01",
+    "subject": "Reasoning",
+    "topic": "Mathematical Operation",
+    "sub_topic": "Finding Missing Number in Equation After Operator Substitution",
+    "difficulty": "Easy",
+    "question_en": "If 'P' denotes '÷', 'Q' denotes '×', 'R' denotes '+', and 'S' denotes '-', find the value of '?' in the following equation:\n72 P 8 Q 5 R ? S 14 = 40",
+    "question_hi": "यदि 'P' का अर्थ '÷' है, 'Q' का अर्थ '×' है, 'R' का अर्थ '+' है, और 'S' का अर्थ '-' है, तो निम्नलिखित समीकरण में '?' का मान ज्ञात कीजिए:\n72 P 8 Q 5 R ? S 14 = 40",
+    "image": null,
+    "options": {
+      "A": "7",
+      "B": "9",
+      "C": "11",
+      "D": "13"
+    },
+    "answer": "B",
+    "explanation": "Substitute signs: (72 ÷ 8) × 5 + ? - 14 = 40 => 9 × 5 + ? - 14 = 40 => 45 - 14 + ? = 40 => 31 + ? = 40 => ? = 9."
+  },
+  {
+    "id": "REA_S07_Q02",
+    "subject": "Reasoning",
+    "topic": "Number Series (Extra Core)",
+    "sub_topic": "Alternating Twin-Series Number Pattern (Two Interleaved Sequences)",
+    "difficulty": "Moderate",
+    "question_en": "Find the missing number in the following series:\n12, 25, 16, 22, 20, 19, 24, ?",
+    "question_hi": "निम्नलिखित श्रृंखला में लुप्त संख्या ज्ञात कीजिए:\n12, 25, 16, 22, 20, 19, 24, ?",
+    "image": null,
+    "options": {
+      "A": "15",
+      "B": "16",
+      "C": "17",
+      "D": "28"
+    },
+    "answer": "B",
+    "explanation": "Two interleaved series: Odd positions (+4): 12 -> 16 -> 20 -> 24; Even positions (-3): 25 -> 22 -> 19 -> 16."
+  },
+  {
+    "id": "REA_S07_Q03",
+    "subject": "Reasoning",
+    "topic": "Letters Series",
+    "sub_topic": "Letter Cluster Series with Constant Sum / Reverse Opposite Steps",
+    "difficulty": "Moderate",
+    "question_en": "Select the letter-cluster that will replace the question mark (?) in the following series:\nGKP, JNT, MQX, PTB, ?",
+    "question_hi": "उस अक्षर-समूह का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगा:\nGKP, JNT, MQX, PTB, ?",
+    "image": null,
+    "options": {
+      "A": "SWF",
+      "B": "SXF",
+      "C": "TWF",
+      "D": "SVE"
+    },
+    "answer": "A",
+    "explanation": "1st letter (+3): G(7)->J(10)->M(13)->P(16)->S(19); 2nd letter (+3): K(11)->N(14)->Q(17)->T(20)->W(23); 3rd letter (+4): P(16)->T(20)->X(24)->B(2)->F(6). Result = SWF."
+  },
+  {
+    "id": "REA_S07_Q04",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking",
+    "sub_topic": "Reverse Dictionary Order — Finding Word Coming Second from Last",
+    "difficulty": "Easy",
+    "question_en": "Arrange the following words in reverse English dictionary order (Z to A) and identify which word will come SECOND:\n1. Maestro\n2. Magnetic\n3. Majesty\n4. Majority\n5. Magnitude",
+    "question_hi": "निम्नलिखित शब्दों को विपरीत अंग्रेजी शब्दकोश क्रम (Z से A) में व्यवस्थित करें और पहचानें कि कौन सा शब्द दूसरे स्थान पर आएगा:\n1. Maestro\n2. Magnetic\n3. Majesty\n4. Majority\n5. Magnitude",
+    "image": null,
+    "options": {
+      "A": "Maestro",
+      "B": "Magnetic",
+      "C": "Magnitude",
+      "D": "Majesty"
+    },
+    "answer": "D",
+    "explanation": "Normal dictionary order: 1. Maestro, 2. Magnetic, 3. Magnitude, 4. Majesty, 5. Majority. Reverse order (Z to A): 1st = Majority, 2nd = Majesty."
+  },
+  {
+    "id": "REA_S07_Q05",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking/Matching",
+    "sub_topic": "Removing All Vowels from a Word & Counting Remaining Letters from Left/Right",
+    "difficulty": "Easy",
+    "question_en": "If all the vowels (A, E, I, O, U) are dropped from the word 'MATHEMATICS', which letter will be 4th from the right end among the remaining letters?",
+    "question_hi": "यदि शब्द 'MATHEMATICS' से सभी स्वरों (A, E, I, O, U) को हटा दिया जाए, तो शेष अक्षरों में से दाएँ छोर से चौथा अक्षर कौन सा होगा?",
+    "image": null,
+    "options": {
+      "A": "H",
+      "B": "M",
+      "C": "T",
+      "D": "C"
+    },
+    "answer": "B",
+    "explanation": "Dropping vowels from M-A-T-H-E-M-A-T-I-C-S leaves: M - T - H - M - T - C - S. Counting from right: 1st=S, 2nd=C, 3rd=T, 4th=M."
+  },
+  {
+    "id": "REA_S07_Q06",
+    "subject": "Reasoning",
+    "topic": "Coding-Decoding (Extra Core)",
+    "sub_topic": "Cross-Pair / Half-Split Reversal Coding",
+    "difficulty": "Moderate",
+    "question_en": "In a certain code language, 'SYSTEM' is written as 'SYSMET' and 'NEARER' is written as 'AENRER'. How will 'FRACTION' be written in that same code language?",
+    "question_hi": "एक निश्चित कूट भाषा में, 'SYSTEM' को 'SYSMET' और 'NEARER' को 'AENRER' लिखा जाता है। उसी कूट भाषा में 'FRACTION' को कैसे लिखा जाएगा?",
+    "image": null,
+    "options": {
+      "A": "CARFNOIT",
+      "B": "FRACNOIT",
+      "C": "ARFCNOIT",
+      "D": "CARFTION"
+    },
+    "answer": "A",
+    "explanation": "Notice NEARER (6 letters): first 3 reversed (NEA -> AEN) and last 3 reversed (RER -> RER). For FRACTION (8 letters): first 4 reversed (FRAC -> CARF) and last 4 reversed (TION -> NOIT) => CARFNOIT."
+  },
+  {
+    "id": "REA_S07_Q07",
+    "subject": "Reasoning",
+    "topic": "Direction and Distance",
+    "sub_topic": "Pole / Clock-Hand Direction Mapping (If South-East Becomes North)",
+    "difficulty": "Easy",
+    "question_en": "If South-East becomes North, North-East becomes West, and so on, what will West become?",
+    "question_hi": "यदि दक्षिण-पूर्व (South-East) उत्तर (North) बन जाता है, उत्तर-पूर्व (North-East) पश्चिम (West) बन जाता है, और इसी तरह आगे भी, तो पश्चिम (West) क्या बन जाएगा?",
+    "image": null,
+    "options": {
+      "A": "North-East",
+      "B": "North-West",
+      "C": "South-East",
+      "D": "South-West"
+    },
+    "answer": "C",
+    "explanation": "South-East to North is a 135° anti-clockwise shift (or equivalently, the new label is rotated 135° clockwise from the real direction). Applying +135° clockwise to West moves through North-West (45°), North (90°), to North-East? Wait: SE -> N is 135° ACW (SE -> E -> NE -> N). So every real direction takes the name of the direction 135° ACW from it: West -> 135° ACW from West (W -> SW -> S -> SE) = South-East!"
+  },
+  {
+    "id": "REA_S07_Q08",
+    "subject": "Reasoning",
+    "topic": "Blood Relation",
+    "sub_topic": "Coded Equation — Finding Which Expression Means 'M is Maternal Uncle of N'",
+    "difficulty": "Hard",
+    "question_en": "Read the following symbols:\n'A × B' means 'A is the brother of B'\n'A ÷ B' means 'A is the mother of B'\n'A + B' means 'A is the father of B'\n'A - B' means 'A is the sister of B'\n\nWhich of the following expressions means 'M is the maternal uncle of N'?",
+    "question_hi": "निम्नलिखित प्रतीकों को पढ़ें:\n'A × B' का अर्थ है 'A, B का भाई है'\n'A ÷ B' का अर्थ है 'A, B की माता है'\n'A + B' का अर्थ है 'A, B का पिता है'\n'A - B' का अर्थ है 'A, B की बहन है'\n\nनिम्नलिखित में से किस व्यंजक का अर्थ है 'M, N का मामा (maternal uncle) है'?",
+    "image": null,
+    "options": {
+      "A": "M × K ÷ N",
+      "B": "M × K + N",
+      "C": "M ÷ K × N",
+      "D": "M - K ÷ N"
+    },
+    "answer": "A",
+    "explanation": "M must be male ('×') and the brother of N's mother ('÷'). In Option A: 'M × K ÷ N' means M is the brother of K, and K is the mother of N => M is N's maternal uncle."
+  },
+  {
+    "id": "REA_S07_Q09",
+    "subject": "Reasoning",
+    "topic": "Ranking and Order",
+    "sub_topic": "Exact Middle Person Between Two Ranked Persons in a Row",
+    "difficulty": "Moderate",
+    "question_en": "In a row of 45 students facing North, Meena is 11th from the left end and Seema is 15th from the right end. If Rohit sits exactly midway between Meena and Seema, what is Rohit's rank from the left end?",
+    "question_hi": "उत्तर की ओर मुख करके बैठे 45 छात्रों की एक पंक्ति में, मीना बाएँ छोर से 11वें स्थान पर है और सीमा दाएँ छोर से 15वें स्थान पर है। यदि रोहित मीना और सीमा के ठीक बीच में बैठा है, तो बाएँ छोर से रोहित का स्थान क्या है?",
+    "image": null,
+    "options": {
+      "A": "20th",
+      "B": "21st",
+      "C": "22nd",
+      "D": "23rd"
+    },
+    "answer": "B",
+    "explanation": "Seema's rank from left = 45 - 15 + 1 = 31st. Meena's rank from left = 11th. Exact middle rank = (11 + 31) / 2 = 42 / 2 = 21st from the left end."
+  },
+  {
+    "id": "REA_S07_Q10",
+    "subject": "Reasoning",
+    "topic": "Coded Inequality",
+    "sub_topic": "Evaluating Definitely False Conclusions in Coded Inequality",
+    "difficulty": "Moderate",
+    "question_en": "Statements: D > E ≥ F = G; H < F ≤ I\nConclusions:\nI. D > H\nII. I ≥ G\nIII. E < I",
+    "question_hi": "कथन: D > E ≥ F = G; H < F ≤ I\nनिष्कर्ष:\nI. D > H\nII. I ≥ G\nIII. E < I",
+    "image": null,
+    "options": {
+      "A": "Only I and II follow",
+      "B": "Only II and III follow",
+      "C": "Only I and III follow",
+      "D": "All I, II, and III follow"
+    },
+    "answer": "A",
+    "explanation": "I: D > E ≥ F > H => D > H (True). II: I ≥ F = G => I ≥ G (True). III: E ≥ F ≤ I has opposite signs between E and I, so E < I is not definitely true. Thus, only I and II follow."
+  },
+  {
+    "id": "REA_S07_Q11",
+    "subject": "Reasoning",
+    "topic": "Classification (Odd one Out)",
+    "sub_topic": "Letter-Cluster Position Difference Pattern Odd One Out",
+    "difficulty": "Easy",
+    "question_en": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the odd one out.",
+    "question_hi": "चार अक्षर-समूह दिए गए हैं, जिनमें से तीन किसी न किसी रूप में एक जैसे हैं और एक भिन्न है। विषम का चयन कीजिए।",
+    "image": null,
+    "options": {
+      "A": "CEG",
+      "B": "KMO",
+      "C": "PRU",
+      "D": "TVX"
+    },
+    "answer": "C",
+    "explanation": "CEG (+2, +2), KMO (+2, +2), and TVX (+2, +2) all follow a +2 step pattern, whereas PRU follows +2, +3 (P+2=R, R+3=U)."
+  },
+  {
+    "id": "REA_S07_Q12",
+    "subject": "Reasoning",
+    "topic": "Analogy",
+    "sub_topic": "Animal / Young One / Sound / Habitat Analogy",
+    "difficulty": "Easy",
+    "question_en": "Select the option that is related to the third word in the same way as the second word is related to the first word:\nHorse : Foal :: Deer : ?",
+    "question_hi": "उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द पहले शब्द से संबंधित है:\nघोड़ा : बछेड़ा (Foal) :: हिरण : ?",
+    "image": null,
+    "options": {
+      "A": "Calf",
+      "B": "Fawn",
+      "C": "Cub",
+      "D": "Kid"
+    },
+    "answer": "B",
+    "explanation": "The young one of a Horse is called a Foal; similarly, the young one of a Deer is called a Fawn."
+  },
+  {
+    "id": "REA_S07_Q13",
+    "subject": "Reasoning",
+    "topic": "Inserting the Missing Character",
+    "sub_topic": "Star / Cross-Spoke Diagram — Opposite Pairs Sum/Product Difference",
+    "difficulty": "Moderate",
+    "question_en": "In three cross-diagrams (each having Top, Bottom, Left, Right numbers around a Center number), find the missing Center number in Diagram 3:\nDiagram 1: Top=12, Bottom=8, Left=6, Right=4 -> Center = 72\nDiagram 2: Top=15, Bottom=5, Left=7, Right=3 -> Center = 54\nDiagram 3: Top=14, Bottom=6, Left=9, Right=5 -> Center = ?",
+    "question_hi": "तीन क्रॉस-आरेखों (प्रत्येक में केंद्र संख्या के चारों ओर ऊपर, नीचे, बाएँ, दाएँ संख्याएँ हैं) में, आरेख 3 में लुप्त केंद्र संख्या ज्ञात कीजिए:\nआरेख 1: ऊपर=12, नीचे=8, बाएँ=6, दाएँ=4 -> केंद्र = 72\nआरेख 2: ऊपर=15, नीचे=5, बाएँ=7, दाएँ=3 -> केंद्र = 54\nआरेख 3: ऊपर=14, नीचे=6, बाएँ=9, दाएँ=5 -> केंद्र = ?",
+    "image": null,
+    "options": {
+      "A": "39",
+      "B": "45",
+      "C": "51",
+      "D": "57"
+    },
+    "answer": "A",
+    "explanation": "Rule: (Top × Bottom) - (Left × Right) = Center. Diagram 1: (12 × 8) - (6 × 4) = 96 - 24 = 72; Diagram 2: (15 × 5) - (7 × 3) = 75 - 21 = 54; Diagram 3: (14 × 6) - (9 × 5) = 84 - 45 = 39."
+  },
+  {
+    "id": "REA_S07_Q14",
+    "subject": "Reasoning",
+    "topic": "Time Sequence Test",
+    "sub_topic": "Faulty Clock Gaining / Losing Minutes Uniformly Over Time",
+    "difficulty": "Hard",
+    "question_en": "A faulty clock gains 5 minutes every hour. It was set right at 8:00 AM on Monday. What time will this faulty clock show when the true time is 8:00 PM on the same day?",
+    "question_hi": "एक खराब घड़ी हर घंटे 5 मिनट तेज हो जाती है। इसे सोमवार को सुबह 8:00 बजे सही समय पर सेट किया गया था। जब वास्तविक समय उसी दिन रात 8:00 बजे होगा, तो यह खराब घड़ी क्या समय दिखाएगी?",
+    "image": null,
+    "options": {
+      "A": "8:45 PM",
+      "B": "9:00 PM",
+      "C": "9:05 PM",
+      "D": "9:15 PM"
+    },
+    "answer": "B",
+    "explanation": "From 8:00 AM to 8:00 PM = 12 true hours. Total time gained = 12 × 5 minutes = 60 minutes = 1 hour. So the faulty clock will show 8:00 PM + 1 hour = 9:00 PM."
+  },
+  {
+    "id": "REA_S07_Q15",
+    "subject": "Reasoning",
+    "topic": "Syllogism",
+    "sub_topic": "Three Statements ('Some' + 'Some' + 'No') with Possibility & Definite Conclusions",
+    "difficulty": "Moderate",
+    "question_en": "Statements:\n1. Some fruits are apples.\n2. Some apples are red.\n3. No red is blue.\nConclusions:\nI. Some apples are not blue.\nII. All fruits being red is a possibility.",
+    "question_hi": "कथन:\n1. कुछ फल सेब हैं।\n2. कुछ सेब लाल हैं।\n3. कोई भी लाल नीला नहीं है।\nनिष्कर्ष:\nI. कुछ सेब नीले नहीं हैं।\nII. सभी फलों के लाल होने की एक संभावना है।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "C",
+    "explanation": "The part of Apples that is Red cannot be Blue => Some apples are not blue (I follows). Since there is no negative restriction between Fruits and Red, all fruits can lie inside Red (II follows). Both follow."
+  },
+  {
+    "id": "REA_S07_Q16",
+    "subject": "Reasoning",
+    "topic": "Deriving Conclusion",
+    "sub_topic": "Evaluating Assumption vs Conclusion from Educational Research Snippet",
+    "difficulty": "Moderate",
+    "question_en": "Passage: 'Data from 150 government elementary schools indicates that schools with functional library corners and weekly storytelling sessions recorded 30% lower student absenteeism compared to schools without active reading spaces.'\nWhich of the following conclusions is most valid?",
+    "question_hi": "गद्यांश: '150 सरकारी प्रारंभिक विद्यालयों के आंकड़ों से पता चलता है कि जिन विद्यालयों में कार्यात्मक पुस्तकालय कोने और साप्ताहिक कहानी सुनाने के सत्र थे, उनमें सक्रिय पठन स्थान रहित विद्यालयों की तुलना में छात्रों की अनुपस्थिति 30% कम दर्ज की गई।'\nनिम्नलिखित में से कौन सा निष्कर्ष सबसे अधिक वैध है?",
+    "image": null,
+    "options": {
+      "A": "Engaging school environments like reading corners can positively influence student attendance.",
+      "B": "Student absenteeism is caused solely by the absence of storybooks.",
+      "C": "All 150 schools achieved 100% attendance throughout the academic year.",
+      "D": "Mathematics classes are unnecessary for improving school attendance."
+    },
+    "answer": "A",
+    "explanation": "Option A draws a measured, evidence-backed conclusion from the correlation reported in the passage."
+  },
+  {
+    "id": "REA_S07_Q17",
+    "subject": "Reasoning",
+    "topic": "Statement and Arguments",
+    "sub_topic": "Strong vs Weak Arguments on Public Transport & Urban Congestion",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Should odd-even private car rationing be implemented permanently in metropolitan cities?\nArguments:\nI. No, permanent rationing without adequate last-mile public transit causes severe inconvenience to commuters and prompts affluent households to buy a second car.\nII. Yes, because odd numbers are luckier than even numbers.",
+    "question_hi": "कथन: क्या महानगरों में निजी कारों की ऑड-ईवन (सम-विषम) राशनिंग स्थायी रूप से लागू की जानी चाहिए?\nतर्क:\nI. नहीं, पर्याप्त लास्ट-माइल सार्वजनिक परिवहन के बिना स्थायी राशनिंग से यात्रियों को गंभीर असुविधा होती है और संपन्न परिवार दूसरी कार खरीदने के लिए प्रेरित होते हैं।\nII. हाँ, क्योंकि विषम संख्याएँ सम संख्याओं की तुलना में अधिक भाग्यशाली होती हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Argument I is strong",
+      "B": "Only Argument II is strong",
+      "C": "Both Arguments I and II are strong",
+      "D": "Neither Argument I nor II is strong"
+    },
+    "answer": "A",
+    "explanation": "Argument I highlights practical unintended consequences and transit constraints (strong), while Argument II is superstitious and irrational (weak)."
+  },
+  {
+    "id": "REA_S07_Q18",
+    "subject": "Reasoning",
+    "topic": "Statement and Assumptions",
+    "sub_topic": "Implicit Assumptions in Health & Safety Directives",
+    "difficulty": "Easy",
+    "question_en": "Statement: 'Wear a helmet while riding a two-wheeler; your family is waiting for you at home.' — Traffic Police Billboard.\nAssumptions:\nI. Emotional reminders about family safety encourage riders to wear helmets.\nII. Wearing a helmet reduces the risk of fatal head injuries in road accidents.",
+    "question_hi": "कथन: 'दोपहिया वाहन चलाते समय हेलमेट पहनें; आपका परिवार घर पर आपका इंतजार कर रहा है।' — ट्रैफिक पुलिस बिलबोर्ड।\nपूर्वधारणाएँ:\nI. परिवार की सुरक्षा के बारे में भावनात्मक अनुस्मारक सवारों को हेलमेट पहनने के लिए प्रोत्साहित करते हैं।\nII. हेलमेट पहनने से सड़क दुर्घटनाओं में घातक सिर की चोटों का खतरा कम होता है।",
+    "image": null,
+    "options": {
+      "A": "Only Assumption I is implicit",
+      "B": "Only Assumption II is implicit",
+      "C": "Both Assumptions I and II are implicit",
+      "D": "Neither Assumption I nor II is implicit"
+    },
+    "answer": "C",
+    "explanation": "Both assumptions underlie the public safety billboard: helmets protect riders' lives (II) and appealing to family responsibility motivates compliance (I)."
+  },
+  {
+    "id": "REA_S07_Q19",
+    "subject": "Reasoning",
+    "topic": "Statement and Conclusion",
+    "sub_topic": "Syllogistic / Set-Based Statement and Conclusion",
+    "difficulty": "Moderate",
+    "question_en": "Statement: All winners in the state science exhibition received a gold medal, and Rohan was one of the winners.\nConclusions:\nI. Rohan received a gold medal.\nII. Only Rohan received a gold medal.",
+    "question_hi": "कथन: राज्य विज्ञान प्रदर्शनी के सभी विजेताओं को स्वर्ण पदक मिला, और रोहन विजेताओं में से एक था।\nनिष्कर्ष:\nI. रोहन को स्वर्ण पदक मिला।\nII. केवल रोहन को स्वर्ण पदक मिला।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Since all winners got a gold medal and Rohan was a winner, Rohan definitely got a gold medal (I follows). Saying 'only Rohan' (II) contradicts 'all winners'."
+  },
+  {
+    "id": "REA_S07_Q20",
+    "subject": "Reasoning",
+    "topic": "Statement and Course of Action",
+    "sub_topic": "School Infrastructure / Exam Logistics Problem Action",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Due to heavy monsoon flooding, several rural roads connecting villages to the district examination center have been submerged two days before the Teacher Eligibility Test.\nCourses of Action:\nI. The examination board should immediately notify affected candidates about alternative accessible exam centers or reschedule the test for that zone.\nII. Candidates should be told to swim across flooded rivers at their own risk.",
+    "question_hi": "कथन: भारी मानसूनी बाढ़ के कारण, शिक्षक पात्रता परीक्षा से दो दिन पहले गाँवों को जिला परीक्षा केंद्र से जोड़ने वाली कई ग्रामीण सड़कें जलमग्न हो गई हैं।\nकार्यवाहियाँ:\nI. परीक्षा बोर्ड को प्रभावित उम्मीदवारों को वैकल्पिक सुलभ परीक्षा केंद्रों के बारे में तुरंत सूचित करना चाहिए या उस क्षेत्र के लिए परीक्षा को पुनर्निर्धारित करना चाहिए।\nII. उम्मीदवारों को अपने जोखिम पर बाढ़ वाली नदियों को तैरकर पार करने के लिए कहा जाना चाहिए।",
+    "image": null,
+    "options": {
+      "A": "Only Course of Action I follows",
+      "B": "Only Course of Action II follows",
+      "C": "Both I and II follow",
+      "D": "Neither I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Reassigning accessible centers or rescheduling (I) ensures candidate safety and fairness, while Course of Action II is hazardous and irresponsible."
+  },
+  {
+    "id": "REA_S07_Q21",
+    "subject": "Reasoning",
+    "topic": "Assertion and Reason",
+    "sub_topic": "Both A and R True, But R Is NOT the Correct Explanation of A",
+    "difficulty": "Moderate",
+    "question_en": "Assertion (A): Diamond is the hardest known natural substance on Earth.\nReason (R): Diamond has a very high refractive index (2.42), which gives it brilliant sparkle.",
+    "question_hi": "अभिकथन (A): हीरा पृथ्वी पर ज्ञात सबसे कठोर प्राकृतिक पदार्थ है।\nकारण (R): हीरे का अपवर्तनांक (refractive index) बहुत अधिक (2.42) होता है, जो इसे शानदार चमक देता है।",
+    "image": null,
+    "options": {
+      "A": "Both A and R are true, and R is the correct explanation of A.",
+      "B": "Both A and R are true, but R is not the correct explanation of A.",
+      "C": "A is true, but R is false.",
+      "D": "A is false, but R is true."
+    },
+    "answer": "B",
+    "explanation": "Both A and R are scientifically true statements about diamond, but refractive index explains its sparkle/brilliance—not its hardness (which is caused by its rigid 3D tetrahedral covalent lattice)."
+  },
+  {
+    "id": "REA_S07_Q22",
+    "subject": "Reasoning",
+    "topic": "Cause and Effect",
+    "sub_topic": "Economic / Agricultural Cause-Effect Pair",
+    "difficulty": "Easy",
+    "question_en": "Statements:\nI. The government raised the Minimum Support Price (MSP) for wheat by 12% ahead of the Rabi sowing season.\nII. Farmers across major wheat-producing states expanded the total acreage under wheat cultivation this season.",
+    "question_hi": "कथन:\nI. सरकार ने रबी बुवाई के मौसम से पहले गेहूँ के न्यूनतम समर्थन मूल्य (MSP) में 12% की वृद्धि की।\nII. प्रमुख गेहूँ उत्पादक राज्यों के किसानों ने इस मौसम में गेहूँ की खेती के तहत कुल रकबे का विस्तार किया।",
+    "image": null,
+    "options": {
+      "A": "Statement I is the cause and Statement II is its effect.",
+      "B": "Statement II is the cause and Statement I is its effect.",
+      "C": "Both statements I and II are independent causes.",
+      "D": "Both statements I and II are effects of some common cause."
+    },
+    "answer": "A",
+    "explanation": "Higher assured procurement prices (Statement I) incentivized farmers to allocate more farmland to wheat cultivation (Statement II)."
+  },
+  {
+    "id": "REA_S07_Q23",
+    "subject": "Reasoning",
+    "topic": "Situation Reaction Test",
+    "sub_topic": "Handling a Sudden Medical Emergency in the Classroom",
+    "difficulty": "Easy",
+    "question_en": "During your morning lecture, a student suddenly feels dizzy and faints on the classroom floor. What should be your immediate priority?",
+    "question_hi": "आपके सुबह के व्याख्यान के दौरान, एक छात्र को अचानक चक्कर आता है और वह कक्षा के फर्श पर बेहोश हो जाता है। आपकी तत्काल प्राथमिकता क्या होनी चाहिए?",
+    "image": null,
+    "options": {
+      "A": "Continue teaching the lesson so the syllabus is not delayed.",
+      "B": "Ensure fresh air around the student, loosen any tight collar, administer basic first aid, and immediately alert the school nurse/medical room and parents.",
+      "C": "Ask all students to crowd closely around the unconscious student.",
+      "D": "Scold the student for not eating breakfast properly."
+    },
+    "answer": "B",
+    "explanation": "Ensuring airway/ventilation, preventing crowding, providing immediate first aid, and calling medical support is the safest response."
+  },
+  {
+    "id": "REA_S07_Q24",
+    "subject": "Reasoning",
+    "topic": "Eligibility Test",
+    "sub_topic": "Eligibility Screening with Age Relaxation & Dual-Exception Logic",
+    "difficulty": "Moderate",
+    "question_en": "Criteria for recruiting a Block Education Officer (BEO):\n(i) Postgraduate degree with at least 55% marks.\n(ii) B.Ed. degree from a recognized institution.\n(iii) At least 5 years of administrative or teaching experience.\n(iv) Age between 28 and 42 years as on 01.11.2026.\nException: If a candidate lacks (i) (scored 50%–54.9% in PG) but has 8 or more years of experience, refer to the Education Secretary.\n\nCase: Meenakshi (aged 37 years) has an M.Com. degree with 52% marks, a B.Ed. degree, and 9 years of teaching experience. What decision should be taken?",
+    "question_hi": "ब्लॉक शिक्षा अधिकारी (BEO) की भर्ती के मानदंड:\n(i) कम से कम 55% अंकों के साथ स्नातकोत्तर (Postgraduate) डिग्री।\n(ii) किसी मान्यता प्राप्त संस्थान से बी.एड. (B.Ed.) डिग्री।\n(iii) कम से कम 5 वर्ष का प्रशासनिक या शिक्षण अनुभव।\n(iv) 01.11.2026 को आयु 28 से 42 वर्ष के बीच होनी चाहिए।\nअपवाद: यदि कोई उम्मीदवार (i) को पूरा नहीं करता है (PG में 50%–54.9% अंक प्राप्त किए हैं) लेकिन उसके पास 8 या अधिक वर्षों का अनुभव है, तो मामला शिक्षा सचिव को भेजें।\n\nमामला: मीनाक्षी (आयु 37 वर्ष) के पास 52% अंकों के साथ एम.कॉम. की डिग्री, बी.एड. की डिग्री और 9 वर्षों का शिक्षण अनुभव है। क्या निर्णय लिया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "The candidate is to be selected directly.",
+      "B": "The candidate is not to be selected.",
+      "C": "The case is to be referred to the Education Secretary.",
+      "D": "Data is inadequate."
+    },
+    "answer": "C",
+    "explanation": "Meenakshi fulfills (ii), (iii), and (iv), falls short on (i) (52% < 55%), and satisfies the Exception (PG 50%–54.9% + 9 years ≥ 8 years experience). Refer to the Education Secretary."
+  },
+  {
+    "id": "REA_S07_Q25",
+    "subject": "Reasoning",
+    "topic": "Scheduling Puzzle (Extra Core)",
+    "sub_topic": "7-Day Weekly Lecture Schedule Puzzle (Monday to Sunday)",
+    "difficulty": "Hard",
+    "question_en": "Seven guest lectures on Psychology, Pedagogy, English, Hindi, Maths, Science, and GK are scheduled on seven consecutive days of a week from Monday to Sunday (one lecture per day).\n• Maths is scheduled on Thursday.\n• Only one lecture is scheduled between Maths and Psychology.\n• Pedagogy is scheduled immediately before Psychology.\n• Science is scheduled before Maths, and English is scheduled immediately after Science.\n• GK is scheduled on Sunday.\nWhich lecture is scheduled on Friday?",
+    "question_hi": "मनोविज्ञान, शिक्षाशास्त्र, अंग्रेजी, हिंदी, गणित, विज्ञान और सामान्य ज्ञान पर सात अतिथि व्याख्यान सोमवार से रविवार तक सप्ताह के सात क्रमागत दिनों में निर्धारित हैं (प्रति दिन एक व्याख्यान)।\n• गणित गुरुवार को निर्धारित है।\n• गणित और मनोविज्ञान के बीच केवल एक व्याख्यान निर्धारित है।\n• शिक्षाशास्त्र, मनोविज्ञान के ठीक पहले निर्धारित है।\n• विज्ञान, गणित से पहले निर्धारित है, और अंग्रेजी, विज्ञान के ठीक बाद निर्धारित है।\n• सामान्य ज्ञान रविवार को निर्धारित है।\nशुक्रवार को कौन सा व्याख्यान निर्धारित है?",
+    "image": null,
+    "options": {
+      "A": "Pedagogy",
+      "B": "Hindi",
+      "C": "English",
+      "D": "Psychology"
+    },
+    "answer": "A",
+    "explanation": "Schedule: Thu = Maths, Sun = GK. Science before Maths with English immediately after Science => Mon = Science, Tue = English (and Wed = Hindi). One day between Maths(Thu) and Psychology => Sat = Psychology. Pedagogy immediately before Psychology => Fri = Pedagogy."
+  },
+  {
+    "id": "REA_S07_Q26",
+    "subject": "Reasoning",
+    "topic": "Dice (Opposite Face Identification)",
+    "sub_topic": "Color-Coded Two-Position Dice Opposite Face",
+    "difficulty": "Easy",
+    "question_en": "Two positions of a cube painted with six colors (Red, Blue, Green, Yellow, White, Black) are shown (Position I shows Red, Blue, Green; Position II shows Green, Yellow, White). Which color is on the face opposite to 'Blue'?",
+    "question_hi": "छह रंगों (लाल, नीला, हरा, पीला, सफेद, काला) से रंगे एक घन की दो स्थितियाँ दर्शाई गई हैं (स्थिति I में लाल, नीला, हरा दिखाई दे रहे हैं; स्थिति II में हरा, पीला, सफेद दिखाई दे रहे हैं)। 'नीला (Blue)' के विपरीत फलक पर कौन सा रंग है?",
+    "image": "practice-sets/images/reasoning/reasoning_set_07/REA_S07_Q26.svg",
+    "options": {
+      "A": "Yellow",
+      "B": "White",
+      "C": "Black",
+      "D": "Red"
+    },
+    "answer": "B",
+    "explanation": "Color 'Green' is common in both positions. Moving clockwise from Green: Position I -> Green - Blue - Red; Position II -> Green - White - Yellow. Comparing corresponding faces: Blue is opposite White, and Red is opposite Yellow.",
+    "imagePrompt": "Clean, high-resolution educational reasoning diagram on a pure white background showing two different positions of a standard six-faced colored dice side by side, labeled 'Position I' and 'Position II'. Position I shows a 3D isometric cube with top face = 'Red', front-left face = 'Blue', front-right face = 'Green'. Position II shows a 3D isometric cube with top face = 'Green', front-left face = 'Yellow', front-right face = 'White'. Crisp black outlines, clear bold color names written on each visible face (with subtle flat fill tints or pure white with bold text labels), minimalist vector style suitable for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S07_Q27",
+    "subject": "Reasoning",
+    "topic": "Mirror Image and Water Image",
+    "sub_topic": "Horizontal Water Image of Geometric Flag & Letter 'E' Grid",
+    "difficulty": "Moderate",
+    "question_en": "Select the correct water image of the given figure when the water surface is placed horizontally at line M-N below the figure.",
+    "question_hi": "जब जल सतह को आकृति के नीचे रेखा M-N पर क्षैतिज रूप से रखा जाता है, तो दी गई आकृति के सही जल प्रतिबिंब का चयन कीजिए।",
+    "image": "practice-sets/images/reasoning/reasoning_set_07/REA_S07_Q27.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "Across a horizontal water line M-N, top and bottom flip vertically while left and right remain unchanged: the top black dot moves to the bottom, the upper-right flag moves to lower-right, and 'E' in bottom-left moves to top-left (Option A).",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a main problem figure on the top and a horizontal dotted water line labeled 'M - N' directly below it, followed by four answer options labeled (A), (B), (C), (D). The problem figure is a square containing a vertical central line with a small black circle at the top tip, a right-pointing flag on the upper-right, and the letter 'E' in the bottom-left quadrant. Option (A): Exact vertical water reflection across horizontal line M-N (the small black circle is now at the bottom tip, the flag points right on the lower-right, and the letter 'E' is in the top-left quadrant). Option (B): Horizontal mirror reflection (flag points left, 'E' is reversed in bottom-right) instead of vertical water reflection. Option (C): Black circle at the bottom tip, flag on lower-right, but letter 'E' remains in the bottom-left quadrant. Option (D): Black circle remains at top tip while flag moves to lower-left. Crisp black lines on pure white background, minimalist flat vector style for competitive exams."
+  },
+  {
+    "id": "REA_S07_Q28",
+    "subject": "Reasoning",
+    "topic": "Figure Series",
+    "sub_topic": "Dual-Rule Series: Polygon Side Increment + Clockwise Corner Dot Movement",
+    "difficulty": "Moderate",
+    "question_en": "Select the option figure that will replace the question mark (?) to complete the given figure series.",
+    "question_hi": "उस विकल्प आकृति का चयन कीजिए जो दी गई आकृति श्रृंखला को पूरा करने के लिए प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगी।",
+    "image": "practice-sets/images/reasoning/reasoning_set_07/REA_S07_Q28.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "The central polygon gains +1 side per step (3 -> 4 -> 5 -> 6 -> 7 sides = Heptagon), and the corner dot cycles clockwise through the 4 corners (TL -> TR -> BR -> BL -> TL), matching Option (A).",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing four problem boxes in a row labeled 'Figure 1', 'Figure 2', 'Figure 3', 'Figure 4', followed by a question mark box '?' and four option boxes labeled (A), (B), (C), (D). Inside each square box are two geometric elements: a polygon in the center whose sides increase by 1 each step, and a small black dot orbiting the corners: Figure 1: A Triangle (3 sides) with a black dot at the top-left corner of the box. Figure 2: A Square (4 sides) with a black dot at the top-right corner of the box. Figure 3: A Pentagon (5 sides) with a black dot at the bottom-right corner of the box. Figure 4: A Hexagon (6 sides) with a black dot at the bottom-left corner of the box. Option (A): A Heptagon (7 sides) with a black dot at the top-left corner of the box. Option (B): A Heptagon (7 sides) with a black dot at the bottom-right corner of the box. Option (C): An Octagon (8 sides) with a black dot at the top-left corner of the box. Option (D): A Hexagon (6 sides) with a black dot at the top-right corner of the box. Crisp black outlines, minimalist flat vector style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S07_Q29",
+    "subject": "Reasoning",
+    "topic": "Counting Figures (Extra Visual)",
+    "sub_topic": "Counting Total Rectangles (Including Squares) in a 2×3 Grid",
+    "difficulty": "Moderate",
+    "question_en": "How many total rectangles (including squares) are there in a grid having 2 rows and 3 columns?",
+    "question_hi": "2 पंक्तियों और 3 स्तंभों वाली एक ग्रिड में कुल कितने आयत (वर्गों सहित) हैं?",
+    "image": null,
+    "options": {
+      "A": "12",
+      "B": "15",
+      "C": "18",
+      "D": "21"
+    },
+    "answer": "C",
+    "explanation": "Total rectangles in an m × n grid = [m(m + 1)/2] × [n(n + 1)/2] = [2×3/2] × [3×4/2] = 3 × 6 = 18."
+  },
+  {
+    "id": "REA_S07_Q30",
+    "subject": "Reasoning",
+    "topic": "Venn Diagram (Extra Core)",
+    "sub_topic": "Three-Entity Logical Relationship (Planets, Earth, Sun)",
+    "difficulty": "Easy",
+    "question_en": "Which Venn diagram best represents the relationship among: 'Planets', 'Earth', and 'Sun'?",
+    "question_hi": "निम्नलिखित के बीच संबंध को कौन सा वेन आरेख सबसे अच्छी तरह दर्शाता है: 'ग्रह (Planets)', 'पृथ्वी (Earth)' और 'सूर्य (Sun)'?",
+    "image": null,
+    "options": {
+      "A": "One circle (Earth) completely inside a second circle (Planets), and a third circle (Sun) completely separate.",
+      "B": "Three concentric circles.",
+      "C": "Three intersecting circles.",
+      "D": "Two circles inside one large circle."
+    },
+    "answer": "A",
+    "explanation": "Earth is a Planet (Earth circle completely inside Planets circle), whereas the Sun is a star (separate circle)."
+  }
+]

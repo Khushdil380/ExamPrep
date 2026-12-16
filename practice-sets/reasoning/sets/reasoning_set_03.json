@@ -1,0 +1,545 @@
+[
+  {
+    "id": "REA_S03_Q01",
+    "subject": "Reasoning",
+    "topic": "Mathematical Operation",
+    "sub_topic": "Artificial / Custom Operator Rule Evaluation (a # b = ...)",
+    "difficulty": "Easy",
+    "question_en": "If '6 # 4 = 20', '9 # 5 = 40', and '8 # 3 = 21', then what is the value of '11 # 7'?",
+    "question_hi": "यदि '6 # 4 = 20', '9 # 5 = 40', और '8 # 3 = 21' है, तो '11 # 7' का मान क्या है?",
+    "image": null,
+    "options": {
+      "A": "66",
+      "B": "70",
+      "C": "72",
+      "D": "77"
+    },
+    "answer": "B",
+    "explanation": "Pattern: a # b = (a × b) - b (or b × (a - 1)). Check: 4×(6-1) = 20; 5×(9-1) = 40; 3×(8-1) = 21. Thus, 11 # 7 = 7 × (11 - 1) = 70."
+  },
+  {
+    "id": "REA_S03_Q02",
+    "subject": "Reasoning",
+    "topic": "Mathematical Operation",
+    "sub_topic": "Interchanging Two Numbers Only (Without Changing Signs) to Balance Equation",
+    "difficulty": "Moderate",
+    "question_en": "Which two numbers should be interchanged to make the following equation mathematically correct?\n36 ÷ 4 + 8 × 3 - 6 = 26",
+    "question_hi": "निम्नलिखित समीकरण को गणितीय रूप से सही बनाने के लिए किन दो संख्याओं को आपस में बदला जाना चाहिए?\n36 ÷ 4 + 8 × 3 - 6 = 26",
+    "image": null,
+    "options": {
+      "A": "4 and 6",
+      "B": "8 and 3",
+      "C": "4 and 3",
+      "D": "8 and 6"
+    },
+    "answer": "A",
+    "explanation": "Interchanging 4 and 6: 36 ÷ 6 + 8 × 3 - 4 = 6 + 24 - 4 = 26."
+  },
+  {
+    "id": "REA_S03_Q03",
+    "subject": "Reasoning",
+    "topic": "Letters Series",
+    "sub_topic": "Alphanumeric Cluster Series (Letter + Number + Letter)",
+    "difficulty": "Easy",
+    "question_en": "Select the alphanumeric cluster that will replace the question mark (?) in the following series:\nC4X, F9U, I16R, L25O, ?",
+    "question_hi": "उस अक्षरांकीय समूह का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगा:\nC4X, F9U, I16R, L25O, ?",
+    "image": null,
+    "options": {
+      "A": "O36L",
+      "B": "N36M",
+      "C": "O36M",
+      "D": "P36L"
+    },
+    "answer": "A",
+    "explanation": "1st letter: +3 (C -> F -> I -> L -> O); Middle number: consecutive squares (2², 3², 4², 5² -> 6² = 36); 3rd letter: -3 / opposite of 1st letter (X -> U -> R -> O -> L). Result = O36L."
+  },
+  {
+    "id": "REA_S03_Q04",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking",
+    "sub_topic": "First Half of English Alphabet Reversed — Position Tracking",
+    "difficulty": "Moderate",
+    "question_en": "If the first half of the English alphabet (A to M) is written in reverse order while the second half (N to Z) remains in its original order, which letter will be 10th from the left end?",
+    "question_hi": "यदि अंग्रेजी वर्णमाला के पहले आधे भाग (A से M) को विपरीत क्रम में लिखा जाए जबकि दूसरा आधा भाग (N से Z) अपने मूल क्रम में रहे, तो बाएँ छोर से 10वाँ अक्षर कौन सा होगा?",
+    "image": null,
+    "options": {
+      "A": "C",
+      "B": "D",
+      "C": "E",
+      "D": "J"
+    },
+    "answer": "B",
+    "explanation": "Reversed first half: M(1), L(2), K(3), J(4), I(5), H(6), G(7), F(8), E(9), D(10), C(11), B(12), A(13). The 10th letter from the left is D (14 - 10 = 4th letter)."
+  },
+  {
+    "id": "REA_S03_Q05",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking/Matching",
+    "sub_topic": "Forming Meaningful Word from Selected Letter Positions of a Given Word",
+    "difficulty": "Moderate",
+    "question_en": "If it is possible to make only one meaningful four-letter English word using the 2nd, 4th, 6th, and 8th letters (from left) of the word 'DISCOVERY', which of the following will be the third letter of that newly formed word? (If no such word can be formed, mark 'X'; if more than one can be formed, mark 'Y')",
+    "question_hi": "यदि शब्द 'DISCOVERY' के (बाएँ से) दूसरे, चौथे, छठे और आठवें अक्षरों का उपयोग करके केवल एक अर्थपूर्ण चार-अक्षर वाला अंग्रेजी शब्द बनाना संभव है, तो उस नवगठित शब्द का तीसरा अक्षर निम्नलिखित में से कौन सा होगा? (यदि ऐसा कोई शब्द नहीं बन सकता है, तो 'X' चुनें; यदि एक से अधिक बन सकते हैं, तो 'Y' चुनें)",
+    "image": null,
+    "options": {
+      "A": "E",
+      "B": "R",
+      "C": "X",
+      "D": "Y"
+    },
+    "answer": "B",
+    "explanation": "Letters of DISCOVERY: 2nd = I, 4th = C, 6th = V, 8th = R (Letters: I, C, V, R). No meaningful 4-letter English word can be formed from I, C, V, R => Answer is 'X' (Option C)."
+  },
+  {
+    "id": "REA_S03_Q06",
+    "subject": "Reasoning",
+    "topic": "Coding-Decoding (Extra Core)",
+    "sub_topic": "Substitutional / Fictitious Language Word Coding",
+    "difficulty": "Easy",
+    "question_en": "In a certain code language:\n'sky is blue' is written as 'pa ki la'\n'blue sea water' is written as 'la mo ti'\n'deep blue sky' is written as 'zu la pa'\nWhat is the code for the word 'is' in that language?",
+    "question_hi": "एक निश्चित कूट भाषा में:\n'sky is blue' को 'pa ki la' लिखा जाता है\n'blue sea water' को 'la mo ti' लिखा जाता है\n'deep blue sky' को 'zu la pa' लिखा जाता है\nउस भाषा में 'is' शब्द के लिए कूट क्या है?",
+    "image": null,
+    "options": {
+      "A": "pa",
+      "B": "ki",
+      "C": "la",
+      "D": "zu"
+    },
+    "answer": "B",
+    "explanation": "Comparing 1st and 3rd sentences: 'sky blue' = 'pa la'. Eliminating 'pa' and 'la' from the 1st sentence leaves 'is' = 'ki'."
+  },
+  {
+    "id": "REA_S03_Q07",
+    "subject": "Reasoning",
+    "topic": "Direction and Distance",
+    "sub_topic": "Morning / Evening Shadow-Based Direction Problem",
+    "difficulty": "Moderate",
+    "question_en": "One morning after sunrise, Kavita and Sunita were talking to each other face-to-face at a school crossing. If Sunita's shadow fell exactly to the left of Kavita, which direction was Kavita facing?",
+    "question_hi": "एक सुबह सूर्योदय के बाद, कविता और सुनीता एक स्कूल चौराहे पर आमने-सामने खड़े होकर बात कर रही थीं। यदि सुनीता की परछाई ठीक कविता के बाएँ पड़ रही थी, तो कविता किस दिशा की ओर मुख करके खड़ी थी?",
+    "image": null,
+    "options": {
+      "A": "North",
+      "B": "South",
+      "C": "East",
+      "D": "West"
+    },
+    "answer": "A",
+    "explanation": "In the morning, the Sun is in the East, so all shadows fall towards the West. Since the shadow fell to Kavita's left, West is to Kavita's left, which means Kavita was facing North."
+  },
+  {
+    "id": "REA_S03_Q08",
+    "subject": "Reasoning",
+    "topic": "Blood Relation",
+    "sub_topic": "Three-Generation Family Tree Puzzle (Married Couples & Gender Identification)",
+    "difficulty": "Hard",
+    "question_en": "In a family of six members P, Q, R, S, T, and U across three generations, there are two married couples. Q is a doctor and the father of T. U is the grandfather of R and is a contractor. S is the grandmother of T and is a homemaker. There is one doctor, one contractor, one nurse, one homemaker, and two students in the family. How is P related to R?",
+    "question_hi": "तीन पीढ़ियों वाले छह सदस्यों P, Q, R, S, T और U के एक परिवार में दो विवाहित जोड़े हैं। Q एक डॉक्टर है और T का पिता है। U, R का दादा है और एक ठेकेदार है। S, T की दादी है और एक गृहिणी है। परिवार में एक डॉक्टर, एक ठेकेदार, एक नर्स, एक गृहिणी और दो छात्र हैं। P, R से किस प्रकार संबंधित है?",
+    "image": null,
+    "options": {
+      "A": "Father",
+      "B": "Mother",
+      "C": "Aunt",
+      "D": "Sister"
+    },
+    "answer": "B",
+    "explanation": "1st generation: U (grandfather, contractor) married to S (grandmother, homemaker). 2nd generation: Q (father, doctor) must be married to P (mother, nurse), and their two children (3rd generation, two students) are T and R. Thus, P is the Mother of R."
+  },
+  {
+    "id": "REA_S03_Q09",
+    "subject": "Reasoning",
+    "topic": "Ranking and Order",
+    "sub_topic": "Finding Minimum & Maximum Persons Between Two Ranked Individuals",
+    "difficulty": "Moderate",
+    "question_en": "In a queue of 40 people facing North, Amit is 12th from the front and Sumit is 17th from the back. How many people are standing between Amit and Sumit?",
+    "question_hi": "उत्तर की ओर मुख करके खड़े 40 लोगों की एक कतार में, अमित आगे से 12वें स्थान पर है और सुमित पीछे से 17वें स्थान पर है। अमित और सुमित के बीच कितने लोग खड़े हैं?",
+    "image": null,
+    "options": {
+      "A": "9",
+      "B": "10",
+      "C": "11",
+      "D": "12"
+    },
+    "answer": "C",
+    "explanation": "Since Left + Right = 12 + 17 = 29 < Total (40), it is a non-overlapping case. People between = Total - (Left + Right) = 40 - 29 = 11."
+  },
+  {
+    "id": "REA_S03_Q10",
+    "subject": "Reasoning",
+    "topic": "Coded Inequality",
+    "sub_topic": "Two Disconnected Statements Merged via Common Variable",
+    "difficulty": "Moderate",
+    "question_en": "Statements:\n1. P > Q ≥ R = S\n2. T < R ≤ U\nConclusions:\nI. U > S\nII. P > T",
+    "question_hi": "कथन:\n1. P > Q ≥ R = S\n2. T < R ≤ U\nनिष्कर्ष:\nI. U > S\nII. P > T",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "B",
+    "explanation": "Linking via R: U ≥ R = S => U ≥ S (so U > S is not definitely true; Conclusion I does not follow). Also P > Q ≥ R > T => P > T (Conclusion II definitely follows)."
+  },
+  {
+    "id": "REA_S03_Q11",
+    "subject": "Reasoning",
+    "topic": "Classification (Odd one Out)",
+    "sub_topic": "Word Meaning / General Knowledge Odd One Out",
+    "difficulty": "Easy",
+    "question_en": "Four words have been given, out of which three are alike in some manner and one is different. Select the odd one out.",
+    "question_hi": "चार शब्द दिए गए हैं, जिनमें से तीन किसी न किसी रूप में एक जैसे हैं और एक भिन्न है। विषम का चयन कीजिए।",
+    "image": null,
+    "options": {
+      "A": "Curd",
+      "B": "Butter",
+      "C": "Cheese",
+      "D": "Oil"
+    },
+    "answer": "D",
+    "explanation": "Curd, Butter, and Cheese are all dairy products derived from milk, whereas Oil is extracted from seeds/plants/minerals."
+  },
+  {
+    "id": "REA_S03_Q12",
+    "subject": "Reasoning",
+    "topic": "Analogy",
+    "sub_topic": "Letter-Cluster Analogy (Reverse + Shift Pattern)",
+    "difficulty": "Moderate",
+    "question_en": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster:\nMIND : KGLB :: WORK : ?",
+    "question_hi": "उस विकल्प का चयन कीजिए जो तीसरे अक्षर-समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा अक्षर-समूह पहले अक्षर-समूह से संबंधित है:\nMIND : KGLB :: WORK : ?",
+    "image": null,
+    "options": {
+      "A": "UMPI",
+      "B": "UNPI",
+      "C": "UMQI",
+      "D": "VMPI"
+    },
+    "answer": "A",
+    "explanation": "Each letter moves backward by -2: M-2=K, I-2=G, N-2=L, D-2=B. Applying -2 to WORK: W-2=U, O-2=M, R-2=P, K-2=I => UMPI."
+  },
+  {
+    "id": "REA_S03_Q13",
+    "subject": "Reasoning",
+    "topic": "Inserting the Missing Character",
+    "sub_topic": "Triangle Vertices & Center Number Pattern",
+    "difficulty": "Moderate",
+    "question_en": "Find the missing number inside the third triangle following the same rule as the first two triangles:\nTriangle 1: Vertices (5, 4, 3) -> Inside = 23\nTriangle 2: Vertices (6, 5, 4) -> Inside = 34\nTriangle 3: Vertices (7, 6, 5) -> Inside = ?",
+    "question_hi": "पहले दो त्रिभुजों के समान नियम का अनुसरण करते हुए तीसरे त्रिभुज के अंदर लुप्त संख्या ज्ञात कीजिए:\nत्रिभुज 1: शीर्ष (5, 4, 3) -> अंदर = 23\nत्रिभुज 2: शीर्ष (6, 5, 4) -> अंदर = 34\nत्रिभुज 3: शीर्ष (7, 6, 5) -> अंदर = ?",
+    "image": null,
+    "options": {
+      "A": "45",
+      "B": "47",
+      "C": "49",
+      "D": "51"
+    },
+    "answer": "B",
+    "explanation": "Rule: (Top × Left) + Right = Inside. Triangle 1: (5 × 4) + 3 = 23; Triangle 2: (6 × 5) + 4 = 34; Triangle 3: (7 × 6) + 5 = 42 + 5 = 47."
+  },
+  {
+    "id": "REA_S03_Q14",
+    "subject": "Reasoning",
+    "topic": "Time Sequence Test",
+    "sub_topic": "Leap Year & Century Year Calendar Odd-Day Logic",
+    "difficulty": "Easy",
+    "question_en": "If 1st January 2024 was a Monday, what day of the week was 1st January 2025?",
+    "question_hi": "यदि 1 जनवरी 2024 को सोमवार था, तो 1 जनवरी 2025 को सप्ताह का कौन सा दिन था?",
+    "image": null,
+    "options": {
+      "A": "Tuesday",
+      "B": "Wednesday",
+      "C": "Thursday",
+      "D": "Friday"
+    },
+    "answer": "B",
+    "explanation": "2024 is a leap year (366 days = 52 weeks + 2 odd days). Therefore, 1st January 2025 = Monday + 2 days = Wednesday."
+  },
+  {
+    "id": "REA_S03_Q15",
+    "subject": "Reasoning",
+    "topic": "Syllogism",
+    "sub_topic": "Possibility Case ('Can Be' / 'Is a Possibility') in Syllogism",
+    "difficulty": "Hard",
+    "question_en": "Statements:\n1. Some rivers are lakes.\n2. All lakes are oceans.\nConclusions:\nI. All rivers being oceans is a possibility.\nII. At least some oceans are rivers.",
+    "question_hi": "कथन:\n1. कुछ नदियाँ झीलें हैं।\n2. सभी झीलें महासागर हैं।\nनिष्कर्ष:\nI. सभी नदियों के महासागर होने की एक संभावना है।\nII. कम से कम कुछ महासागर नदियाँ हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "C",
+    "explanation": "Since there is no negative restriction between Rivers and Oceans, the entire circle of Rivers can lie inside Oceans (Conclusion I follows). Also, the intersection of Rivers and Lakes lies inside Oceans, so 'Some oceans are rivers' is definitely true (Conclusion II follows)."
+  },
+  {
+    "id": "REA_S03_Q16",
+    "subject": "Reasoning",
+    "topic": "Deriving Conclusion",
+    "sub_topic": "Critical Reasoning — Identifying the Core Takeaway of a Short Report",
+    "difficulty": "Moderate",
+    "question_en": "Passage: 'A five-year longitudinal study of 2,000 middle school learners revealed that students who engaged in hands-on science experiments twice a week scored significantly higher in analytical problem-solving than students taught exclusively through blackboard lectures.'\nWhich conclusion is best supported by the passage?",
+    "question_hi": "गद्यांश: '2,000 मिडिल स्कूल शिक्षार्थियों के पाँच-वर्षीय अनुदैर्ध्य अध्ययन से पता चला कि जो छात्र सप्ताह में दो बार व्यावहारिक विज्ञान प्रयोगों (hands-on experiments) में भाग लेते थे, उन्होंने केवल ब्लैकबोर्ड व्याख्यान के माध्यम से पढ़ाए जाने वाले छात्रों की तुलना में विश्लेषणात्मक समस्या-समाधान में काफी अधिक अंक प्राप्त किए।'\nगद्यांश द्वारा किस निष्कर्ष का सबसे अच्छा समर्थन किया जाता है?",
+    "image": null,
+    "options": {
+      "A": "Experiential learning activities strengthen analytical problem-solving skills in middle school students.",
+      "B": "Blackboard lectures are completely useless for teaching any school subject.",
+      "C": "Science experiments should be conducted every single day in all classes.",
+      "D": "Students taught via lectures cannot pass science examinations."
+    },
+    "answer": "A",
+    "explanation": "Option A accurately summarizes the empirical comparison in the passage without making extreme, unsupported claims."
+  },
+  {
+    "id": "REA_S03_Q17",
+    "subject": "Reasoning",
+    "topic": "Statement and Arguments",
+    "sub_topic": "Evaluating Policy Arguments on Higher Education & Skill Training",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Should vocational skill training be made mandatory for all secondary school students?\nArguments:\nI. Yes, equipping students with practical vocational skills enhances employability and self-reliance alongside academic knowledge.\nII. No, forcing every student into vocational trades may divert academically inclined students away from research and higher theoretical studies.",
+    "question_hi": "कथन: क्या सभी माध्यमिक विद्यालय के छात्रों के लिए व्यावसायिक कौशल प्रशिक्षण (vocational skill training) अनिवार्य किया जाना चाहिए?\nतर्क:\nI. हाँ, छात्रों को व्यावहारिक व्यावसायिक कौशल से लैस करने से शैक्षणिक ज्ञान के साथ-साथ रोजगार क्षमता और आत्मनिर्भरता बढ़ती है।\nII. नहीं, प्रत्येक छात्र को व्यावसायिक ट्रेडों में मजबूर करने से शैक्षणिक रूप से इच्छुक छात्रों का ध्यान शोध और उच्च सैद्धांतिक अध्ययन से भटक सकता है।",
+    "image": null,
+    "options": {
+      "A": "Only Argument I is strong",
+      "B": "Only Argument II is strong",
+      "C": "Both Arguments I and II are strong",
+      "D": "Neither Argument I nor II is strong"
+    },
+    "answer": "C",
+    "explanation": "Both arguments address substantial, well-reasoned pros and cons of making vocational training mandatory rather than optional."
+  },
+  {
+    "id": "REA_S03_Q18",
+    "subject": "Reasoning",
+    "topic": "Statement and Assumptions",
+    "sub_topic": "Implicit Assumptions Behind Official Warnings & Advisories",
+    "difficulty": "Easy",
+    "question_en": "Statement: 'Beware of pickpockets in crowded metro stations.' — A public announcement by Metro Rail authorities.\nAssumptions:\nI. Pickpocketing incidents occur in crowded metro stations.\nII. Passengers will become more alert after hearing the warning.",
+    "question_hi": "कथन: 'भीड़भाड़ वाले मेट्रो स्टेशनों में जेबकतरों से सावधान रहें।' — मेट्रो रेल अधिकारियों द्वारा एक सार्वजनिक उद्घोषणा।\nपूर्वधारणाएँ:\nI. भीड़भाड़ वाले मेट्रो स्टेशनों में जेबकतरी की घटनाएँ होती हैं।\nII. चेतावनी सुनने के बाद यात्री अधिक सतर्क हो जाएंगे।",
+    "image": null,
+    "options": {
+      "A": "Only Assumption I is implicit",
+      "B": "Only Assumption II is implicit",
+      "C": "Both Assumptions I and II are implicit",
+      "D": "Neither Assumption I nor II is implicit"
+    },
+    "answer": "C",
+    "explanation": "A public warning is issued only because the threat exists (I) and with the expectation that commuters will heed the warning and stay alert (II). Both are implicit."
+  },
+  {
+    "id": "REA_S03_Q19",
+    "subject": "Reasoning",
+    "topic": "Statement and Conclusion",
+    "sub_topic": "Deductive Conclusion from Comparative Performance Statement",
+    "difficulty": "Moderate",
+    "question_en": "Statement: In a one-day cricket match, the total runs scored by a team were 240, out of which 180 runs were made by spinners.\nConclusions:\nI. 75% of the team's total runs were scored by spinners.\nII. The opening batsmen of the team were spinners.",
+    "question_hi": "कथन: एक दिवसीय क्रिकेट मैच में, एक टीम द्वारा बनाए गए कुल रन 240 थे, जिनमें से 180 रन स्पिनरों द्वारा बनाए गए थे।\nनिष्कर्ष:\nI. टीम के कुल रनों का 75% स्पिनरों द्वारा बनाया गया था।\nII. टीम के सलामी बल्लेबाज स्पिनर थे।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "(180 / 240) × 100 = 75%, so Conclusion I directly follows. Nothing is stated about the batting order (opening batsmen), so Conclusion II does not follow."
+  },
+  {
+    "id": "REA_S03_Q20",
+    "subject": "Reasoning",
+    "topic": "Statement and Course of Action",
+    "sub_topic": "Traffic & Urban Civic Management Action",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Severe traffic congestion occurs every morning between 8:30 AM and 10:00 AM near the main gate of City Public School due to parents parking cars haphazardly.\nCourses of Action:\nI. The school should designate a structured drop-off zone with staggered arrival timings and deploy traffic volunteers.\nII. The school should permanently close its main gate and cancel morning classes.",
+    "question_hi": "कथन: माता-पिता द्वारा बेतरतीब ढंग से कारें पार्क करने के कारण सिटी पब्लिक स्कूल के मुख्य द्वार के पास प्रतिदिन सुबह 8:30 बजे से 10:00 बजे के बीच गंभीर ट्रैफिक जाम लग जाता है।\nकार्यवाहियाँ:\nI. स्कूल को अलग-अलग आगमन समय (staggered timings) के साथ एक व्यवस्थित ड्रॉप-ऑफ जोन निर्धारित करना चाहिए और ट्रैफिक स्वयंसेवकों को तैनात करना चाहिए।\nII. स्कूल को अपना मुख्य द्वार स्थायी रूप से बंद कर देना चाहिए और सुबह की कक्षाएं रद्द कर देनी चाहिए।",
+    "image": null,
+    "options": {
+      "A": "Only Course of Action I follows",
+      "B": "Only Course of Action II follows",
+      "C": "Both I and II follow",
+      "D": "Neither I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Course of Action I solves the congestion systematically, while Course of Action II is disproportionate and impractical."
+  },
+  {
+    "id": "REA_S03_Q21",
+    "subject": "Reasoning",
+    "topic": "Assertion and Reason",
+    "sub_topic": "Physics / Everyday Phenomenon Assertion-Reason",
+    "difficulty": "Easy",
+    "question_en": "Assertion (A): Iron railway tracks are laid with small gaps left between consecutive rails.\nReason (R): Iron expands in length during hot summer weather, and these gaps prevent the tracks from bending or buckling.",
+    "question_hi": "अभिकथन (A): लोहे की रेलवे पटरियों को क्रमागत पटरियों के बीच छोटे अंतराल (gaps) छोड़कर बिछाया जाता है।\nकारण (R): गर्मियों के मौसम में लोहे की लंबाई में विस्तार (thermal expansion) होता है, और ये अंतराल पटरियों को मुड़ने या टेढ़ा होने से बचाते हैं।",
+    "image": null,
+    "options": {
+      "A": "Both A and R are true, and R is the correct explanation of A.",
+      "B": "Both A and R are true, but R is not the correct explanation of A.",
+      "C": "A is true, but R is false.",
+      "D": "A is false, but R is true."
+    },
+    "answer": "A",
+    "explanation": "Both Assertion and Reason are scientifically true, and thermal expansion of metals explains why expansion gaps are left between railway tracks."
+  },
+  {
+    "id": "REA_S03_Q22",
+    "subject": "Reasoning",
+    "topic": "Cause and Effect",
+    "sub_topic": "Identifying Reverse Cause-Effect Order (Statement II Causes Statement I)",
+    "difficulty": "Moderate",
+    "question_en": "Statements:\nI. The pass percentage of Class 12 students in the district jumped from 76% to 91% this year.\nII. The state education department conducted free weekend doubt-clearing workshops and distributed digital question banks to all government schools six months before the exams.",
+    "question_hi": "कथन:\nI. इस वर्ष जिले में कक्षा 12 के छात्रों का उत्तीर्ण प्रतिशत 76% से बढ़कर 91% हो गया है।\nII. राज्य शिक्षा विभाग ने परीक्षाओं से छह महीने पहले सभी सरकारी स्कूलों में निःशुल्क सप्ताहांत शंका-समाधान कार्यशालाएं आयोजित कीं और डिजिटल प्रश्न बैंक वितरित किए।",
+    "image": null,
+    "options": {
+      "A": "Statement I is the cause and Statement II is its effect.",
+      "B": "Statement II is the cause and Statement I is its effect.",
+      "C": "Both statements I and II are independent causes.",
+      "D": "Both statements I and II are effects of some common cause."
+    },
+    "answer": "B",
+    "explanation": "The academic workshops and digital question banks conducted six months prior (Statement II) led to the sharp jump in board exam pass percentage (Statement I)."
+  },
+  {
+    "id": "REA_S03_Q23",
+    "subject": "Reasoning",
+    "topic": "Situation Reaction Test",
+    "sub_topic": "Managing Classroom Conflict & Peer Dispute Constructively",
+    "difficulty": "Easy",
+    "question_en": "During group project work in class, two students start arguing loudly over who should present the chart. As the class teacher, how should you handle the situation?",
+    "question_hi": "कक्षा में समूह परियोजना कार्य के दौरान, दो छात्र इस बात पर जोर-जोर से बहस करने लगते हैं कि चार्ट कौन प्रस्तुत करेगा। कक्षा शिक्षक के रूप में, आपको इस स्थिति को कैसे संभालना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "Cancel their group's project and give both students zero marks.",
+      "B": "Calmly intervene, divide the presentation into two equal parts so both get a chance to speak, and explain the value of teamwork.",
+      "C": "Let them keep arguing until one of them leaves the classroom.",
+      "D": "Ask a third student to present the chart while punishing both arguing students."
+    },
+    "answer": "B",
+    "explanation": "Mediating calmly and dividing presentation roles teaches collaborative conflict resolution while encouraging participation from both students."
+  },
+  {
+    "id": "REA_S03_Q24",
+    "subject": "Reasoning",
+    "topic": "Eligibility Test",
+    "sub_topic": "Scholarship Grant Eligibility with Two Alternative Exception Clauses",
+    "difficulty": "Moderate",
+    "question_en": "Criteria for awarding a National Merit Scholarship to a B.Ed. trainee:\n(i) Must have scored at least 65% marks in Graduation.\n(ii) Annual family income must not exceed ₹3,00,000.\n(iii) Must have secured at least 80% attendance in the first semester.\nException A: If a candidate fails (ii) (income up to ₹4,50,000) but has scored 85% or above in Graduation, refer to the Dean.\nException B: If a candidate fails (iii) due to documented medical hospitalization, refer to the Scholarship Board.\n\nCase: Neha scored 88% in Graduation and has 92% attendance in the first semester. Her annual family income is ₹3,80,000. What decision should be taken?",
+    "question_hi": "बी.एड. प्रशिक्षु को राष्ट्रीय मेरिट छात्रवृत्ति प्रदान करने के मानदंड:\n(i) स्नातक (Graduation) में कम से कम 65% अंक प्राप्त किए होने चाहिए।\n(ii) वार्षिक पारिवारिक आय ₹3,00,000 से अधिक नहीं होनी चाहिए।\n(iii) प्रथम सेमेस्टर में कम से कम 80% उपस्थिति होनी चाहिए।\nअपवाद A: यदि कोई उम्मीदवार (ii) को पूरा नहीं करता है (आय ₹4,50,000 तक) लेकिन स्नातक में 85% या उससे अधिक अंक प्राप्त किए हैं, तो मामला डीन (Dean) को भेजें।\nअपवाद B: यदि कोई उम्मीदवार प्रलेखित चिकित्सा अस्पताल में भर्ती होने के कारण (iii) को पूरा नहीं करता है, तो मामला छात्रवृत्ति बोर्ड को भेजें।\n\nमामला: नेहा ने स्नातक में 88% अंक प्राप्त किए हैं और प्रथम सेमेस्टर में उसकी उपस्थिति 92% है। उसकी वार्षिक पारिवारिक आय ₹3,80,000 है। क्या निर्णय लिया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "Grant scholarship directly.",
+      "B": "Reject the application.",
+      "C": "Refer the case to the Dean.",
+      "D": "Refer the case to the Scholarship Board."
+    },
+    "answer": "C",
+    "explanation": "Neha fulfills (i) (88% ≥ 65%) and (iii) (92% ≥ 80%), fails (ii) (₹3,80,000 > ₹3,00,000), but meets Exception A (income ≤ ₹4,50,000 and Graduation 88% ≥ 85%). Refer to the Dean."
+  },
+  {
+    "id": "REA_S03_Q25",
+    "subject": "Reasoning",
+    "topic": "Seating Arrangement (Extra Core)",
+    "sub_topic": "Two Parallel Rows of 4 Persons Facing Each Other",
+    "difficulty": "Hard",
+    "question_en": "Eight friends are sitting in two parallel rows containing 4 people each, in such a way that there is an equal distance between adjacent persons. In Row-1, A, B, C, and D are seated and all of them are facing South. In Row-2, P, Q, R, and S are seated and all of them are facing North. Each member in Row-1 faces a member in Row-2.\n• A sits at one of the extreme ends and faces P.\n• Only one person sits between P and R.\n• B sits second to the right of A.\n• S faces C.\nWho sits opposite to D?",
+    "question_hi": "आठ मित्र दो समानांतर पंक्तियों में बैठे हैं, जिनमें से प्रत्येक में 4 व्यक्ति हैं, इस प्रकार कि आसन्न व्यक्तियों के बीच समान दूरी है। पंक्ति-1 में A, B, C और D बैठे हैं और उन सभी का मुख दक्षिण की ओर है। पंक्ति-2 में P, Q, R और S बैठे हैं और उन सभी का मुख उत्तर की ओर है। पंक्ति-1 का प्रत्येक सदस्य पंक्ति-2 के एक सदस्य के सामने है।\n• A किसी एक अंतिम छोर पर बैठा है और P के सामने है।\n• P और R के बीच केवल एक व्यक्ति बैठा है।\n• B, A के दाएँ दूसरे स्थान पर बैठा है।\n• S का मुख C की ओर है।\nD के विपरीत कौन बैठा है?",
+    "image": null,
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "answer": "B",
+    "explanation": "In Row-1 (facing South), right is towards the observer's left. Since B sits 2nd to the right of A, A sits at the rightmost seat (Seat 4) and B sits at Seat 2. Row-1 (Left to Right): [1] [2:B] [3] [4:A]. Facing A(4) is P(4) in Row-2. One person between P(4) and R => R is at Seat 2 (facing B). S faces C => C is at Seat 3 facing S(3), which leaves D at Seat 1 facing Q(1)."
+  },
+  {
+    "id": "REA_S03_Q26",
+    "subject": "Reasoning",
+    "topic": "Dice (Opposite Face Identification)",
+    "sub_topic": "Open Dice Net — Identifying Valid Folded Cube",
+    "difficulty": "Moderate",
+    "question_en": "Select the cube from the given options that can be formed by folding the given unfolded sheet (open dice net) along the lines.",
+    "question_hi": "दिए गए विकल्पों में से उस घन का चयन कीजिए जिसे दी गई खुली शीट (open dice net) को रेखाओं के अनुदिश मोड़कर बनाया जा सकता है।",
+    "image": "practice-sets/images/reasoning/reasoning_set_03/REA_S03_Q26.svg",
+    "options": {
+      "A": "Only Option (A)",
+      "B": "Only Option (B)",
+      "C": "Only Option (C)",
+      "D": "Only Option (D)"
+    },
+    "answer": "A",
+    "explanation": "In the open net, alternate faces are opposite: (1 is opposite 3), (2 is opposite 4), and (5 is opposite 6). Opposite faces can never appear adjacent on a folded cube. Options B (1,3), C (2,4), and D (5,6) show opposite pairs adjacent, so only Option (A) (2, 5, 6) can be formed.",
+    "imagePrompt": "Clean, high-resolution educational reasoning diagram on a pure white background showing an unfolded open cube net on the left and four folded 3D isometric dice options labeled (A), (B), (C), (D) on the right. The open cube net is a vertical column of 4 squares (from top to bottom: '1', '2', '3', '4') with one square attached to the left of '2' labeled '5', and one square attached to the right of '3' labeled '6'. Option (A): A 3D isometric cube showing top face = '2', front-left face = '5', front-right face = '6' (valid adjacent faces). Option (B): A 3D isometric cube showing top face = '1', front-left face = '3', front-right face = '5' (invalid, 1 and 3 are opposite). Option (C): A 3D isometric cube showing top face = '2', front-left face = '4', front-right face = '6' (invalid, 2 and 4 are opposite). Option (D): A 3D isometric cube showing top face = '5', front-left face = '6', front-right face = '3' (invalid, 5 and 6 are opposite). Crisp black outlines, bold black numbers centered on each square/face, minimalist flat vector style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S03_Q27",
+    "subject": "Reasoning",
+    "topic": "Analogy (Non-Verbal Figure Analogy)",
+    "sub_topic": "Inner-Outer Shape Interchange with Constant Shading",
+    "difficulty": "Easy",
+    "question_en": "Select the option figure that is related to Figure 3 in the same way as Figure 2 is related to Figure 1.",
+    "question_hi": "उस विकल्प आकृति का चयन कीजिए जो आकृति 3 से उसी प्रकार संबंधित है जिस प्रकार आकृति 2 आकृति 1 से संबंधित है।",
+    "image": "practice-sets/images/reasoning/reasoning_set_03/REA_S03_Q27.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "From Figure 1 to Figure 2, the inner shaded shape and outer unshaded shape swap positions while keeping the inner shape shaded. Applying the same rule to Figure 3 (outer unshaded triangle, inner shaded pentagon) yields an outer unshaded pentagon with an inner shaded triangle (Option A).",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a Figure Analogy problem: 'Figure 1 : Figure 2 :: Figure 3 : ?' on the left, and four option boxes labeled (A), (B), (C), (D) on the right. Figure 1: An outer unshaded circle containing a smaller shaded black square inside it. Figure 2: An outer unshaded square containing a smaller shaded black circle inside it (shapes swap inside/outside while shading stays on the inner shape). Figure 3: An outer unshaded triangle pointing up containing a smaller shaded black pentagon inside it. Option (A): An outer unshaded pentagon containing a smaller shaded black triangle pointing up inside it. Option (B): An outer shaded black pentagon containing a smaller unshaded triangle inside it. Option (C): An outer unshaded pentagon containing a smaller shaded black circle inside it. Option (D): An outer unshaded triangle containing a smaller unshaded pentagon inside it. Crisp black vector lines on pure white background, minimalist flat style for competitive exams."
+  },
+  {
+    "id": "REA_S03_Q28",
+    "subject": "Reasoning",
+    "topic": "Counting Figures (Extra Visual)",
+    "sub_topic": "Counting Total Triangles in a Divided Square Geometry",
+    "difficulty": "Moderate",
+    "question_en": "How many total triangles are present in the given geometric figure?",
+    "question_hi": "दी गई ज्यामितीय आकृति में कुल कितने त्रिभुज हैं?",
+    "image": "practice-sets/images/reasoning/reasoning_set_03/REA_S03_Q28.svg",
+    "options": {
+      "A": "8",
+      "B": "10",
+      "C": "12",
+      "D": "14"
+    },
+    "answer": "C",
+    "explanation": "A square divided by two diagonals and one midline through the center creates 6 small basic triangular sectors radiating from center O. Using the standard formula 2 × (number of central sectors) = 2 × 6 = 12 triangles (6 small single-part triangles + 2 two-part triangles + 4 large half-square triangles).",
+    "imagePrompt": "Clean, high-resolution educational geometric reasoning diagram on a pure white background showing a large square ABCD with both main diagonals AC and BD intersecting at center O, plus a vertical line segment passing through O connecting the midpoint of top edge AB to the midpoint of bottom edge CD. Crisp black lines on a pure white background, minimalist flat vector style suitable for counting triangles in competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S03_Q29",
+    "subject": "Reasoning",
+    "topic": "Completion of Figure (Extra Visual)",
+    "sub_topic": "Symmetrical Quarter-Grid Pattern Completion",
+    "difficulty": "Easy",
+    "question_en": "A square decorative tile has four symmetrical quadrants around its center. The Top-Left, Top-Right, and Bottom-Left quadrants each contain a diagonal line running from the center to the outer corner, with a small shaded circle resting on the outer corner side and an unshaded semicircle facing the center. Which pattern is required to complete the missing Bottom-Right quadrant?",
+    "question_hi": "एक वर्गाकार सजावटी टाइल के केंद्र के चारों ओर चार सममित चतुर्थांश हैं। ऊपरी-बाएँ, ऊपरी-दाएँ और निचले-बाएँ चतुर्थांशों में से प्रत्येक में केंद्र से बाहरी कोने तक जाने वाली एक विकर्ण रेखा है, जिसमें बाहरी कोने की ओर एक छोटा छायांकित वृत्त और केंद्र की ओर मुख किए हुए एक अछायांकित अर्धवृत्त है। लुप्त निचले-दाएँ चतुर्थांश को पूरा करने के लिए किस पैटर्न की आवश्यकता है?",
+    "image": null,
+    "options": {
+      "A": "A diagonal line from center to bottom-right corner, with a shaded circle near the bottom-right corner and an unshaded semicircle facing the center.",
+      "B": "A diagonal line from top-right to bottom-left, with a shaded circle near the center.",
+      "C": "A horizontal midline with two shaded circles.",
+      "D": "A diagonal line from center to bottom-right corner, with an unshaded circle near the corner and a shaded semicircle facing the center."
+    },
+    "answer": "A",
+    "explanation": "By rotational and reflectional symmetry of the four quadrants, the Bottom-Right quadrant must mirror the exact structure: diagonal from center to bottom-right corner, shaded circle at the outer corner, and unshaded semicircle facing the center."
+  },
+  {
+    "id": "REA_S03_Q30",
+    "subject": "Reasoning",
+    "topic": "Venn Diagram (Extra Core)",
+    "sub_topic": "Numerical Venn Diagram — Overlapping Circles Count (Teachers, Singers, Dancers)",
+    "difficulty": "Moderate",
+    "question_en": "In a school staff survey of 100 teachers: 55 teachers can sing, 45 teachers can dance, and 20 teachers can neither sing nor dance. How many teachers can BOTH sing and dance?",
+    "question_hi": "100 शिक्षकों के एक स्कूल स्टाफ सर्वेक्षण में: 55 शिक्षक गा सकते हैं, 45 शिक्षक नृत्य कर सकते हैं, और 20 शिक्षक न तो गा सकते हैं और न ही नृत्य कर सकते हैं। कितने शिक्षक गाना और नृत्य दोनों कर सकते हैं?",
+    "image": null,
+    "options": {
+      "A": "15",
+      "B": "20",
+      "C": "25",
+      "D": "30"
+    },
+    "answer": "B",
+    "explanation": "Teachers who can sing or dance (or both) = 100 - 20 = 80. Using n(S ∪ D) = n(S) + n(D) - n(S ∩ D): 80 = 55 + 45 - Both => Both = 100 - 80 = 20."
+  }
+]

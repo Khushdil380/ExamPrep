@@ -5,6 +5,7 @@ import unittest
 import xml.etree.ElementTree as ET
 
 from scripts.practice_charts import render_chart
+from scripts.practice_diagrams import render_reasoning_diagram
 from scripts.sync_practice_sets import build_catalog
 
 
@@ -113,6 +114,33 @@ class PracticeSetTests(unittest.TestCase):
 
         with self.assertRaisesRegex(ValueError, "not a supported chart"):
             build_catalog(self.practice_dir)
+
+    def test_regenerates_reasoning_diagrams_from_preserved_prompts(self):
+        prompt = (
+            "A reasoning diagram showing two different positions of a dice. "
+            "Position I shows a cube with top face = '3', front-left face = '5', "
+            "front-right face = '2'. Position II shows a cube with top face = '3', "
+            "front-left face = '1', front-right face = '6'."
+        )
+        reasoning_sets = self.practice_dir / "reasoning" / "sets"
+        reasoning_sets.mkdir(parents=True)
+        question_data = question("REA_S01_Q01")
+        question_data["image"] = (
+            "practice-sets/images/reasoning/reasoning_set_01/REA_S01_Q01.svg"
+        )
+        question_data["imagePrompt"] = prompt
+        image_path = self.root / Path(*question_data["image"].split("/"))
+        image_path.parent.mkdir(parents=True)
+        image_path.write_text(render_reasoning_diagram(prompt), encoding="utf-8")
+        (reasoning_sets / "reasoning_set_01.json").write_text(
+            json.dumps([question_data]), encoding="utf-8"
+        )
+
+        _, _, assets = build_catalog(self.practice_dir)
+
+        self.assertEqual(len(assets), 1)
+        self.assertEqual(assets[0][0], image_path)
+        self.assertIn('data-generator="practice-diagrams"', assets[0][1])
 
 
 if __name__ == "__main__":

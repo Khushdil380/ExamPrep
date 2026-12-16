@@ -1,0 +1,545 @@
+[
+  {
+    "id": "REA_S06_Q01",
+    "subject": "Reasoning",
+    "topic": "Mathematical Operation",
+    "sub_topic": "Substituting Mathematical Symbols & Checking Equation Validity",
+    "difficulty": "Easy",
+    "question_en": "If '+' means '÷', '-' means '×', '×' means '+', and '÷' means '-', what is the value of the following expression?\n36 × 12 + 4 ÷ 6 - 2",
+    "question_hi": "यदि '+' का अर्थ '÷' है, '-' का अर्थ '×' है, '×' का अर्थ '+' है, और '÷' का अर्थ '-' है, तो निम्नलिखित व्यंजक का मान क्या है?\n36 × 12 + 4 ÷ 6 - 2",
+    "image": null,
+    "options": {
+      "A": "25",
+      "B": "27",
+      "C": "30",
+      "D": "33"
+    },
+    "answer": "B",
+    "explanation": "Substitute operators: 36 + (12 ÷ 4) - (6 × 2) = 36 + 3 - 12 = 27."
+  },
+  {
+    "id": "REA_S06_Q02",
+    "subject": "Reasoning",
+    "topic": "Number Series (Extra Core)",
+    "sub_topic": "Wrong Number Identification in a Geometric / Multiplicative Series",
+    "difficulty": "Hard",
+    "question_en": "Find the WRONG number in the following number series:\n4, 9, 20, 43, 90, 184",
+    "question_hi": "निम्नलिखित संख्या श्रृंखला में गलत संख्या ज्ञात कीजिए:\n4, 9, 20, 43, 90, 184",
+    "image": null,
+    "options": {
+      "A": "9",
+      "B": "20",
+      "C": "90",
+      "D": "184"
+    },
+    "answer": "D",
+    "explanation": "Pattern: ×2 + 1, ×2 + 2, ×2 + 3, ×2 + 4, ×2 + 5. Check: 4×2+1=9; 9×2+2=20; 20×2+3=43; 43×2+4=90; 90×2+5 = 185 (not 184). Hence, 184 is wrong."
+  },
+  {
+    "id": "REA_S06_Q03",
+    "subject": "Reasoning",
+    "topic": "Letters Series",
+    "sub_topic": "Single-Letter Alternating Increment/Decrement Series",
+    "difficulty": "Easy",
+    "question_en": "Find the missing letter in the following series:\nZ, W, S, N, H, ?",
+    "question_hi": "निम्नलिखित श्रृंखला में लुप्त अक्षर ज्ञात कीजिए:\nZ, W, S, N, H, ?",
+    "image": null,
+    "options": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "answer": "A",
+    "explanation": "Positions decrease by -3, -4, -5, -6, -7: Z(26) -> W(23) -> S(19) -> N(14) -> H(8) -> A(1)."
+  },
+  {
+    "id": "REA_S06_Q04",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking",
+    "sub_topic": "Second Half of Alphabet Reversed — Position from Right End",
+    "difficulty": "Moderate",
+    "question_en": "If the second half of the English alphabet (N to Z) is written in reverse order while the first half (A to M) remains unchanged, which letter will be 8th from the right end?",
+    "question_hi": "यदि अंग्रेजी वर्णमाला के दूसरे आधे भाग (N से Z) को विपरीत क्रम में लिखा जाए जबकि पहला आधा भाग (A से M) अपरिवर्तित रहे, तो दाएँ छोर से 8वाँ अक्षर कौन सा होगा?",
+    "image": null,
+    "options": {
+      "A": "T",
+      "B": "U",
+      "C": "V",
+      "D": "W"
+    },
+    "answer": "B",
+    "explanation": "Reversed second half from left to right: Z, Y, X, W, V, U, T, S, R, Q, P, O, N. Counting 8th from the right end (starting from N=1): 1=N, 2=O, 3=P, 4=Q, 5=R, 6=S, 7=T, 8=U."
+  },
+  {
+    "id": "REA_S06_Q05",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking/Matching",
+    "sub_topic": "Finding Letter That Appears Twice / Unchanged in Reverse Word",
+    "difficulty": "Easy",
+    "question_en": "If the letters of the word 'PEDAGOGY' are written in reverse order from right to left, which letter will be 3rd to the right of the 6th letter from the right end?",
+    "question_hi": "यदि शब्द 'PEDAGOGY' के अक्षरों को दाएँ से बाएँ विपरीत क्रम में लिखा जाए, तो दाएँ छोर से छठे अक्षर के दाएँ तीसरा अक्षर कौन सा होगा?",
+    "image": null,
+    "options": {
+      "A": "A",
+      "B": "D",
+      "C": "E",
+      "D": "G"
+    },
+    "answer": "B",
+    "explanation": "Reversed word: Y - G - O - G - A - D - E - P. 6th from right end = O. 3rd to the right of O: 1st=G, 2nd=A, 3rd=D."
+  },
+  {
+    "id": "REA_S06_Q06",
+    "subject": "Reasoning",
+    "topic": "Coding-Decoding (Extra Core)",
+    "sub_topic": "Matrix / Symbol-Digit Word Coding (Direct Positional Substitution)",
+    "difficulty": "Easy",
+    "question_en": "In a certain code language, 'TEACH' is written as '53128' and 'CHAIR' is written as '28169'. How will 'REACH' be written in that same code language?",
+    "question_hi": "एक निश्चित कूट भाषा में, 'TEACH' को '53128' और 'CHAIR' को '28169' लिखा जाता है। उसी कूट भाषा में 'REACH' को कैसे लिखा जाएगा?",
+    "image": null,
+    "options": {
+      "A": "93128",
+      "B": "93182",
+      "C": "95128",
+      "D": "63128"
+    },
+    "answer": "A",
+    "explanation": "Direct letter-to-digit mapping: R=9, E=3, A=1, C=2, H=8 => REACH = 93128."
+  },
+  {
+    "id": "REA_S06_Q07",
+    "subject": "Reasoning",
+    "topic": "Direction and Distance",
+    "sub_topic": "Relative Position of Multiple Points on a Grid (Park/Village Layout)",
+    "difficulty": "Moderate",
+    "question_en": "School B is 8 km to the East of School A. School C is 6 km to the North of School B. School D is 8 km to the West of School C. School E is 10 km to the South of School D. What is the shortest distance between School A and School E?",
+    "question_hi": "स्कूल B, स्कूल A के 8 किमी पूर्व में है। स्कूल C, स्कूल B के 6 किमी उत्तर में है। स्कूल D, स्कूल C के 8 किमी पश्चिम में है। स्कूल E, स्कूल D के 10 किमी दक्षिण में है। स्कूल A और स्कूल E के बीच की न्यूनतम दूरी क्या है?",
+    "image": null,
+    "options": {
+      "A": "4 km",
+      "B": "6 km",
+      "C": "8 km",
+      "D": "10 km"
+    },
+    "answer": "A",
+    "explanation": "Let A = (0, 0). B = (8, 0), C = (8, 6), D = (0, 6) [directly North of A!], E = (0, 6 - 10) = (0, -4). Shortest distance between A(0, 0) and E(0, -4) is 4 km."
+  },
+  {
+    "id": "REA_S06_Q08",
+    "subject": "Reasoning",
+    "topic": "Blood Relation",
+    "sub_topic": "Dialogue-Based Indirect Relation (Mother-in-Law / Sister-in-Law)",
+    "difficulty": "Moderate",
+    "question_en": "Pointing to a lady on the stage, Anjali said, 'She is the sister of the son of my husband's mother.' How is the lady on the stage related to Anjali (assuming Anjali's husband has no other brothers)?",
+    "question_hi": "मंच पर एक महिला की ओर इशारा करते हुए अंजलि ने कहा, 'वह मेरे पति की माता के पुत्र की बहन है।' मंच पर खड़ी महिला अंजलि से किस प्रकार संबंधित है (यह मानते हुए कि अंजलि के पति का कोई अन्य भाई नहीं है)?",
+    "image": null,
+    "options": {
+      "A": "Mother-in-law",
+      "B": "Sister-in-law",
+      "C": "Daughter",
+      "D": "Cousin"
+    },
+    "answer": "B",
+    "explanation": "Anjali's husband's mother = Anjali's mother-in-law. Her son = Anjali's husband. His sister = Anjali's husband's sister = Sister-in-law (Nanad)."
+  },
+  {
+    "id": "REA_S06_Q09",
+    "subject": "Reasoning",
+    "topic": "Ranking and Order",
+    "sub_topic": "Finding Position After Shifting Places in a Row",
+    "difficulty": "Moderate",
+    "question_en": "In a row of 35 children, when Ravi was shifted by 4 places towards the right, he became 18th from the left end. What was Ravi's earlier position from the RIGHT end of the row?",
+    "question_hi": "35 बच्चों की एक पंक्ति में, जब रवि को दाईं ओर 4 स्थान खिसकाया गया, तो वह बाएँ छोर से 18वें स्थान पर आ गया। पंक्ति के दाएँ छोर से रवि का पहले वाला स्थान क्या था?",
+    "image": null,
+    "options": {
+      "A": "20th",
+      "B": "21st",
+      "C": "22nd",
+      "D": "23rd"
+    },
+    "answer": "C",
+    "explanation": "New rank from left = 18th. Since he shifted 4 places right, his earlier rank from left = 18 - 4 = 14th. Earlier rank from right = 35 - 14 + 1 = 22nd."
+  },
+  {
+    "id": "REA_S06_Q10",
+    "subject": "Reasoning",
+    "topic": "Coded Inequality",
+    "sub_topic": "Evaluating Three Conclusions from a Single Compound Inequality Chain",
+    "difficulty": "Moderate",
+    "question_en": "Statement: A < B ≤ C = D > E ≥ F\nConclusions:\nI. C > A\nII. D > F\nIII. B ≤ D",
+    "question_hi": "कथन: A < B ≤ C = D > E ≥ F\nनिष्कर्ष:\nI. C > A\nII. D > F\nIII. B ≤ D",
+    "image": null,
+    "options": {
+      "A": "Only I and II follow",
+      "B": "Only II and III follow",
+      "C": "Only I and III follow",
+      "D": "All I, II, and III follow"
+    },
+    "answer": "D",
+    "explanation": "I: A < B ≤ C => C > A (True). II: D > E ≥ F => D > F (True). III: B ≤ C = D => B ≤ D (True). All three conclusions follow."
+  },
+  {
+    "id": "REA_S06_Q11",
+    "subject": "Reasoning",
+    "topic": "Classification (Odd one Out)",
+    "sub_topic": "Four-Digit Number Digit-Product / Sum Property Odd One Out",
+    "difficulty": "Moderate",
+    "question_en": "Four numbers have been given, out of which three are alike in some manner and one is different. Select the odd one out.",
+    "question_hi": "चार संख्याएँ दी गई हैं, जिनमें से तीन किसी न किसी रूप में एक जैसी हैं और एक भिन्न है। विषम का चयन कीजिए।",
+    "image": null,
+    "options": {
+      "A": "248",
+      "B": "326",
+      "C": "428",
+      "D": "516"
+    },
+    "answer": "D",
+    "explanation": "In 248 (2 × 4 = 8), 326 (3 × 2 = 6), and 428 (4 × 2 = 8), the product of the first two digits equals the third digit. In 516, 5 × 1 = 5 ≠ 6."
+  },
+  {
+    "id": "REA_S06_Q12",
+    "subject": "Reasoning",
+    "topic": "Analogy",
+    "sub_topic": "Country / State & National Emblem / Dance / Festival Analogy",
+    "difficulty": "Easy",
+    "question_en": "Select the option that is related to the third term in the same way as the second term is related to the first term:\nKathakali : Kerala :: Kuchipudi : ?",
+    "question_hi": "उस विकल्प का चयन कीजिए जो तीसरे पद से उसी प्रकार संबंधित है जिस प्रकार दूसरा पद पहले पद से संबंधित है:\nकथकली : केरल :: कुचिपुड़ी : ?",
+    "image": null,
+    "options": {
+      "A": "Tamil Nadu",
+      "B": "Andhra Pradesh",
+      "C": "Odisha",
+      "D": "Assam"
+    },
+    "answer": "B",
+    "explanation": "Kathakali is a classical dance form originating in Kerala; similarly, Kuchipudi is a classical dance form originating in Andhra Pradesh."
+  },
+  {
+    "id": "REA_S06_Q13",
+    "subject": "Reasoning",
+    "topic": "Inserting the Missing Character",
+    "sub_topic": "3x3 Number Matrix — Cube / Square Difference Pattern",
+    "difficulty": "Hard",
+    "question_en": "Find the missing number in the following 3×3 matrix:\nRow 1:  4   |   3   |  37\nRow 2:  5   |   2   |  39\nRow 3:  6   |   4   |   ?",
+    "question_hi": "निम्नलिखित 3×3 आव्यूह (matrix) में लुप्त संख्या ज्ञात कीजिए:\nपंक्ति 1:  4   |   3   |  37\nपंक्ति 2:  5   |   2   |  39\nपंक्ति 3:  6   |   4   |   ?",
+    "image": null,
+    "options": {
+      "A": "68",
+      "B": "72",
+      "C": "76",
+      "D": "80"
+    },
+    "answer": "C",
+    "explanation": "Pattern in each row: a² + ab + b² = Third. Row 1: 4² + (4×3) + 3² = 16 + 12 + 9 = 37; Row 2: 5² + (5×2) + 2² = 25 + 10 + 4 = 39; Row 3: 6² + (6×4) + 4² = 36 + 24 + 16 = 76."
+  },
+  {
+    "id": "REA_S06_Q14",
+    "subject": "Reasoning",
+    "topic": "Time Sequence Test",
+    "sub_topic": "Same Calendar Year Repetition Rule (Leap vs Non-Leap Year)",
+    "difficulty": "Moderate",
+    "question_en": "The calendar for the year 2026 will be identical to the calendar for which of the following upcoming years?",
+    "question_hi": "वर्ष 2026 का कैलेंडर निम्नलिखित में से किस आगामी वर्ष के कैलेंडर के बिल्कुल समान होगा?",
+    "image": null,
+    "options": {
+      "A": "2032",
+      "B": "2034",
+      "C": "2037",
+      "D": "2040"
+    },
+    "answer": "C",
+    "explanation": "2026 is a (Leap Year + 2) year (since 2024 was a leap year). By calendar repetition rules, a (Leap + 2) year repeats its exact calendar after +11 years: 2026 + 11 = 2037."
+  },
+  {
+    "id": "REA_S06_Q15",
+    "subject": "Reasoning",
+    "topic": "Syllogism",
+    "sub_topic": "Three Statements ('No' + 'All' + 'Some') with Negative Definite Conclusions",
+    "difficulty": "Moderate",
+    "question_en": "Statements:\n1. No circle is a square.\n2. All squares are rectangles.\n3. Some rectangles are triangles.\nConclusions:\nI. Some rectangles are not circles.\nII. No triangle is a square.",
+    "question_hi": "कथन:\n1. कोई भी वृत्त वर्ग नहीं है।\n2. सभी वर्ग आयत हैं।\n3. कुछ आयत त्रिभुज हैं।\nनिष्कर्ष:\nI. कुछ आयत वृत्त नहीं हैं।\nII. कोई भी त्रिभुज वर्ग नहीं है।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "The part of Rectangles that consists of Squares cannot be Circles (since no circle is a square), so 'Some rectangles are not circles' definitely follows (I). There is no definite negative restriction between Triangles and Squares, so II does not follow."
+  },
+  {
+    "id": "REA_S06_Q16",
+    "subject": "Reasoning",
+    "topic": "Deriving Conclusion",
+    "sub_topic": "Identifying Valid Inference from Classroom Assessment Data",
+    "difficulty": "Moderate",
+    "question_en": "Passage: 'Schools that replaced weekly rote-memorization quizzes with open-book analytical problem-solving tasks observed a marked drop in exam anxiety alongside a 25% rise in students' ability to apply concepts to unfamiliar real-world scenarios.'\nWhich conclusion can be logically derived from the passage?",
+    "question_hi": "गद्यांश: 'जिन स्कूलों ने साप्ताहिक रटने वाली प्रश्नोत्तरी (rote-memorization quizzes) के स्थान पर ओपन-बुक विश्लेषणात्मक समस्या-समाधान कार्यों को अपनाया, वहाँ परीक्षा की चिंता में उल्लेखनीय गिरावट के साथ-साथ अपरिचित वास्तविक-दुनिया के परिदृश्यों में अवधारणाओं को लागू करने की छात्रों की क्षमता में 25% की वृद्धि देखी गई।'\nगद्यांश से कौन सा निष्कर्ष तार्किक रूप से निकाला जा सकता है?",
+    "image": null,
+    "options": {
+      "A": "Assessment formats focused on application rather than memorization foster deeper conceptual transfer.",
+      "B": "Students in open-book exams never need to study any textbooks.",
+      "C": "Exam anxiety is completely beneficial for memorizing facts.",
+      "D": "All board examinations will become open-book next month."
+    },
+    "answer": "A",
+    "explanation": "Option A accurately reflects the observed link between analytical assessment design and improved real-world concept application."
+  },
+  {
+    "id": "REA_S06_Q17",
+    "subject": "Reasoning",
+    "topic": "Statement and Arguments",
+    "sub_topic": "Evaluating Strong vs Weak Arguments on Digital Privacy & Social Media",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Should strict age-verification and parental consent be mandatory for children under 14 to create social media accounts?\nArguments:\nI. Yes, early unrestricted exposure to social media algorithms can adversely impact children's sleep, attention span, and cyber safety.\nII. No, because social media companies like having more users.",
+    "question_hi": "कथन: क्या 14 वर्ष से कम उम्र के बच्चों के लिए सोशल मीडिया अकाउंट बनाने हेतु सख्त आयु-सत्यापन और माता-पिता की सहमति अनिवार्य होनी चाहिए?\nतर्क:\nI. हाँ, सोशल मीडिया एल्गोरिदम के शुरुआती अनियंत्रित संपर्क से बच्चों की नींद, ध्यान अवधि और साइबर सुरक्षा पर प्रतिकूल प्रभाव पड़ सकता है।\nII. नहीं, क्योंकि सोशल मीडिया कंपनियों को अधिक उपयोगकर्ता रखना पसंद है।",
+    "image": null,
+    "options": {
+      "A": "Only Argument I is strong",
+      "B": "Only Argument II is strong",
+      "C": "Both Arguments I and II are strong",
+      "D": "Neither Argument I nor II is strong"
+    },
+    "answer": "A",
+    "explanation": "Argument I highlights valid child-wellbeing and safety concerns (strong), while Argument II prioritizes corporate preference over child welfare (weak)."
+  },
+  {
+    "id": "REA_S06_Q18",
+    "subject": "Reasoning",
+    "topic": "Statement and Assumptions",
+    "sub_topic": "Implicit Assumptions in Academic / Library Notices",
+    "difficulty": "Easy",
+    "question_en": "Statement: 'Return all borrowed library books by May 20 to avoid a late fee of ₹10 per day.' — Notice on the college notice board.\nAssumptions:\nI. Students read the notices displayed on the college notice board.\nII. Financial penalties deter students from delaying the return of library books.",
+    "question_hi": "कथन: 'प्रति दिन ₹10 के विलंब शुल्क से बचने के लिए सभी उधार ली गई पुस्तकालय पुस्तकें 20 मई तक वापस कर दें।' — कॉलेज के नोटिस बोर्ड पर सूचना।\nपूर्वधारणाएँ:\nI. छात्र कॉलेज के नोटिस बोर्ड पर प्रदर्शित सूचनाओं को पढ़ते हैं।\nII. वित्तीय दंड छात्रों को पुस्तकालय की पुस्तकों को वापस करने में देरी करने से रोकता है।",
+    "image": null,
+    "options": {
+      "A": "Only Assumption I is implicit",
+      "B": "Only Assumption II is implicit",
+      "C": "Both Assumptions I and II are implicit",
+      "D": "Neither Assumption I nor II is implicit"
+    },
+    "answer": "C",
+    "explanation": "Putting a notice on the board assumes students read it (I), and imposing a late fine assumes it motivates timely returns (II). Both are implicit."
+  },
+  {
+    "id": "REA_S06_Q19",
+    "subject": "Reasoning",
+    "topic": "Statement and Conclusion",
+    "sub_topic": "Evaluating Logical Equivalence & Negation from Statement",
+    "difficulty": "Moderate",
+    "question_en": "Statement: No teacher in ABC Public School is untrained, and some teachers in ABC Public School are national awardees.\nConclusions:\nI. Some national awardees are trained teachers.\nII. All trained teachers are national awardees.",
+    "question_hi": "कथन: ABC पब्लिक स्कूल में कोई भी शिक्षक अप्रशिक्षित (untrained) नहीं है, और ABC पब्लिक स्कूल के कुछ शिक्षक राष्ट्रीय पुरस्कार विजेता हैं।\nनिष्कर्ष:\nI. कुछ राष्ट्रीय पुरस्कार विजेता प्रशिक्षित शिक्षक हैं।\nII. सभी प्रशिक्षित शिक्षक राष्ट्रीय पुरस्कार विजेता हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Since no teacher in the school is untrained, all teachers in ABC Public School are trained. Those teachers who won national awards are therefore trained teachers (I follows). II does not follow."
+  },
+  {
+    "id": "REA_S06_Q20",
+    "subject": "Reasoning",
+    "topic": "Statement and Course of Action",
+    "sub_topic": "Environmental / Civic Waste Management Action",
+    "difficulty": "Easy",
+    "question_en": "Statement: Residents of a housing colony have been dumping household garbage in an empty plot near the community park, creating foul odor and mosquito breeding.\nCourses of Action:\nI. The resident welfare association should arrange door-to-door garbage collection bins and fence the vacant plot.\nII. The community park should be demolished immediately.",
+    "question_hi": "कथन: एक हाउसिंग कॉलोनी के निवासी सामुदायिक पार्क के पास एक खाली प्लॉट में घरेलू कचरा फेंक रहे हैं, जिससे दुर्गंध और मच्छर पनप रहे हैं।\nकार्यवाहियाँ:\nI. रेजिडेंट वेलफेयर एसोसिएशन को घर-घर कचरा संग्रहण डिब्बों की व्यवस्था करनी चाहिए और खाली प्लॉट की घेराबंदी करनी चाहिए।\nII. सामुदायिक पार्क को तुरंत ध्वस्त कर दिया जाना चाहिए।",
+    "image": null,
+    "options": {
+      "A": "Only Course of Action I follows",
+      "B": "Only Course of Action II follows",
+      "C": "Both I and II follow",
+      "D": "Neither I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Providing proper waste disposal and securing the empty plot (I) solves the sanitation problem, whereas demolishing the park (II) is irrational."
+  },
+  {
+    "id": "REA_S06_Q21",
+    "subject": "Reasoning",
+    "topic": "Assertion and Reason",
+    "sub_topic": "Chemistry / Daily Life Assertion-Reason Verification",
+    "difficulty": "Easy",
+    "question_en": "Assertion (A): Copper vessels develop a greenish coating on their surface when exposed to moist air for a long time.\nReason (R): Copper reacts slowly with moist carbon dioxide and oxygen in the air to form a green layer of basic copper carbonate.",
+    "question_hi": "अभिकथन (A): लंबे समय तक नम हवा के संपर्क में रहने पर तांबे के बर्तनों की सतह पर हरे रंग की परत जम जाती है।\nकारण (R): तांबा हवा में मौजूद नम कार्बन डाइऑक्साइड और ऑक्सीजन के साथ धीरे-धीरे अभिक्रिया करके क्षारीय कॉपर कार्बोनेट (basic copper carbonate) की हरी परत बनाता है।",
+    "image": null,
+    "options": {
+      "A": "Both A and R are true, and R is the correct explanation of A.",
+      "B": "Both A and R are true, but R is not the correct explanation of A.",
+      "C": "A is true, but R is false.",
+      "D": "A is false, but R is true."
+    },
+    "answer": "A",
+    "explanation": "Both Assertion and Reason are chemically accurate, and corrosion forming basic copper carbonate directly explains the green patina."
+  },
+  {
+    "id": "REA_S06_Q22",
+    "subject": "Reasoning",
+    "topic": "Cause and Effect",
+    "sub_topic": "Direct Policy Cause & Measurable Economic / Social Effect",
+    "difficulty": "Moderate",
+    "question_en": "Statements:\nI. The university made online fee payment and digital document verification mandatory for all admissions this year.\nII. Long queues outside the university administrative office counters have virtually disappeared during the admission season.",
+    "question_hi": "कथन:\nI. विश्वविद्यालय ने इस वर्ष सभी प्रवेशों के लिए ऑनलाइन शुल्क भुगतान और डिजिटल दस्तावेज़ सत्यापन अनिवार्य कर दिया है।\nII. प्रवेश सत्र के दौरान विश्वविद्यालय के प्रशासनिक कार्यालय काउंटरों के बाहर लंबी कतारें लगभग समाप्त हो गई हैं।",
+    "image": null,
+    "options": {
+      "A": "Statement I is the cause and Statement II is its effect.",
+      "B": "Statement II is the cause and Statement I is its effect.",
+      "C": "Both statements I and II are independent causes.",
+      "D": "Both statements I and II are effects of some common cause."
+    },
+    "answer": "A",
+    "explanation": "Digitizing fee payment and document verification (Statement I) directly eliminated physical queues at administrative counters (Statement II)."
+  },
+  {
+    "id": "REA_S06_Q23",
+    "subject": "Reasoning",
+    "topic": "Situation Reaction Test",
+    "sub_topic": "Handling Parental Disagreement Over Child's Academic Performance",
+    "difficulty": "Moderate",
+    "question_en": "During a Parent-Teacher Meeting (PTM), an angry parent blames your teaching method for their child's low score in Mathematics, even though the child frequently misses classes and homework. How should you respond?",
+    "question_hi": "पेरेंट-टीचर मीटिंग (PTM) के दौरान, एक नाराज अभिभावक अपने बच्चे के गणित में कम अंकों के लिए आपकी शिक्षण पद्धति को दोष देता है, भले ही बच्चा अक्सर कक्षाएं और गृहकार्य छोड़ देता है। आपको कैसे प्रतिक्रिया देनी चाहिए?",
+    "image": null,
+    "options": {
+      "A": "Argue back loudly in front of other parents and tell them their child is lazy.",
+      "B": "Remain calm and polite, share objective attendance and homework records, and collaborate with the parent on a joint study plan to support the child.",
+      "C": "Walk out of the PTM room immediately without saying a word.",
+      "D": "Promise to give the child grace marks in the next exam so the parent stops complaining."
+    },
+    "answer": "B",
+    "explanation": "Staying composed, presenting factual records politely, and building a collaborative improvement plan reflects professional teaching ethics."
+  },
+  {
+    "id": "REA_S06_Q24",
+    "subject": "Reasoning",
+    "topic": "Eligibility Test",
+    "sub_topic": "Referral to Senior Authority When Primary Condition Fails & Exception Applies",
+    "difficulty": "Moderate",
+    "question_en": "Criteria for selecting a District Sports Coach:\n(i) Bachelor's degree in Physical Education (B.P.Ed.) with at least 60% marks.\n(ii) Represented the State or Country in any recognized sport.\n(iii) At least 2 years of coaching experience.\n(iv) Age not more than 36 years as on 01.10.2026.\nException: If a candidate lacks (i) (scored between 50% and 59.9% in B.P.Ed.), but has represented India at an International event, refer to the Sports Director.\n\nCase: Vikram (aged 31 years) scored 56% in B.P.Ed., has 3 years of coaching experience, and represented India in the Asian Athletics Championship. What decision should be taken?",
+    "question_hi": "जिला खेल कोच (District Sports Coach) के चयन के मानदंड:\n(i) कम से कम 60% अंकों के साथ शारीरिक शिक्षा में स्नातक (B.P.Ed.) डिग्री।\n(ii) किसी भी मान्यता प्राप्त खेल में राज्य या देश का प्रतिनिधित्व किया हो।\n(iii) कम से कम 2 वर्ष का कोचिंग अनुभव।\n(iv) 01.10.2026 को आयु 36 वर्ष से अधिक नहीं होनी चाहिए।\nअपवाद: यदि कोई उम्मीदवार (i) को पूरा नहीं करता है (B.P.Ed. में 50% से 59.9% के बीच अंक प्राप्त किए हैं), लेकिन किसी अंतर्राष्ट्रीय प्रतियोगिता में भारत का प्रतिनिधित्व किया है, तो मामला खेल निदेशक (Sports Director) को भेजें।\n\nमामला: विक्रम (आयु 31 वर्ष) ने B.P.Ed. में 56% अंक प्राप्त किए हैं, उसके पास 3 वर्ष का कोचिंग अनुभव है, और उसने एशियाई एथलेटिक्स चैंपियनशिप में भारत का प्रतिनिधित्व किया है। क्या निर्णय लिया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "The candidate is to be selected directly.",
+      "B": "The candidate is not to be selected.",
+      "C": "The case is to be referred to the Sports Director.",
+      "D": "Data is inadequate."
+    },
+    "answer": "C",
+    "explanation": "Vikram fulfills (ii), (iii), and (iv), fails (i) (56% < 60%), but meets the exact Exception condition (50%–59.9% in B.P.Ed. + represented India internationally). Refer to the Sports Director."
+  },
+  {
+    "id": "REA_S06_Q25",
+    "subject": "Reasoning",
+    "topic": "Box / Stack Puzzle (Extra Core)",
+    "sub_topic": "7 Colored Boxes Stacked Vertically One Above Another",
+    "difficulty": "Hard",
+    "question_en": "Seven subject books — Physics, Chemistry, Biology, Maths, English, Hindi, and History — are kept one above another in a vertical stack (Position 1 is bottom, Position 7 is top).\n• Maths is kept at the fourth position from the bottom.\n• Only two books are kept between Maths and Physics.\n• Chemistry is kept immediately below Physics.\n• Biology is kept at an odd-numbered position above Maths.\n• Hindi is kept immediately above English, and History is kept below English.\nWhich book is kept at the very bottom (Position 1) of the stack?",
+    "question_hi": "सात विषयों की पुस्तकें — भौतिकी, रसायन विज्ञान, जीव विज्ञान, गणित, अंग्रेजी, हिंदी और इतिहास — एक ऊर्ध्वाधर ढेर (stack) में एक के ऊपर एक रखी गई हैं (स्थान 1 सबसे नीचे है, स्थान 7 सबसे ऊपर है)।\n• गणित नीचे से चौथे स्थान पर रखी गई है।\n• गणित और भौतिकी के बीच केवल दो पुस्तकें रखी गई हैं।\n• रसायन विज्ञान, भौतिकी के ठीक नीचे रखी गई है।\n• जीव विज्ञान, गणित के ऊपर एक विषम-संख्या वाले स्थान पर रखी गई है।\n• हिंदी, अंग्रेजी के ठीक ऊपर रखी गई है, और इतिहास, अंग्रेजी के नीचे रखी गई है।\nढेर के सबसे नीचे (स्थान 1) कौन सी पुस्तक रखी गई है?",
+    "image": null,
+    "options": {
+      "A": "Physics",
+      "B": "Chemistry",
+      "C": "History",
+      "D": "English"
+    },
+    "answer": "C",
+    "explanation": "Positions 1 (bottom) to 7 (top): Maths = 4. Two books between Maths(4) and Physics with Chemistry immediately below Physics => Physics = 7, Chemistry = 6. Biology is odd-numbered above Maths(4) => Biology = 5. Remaining positions 3, 2, 1 hold Hindi (3), English (2), and History (1). Thus, History is at the bottom (Position 1)."
+  },
+  {
+    "id": "REA_S06_Q26",
+    "subject": "Reasoning",
+    "topic": "Dice (Opposite Face Identification)",
+    "sub_topic": "T-Shaped Open Dice Net — Valid Folded Cube Selection",
+    "difficulty": "Moderate",
+    "question_en": "Select the cube from the options that can be formed by folding the given T-shaped open dice net along the lines.",
+    "question_hi": "विकल्पों में से उस घन का चयन कीजिए जिसे दिए गए T-आकार के खुले पासे के जाल (open dice net) को रेखाओं के अनुदिश मोड़कर बनाया जा सकता है।",
+    "image": "practice-sets/images/reasoning/reasoning_set_06/REA_S06_Q26.svg",
+    "options": {
+      "A": "Only Option (A)",
+      "B": "Only Option (B)",
+      "C": "Only Option (C)",
+      "D": "Only Option (D)"
+    },
+    "answer": "A",
+    "explanation": "In the T-shaped net, opposite pairs are: (A opposite C), (B opposite E), and (D opposite F). Options B (A, C), C (B, E), and D (D, F) place opposite faces adjacent to each other. Only Option (A) (B, A, D) shows three mutually adjacent faces.",
+    "imagePrompt": "Clean, high-resolution educational reasoning diagram on a pure white background showing a T-shaped unfolded open cube net on the left and four folded 3D isometric dice options labeled (A), (B), (C), (D) on the right. The T-shaped open net has a horizontal top row of 3 squares (left to right: 'A', 'B', 'C') and a vertical column of 3 squares extending downward from the center square 'B' (from top to bottom below B: 'D', 'E', 'F'). Option (A): A 3D isometric cube showing top face = 'B', front-left face = 'A', front-right face = 'D' (valid adjacent faces). Option (B): A 3D isometric cube showing top face = 'A', front-left face = 'C', front-right face = 'D' (invalid, A and C are opposite). Option (C): A 3D isometric cube showing top face = 'B', front-left face = 'E', front-right face = 'C' (invalid, B and E are opposite). Option (D): A 3D isometric cube showing top face = 'D', front-left face = 'F', front-right face = 'A' (invalid, D and F are opposite). Crisp black outlines, bold black letters centered on each square/face, minimalist flat vector style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S06_Q27",
+    "subject": "Reasoning",
+    "topic": "Mirror Image and Water Image",
+    "sub_topic": "Vertical Mirror Image of Alphanumeric String 'B4K7M2'",
+    "difficulty": "Easy",
+    "question_en": "Select the correct mirror image of the alphanumeric string 'B4K7M2' when a vertical mirror is placed at line P-Q to its right.",
+    "question_hi": "जब एक ऊर्ध्वाधर दर्पण को अक्षरांकीय श्रृंखला 'B4K7M2' के दाईं ओर रेखा P-Q पर रखा जाता है, तो इसके सही दर्पण प्रतिबिंब का चयन कीजिए।",
+    "image": "practice-sets/images/reasoning/reasoning_set_06/REA_S06_Q27.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "A vertical mirror reverses the sequence right-to-left ('2M7K4B') and laterally flips every character individually (Option A).",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing an alphanumeric string 'B4K7M2' on the left and a vertical dotted mirror line labeled 'P - Q' to its right, followed by four answer options labeled (A), (B), (C), (D). Option (A): Exact horizontal mirror reflection across vertical line P-Q (order reversed right-to-left as '2M7K4B' with each character horizontally flipped: '2', 'M', '7', 'K', '4', 'B' laterally inverted). Option (B): Order reversed '2M7K4B' but individual characters '4' and '7' are not horizontally inverted. Option (C): Vertical upside-down water reflection of 'B4K7M2'. Option (D): Order kept left-to-right 'B4K7M2' with only 'K' and 'B' inverted. Crisp black bold font on pure white background, minimalist flat vector style for competitive exams."
+  },
+  {
+    "id": "REA_S06_Q28",
+    "subject": "Reasoning",
+    "topic": "Embedded Figure",
+    "sub_topic": "Finding Hidden Flag/Kite Shape in Complex Line Drawing (No Rotation)",
+    "difficulty": "Moderate",
+    "question_en": "Select the option figure in which Question Figure (X) is embedded as one of its parts (rotation is NOT allowed).",
+    "question_hi": "उस विकल्प आकृति का चयन कीजिए जिसमें प्रश्न आकृति (X) इसके एक भाग के रूप में अंतर्निहित (embedded) है (घुमाने की अनुमति नहीं है)।",
+    "image": "practice-sets/images/reasoning/reasoning_set_06/REA_S06_Q28.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "Option (A) contains the exact vertical line, the right-pointing triangular roof section on the upper half, and the leftward ground segment at the bottom without any rotation.",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a 'Question Figure (X)' on the left and four option figures labeled (A), (B), (C), (D) on the right (rotation is NOT allowed). Question Figure (X) resembles a stylized flag/kite shape: a vertical line segment with a right-pointing triangle attached to its upper half and a small horizontal line extending to the left from its bottom tip. Option (A): A geometric house-and-tree line diagram where the vertical wall, roof slope forming a right-pointing triangle, and ground baseline extending left form the exact Question Figure (X) without rotation. Option (B): A pinwheel made of four curved arcs with no vertical straight segment. Option (C): Two overlapping circles inside a rectangle. Option (D): A symmetric star polygon with no vertical stem. Crisp black vector lines on pure white background, minimalist flat style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S06_Q29",
+    "subject": "Reasoning",
+    "topic": "Cube & Cuboid Painting (Extra Core)",
+    "sub_topic": "Painted Cube Cut into 64 Smaller Cubes — Counting Corner (3-Face) Cubes",
+    "difficulty": "Easy",
+    "question_en": "A solid cube of side 4 cm is painted green on all six faces and cut into 64 smaller cubes of side 1 cm each. How many smaller cubes have THREE faces painted green?",
+    "question_hi": "4 सेमी भुजा वाले एक ठोस घन के सभी छह फलकों को हरे रंग से रंगा जाता है और इसे 1 सेमी भुजा वाले 64 छोटे घनों में काटा जाता है। ऐसे कितने छोटे घन हैं जिनके तीन फलक हरे रंग से रंगे हुए हैं?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "8",
+      "D": "12"
+    },
+    "answer": "C",
+    "explanation": "Regardless of size (for any n ≥ 2), cubes with 3 faces painted always lie at the 8 corners of the large cube. Hence, the answer is always 8."
+  },
+  {
+    "id": "REA_S06_Q30",
+    "subject": "Reasoning",
+    "topic": "Venn Diagram (Extra Core)",
+    "sub_topic": "Three-Entity Logical Relationship (Teachers, Graduates, Employed Persons)",
+    "difficulty": "Easy",
+    "question_en": "Which Venn diagram best illustrates the relationship among: 'School Teachers', 'Graduates', and 'Government Employees'?",
+    "question_hi": "निम्नलिखित के बीच संबंध को कौन सा वेन आरेख सबसे अच्छी तरह दर्शाता है: 'स्कूल शिक्षक', 'स्नातक' और 'सरकारी कर्मचारी'?",
+    "image": null,
+    "options": {
+      "A": "Three mutually intersecting circles (each pair overlaps, and all three share a central region).",
+      "B": "Three completely separate circles.",
+      "C": "Three concentric circles.",
+      "D": "Two separate circles inside one large circle."
+    },
+    "answer": "A",
+    "explanation": "Some school teachers are graduates, some graduates are government employees, some school teachers are government employees, and some belong to all three categories—represented by three mutually intersecting circles."
+  }
+]

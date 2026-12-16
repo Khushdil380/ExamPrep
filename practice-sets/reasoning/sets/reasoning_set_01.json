@@ -1,0 +1,545 @@
+[
+  {
+    "id": "REA_S01_Q01",
+    "subject": "Reasoning",
+    "topic": "Interchanging Sign in Mathematical Operation",
+    "sub_topic": "Interchanging Two Mathematical Signs to Balance Equation",
+    "difficulty": "Easy",
+    "question_en": "Which two signs should be interchanged to make the following equation mathematically correct?\n18 + 6 ÷ 3 - 4 × 2 = 24",
+    "question_hi": "निम्नलिखित समीकरण को गणितीय रूप से सही बनाने के लिए किन दो चिह्नों को आपस में बदला जाना चाहिए?\n18 + 6 ÷ 3 - 4 × 2 = 24",
+    "image": null,
+    "options": {
+      "A": "+ and -",
+      "B": "÷ and ×",
+      "C": "+ and ×",
+      "D": "- and ÷"
+    },
+    "answer": "A",
+    "explanation": "Interchanging '+' and '-': 18 - (6 ÷ 3) + (4 × 2) = 18 - 2 + 8 = 24."
+  },
+  {
+    "id": "REA_S01_Q02",
+    "subject": "Reasoning",
+    "topic": "Simplification (Symbolic / Coded Math)",
+    "sub_topic": "Letter-Coded Mathematical Operators Evaluation (BODMAS)",
+    "difficulty": "Easy",
+    "question_en": "If 'A' denotes 'addition (+)', 'B' denotes 'multiplication (×)', 'C' denotes 'subtraction (-)', and 'D' denotes 'division (÷)', what will be the value of the following expression?\n45 D 9 B 4 A 12 C 7",
+    "question_hi": "यदि 'A' का अर्थ 'जोड़ (+)' है, 'B' का अर्थ 'गुणा (×)' है, 'C' का अर्थ 'घटाव (-)' है, और 'D' का अर्थ 'भाग (÷)' है, तो निम्नलिखित व्यंजक का मान क्या होगा?\n45 D 9 B 4 A 12 C 7",
+    "image": null,
+    "options": {
+      "A": "21",
+      "B": "25",
+      "C": "27",
+      "D": "32"
+    },
+    "answer": "B",
+    "explanation": "Substitute symbols: 45 ÷ 9 × 4 + 12 - 7 = 5 × 4 + 12 - 7 = 20 + 12 - 7 = 25."
+  },
+  {
+    "id": "REA_S01_Q03",
+    "subject": "Reasoning",
+    "topic": "Letters Series",
+    "sub_topic": "3-Letter Cluster Series with Forward & Backward Step Shift",
+    "difficulty": "Easy",
+    "question_en": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series:\nBDF, EGI, HJL, KMO, ?",
+    "question_hi": "दिए गए विकल्पों में से उस अक्षर-समूह का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्नवाचक चिह्न (?) को प्रतिस्थापित कर सकता है:\nBDF, EGI, HJL, KMO, ?",
+    "image": null,
+    "options": {
+      "A": "NPR",
+      "B": "NQS",
+      "C": "MPR",
+      "D": "OQS"
+    },
+    "answer": "A",
+    "explanation": "Each letter advances by +3: 1st letter: B(2) -> E(5) -> H(8) -> K(11) -> N(14); 2nd letter: D(4) -> G(7) -> J(10) -> M(13) -> P(16); 3rd letter: F(6) -> I(9) -> L(12) -> O(15) -> R(18). Next cluster = NPR."
+  },
+  {
+    "id": "REA_S01_Q04",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking",
+    "sub_topic": "English Alphabetical Order — Letter to the Left/Right of a Given Position",
+    "difficulty": "Easy",
+    "question_en": "In the standard English alphabetical series, which letter will be 6th to the left of the 19th letter from the left end?",
+    "question_hi": "मानक अंग्रेजी वर्णमाला श्रृंखला में, बाएँ छोर से 19वें अक्षर के बाएँ 6वाँ अक्षर कौन सा होगा?",
+    "image": null,
+    "options": {
+      "A": "L",
+      "B": "M",
+      "C": "N",
+      "D": "O"
+    },
+    "answer": "B",
+    "explanation": "Left - Left = 19 - 6 = 13th letter from the left end, which is M."
+  },
+  {
+    "id": "REA_S01_Q05",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking/Matching",
+    "sub_topic": "Counting Pairs of Letters Having Same Gap as in English Alphabet",
+    "difficulty": "Moderate",
+    "question_en": "How many such pairs of letters are there in the word 'EDUCATION' (both forward and backward directions) each of which has as many letters between them in the word as in the English alphabetical series?",
+    "question_hi": "शब्द 'EDUCATION' में अक्षरों के ऐसे कितने जोड़े हैं (आगे और पीछे दोनों दिशाओं में) जिनमें से प्रत्येक के बीच शब्द में उतने ही अक्षर हैं जितने अंग्रेजी वर्णमाला श्रृंखला में होते हैं?",
+    "image": null,
+    "options": {
+      "A": "Three",
+      "B": "Four",
+      "C": "Five",
+      "D": "Six"
+    },
+    "answer": "A",
+    "explanation": "Letter positions in EDUCATION: E(5), D(4), U(21), C(3), A(1), T(20), I(9), O(15), N(14). Matching alphabetical gaps: (D, E) backward [0 letters between], (D, I) forward [4 letters U,C,A,T between], and (N, O) backward [0 letters between]. Total = Three pairs."
+  },
+  {
+    "id": "REA_S01_Q06",
+    "subject": "Reasoning",
+    "topic": "Coding-Decoding (Extra Core)",
+    "sub_topic": "Word-to-Word Reverse + Shift Coding",
+    "difficulty": "Moderate",
+    "question_en": "In a certain code language, 'TEACHER' is written as 'VGCEJGT'. How will 'STUDENT' be written in that same code language?",
+    "question_hi": "एक निश्चित कूट भाषा में, 'TEACHER' को 'VGCEJGT' लिखा जाता है। उसी कूट भाषा में 'STUDENT' को कैसे लिखा जाएगा?",
+    "image": null,
+    "options": {
+      "A": "UVWFGPV",
+      "B": "UVWFGOY",
+      "C": "TVWFGPV",
+      "D": "UVWGHPV"
+    },
+    "answer": "A",
+    "explanation": "Each letter is shifted forward by +2: S+2=U, T+2=V, U+2=W, D+2=F, E+2=G, N+2=P, T+2=V => UVWFGPV."
+  },
+  {
+    "id": "REA_S01_Q07",
+    "subject": "Reasoning",
+    "topic": "Direction and Distance",
+    "sub_topic": "Shortest Distance Using Pythagoras Theorem & Final Direction",
+    "difficulty": "Moderate",
+    "question_en": "Rohan walks 12 meters towards North from his house, then turns right and walks 16 meters. Finally, he turns right again and walks 24 meters to reach his school. How far and in which direction is his school from his house?",
+    "question_hi": "रोहन अपने घर से उत्तर की ओर 12 मीटर चलता है, फिर दाएँ मुड़ता है और 16 मीटर चलता है। अंत में, वह फिर से दाएँ मुड़ता है और अपने स्कूल पहुँचने के लिए 24 मीटर चलता है। उसका स्कूल उसके घर से कितनी दूर और किस दिशा में है?",
+    "image": null,
+    "options": {
+      "A": "20 meters, South-East",
+      "B": "20 meters, North-East",
+      "C": "28 meters, South-East",
+      "D": "20 meters, South-West"
+    },
+    "answer": "A",
+    "explanation": "Net North-South = 12 m North - 24 m South = 12 m South. Net East-West = 16 m East. Shortest distance = √(12² + 16²) = √(144 + 256) = √400 = 20 meters. Direction = South-East."
+  },
+  {
+    "id": "REA_S01_Q08",
+    "subject": "Reasoning",
+    "topic": "Blood Relation",
+    "sub_topic": "Pointing to a Photograph / Person Indirectly",
+    "difficulty": "Moderate",
+    "question_en": "Pointing to a boy in a photograph, Meera said, 'He is the only son of the only daughter of my father's wife.' How is Meera related to that boy?",
+    "question_hi": "एक तस्वीर में एक लड़के की ओर इशारा करते हुए मीरा ने कहा, 'वह मेरे पिता की पत्नी की इकलौती बेटी का इकलौता बेटा है।' मीरा उस लड़के से किस प्रकार संबंधित है?",
+    "image": null,
+    "options": {
+      "A": "Sister",
+      "B": "Aunt",
+      "C": "Mother",
+      "D": "Grandmother"
+    },
+    "answer": "C",
+    "explanation": "Meera's father's wife = Meera's mother. Her only daughter = Meera herself. The boy is Meera's only son, so Meera is the boy's Mother."
+  },
+  {
+    "id": "REA_S01_Q09",
+    "subject": "Reasoning",
+    "topic": "Ranking and Order",
+    "sub_topic": "Total Persons in a Row Given Left and Right Ranks of One Person",
+    "difficulty": "Easy",
+    "question_en": "In a row of students facing North, Ananya is 14th from the left end and 23rd from the right end. How many total students are there in the row?",
+    "question_hi": "उत्तर की ओर मुख करके बैठे छात्रों की एक पंक्ति में, अनन्या बाएँ छोर से 14वें और दाएँ छोर से 23वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+    "image": null,
+    "options": {
+      "A": "35",
+      "B": "36",
+      "C": "37",
+      "D": "38"
+    },
+    "answer": "B",
+    "explanation": "Total students = Left rank + Right rank - 1 = 14 + 23 - 1 = 36."
+  },
+  {
+    "id": "REA_S01_Q10",
+    "subject": "Reasoning",
+    "topic": "Coded Inequality",
+    "sub_topic": "Symbol-Based Inequality with Two Conclusions",
+    "difficulty": "Moderate",
+    "question_en": "In a certain code:\n'P @ Q' means 'P is greater than Q'\n'P # Q' means 'P is smaller than Q'\n'P $ Q' means 'P is either greater than or equal to Q'\n'P % Q' means 'P is either smaller than or equal to Q'\n'P & Q' means 'P is equal to Q'\n\nStatements: A @ B, B $ C, C & D, D @ E\nConclusions:\nI. A @ D\nII. B @ E",
+    "question_hi": "एक निश्चित कूट में:\n'P @ Q' का अर्थ है 'P, Q से बड़ा है'\n'P # Q' का अर्थ है 'P, Q से छोटा है'\n'P $ Q' का अर्थ है 'P, Q से या तो बड़ा है या बराबर है'\n'P % Q' का अर्थ है 'P, Q से या तो छोटा है या बराबर है'\n'P & Q' का अर्थ है 'P, Q के बराबर है'\n\nकथन: A @ B, B $ C, C & D, D @ E\nनिष्कर्ष:\nI. A @ D\nII. B @ E",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "C",
+    "explanation": "Decoded statements: A > B ≥ C = D > E. Conclusion I: A > D (True, since A > B ≥ D). Conclusion II: B > E (True, since B ≥ D > E). Both follow."
+  },
+  {
+    "id": "REA_S01_Q11",
+    "subject": "Reasoning",
+    "topic": "Classification (Odd one Out)",
+    "sub_topic": "Number Triad / Cube-Square Pattern Odd One Out",
+    "difficulty": "Easy",
+    "question_en": "Four number pairs have been given, out of which three are alike in some manner and one is different. Select the odd one out.",
+    "question_hi": "चार संख्या-युग्म दिए गए हैं, जिनमें से तीन किसी न किसी रूप में एक जैसे हैं और एक भिन्न है। विषम का चयन कीजिए।",
+    "image": null,
+    "options": {
+      "A": "7 : 343",
+      "B": "6 : 216",
+      "C": "8 : 512",
+      "D": "9 : 728"
+    },
+    "answer": "D",
+    "explanation": "Pattern is n : n³. 7³ = 343, 6³ = 216, 8³ = 512, whereas 9³ = 729 (not 728)."
+  },
+  {
+    "id": "REA_S01_Q12",
+    "subject": "Reasoning",
+    "topic": "Analogy",
+    "sub_topic": "Semantic / Word Analogy (Profession & Workplace / Tool)",
+    "difficulty": "Easy",
+    "question_en": "Select the option that is related to the third word in the same way as the second word is related to the first word:\nThermometer : Temperature :: Barometer : ?",
+    "question_hi": "उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द पहले शब्द से संबंधित है:\nथर्मामीटर : तापमान :: बैरोमीटर : ?",
+    "image": null,
+    "options": {
+      "A": "Humidity",
+      "B": "Atmospheric Pressure",
+      "C": "Wind Speed",
+      "D": "Earthquake Intensity"
+    },
+    "answer": "B",
+    "explanation": "A Thermometer measures Temperature; similarly, a Barometer measures Atmospheric Pressure."
+  },
+  {
+    "id": "REA_S01_Q13",
+    "subject": "Reasoning",
+    "topic": "Inserting the Missing Character",
+    "sub_topic": "3x3 Number Matrix — Column/Row Arithmetic Pattern",
+    "difficulty": "Moderate",
+    "question_en": "Find the missing number in the following 3×3 matrix:\nRow 1:  6   |   8   |  50\nRow 2:  7   |   9   |  65\nRow 3:  5   |  11   |   ?",
+    "question_hi": "निम्नलिखित 3×3 आव्यूह (matrix) में लुप्त संख्या ज्ञात कीजिए:\nपंक्ति 1:  6   |   8   |  50\nपंक्ति 2:  7   |   9   |  65\nपंक्ति 3:  5   |  11   |   ?",
+    "image": null,
+    "options": {
+      "A": "55",
+      "B": "57",
+      "C": "59",
+      "D": "61"
+    },
+    "answer": "B",
+    "explanation": "Pattern in each row: (First × Second) + 2 = Third. Row 1: (6 × 8) + 2 = 50; Row 2: (7 × 9) + 2 = 65; Row 3: (5 × 11) + 2 = 57."
+  },
+  {
+    "id": "REA_S01_Q14",
+    "subject": "Reasoning",
+    "topic": "Time Sequence Test",
+    "sub_topic": "Calendar / Day of the Week Calculation & Meeting Schedule",
+    "difficulty": "Moderate",
+    "question_en": "If the 3rd day of a month is Tuesday, which day of the week will fall on the 26th day of the same month?",
+    "question_hi": "यदि किसी महीने का तीसरा दिन मंगलवार है, तो उसी महीने के 26वें दिन सप्ताह का कौन सा दिन होगा?",
+    "image": null,
+    "options": {
+      "A": "Wednesday",
+      "B": "Thursday",
+      "C": "Friday",
+      "D": "Saturday"
+    },
+    "answer": "B",
+    "explanation": "Days gap = 26 - 3 = 23 days. Odd days = 23 mod 7 = 2 days. Tuesday + 2 days = Thursday."
+  },
+  {
+    "id": "REA_S01_Q15",
+    "subject": "Reasoning",
+    "topic": "Syllogism",
+    "sub_topic": "Two Statements (All + Some) with Two Definite Conclusions",
+    "difficulty": "Moderate",
+    "question_en": "Read the given statements and conclusions carefully and decide which conclusion(s) logically follow:\nStatements:\n1. All teachers are educators.\n2. Some educators are researchers.\nConclusions:\nI. Some teachers are researchers.\nII. Some educators are teachers.",
+    "question_hi": "दिए गए कथनों और निष्कर्षों को ध्यानपूर्वक पढ़ें और निर्णय लें कि कौन सा/से निष्कर्ष तार्किक रूप से अनुसरण करता है/हैं:\nकथन:\n1. सभी शिक्षक शिक्षाविद हैं।\n2. कुछ शिक्षाविद शोधकर्ता हैं।\nनिष्कर्ष:\nI. कुछ शिक्षक शोधकर्ता हैं।\nII. कुछ शिक्षाविद शिक्षक हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "B",
+    "explanation": "No direct definite link exists between Teachers and Researchers, so Conclusion I does not follow. From 'All teachers are educators', 'Some educators are teachers' definitely follows (Conclusion II)."
+  },
+  {
+    "id": "REA_S01_Q16",
+    "subject": "Reasoning",
+    "topic": "Deriving Conclusion",
+    "sub_topic": "Paragraph-Based Inference & Logical Deduction",
+    "difficulty": "Moderate",
+    "question_en": "Passage: 'Recent educational surveys indicate that primary school students who read storybooks outside their prescribed syllabus for at least 30 minutes daily demonstrate 40% better vocabulary retention and reading comprehension than those who rely solely on textbooks.'\nWhich of the following conclusions can be validly drawn from the above passage?",
+    "question_hi": "गद्यांश: 'हालिया शैक्षिक सर्वेक्षणों से संकेत मिलता है कि प्राथमिक विद्यालय के वे छात्र जो प्रतिदिन कम से कम 30 मिनट अपने निर्धारित पाठ्यक्रम के बाहर की कहानी की किताबें पढ़ते हैं, वे केवल पाठ्यपुस्तकों पर निर्भर रहने वाले छात्रों की तुलना में 40% बेहतर शब्दावली अवधारण और पठन समझ प्रदर्शित करते हैं।'\nउपरोक्त गद्यांश से निम्नलिखित में से कौन सा निष्कर्ष वैध रूप से निकाला जा सकता है?",
+    "image": null,
+    "options": {
+      "A": "Prescribed school textbooks should be completely abolished in primary schools.",
+      "B": "Supplementary reading habits positively enhance language comprehension in primary students.",
+      "C": "Students who do not read storybooks fail in all school examinations.",
+      "D": "Mathematics performance also improves by 40% through daily storybook reading."
+    },
+    "answer": "B",
+    "explanation": "Option B directly reflects the passage's finding that extra reading improves vocabulary and comprehension. Options A, C, and D make extreme or unsupported extrapolations."
+  },
+  {
+    "id": "REA_S01_Q17",
+    "subject": "Reasoning",
+    "topic": "Statement and Arguments",
+    "sub_topic": "Evaluating Strong vs Weak Arguments on Policy Issues",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Should digital smart boards be installed in all government primary schools?\nArguments:\nI. Yes, visual and interactive teaching aids improve conceptual understanding and classroom engagement among young learners.\nII. No, many rural schools still face irregular electricity supply and lack basic maintenance infrastructure.",
+    "question_hi": "कथन: क्या सभी सरकारी प्राथमिक विद्यालयों में डिजिटल स्मार्ट बोर्ड लगाए जाने चाहिए?\nतर्क:\nI. हाँ, दृश्य और इंटरैक्टिव शिक्षण सहायक सामग्री युवा शिक्षार्थियों के बीच वैचारिक समझ और कक्षा की सहभागिता में सुधार करती है।\nII. नहीं, कई ग्रामीण विद्यालयों में अभी भी अनियमित बिजली आपूर्ति है और बुनियादी रखरखाव के बुनियादी ढाँचे का अभाव है।",
+    "image": null,
+    "options": {
+      "A": "Only Argument I is strong",
+      "B": "Only Argument II is strong",
+      "C": "Both Arguments I and II are strong",
+      "D": "Neither Argument I nor II is strong"
+    },
+    "answer": "C",
+    "explanation": "Argument I highlights a proven pedagogical benefit, while Argument II raises a genuine practical infrastructure constraint. Both are strong arguments."
+  },
+  {
+    "id": "REA_S01_Q18",
+    "subject": "Reasoning",
+    "topic": "Statement and Assumptions",
+    "sub_topic": "Identifying Implicit Assumptions Behind Public Notices",
+    "difficulty": "Moderate",
+    "question_en": "Statement: 'Please switch off your mobile phones before entering the examination hall.' — Notice outside a test center.\nAssumptions:\nI. Candidates carrying mobile phones may enter the examination hall.\nII. Switched-on mobile phones can cause disturbance or facilitate unfair means during the exam.",
+    "question_hi": "कथन: 'परीक्षा हॉल में प्रवेश करने से पहले कृपया अपने मोबाइल फोन बंद कर दें।' — एक परीक्षा केंद्र के बाहर सूचना।\nपूर्वधारणाएँ:\nI. मोबाइल फोन ले जाने वाले उम्मीदवार परीक्षा हॉल में प्रवेश कर सकते हैं।\nII. चालू मोबाइल फोन परीक्षा के दौरान व्यवधान उत्पन्न कर सकते हैं या अनुचित साधनों को बढ़ावा दे सकते हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Assumption I is implicit",
+      "B": "Only Assumption II is implicit",
+      "C": "Both Assumptions I and II are implicit",
+      "D": "Neither Assumption I nor II is implicit"
+    },
+    "answer": "C",
+    "explanation": "The notice instructs candidates to switch off phones before entering, which assumes candidates may bring phones inside (I) and that active phones disrupt exam integrity/focus (II). Both are implicit."
+  },
+  {
+    "id": "REA_S01_Q19",
+    "subject": "Reasoning",
+    "topic": "Statement and Conclusion",
+    "sub_topic": "Direct Logical Conclusion from Given Statement",
+    "difficulty": "Moderate",
+    "question_en": "Statement: All those political prisoners were released on bail who had gone to jail for reasons other than political dharnas. Bail was not granted to persons involved in murders.\nConclusions:\nI. No political prisoner had committed murder.\nII. Some politicians were not arrested.",
+    "question_hi": "कथन: उन सभी राजनीतिक बंदियों को जमानत पर रिहा कर दिया गया जो राजनीतिक धरनों के अलावा अन्य कारणों से जेल गए थे। हत्या में शामिल व्यक्तियों को जमानत नहीं दी गई।\nनिष्कर्ष:\nI. किसी भी राजनीतिक बंदी ने हत्या नहीं की थी।\nII. कुछ राजनेताओं को गिरफ्तार नहीं किया गया था।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Since all political prisoners jailed for non-dharna reasons got bail, and murderers never get bail, none of those released political prisoners had committed murder (Conclusion I follows). Conclusion II is outside the scope of the statement."
+  },
+  {
+    "id": "REA_S01_Q20",
+    "subject": "Reasoning",
+    "topic": "Statement and Course of Action",
+    "sub_topic": "Administrative / Civic Problem & Practical Action",
+    "difficulty": "Moderate",
+    "question_en": "Statement: A large number of students in Class 10 of a district school failed in Mathematics in the pre-board examinations.\nCourses of Action:\nI. The school administration should arrange extra remedial coaching classes for weak students before the final board exams.\nII. All students who failed in Mathematics should be expelled from the school immediately.",
+    "question_hi": "कथन: एक जिला विद्यालय की कक्षा 10 के बड़ी संख्या में छात्र प्री-बोर्ड परीक्षाओं में गणित में अनुत्तीर्ण हो गए।\nकार्यवाहियाँ:\nI. विद्यालय प्रशासन को अंतिम बोर्ड परीक्षाओं से पहले कमजोर छात्रों के लिए अतिरिक्त उपचारात्मक (remedial) कोचिंग कक्षाओं की व्यवस्था करनी चाहिए।\nII. गणित में अनुत्तीर्ण होने वाले सभी छात्रों को तुरंत विद्यालय से निष्कासित कर दिया जाना चाहिए।",
+    "image": null,
+    "options": {
+      "A": "Only Course of Action I follows",
+      "B": "Only Course of Action II follows",
+      "C": "Both I and II follow",
+      "D": "Neither I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Arranging remedial classes (I) is a constructive and logical educational remedy, whereas expelling students (II) is extreme and counterproductive."
+  },
+  {
+    "id": "REA_S01_Q21",
+    "subject": "Reasoning",
+    "topic": "Assertion and Reason",
+    "sub_topic": "Scientific / General Truth Assertion-Reason Verification",
+    "difficulty": "Easy",
+    "question_en": "Assertion (A): We feel cooler under a tree than under a tin roof on a hot sunny afternoon.\nReason (R): Leaves of a tree perform transpiration which absorbs heat and cools the surrounding air, whereas tin is a good conductor of heat.",
+    "question_hi": "अभिकथन (A): तेज धूप वाली दोपहर में हमें टिन की छत के नीचे की तुलना में पेड़ के नीचे अधिक ठंडक महसूस होती है।\nकारण (R): पेड़ की पत्तियाँ वाष्पोत्सर्जन (transpiration) करती हैं जो ऊष्मा को अवशोषित करता है और आसपास की हवा को ठंडा करता है, जबकि टिन ऊष्मा का सुचालक है।",
+    "image": null,
+    "options": {
+      "A": "Both A and R are true, and R is the correct explanation of A.",
+      "B": "Both A and R are true, but R is not the correct explanation of A.",
+      "C": "A is true, but R is false.",
+      "D": "A is false, but R is true."
+    },
+    "answer": "A",
+    "explanation": "Both Assertion and Reason are scientifically true, and transpiration + thermal conductivity accurately explain why it feels cooler under a tree."
+  },
+  {
+    "id": "REA_S01_Q22",
+    "subject": "Reasoning",
+    "topic": "Cause and Effect",
+    "sub_topic": "Determining Independent Cause vs Common Cause",
+    "difficulty": "Moderate",
+    "question_en": "Statements:\nI. Heavy unseasonal rainfall lashed the northern districts over the past three days.\nII. Prices of green vegetables in the local markets have risen sharply this week.",
+    "question_hi": "कथन:\nI. पिछले तीन दिनों में उत्तरी जिलों में भारी बेमौसम बारिश हुई है।\nII. इस सप्ताह स्थानीय बाजारों में हरी सब्जियों की कीमतों में तेजी से वृद्धि हुई है।",
+    "image": null,
+    "options": {
+      "A": "Statement I is the cause and Statement II is its effect.",
+      "B": "Statement II is the cause and Statement I is its effect.",
+      "C": "Both statements I and II are independent causes.",
+      "D": "Both statements I and II are effects of some common cause."
+    },
+    "answer": "A",
+    "explanation": "Heavy unseasonal rainfall damages standing vegetable crops and disrupts supply chains, directly causing a sharp rise in vegetable prices."
+  },
+  {
+    "id": "REA_S01_Q23",
+    "subject": "Reasoning",
+    "topic": "Situation Reaction Test",
+    "sub_topic": "Classroom / Workplace Integrity & Quick Decision Making",
+    "difficulty": "Easy",
+    "question_en": "While invigilating an examination hall, you notice a student secretly peeking at a small slip of paper hidden inside their pencil box. As an invigilator, what is the most appropriate immediate action?",
+    "question_hi": "परीक्षा हॉल में निरीक्षण (invigilation) करते समय, आप देखते हैं कि एक छात्र अपने पेंसिल बॉक्स के अंदर छिपी कागज की एक छोटी पर्ची को चुपके से देख रहा है। एक निरीक्षक के रूप में, सबसे उपयुक्त तत्काल कार्रवाई क्या है?",
+    "image": null,
+    "options": {
+      "A": "Ignore the student so that other students are not disturbed.",
+      "B": "Calmly confiscate the slip, report the incident as per exam rules, and allow the exam to continue smoothly.",
+      "C": "Shout loudly at the student in front of the entire hall to set an example.",
+      "D": "Tear the student's answer sheet into pieces on the spot."
+    },
+    "answer": "B",
+    "explanation": "Confiscating the unfair material calmly and following official examination protocol maintains fairness without disrupting other candidates."
+  },
+  {
+    "id": "REA_S01_Q24",
+    "subject": "Reasoning",
+    "topic": "Eligibility Test",
+    "sub_topic": "Multi-Criteria Candidate Selection with Exception Clause",
+    "difficulty": "Hard",
+    "question_en": "Following are the criteria for selecting a Senior Secondary Mathematics Teacher:\nThe candidate must:\n(i) Be a postgraduate in Mathematics with at least 55% marks.\n(ii) Hold a B.Ed. degree from a recognized university.\n(iii) Have at least 3 years of teaching experience at the senior secondary level.\n(iv) Not be more than 35 years of age as on 01.01.2026.\nException: If a candidate fulfills all criteria except (iii), but has scored 75% or above in Postgraduation, the case is referred to the Principal.\n\nCase: Kavita (born on 15.06.1994) holds an M.Sc. in Mathematics with 78% marks and a B.Ed. degree. She has 1 year of teaching experience. What decision should be taken?",
+    "question_hi": "वरिष्ठ माध्यमिक गणित शिक्षक के चयन के लिए निम्नलिखित मानदंड हैं:\nउम्मीदवार को:\n(i) कम से कम 55% अंकों के साथ गणित में स्नातकोत्तर (Postgraduate) होना चाहिए।\n(ii) किसी मान्यता प्राप्त विश्वविद्यालय से बी.एड. (B.Ed.) की डिग्री होनी चाहिए।\n(iii) वरिष्ठ माध्यमिक स्तर पर कम से कम 3 वर्ष का शिक्षण अनुभव होना चाहिए।\n(iv) 01.01.2026 को आयु 35 वर्ष से अधिक नहीं होनी चाहिए।\nअपवाद: यदि कोई उम्मीदवार (iii) को छोड़कर सभी मानदंडों को पूरा करता है, लेकिन स्नातकोत्तर में 75% या उससे अधिक अंक प्राप्त किए हैं, तो मामला प्रधानाचार्य (Principal) को भेजा जाता है।\n\nमामला: कविता (जन्म तिथि 15.06.1994) ने 78% अंकों के साथ गणित में एम.एससी. और बी.एड. की डिग्री प्राप्त की है। उसके पास 1 वर्ष का शिक्षण अनुभव है। क्या निर्णय लिया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "The candidate is to be selected directly.",
+      "B": "The candidate is not to be selected.",
+      "C": "The case is to be referred to the Principal.",
+      "D": "Data is inadequate to take a decision."
+    },
+    "answer": "C",
+    "explanation": "Criteria check: (i) M.Sc. Maths 78% ≥ 55% (Pass); (ii) B.Ed. (Pass); (iii) 1 yr experience < 3 yrs (Fails, but M.Sc. 78% ≥ 75% triggers Exception); (iv) Age on 01.01.2026 = 31 yrs 6 mos ≤ 35 yrs (Pass). Therefore, refer to the Principal."
+  },
+  {
+    "id": "REA_S01_Q25",
+    "subject": "Reasoning",
+    "topic": "Seating Arrangement (Extra Core)",
+    "sub_topic": "Linear Row of 6 Persons Facing North",
+    "difficulty": "Hard",
+    "question_en": "Six friends P, Q, R, S, T, and U are sitting in a straight row facing North. P does not sit at any extreme end. P sits second to the left of U. Only two persons sit between P and R. T sits immediately to the right of R. Q is not an immediate neighbor of U. Who sits at the extreme right end of the row?",
+    "question_hi": "छह मित्र P, Q, R, S, T और U उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। P किसी भी अंतिम छोर पर नहीं बैठा है। P, U के बाएँ दूसरे स्थान पर बैठा है। P और R के बीच केवल दो व्यक्ति बैठे हैं। T, R के ठीक दाएँ बैठा है। Q, U का निकटतम पड़ोसी नहीं है। पंक्ति के अंतिम दाएँ छोर पर कौन बैठा है?",
+    "image": null,
+    "options": {
+      "A": "S",
+      "B": "T",
+      "C": "U",
+      "D": "R"
+    },
+    "answer": "B",
+    "explanation": "Since P is not at an extreme end, place P at seat 2 => U is at seat 4 (P is 2nd left of U). Two persons between P(2) and R => R is at seat 5. T is immediately right of R => T is at seat 6 (extreme right). Since Q is not neighbor of U(4), Q sits at seat 1 and S at seat 3. Order: Q, P, S, U, R, T."
+  },
+  {
+    "id": "REA_S01_Q26",
+    "subject": "Reasoning",
+    "topic": "Dice (Opposite Face Identification)",
+    "sub_topic": "Two Positions of a Single Dice with One Common Face",
+    "difficulty": "Moderate",
+    "question_en": "Two different positions of the same dice are shown (Position I shows faces 3, 5, 2; Position II shows faces 3, 1, 6). Which number will be on the face opposite to the face showing '5'?",
+    "question_hi": "एक ही पासे की दो अलग-अलग स्थितियाँ दर्शाई गई हैं (स्थिति I में फलक 3, 5, 2 दिखाई दे रहे हैं; स्थिति II में फलक 3, 1, 6 दिखाई दे रहे हैं)। '5' दर्शाने वाले फलक के विपरीत फलक पर कौन सी संख्या होगी?",
+    "image": "practice-sets/images/reasoning/reasoning_set_01/REA_S01_Q26.svg",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "4",
+      "D": "6"
+    },
+    "answer": "A",
+    "explanation": "Face '3' is common in both positions. Moving clockwise from 3: Position I -> 3 - 2 - 5; Position II -> 3 - 6 - 1. Comparing corresponding faces: 2 is opposite 6, and 5 is opposite 1.",
+    "imagePrompt": "Clean, high-resolution educational reasoning diagram on a pure white background showing two different positions of a standard six-faced cube/dice side by side, labeled 'Position I' and 'Position II'. Position I shows a 3D isometric cube with top face = '3', front-left face = '5', front-right face = '2'. Position II shows a 3D isometric cube with top face = '3', front-left face = '1', front-right face = '6'. Crisp black outlines, bold black numbers centered on each visible face, minimalist flat vector style suitable for competitive exam Logical Reasoning."
+  },
+  {
+    "id": "REA_S01_Q27",
+    "subject": "Reasoning",
+    "topic": "Mirror Image and Water Image",
+    "sub_topic": "Vertical Mirror Image of Mixed Alphanumeric & Geometric Grid",
+    "difficulty": "Moderate",
+    "question_en": "Select the correct mirror image of the given figure when the mirror is placed at line M-N to the right of the figure.",
+    "question_hi": "जब दर्पण को आकृति के दाईं ओर रेखा M-N पर रखा जाता है, तो दी गई आकृति के सही दर्पण प्रतिबिंब का चयन कीजिए।",
+    "image": "practice-sets/images/reasoning/reasoning_set_01/REA_S01_Q27.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "In a vertical mirror image (left-right reversal), top-right 'R' moves to top-left horizontally flipped, top-left triangle moves to top-right, bottom-right diagonal arrow moves to bottom-left pointing bottom-left, and bottom-left circle moves to bottom-right.",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a main problem figure on the left and a vertical dotted mirror line labeled 'M - N' to its right, followed by four answer options labeled (A), (B), (C), (D). The problem figure is a square box divided into four quadrants: top-left has a shaded black triangle pointing up, top-right has the letter 'R', bottom-left has a small hollow circle, bottom-right has a diagonal arrow pointing towards the bottom-right corner. Option (A): Exact horizontal mirror reflection across vertical line M-N (top-left has horizontally mirrored 'R', top-right has shaded black triangle pointing up, bottom-left has diagonal arrow pointing towards bottom-left corner, bottom-right has small hollow circle). Option (B): Vertical water reflection instead of horizontal mirror reflection. Option (C): Horizontally mirrored 'R' in top-left, but the bottom diagonal arrow still points bottom-right. Option (D): Unmirrored normal letter 'R' in top-left with swapped quadrants. Crisp black lines on pure white background, minimalist flat vector style for competitive exams."
+  },
+  {
+    "id": "REA_S01_Q28",
+    "subject": "Reasoning",
+    "topic": "Embedded Figure",
+    "sub_topic": "Finding Hidden Geometric Pattern in Complex Grid (Rotation Not Allowed)",
+    "difficulty": "Moderate",
+    "question_en": "Select the option figure in which the given Question Figure (X) is embedded (rotation is NOT allowed).",
+    "question_hi": "उस विकल्प आकृति का चयन कीजिए जिसमें दी गई प्रश्न आकृति (X) अंतर्निहित (embedded) है (घुमाने की अनुमति नहीं है)।",
+    "image": "practice-sets/images/reasoning/reasoning_set_01/REA_S01_Q28.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "In Option (A), the top horizontal edge, the diagonal from top-right to bottom-left, the bottom horizontal edge, and the lower half of the right vertical edge form the exact 'Z' shape with the downward tick.",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a 'Question Figure (X)' on the left and four option figures labeled (A), (B), (C), (D) on the right (rotation not allowed). Question Figure (X) is a bold 'Z'-shaped geometric line segment with a small vertical tick extending downward from the bottom-right tip. Option (A): A complex geometric grid made of a rectangle with two diagonals and a central vertical line where the exact 'Z' with the bottom-right downward tick is clearly hidden inside without rotation. Option (B): A hexagon with internal chords that does not contain the vertical tick. Option (C): Two intersecting triangles with no horizontal top/bottom parallel segments. Option (D): A circle inscribed in a square with a cross inside. Crisp black vector lines on pure white background, suitable for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S01_Q29",
+    "subject": "Reasoning",
+    "topic": "Figure Series",
+    "sub_topic": "Clockwise Corner Rotation & Shading Alternation (Text-Described / Visual)",
+    "difficulty": "Hard",
+    "question_en": "A square grid has a black dot that moves one corner clockwise in each step: Step 1 (Top-Left), Step 2 (Top-Right), Step 3 (Bottom-Right), Step 4 (Bottom-Left). Simultaneously, a central arrow rotates 90° anti-clockwise in each step: Step 1 (North), Step 2 (West), Step 3 (South), Step 4 (East). What will be the position of the black dot and the direction of the arrow in Step 6?",
+    "question_hi": "एक वर्गाकार ग्रिड में एक काला बिंदु है जो प्रत्येक चरण में एक कोना दक्षिणावर्त (clockwise) घूमता है: चरण 1 (ऊपरी-बाएँ), चरण 2 (ऊपरी-दाएँ), चरण 3 (निचला-दाएँ), चरण 4 (निचला-बाएँ)। साथ ही, एक केंद्रीय तीर प्रत्येक चरण में 90° वामावर्त (anti-clockwise) घूमता है: चरण 1 (उत्तर), चरण 2 (पश्चिम), चरण 3 (दक्षिण), चरण 4 (पूर्व)। चरण 6 में काले बिंदु की स्थिति और तीर की दिशा क्या होगी?",
+    "image": null,
+    "options": {
+      "A": "Top-Left, North",
+      "B": "Top-Right, West",
+      "C": "Bottom-Right, South",
+      "D": "Bottom-Left, East"
+    },
+    "answer": "B",
+    "explanation": "Both patterns have a period of 4 steps: Step 5 repeats Step 1 (Top-Left, North), and Step 6 repeats Step 2 (Top-Right, West)."
+  },
+  {
+    "id": "REA_S01_Q30",
+    "subject": "Reasoning",
+    "topic": "Venn Diagram (Extra Core)",
+    "sub_topic": "Three-Entity Logical Relationship (Teachers, Women, Mothers)",
+    "difficulty": "Easy",
+    "question_en": "Which of the following statements best describes the logical Venn diagram relationship among: 'Teachers', 'Women', and 'Mothers'?",
+    "question_hi": "निम्नलिखित में से कौन सा कथन 'शिक्षक', 'महिलाएँ' और 'माताएँ' के बीच तार्किक वेन आरेख संबंध का सबसे अच्छा वर्णन करता है?",
+    "image": null,
+    "options": {
+      "A": "Three completely separate non-intersecting circles.",
+      "B": "One circle (Mothers) completely inside a second circle (Women), and a third circle (Teachers) partially intersecting both.",
+      "C": "Three concentric circles one inside another.",
+      "D": "Two separate circles inside one large circle."
+    },
+    "answer": "B",
+    "explanation": "All Mothers are Women (Mothers circle completely inside Women circle), while some Mothers and some Women (as well as some men) are Teachers (Teachers circle intersects both)."
+  }
+]

@@ -1,0 +1,545 @@
+[
+  {
+    "id": "REA_S02_Q01",
+    "subject": "Reasoning",
+    "topic": "Mathematical Operation",
+    "sub_topic": "Interchanging Two Numbers and Two Signs Simultaneously",
+    "difficulty": "Moderate",
+    "question_en": "Which two signs and two numbers should be interchanged to make the following equation mathematically correct?\n20 - 4 × 3 + 12 ÷ 6 = 35",
+    "question_hi": "निम्नलिखित समीकरण को गणितीय रूप से सही बनाने के लिए किन दो चिह्नों और किन दो संख्याओं को आपस में बदला जाना चाहिए?\n20 - 4 × 3 + 12 ÷ 6 = 35",
+    "image": null,
+    "options": {
+      "A": "+ and - ; 4 and 6",
+      "B": "× and ÷ ; 3 and 6",
+      "C": "+ and × ; 12 and 6",
+      "D": "- and ÷ ; 4 and 12"
+    },
+    "answer": "A",
+    "explanation": "Interchanging '+' with '-' and '4' with '6': 20 + 6 × 3 - 12 ÷ 4 = 20 + 18 - 3 = 35."
+  },
+  {
+    "id": "REA_S02_Q02",
+    "subject": "Reasoning",
+    "topic": "Mathematical Operation",
+    "sub_topic": "Inserting Correct Sequence of Mathematical Signs to Balance Equation",
+    "difficulty": "Easy",
+    "question_en": "Select the correct combination of mathematical signs that can sequentially replace the '*' signs and balance the given equation:\n24 * 6 * 3 * 4 * 16",
+    "question_hi": "गणितीय चिह्नों के उस सही संयोजन का चयन कीजिए जो क्रमिक रूप से '*' चिह्नों को प्रतिस्थापित कर दिए गए समीकरण को संतुलित कर सके:\n24 * 6 * 3 * 4 * 16",
+    "image": null,
+    "options": {
+      "A": "÷, ×, +, =",
+      "B": "×, ÷, -, =",
+      "C": "+, -, ×, =",
+      "D": "÷, +, ×, ="
+    },
+    "answer": "A",
+    "explanation": "Substitute Option A (÷, ×, +, =): 24 ÷ 6 × 3 + 4 = 4 × 3 + 4 = 12 + 4 = 16."
+  },
+  {
+    "id": "REA_S02_Q03",
+    "subject": "Reasoning",
+    "topic": "Letters Series",
+    "sub_topic": "Continuous Pattern / Repeated Letter Group Series (a_bc_a_bcda_ccd)",
+    "difficulty": "Moderate",
+    "question_en": "Which sequence of letters when placed sequentially at the blanks in the given letter series will complete it?\nab_d _ bcd a _ c d ab _ d",
+    "question_hi": "अक्षरों का कौन सा अनुक्रम दी गई अक्षर श्रृंखला के रिक्त स्थानों पर क्रमिक रूप से रखने पर इसे पूरा करेगा?\nab_d _ bcd a _ c d ab _ d",
+    "image": null,
+    "options": {
+      "A": "c, a, b, c",
+      "B": "c, b, a, c",
+      "C": "b, a, c, c",
+      "D": "c, a, c, b"
+    },
+    "answer": "A",
+    "explanation": "The repeating block of 4 letters is 'abcd': ab[c]d / [a]bcd / a[b]cd / ab[c]d. Missing letters = c, a, b, c."
+  },
+  {
+    "id": "REA_S02_Q04",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking",
+    "sub_topic": "Reverse English Alphabetical Order — Position from Right End",
+    "difficulty": "Moderate",
+    "question_en": "If the English alphabet is written in reverse order (Z to A), which letter will be 7th to the right of the 15th letter from the left end?",
+    "question_hi": "यदि अंग्रेजी वर्णमाला को विपरीत क्रम (Z से A) में लिखा जाए, तो बाएँ छोर से 15वें अक्षर के दाएँ 7वाँ अक्षर कौन सा होगा?",
+    "image": null,
+    "options": {
+      "A": "D",
+      "B": "E",
+      "C": "F",
+      "D": "G"
+    },
+    "answer": "B",
+    "explanation": "15th from left + 7th to right = 22nd letter from the left end. In the reverse alphabet (Z=1, Y=2, ..., A=26), the 22nd letter from left is (27 - 22) = 5th standard letter = E."
+  },
+  {
+    "id": "REA_S02_Q05",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking/Matching",
+    "sub_topic": "Rearranging Letters of a Word Alphabetically & Counting Unchanged Positions",
+    "difficulty": "Easy",
+    "question_en": "If all the letters of the word 'COMPUTER' are arranged in English alphabetical order from left to right, how many letters will remain at the exact same position as in the original word?",
+    "question_hi": "यदि शब्द 'COMPUTER' के सभी अक्षरों को बाएँ से दाएँ अंग्रेजी वर्णमाला क्रम में व्यवस्थित किया जाए, तो कितने अक्षर मूल शब्द के समान ही स्थान पर बने रहेंगे?",
+    "image": null,
+    "options": {
+      "A": "None",
+      "B": "One",
+      "C": "Two",
+      "D": "Three"
+    },
+    "answer": "C",
+    "explanation": "Original:     C - O - M - P - U - T - E - R\nAlphabetical: C - E - M - O - P - R - T - U\nComparing vertically: 'C' (1st) and 'M' (3rd) remain in their exact original positions. Total = Two."
+  },
+  {
+    "id": "REA_S02_Q06",
+    "subject": "Reasoning",
+    "topic": "Coding-Decoding (Extra Core)",
+    "sub_topic": "Number Value Coding (Sum of Alphabetical Positions × Multiplier)",
+    "difficulty": "Moderate",
+    "question_en": "In a certain code language, 'PEN' is coded as '70' and 'BOOK' is coded as '86'. How will 'PAPER' be coded in that language?",
+    "question_hi": "एक निश्चित कूट भाषा में, 'PEN' को '70' और 'BOOK' को '86' के रूप में कूटबद्ध किया जाता है। उसी भाषा में 'PAPER' को कैसे कूटबद्ध किया जाएगा?",
+    "image": null,
+    "options": {
+      "A": "108",
+      "B": "112",
+      "C": "116",
+      "D": "120"
+    },
+    "answer": "B",
+    "explanation": "PEN = (16 + 5 + 14) × 2 = 35 × 2 = 70. BOOK = (2 + 15 + 15 + 11) × 2 = 43 × 2 = 86. PAPER = (16 + 1 + 16 + 5 + 18) × 2 = 56 × 2 = 112."
+  },
+  {
+    "id": "REA_S02_Q07",
+    "subject": "Reasoning",
+    "topic": "Direction and Distance",
+    "sub_topic": "Rotation of Facing Direction (Clockwise & Anti-Clockwise Angles)",
+    "difficulty": "Easy",
+    "question_en": "Suman is facing North-West. She turns 90° clockwise, then 180° anti-clockwise, and finally another 90° anti-clockwise. Which direction is she facing now?",
+    "question_hi": "सुमन उत्तर-पश्चिम (North-West) की ओर मुख करके खड़ी है। वह 90° दक्षिणावर्त (clockwise) घूमती है, फिर 180° वामावर्त (anti-clockwise) घूमती है, और अंत में फिर से 90° वामावर्त घूमती है। अब वह किस दिशा की ओर मुख करके खड़ी है?",
+    "image": null,
+    "options": {
+      "A": "North-East",
+      "B": "South-East",
+      "C": "South-West",
+      "D": "North-West"
+    },
+    "answer": "B",
+    "explanation": "Net rotation = 90° CW - 180° ACW - 90° ACW = 180° Anti-Clockwise. Opposite of North-West is South-East."
+  },
+  {
+    "id": "REA_S02_Q08",
+    "subject": "Reasoning",
+    "topic": "Blood Relation",
+    "sub_topic": "Coded Blood Relation Expression Evaluation (A + B × C - D)",
+    "difficulty": "Hard",
+    "question_en": "Read the following information carefully:\n'A + B' means 'A is the father of B'\n'A - B' means 'A is the sister of B'\n'A × B' means 'A is the husband of B'\n'A ÷ B' means 'A is the mother of B'\n\nIf 'P ÷ Q + R - S', how is P related to S?",
+    "question_hi": "निम्नलिखित जानकारी को ध्यानपूर्वक पढ़ें:\n'A + B' का अर्थ है 'A, B का पिता है'\n'A - B' का अर्थ है 'A, B की बहन है'\n'A × B' का अर्थ है 'A, B का पति है'\n'A ÷ B' का अर्थ है 'A, B की माता है'\n\nयदि 'P ÷ Q + R - S' है, तो P, S से किस प्रकार संबंधित है?",
+    "image": null,
+    "options": {
+      "A": "Mother",
+      "B": "Paternal Grandmother",
+      "C": "Maternal Grandmother",
+      "D": "Aunt"
+    },
+    "answer": "B",
+    "explanation": "P ÷ Q => P is mother of Q. Q + R => Q is father of R. R - S => R is sister of S (so Q is also father of S). Therefore, P is the mother of S's father, i.e., Paternal Grandmother."
+  },
+  {
+    "id": "REA_S02_Q09",
+    "subject": "Reasoning",
+    "topic": "Ranking and Order",
+    "sub_topic": "Interchanging Positions of Two Persons in a Row (New Rank & Total)",
+    "difficulty": "Moderate",
+    "question_en": "In a row of boys, Rahul is 10th from the left and Karan is 9th from the right. When they interchange their positions, Rahul becomes 15th from the left. How many boys are there in the row?",
+    "question_hi": "लड़कों की एक पंक्ति में, राहुल बाएँ से 10वें स्थान पर है और करण दाएँ से 9वें स्थान पर है। जब वे अपना स्थान आपस में बदल लेते हैं, तो राहुल बाएँ से 15वें स्थान पर आ जाता है। पंक्ति में कुल कितने लड़के हैं?",
+    "image": null,
+    "options": {
+      "A": "22",
+      "B": "23",
+      "C": "24",
+      "D": "25"
+    },
+    "answer": "B",
+    "explanation": "Rahul's new position (15th from left) is Karan's old position (9th from right). Total boys = 15 + 9 - 1 = 23."
+  },
+  {
+    "id": "REA_S02_Q10",
+    "subject": "Reasoning",
+    "topic": "Coded Inequality",
+    "sub_topic": "Direct Inequality with Either-Or Complementary Pair",
+    "difficulty": "Hard",
+    "question_en": "Statements: M ≥ N = O ≤ P < Q\nConclusions:\nI. P > N\nII. P = N",
+    "question_hi": "कथन: M ≥ N = O ≤ P < Q\nनिष्कर्ष:\nI. P > N\nII. P = N",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Either Conclusion I or II follows",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "C",
+    "explanation": "From N = O ≤ P, we get N ≤ P (meaning P ≥ N). Neither P > N nor P = N is individually certain, but together they exhaust all possibilities, forming an Either-Or case."
+  },
+  {
+    "id": "REA_S02_Q11",
+    "subject": "Reasoning",
+    "topic": "Classification (Odd one Out)",
+    "sub_topic": "Letter Cluster Vowel-Consonant / Position Gap Odd One Out",
+    "difficulty": "Easy",
+    "question_en": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the odd one out.",
+    "question_hi": "चार अक्षर-समूह दिए गए हैं, जिनमें से तीन किसी न किसी रूप में एक जैसे हैं और एक भिन्न है। विषम का चयन कीजिए।",
+    "image": null,
+    "options": {
+      "A": "AZ",
+      "B": "BY",
+      "C": "CX",
+      "D": "DS"
+    },
+    "answer": "D",
+    "explanation": "AZ (1+26=27), BY (2+25=27), and CX (3+24=27) are opposite letter pairs in the English alphabet, whereas DS (4+19=23) is not."
+  },
+  {
+    "id": "REA_S02_Q12",
+    "subject": "Reasoning",
+    "topic": "Analogy",
+    "sub_topic": "Number Set Analogy ((a, b, c) Relationship)",
+    "difficulty": "Moderate",
+    "question_en": "Select the option in which the numbers are related in the same way as are the numbers of the following set:\n(4, 9, 25)",
+    "question_hi": "उस विकल्प का चयन कीजिए जिसमें संख्याएँ उसी प्रकार संबंधित हैं जिस प्रकार निम्नलिखित समुच्चय की संख्याएँ संबंधित हैं:\n(4, 9, 25)",
+    "image": null,
+    "options": {
+      "A": "(9, 16, 36)",
+      "B": "(9, 25, 49)",
+      "C": "(25, 36, 64)",
+      "D": "(36, 49, 81)"
+    },
+    "answer": "B",
+    "explanation": "(4, 9, 25) = (2², 3², 5²), which are squares of three consecutive prime numbers. Similarly, (9, 25, 49) = (3², 5², 7²) are squares of three consecutive prime numbers."
+  },
+  {
+    "id": "REA_S02_Q13",
+    "subject": "Reasoning",
+    "topic": "Inserting the Missing Character",
+    "sub_topic": "Circle / Cross-Quadrant Number Puzzle",
+    "difficulty": "Moderate",
+    "question_en": "Find the missing number in the third set following the same logic as the first two sets:\nSet 1: Top = 4, Bottom = 3, Left = 5, Right = 2 -> Center = 26\nSet 2: Top = 6, Bottom = 4, Left = 3, Right = 5 -> Center = 38\nSet 3: Top = 7, Bottom = 5, Left = 4, Right = 6 -> Center = ?",
+    "question_hi": "पहले दो समुच्चयों के समान तर्क का अनुसरण करते हुए तीसरे समुच्चय में लुप्त संख्या ज्ञात कीजिए:\nसमुच्चय 1: ऊपर = 4, नीचे = 3, बाएँ = 5, दाएँ = 2 -> केंद्र = 26\nसमुच्चय 2: ऊपर = 6, नीचे = 4, बाएँ = 3, दाएँ = 5 -> केंद्र = 38\nसमुच्चय 3: ऊपर = 7, नीचे = 5, बाएँ = 4, दाएँ = 6 -> केंद्र = ?",
+    "image": null,
+    "options": {
+      "A": "54",
+      "B": "58",
+      "C": "60",
+      "D": "62"
+    },
+    "answer": "B",
+    "explanation": "Logic: (Top × Left) + (Bottom × Right) = Center. Set 1: (4×5) + (3×2) = 26; Set 2: (6×3) + (4×5) = 38; Set 3: (7×4) + (5×6) = 28 + 30 = 58."
+  },
+  {
+    "id": "REA_S02_Q14",
+    "subject": "Reasoning",
+    "topic": "Time Sequence Test",
+    "sub_topic": "Clock Hands Angle Calculation at a Given Time",
+    "difficulty": "Moderate",
+    "question_en": "What is the smaller angle between the hour hand and the minute hand of a clock when the time is 4:20?",
+    "question_hi": "जब घड़ी में 4:20 का समय होता है, तो घंटे की सुई और मिनट की सुई के बीच का छोटा कोण क्या होता है?",
+    "image": null,
+    "options": {
+      "A": "0°",
+      "B": "10°",
+      "C": "15°",
+      "D": "20°"
+    },
+    "answer": "B",
+    "explanation": "Angle = |30H - (11/2)M| = |30(4) - (11/2)(20)| = |120 - 110| = 10°."
+  },
+  {
+    "id": "REA_S02_Q15",
+    "subject": "Reasoning",
+    "topic": "Syllogism",
+    "sub_topic": "Three Statements (All + No + Some) with Two Conclusions",
+    "difficulty": "Moderate",
+    "question_en": "Statements:\n1. All books are pages.\n2. No page is a cover.\n3. Some covers are plastic.\nConclusions:\nI. No book is a cover.\nII. Some plastic are not pages.",
+    "question_hi": "कथन:\n1. सभी पुस्तकें पृष्ठ हैं।\n2. कोई भी पृष्ठ आवरण (cover) नहीं है।\n3. कुछ आवरण प्लास्टिक हैं।\nनिष्कर्ष:\nI. कोई भी पुस्तक आवरण नहीं है।\nII. कुछ प्लास्टिक पृष्ठ नहीं हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "C",
+    "explanation": "All books are inside pages, and no page is a cover => No book is a cover (I follows). The part of plastic that is cover cannot be page => Some plastic are not pages (II follows)."
+  },
+  {
+    "id": "REA_S02_Q16",
+    "subject": "Reasoning",
+    "topic": "Deriving Conclusion",
+    "sub_topic": "Evaluating Degree of Truth (Definitely True / Probably True / False)",
+    "difficulty": "Moderate",
+    "question_en": "Passage: 'Solar energy installation costs have dropped by 45% over the last five years, prompting several state governments to offer 30% subsidies for rooftop solar panels on residential houses.'\nBased on this passage, the statement 'Residential electricity bills are expected to decrease for households adopting rooftop solar panels' is:",
+    "question_hi": "गद्यांश: 'पिछले पाँच वर्षों में सौर ऊर्जा स्थापना लागत में 45% की गिरावट आई है, जिससे कई राज्य सरकारों ने आवासीय घरों की छतों पर सौर पैनलों के लिए 30% सब्सिडी की पेशकश की है।'\nइस गद्यांश के आधार पर, यह कथन कि 'छत पर सौर पैनल अपनाने वाले परिवारों के आवासीय बिजली बिलों में कमी आने की उम्मीद है', है:",
+    "image": null,
+    "options": {
+      "A": "Definitely True",
+      "B": "Probably True",
+      "C": "Definitely False",
+      "D": "Data Inadequate"
+    },
+    "answer": "B",
+    "explanation": "While the passage mentions lower installation costs and subsidies (not electricity bills explicitly), generating rooftop solar power logically implies reduced grid electricity bills, making it 'Probably True'."
+  },
+  {
+    "id": "REA_S02_Q17",
+    "subject": "Reasoning",
+    "topic": "Statement and Arguments",
+    "sub_topic": "Evaluating Strong vs Weak Arguments on Workplace / Education Policy",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Should continuous internal assessment carry 50% weightage in university degree examinations?\nArguments:\nI. Yes, continuous assessment reduces year-end exam stress and encourages regular study habits throughout the semester.\nII. No, because my cousin failed an internal viva last year.",
+    "question_hi": "कथन: क्या विश्वविद्यालय की डिग्री परीक्षाओं में सतत आंतरिक मूल्यांकन (continuous internal assessment) का भारांक 50% होना चाहिए?\nतर्क:\nI. हाँ, सतत मूल्यांकन वर्ष के अंत के परीक्षा तनाव को कम करता है और पूरे सेमेस्टर में नियमित अध्ययन की आदतों को प्रोत्साहित करता है।\nII. नहीं, क्योंकि मेरा चचेरा भाई पिछले साल आंतरिक मौखिक परीक्षा (viva) में फेल हो गया था।",
+    "image": null,
+    "options": {
+      "A": "Only Argument I is strong",
+      "B": "Only Argument II is strong",
+      "C": "Both Arguments I and II are strong",
+      "D": "Neither Argument I nor II is strong"
+    },
+    "answer": "A",
+    "explanation": "Argument I presents a solid pedagogical reason, whereas Argument II is based on an irrelevant personal anecdote (weak argument)."
+  },
+  {
+    "id": "REA_S02_Q18",
+    "subject": "Reasoning",
+    "topic": "Statement and Assumptions",
+    "sub_topic": "Implicit Assumptions in Advertisements & Appeals",
+    "difficulty": "Easy",
+    "question_en": "Statement: 'Use Eco-Fresh organic fertilizers to double your vegetable yield naturally.' — An advertisement.\nAssumptions:\nI. Farmers and gardeners are interested in increasing their vegetable yield.\nII. People prefer natural/organic farming inputs.",
+    "question_hi": "कथन: 'अपनी सब्जियों की पैदावार को प्राकृतिक रूप से दोगुना करने के लिए इको-फ्रेश जैविक उर्वरकों का उपयोग करें।' — एक विज्ञापन।\nपूर्वधारणाएँ:\nI. किसान और माली अपनी सब्जियों की पैदावार बढ़ाने में रुचि रखते हैं।\nII. लोग प्राकृतिक/जैविक खेती के साधनों को पसंद करते हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Assumption I is implicit",
+      "B": "Only Assumption II is implicit",
+      "C": "Both Assumptions I and II are implicit",
+      "D": "Neither Assumption I nor II is implicit"
+    },
+    "answer": "C",
+    "explanation": "Advertisements highlight benefits ('double yield' and 'naturally') assuming the target audience desires both outcomes. Both I and II are implicit."
+  },
+  {
+    "id": "REA_S02_Q19",
+    "subject": "Reasoning",
+    "topic": "Statement and Conclusion",
+    "sub_topic": "Conditional / Universal Quantifier Logical Conclusion",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Every library in the city has a digital catalog, and all digital catalogs are updated every Monday.\nConclusions:\nI. Some libraries in the city do not update their catalogs on Monday.\nII. Any user visiting a city library on Tuesday will find a catalog updated the previous day.",
+    "question_hi": "कथन: शहर के प्रत्येक पुस्तकालय में एक डिजिटल कैटलॉग है, और सभी डिजिटल कैटलॉग प्रत्येक सोमवार को अपडेट किए जाते हैं।\nनिष्कर्ष:\nI. शहर के कुछ पुस्तकालय सोमवार को अपने कैटलॉग अपडेट नहीं करते हैं।\nII. मंगलवार को शहर के किसी भी पुस्तकालय में जाने वाले उपयोगकर्ता को पिछले दिन अपडेट किया गया कैटलॉग मिलेगा।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "B",
+    "explanation": "Conclusion I directly contradicts 'Every library... updated every Monday'. Since every digital catalog is updated every Monday, on Tuesday it was updated the previous day (Conclusion II follows)."
+  },
+  {
+    "id": "REA_S02_Q20",
+    "subject": "Reasoning",
+    "topic": "Statement and Course of Action",
+    "sub_topic": "Public Health / Infrastructure Emergency Action",
+    "difficulty": "Easy",
+    "question_en": "Statement: Several cases of water-borne diseases have been reported in Ward No. 12 over the past week.\nCourses of Action:\nI. The municipal corporation should immediately inspect and chlorinate the drinking water supply pipelines in Ward No. 12.\nII. Free medical camps and ORS packets should be arranged for affected residents.",
+    "question_hi": "कथन: पिछले एक सप्ताह में वार्ड नंबर 12 में जलजनित रोगों के कई मामले सामने आए हैं।\nकार्यवाहियाँ:\nI. नगर निगम को तुरंत वार्ड नंबर 12 में पेयजल आपूर्ति पाइपलाइनों का निरीक्षण करना चाहिए और क्लोरीनीकरण करना चाहिए।\nII. प्रभावित निवासियों के लिए निःशुल्क चिकित्सा शिविर और ओआरएस (ORS) पैकेट की व्यवस्था की जानी चाहिए।",
+    "image": null,
+    "options": {
+      "A": "Only Course of Action I follows",
+      "B": "Only Course of Action II follows",
+      "C": "Both I and II follow",
+      "D": "Neither I nor II follows"
+    },
+    "answer": "C",
+    "explanation": "Both preventive action (pipeline inspection/chlorination) and immediate relief (medical camps/ORS) are practical and necessary."
+  },
+  {
+    "id": "REA_S02_Q21",
+    "subject": "Reasoning",
+    "topic": "Assertion and Reason",
+    "sub_topic": "Geographical / Environmental Assertion-Reason",
+    "difficulty": "Easy",
+    "question_en": "Assertion (A): Mountain peaks like Shimla and Ooty are much cooler than plains like Delhi and Chennai even during peak summer.\nReason (R): Air temperature generally decreases with an increase in altitude above sea level (Normal Lapse Rate).",
+    "question_hi": "अभिकथन (A): शिमला और ऊटी जैसे पर्वतीय स्थल भीषण गर्मी के दौरान भी दिल्ली और चेन्नई जैसे मैदानी इलाकों की तुलना में बहुत ठंडे होते हैं।\nकारण (R): समुद्र तल से ऊँचाई बढ़ने के साथ वायु का तापमान सामान्यतः घटता है (सामान्य ताप ह्रास दर)।",
+    "image": null,
+    "options": {
+      "A": "Both A and R are true, and R is the correct explanation of A.",
+      "B": "Both A and R are true, but R is not the correct explanation of A.",
+      "C": "A is true, but R is false.",
+      "D": "A is false, but R is true."
+    },
+    "answer": "A",
+    "explanation": "Both statements are true, and the decrease of temperature with altitude (roughly 6.5°C per 1,000 m) explains why hill stations are cooler."
+  },
+  {
+    "id": "REA_S02_Q22",
+    "subject": "Reasoning",
+    "topic": "Cause and Effect",
+    "sub_topic": "Two Effects of a Common Underlying Cause",
+    "difficulty": "Moderate",
+    "question_en": "Statements:\nI. The Reserve Bank of India reduced the repo rate by 50 basis points this quarter.\nII. Commercial banks have lowered their home loan and car loan interest rates.",
+    "question_hi": "कथन:\nI. भारतीय रिजर्व बैंक ने इस तिमाही में रेपो दर में 50 आधार अंकों की कमी की है।\nII. वाणिज्यिक बैंकों ने अपनी होम लोन और कार लोन की ब्याज दरें कम कर दी हैं।",
+    "image": null,
+    "options": {
+      "A": "Statement I is the cause and Statement II is its effect.",
+      "B": "Statement II is the cause and Statement I is its effect.",
+      "C": "Both statements I and II are independent causes.",
+      "D": "Both statements I and II are effects of some common cause."
+    },
+    "answer": "A",
+    "explanation": "When the RBI cuts the repo rate (borrowing cost for banks), commercial banks pass on the lower cost by reducing retail loan interest rates."
+  },
+  {
+    "id": "REA_S02_Q23",
+    "subject": "Reasoning",
+    "topic": "Situation Reaction Test",
+    "sub_topic": "Handling a Shy / Hesitant Student in Classroom Participation",
+    "difficulty": "Easy",
+    "question_en": "You notice that a bright student in your class never raises their hand to answer questions due to fear of making mistakes in front of peers. What is your best pedagogical response?",
+    "question_hi": "आप देखते हैं कि आपकी कक्षा का एक मेधावी छात्र साथियों के सामने गलती करने के डर से प्रश्नों का उत्तर देने के लिए कभी हाथ नहीं उठाता है। आपकी सबसे अच्छी शैक्षणिक प्रतिक्रिया क्या है?",
+    "image": null,
+    "options": {
+      "A": "Force the student to stand up and answer the toughest question immediately.",
+      "B": "Start by asking the student simple, open-ended questions, praise their effort warmly, and build a supportive classroom culture where mistakes are treated as learning steps.",
+      "C": "Complain to their parents that the child is overly shy and non-cooperative.",
+      "D": "Stop asking that student any questions for the rest of the academic year."
+    },
+    "answer": "B",
+    "explanation": "Scaffolding confidence with low-stakes questions and normalizing mistakes creates psychological safety and encourages active participation."
+  },
+  {
+    "id": "REA_S02_Q24",
+    "subject": "Reasoning",
+    "topic": "Eligibility Test",
+    "sub_topic": "Multi-Criteria Selection with Missing Data / Direct Rejection",
+    "difficulty": "Moderate",
+    "question_en": "Criteria for appointing a School Librarian:\n(i) Bachelor's degree in Library Science (B.Lib.) with at least 60% marks.\n(ii) Diploma in Computer Applications.\n(iii) At least 2 years of experience in a school or college library.\n(iv) Age between 24 and 32 years as on 01.07.2026.\nException: If a candidate lacks (iii) but holds a Master's degree in Library Science (M.Lib.), the case is referred to the Selection Committee.\n\nCase: Rajesh (aged 28 years) has a B.Lib. degree with 65% marks and a Diploma in Computer Applications. He has no prior work experience and does not hold an M.Lib. degree. What decision should be taken?",
+    "question_hi": "स्कूल लाइब्रेरियन की नियुक्ति के मानदंड:\n(i) कम से कम 60% अंकों के साथ पुस्तकालय विज्ञान में स्नातक (B.Lib.) डिग्री।\n(ii) कंप्यूटर एप्लीकेशन में डिप्लोमा।\n(iii) किसी स्कूल या कॉलेज पुस्तकालय में कम से कम 2 वर्ष का अनुभव।\n(iv) 01.07.2026 को आयु 24 से 32 वर्ष के बीच होनी चाहिए।\nअपवाद: यदि किसी उम्मीदवार के पास (iii) नहीं है लेकिन उसके पास पुस्तकालय विज्ञान में स्नातकोत्तर (M.Lib.) डिग्री है, तो मामला चयन समिति को भेजा जाता है।\n\nमामला: राजेश (आयु 28 वर्ष) के पास 65% अंकों के साथ B.Lib. की डिग्री और कंप्यूटर एप्लीकेशन में डिप्लोमा है। उसके पास कोई पूर्व कार्य अनुभव नहीं है और उसके पास M.Lib. की डिग्री भी नहीं है। क्या निर्णय लिया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "The candidate is to be selected.",
+      "B": "The candidate is NOT to be selected.",
+      "C": "The case is to be referred to the Selection Committee.",
+      "D": "Data is inadequate."
+    },
+    "answer": "B",
+    "explanation": "Rajesh fails criterion (iii) (no experience) and also fails the exception condition (no M.Lib. degree). Hence, he is not to be selected."
+  },
+  {
+    "id": "REA_S02_Q25",
+    "subject": "Reasoning",
+    "topic": "Seating Arrangement (Extra Core)",
+    "sub_topic": "Circular Table of 6 Persons Facing Center",
+    "difficulty": "Hard",
+    "question_en": "Six colleagues A, B, C, D, E, and F are sitting around a circular table facing the center. B sits immediately to the right of A. D sits opposite to A. C is an immediate neighbor of both B and D. E is not an immediate neighbor of A. Who sits immediately to the left of A?",
+    "question_hi": "छह सहकर्मी A, B, C, D, E और F केंद्र की ओर मुख करके एक वृत्ताकार मेज के चारों ओर बैठे हैं। B, A के ठीक दाएँ बैठा है। D, A के विपरीत बैठा है। C, B और D दोनों का निकटतम पड़ोसी है। E, A का निकटतम पड़ोसी नहीं है। A के ठीक बाएँ कौन बैठा है?",
+    "image": null,
+    "options": {
+      "A": "E",
+      "B": "F",
+      "C": "C",
+      "D": "B"
+    },
+    "answer": "B",
+    "explanation": "Number seats 1 to 6 clockwise: Place A at 1 => D (opposite A) is at 4. Facing center, right is anti-clockwise: B is at 6 (immediately right of A). C is between B(6) and D(4), so C is at 5. Since E is not neighbor of A(1), E sits at 3 and F sits at 2 (immediately left of A)."
+  },
+  {
+    "id": "REA_S02_Q26",
+    "subject": "Reasoning",
+    "topic": "Dice (Opposite Face Identification)",
+    "sub_topic": "Two Positions of a Single Dice with Two Common Faces",
+    "difficulty": "Easy",
+    "question_en": "Two positions of the same dice are shown (Position I shows faces 4, 2, 6; Position II shows faces 2, 6, 5). Which number is on the face opposite to '4'?",
+    "question_hi": "एक ही पासे की दो स्थितियाँ दर्शाई गई हैं (स्थिति I में फलक 4, 2, 6 दिखाई दे रहे हैं; स्थिति II में फलक 2, 6, 5 दिखाई दे रहे हैं)। '4' के विपरीत फलक पर कौन सी संख्या है?",
+    "image": "practice-sets/images/reasoning/reasoning_set_02/REA_S02_Q26.svg",
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "When two faces ('2' and '6') are common in both positions of the same dice, the remaining two faces ('4' and '5') are definitely opposite to each other.",
+    "imagePrompt": "Clean, high-resolution educational reasoning diagram on a pure white background showing two different positions of a standard six-faced dice side by side, labeled 'Position I' and 'Position II'. Position I shows a 3D isometric cube with top face = '4', front-left face = '2', front-right face = '6'. Position II shows a 3D isometric cube with top face = '2', front-left face = '6', front-right face = '5'. Crisp black outlines, bold black numbers centered on each visible face, minimalist flat vector style suitable for competitive exam Logical Reasoning."
+  },
+  {
+    "id": "REA_S02_Q27",
+    "subject": "Reasoning",
+    "topic": "Mirror Image and Water Image",
+    "sub_topic": "Horizontal Water Image of Word + Geometric Symbols",
+    "difficulty": "Moderate",
+    "question_en": "Select the correct water image of the given combination when the water surface is placed horizontally at line X-Y below the figure.",
+    "question_hi": "जब जल सतह को आकृति के नीचे रेखा X-Y पर क्षैतिज रूप से रखा जाता है, तो दिए गए संयोजन के सही जल प्रतिबिंब (water image) का चयन कीजिए।",
+    "image": "practice-sets/images/reasoning/reasoning_set_02/REA_S02_Q27.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "In a water image, top and bottom flip vertically while left-to-right order remains unchanged: 'TEACH' flips upside-down in place, the top triangle moves to the bottom pointing down, and the bottom circle moves to the top.",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a main problem figure on the top and a horizontal dotted water line labeled 'X - Y' directly below it, followed by four answer options labeled (A), (B), (C), (D). The problem figure is a horizontal rectangular bar containing the word 'TEACH' in bold black uppercase letters, with a small solid black triangle pointing UP above the letter 'A' and a small hollow circle below the letter 'H'. Option (A): Exact vertical water reflection across horizontal line X-Y (letters 'TEACH' vertically upside-down, the black triangle is now at the bottom pointing DOWN below 'A', and the hollow circle is now at the top above 'H'). Option (B): Horizontal mirror reflection (reversed left-to-right 'HCAET') instead of vertical water reflection. Option (C): Letters vertically upside-down, but the black triangle still points UP. Option (D): Only 'T' and 'H' are inverted while 'EAC' remain upright. Crisp black lines on pure white background, minimalist flat vector style for competitive exams."
+  },
+  {
+    "id": "REA_S02_Q28",
+    "subject": "Reasoning",
+    "topic": "Figure Series",
+    "sub_topic": "4-Quadrant Triangle Shading & Dot Movement Series",
+    "difficulty": "Moderate",
+    "question_en": "Select the figure from the options that will replace the question mark (?) to complete the given figure series.",
+    "question_hi": "विकल्पों में से उस आकृति का चयन कीजिए जो दी गई आकृति श्रृंखला को पूरा करने के लिए प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगी।",
+    "image": "practice-sets/images/reasoning/reasoning_set_02/REA_S02_Q28.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "The black shaded triangle moves 1 step clockwise per figure (Top -> Right -> Bottom -> Left -> Top), and the dot moves 2 steps clockwise per figure (Right -> Left -> Top -> Bottom -> Right), matching Option (A).",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing four problem boxes in a row labeled 'Figure 1', 'Figure 2', 'Figure 3', 'Figure 4', followed by a question mark box '?' and four option boxes labeled (A), (B), (C), (D). Each box is a square divided by two diagonals into 4 triangles (Top, Right, Bottom, Left): Figure 1: Top triangle is shaded black, and a small dot is in the Right triangle. Figure 2: Right triangle is shaded black, and the small dot is in the Left triangle. Figure 3: Bottom triangle is shaded black, and the small dot is in the Top triangle. Figure 4: Left triangle is shaded black, and the small dot is in the Bottom triangle. Option (A): Top triangle is shaded black, and the small dot is in the Right triangle (completing the cycle). Option (B): Top triangle is shaded black, and the small dot is in the Left triangle. Option (C): Right triangle is shaded black, and the small dot is in the Top triangle. Option (D): Bottom triangle is shaded black, and the small dot is in the Right triangle. Crisp black outlines, minimalist flat vector style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S02_Q29",
+    "subject": "Reasoning",
+    "topic": "Paper Folding & Cutting (Extra Visual)",
+    "sub_topic": "Quarter-Folded Square Paper with Corner & Center Punch",
+    "difficulty": "Moderate",
+    "question_en": "A square sheet of paper is folded along its vertical midline from right to left, and then folded along its horizontal midline from top to bottom to form a quarter-square. One circular hole is punched near the center-folded corner (the exact center of the original sheet) and one triangular cut is made along the outer vertical edge. When unfolded completely, how many circular holes and triangular cuts will appear on the paper?",
+    "question_hi": "कागज की एक वर्गाकार शीट को उसकी ऊर्ध्वाधर मध्य रेखा के अनुदिश दाएँ से बाएँ मोड़ा जाता है, और फिर एक चौथाई वर्ग बनाने के लिए ऊपर से नीचे की ओर क्षैतिज मध्य रेखा के अनुदिश मोड़ा जाता है। केंद्र-मुड़े हुए कोने (मूल शीट के ठीक केंद्र) के पास एक वृत्ताकार छेद किया जाता है और बाहरी ऊर्ध्वाधर किनारे पर एक त्रिकोणीय कट लगाया जाता है। पूरी तरह खोलने पर कागज पर कितने वृत्ताकार छेद और त्रिकोणीय कट दिखाई देंगे?",
+    "image": null,
+    "options": {
+      "A": "1 circular hole and 2 triangular cuts",
+      "B": "4 circular holes and 2 triangular cuts",
+      "C": "4 circular holes and 4 triangular cuts",
+      "D": "2 circular holes and 4 triangular cuts"
+    },
+    "answer": "B",
+    "explanation": "A hole punched near (not touching) the center-folded corner unfolds across all 4 layers into 4 circular holes. A cut on the outer vertical edge (which is only 2 layers thick on the left edge) unfolds into 2 symmetric triangular cuts."
+  },
+  {
+    "id": "REA_S02_Q30",
+    "subject": "Reasoning",
+    "topic": "Cube & Cuboid Painting (Extra Core)",
+    "sub_topic": "Painted Cube Cut into Smaller Cubes — Counting Cubes with 2 Faces Painted",
+    "difficulty": "Easy",
+    "question_en": "A solid cube of side 4 cm is painted red on all its faces and then cut into smaller cubes of side 1 cm each. How many smaller cubes have exactly TWO faces painted red?",
+    "question_hi": "4 सेमी भुजा वाले एक ठोस घन के सभी फलकों को लाल रंग से रंगा जाता है और फिर इसे 1 सेमी भुजा वाले छोटे घनों में काटा जाता है। ऐसे कितने छोटे घन हैं जिनके ठीक दो फलक लाल रंग से रंगे हुए हैं?",
+    "image": null,
+    "options": {
+      "A": "12",
+      "B": "24",
+      "C": "36",
+      "D": "48"
+    },
+    "answer": "B",
+    "explanation": "n = 4 / 1 = 4. Cubes with 2 faces painted lie along the 12 edges (excluding corners) = 12 × (n - 2) = 12 × (4 - 2) = 24."
+  }
+]

@@ -54,9 +54,9 @@ Har set ke images is separate, subject/set-wise folder mein rakhein:
 
 Ya PNG/JPG file use karein. Question ke `image` field mein uska repository-relative path, jaise `practice-sets/images/reasoning/set_01/Q01.png`, rakhein. Visual ka original description `imagePrompt` mein rakh sakte hain. Image ki zaroorat na ho to `"image": null` rakhein.
 
-Aptitude sets ke `image` fields mein jo chart prompts diye gaye the, sync script unse 15 reusable, labeled SVG charts banati hai aur prompt ko `imagePrompt` mein preserve karti hai. Chart question ke saath image path attach hota hai. Future mein naye supported bar, grouped/stacked-bar, line, dual-line, aur pie chart prompts bhi isi tarah render honge. Reasoning jaise custom figure ko apne image tool se banakar upar wale folder mein rakhein aur `image` path manually set karein; script unsupported prompt ko chupchaap skip karne ke bajay error batati hai.
+Aptitude sets ke chart prompts se sync script 15 reusable, labeled SVG charts banati hai. Reasoning sets ke supported dice, cube-net, mirror/water-image, embedded-figure, figure-series, analogy, paper-folding, classification, completion, aur counting-diagram prompts se set-wise SVG diagrams bante hain. Dono ke original prompts `imagePrompt` mein preserve hote hain. Naye reasoning prompt format ko renderer support na kare to script clear error degi; us case mein diagram manually banakar upar wale folder mein rakhein aur `image` field mein local path set karein.
 
-Naye ya edit kiye sets ke baad catalog aur prompt-based chart images update karein:
+Naye ya edit kiye sets ke baad catalog aur prompt-based SVG images update karein:
 
 ```cmd
 python scripts\sync_practice_sets.py

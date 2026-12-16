@@ -66,8 +66,11 @@ const Results = (() => {
       const questionText = q._questionHtml
         ? UI.sanitizeQuestionHtml(q._questionHtml)
         : UI.esc(q.question);
+      const imageAlt = UI.esc(q._chapterName
+        ? `Question diagram for ${q._chapterName}`
+        : 'Question chart or diagram');
       const image = q.image
-        ? `<figure class="review-visual"><img src="${UI.esc(q.image)}" alt="Question chart or diagram" loading="lazy"></figure>`
+        ? `<figure class="review-visual"><img src="${UI.esc(q.image)}" alt="${imageAlt}" loading="lazy"></figure>`
         : q._imagePrompt
           ? `<details class="review-image-prompt"><summary>Image description</summary><p>${UI.esc(q._imagePrompt)}</p></details>`
           : '';

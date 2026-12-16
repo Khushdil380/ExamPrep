@@ -107,6 +107,13 @@
 .review-image-prompt summary { cursor: pointer; font-weight: 600; }
 .review-image-prompt p { margin-top: 6px; line-height: 1.5; }
 
+@media (max-width: 600px) {
+  .question-visual-card { display: block; overflow-x: auto; }
+  .question-visual-card img { width: 600px; max-width: none; }
+  .review-visual { overflow-x: auto; }
+  .review-visual img { width: 560px; max-width: none; }
+}
+
 @media (max-width: 700px) {
   .practice-open-btn { padding: 6px 8px; }
   .practice-open-btn span { font-size: 0.7rem; }

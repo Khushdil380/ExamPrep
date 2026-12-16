@@ -1,0 +1,545 @@
+[
+  {
+    "id": "REA_S12_Q01",
+    "subject": "Reasoning",
+    "topic": "Mathematical Operation",
+    "sub_topic": "Balancing Equation by Selecting One Number from Options to Replace '?'",
+    "difficulty": "Moderate",
+    "question_en": "If '+' means '×', '-' means '÷', '×' means '-', and '÷' means '+', then which number should replace '?' in the following equation?\n45 - 9 + 4 ÷ ? × 7 = 28",
+    "question_hi": "यदि '+' का अर्थ '×' है, '-' का अर्थ '÷' है, '×' का अर्थ '-' है, और '÷' का अर्थ '+' है, तो निम्नलिखित समीकरण में '?' के स्थान पर कौन सी संख्या आनी चाहिए?\n45 - 9 + 4 ÷ ? × 7 = 28",
+    "image": null,
+    "options": {
+      "A": "11",
+      "B": "13",
+      "C": "15",
+      "D": "17"
+    },
+    "answer": "C",
+    "explanation": "Substitute operators: (45 ÷ 9) × 4 + ? - 7 = 28 => 5 × 4 + ? - 7 = 28 => 20 - 7 + ? = 28 => 13 + ? = 28 => ? = 15."
+  },
+  {
+    "id": "REA_S12_Q02",
+    "subject": "Reasoning",
+    "topic": "Number Series (Extra Core)",
+    "sub_topic": "Prime Number Multiplication Series (2×3, 3×5, 5×7, 7×11, 11×13...)",
+    "difficulty": "Hard",
+    "question_en": "Find the missing number in the following series:\n6, 15, 35, 77, 143, ?",
+    "question_hi": "निम्नलिखित श्रृंखला में लुप्त संख्या ज्ञात कीजिए:\n6, 15, 35, 77, 143, ?",
+    "image": null,
+    "options": {
+      "A": "195",
+      "B": "209",
+      "C": "221",
+      "D": "247"
+    },
+    "answer": "C",
+    "explanation": "Each term is the product of two consecutive prime numbers: 2×3=6, 3×5=15, 5×7=35, 7×11=77, 11×13=143, 13×17 = 221."
+  },
+  {
+    "id": "REA_S12_Q03",
+    "subject": "Reasoning",
+    "topic": "Letters Series",
+    "sub_topic": "Increasing Gap Series (+1, +2, +3, +4, +5) Across 3-Letter Clusters",
+    "difficulty": "Moderate",
+    "question_en": "Select the letter-cluster that will replace the question mark (?) in the following series:\nACE, BDG, DFJ, GIN, ?",
+    "question_hi": "उस अक्षर-समूह का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगा:\nACE, BDG, DFJ, GIN, ?",
+    "image": null,
+    "options": {
+      "A": "KMS",
+      "B": "KMR",
+      "C": "JMR",
+      "D": "KLS"
+    },
+    "answer": "A",
+    "explanation": "1st letter (+1, +2, +3, +4): A->B->D->G->K; 2nd letter (+1, +2, +3, +4): C->D->F->I->M; 3rd letter (+2, +3, +4, +5): E->G->J->N->S. Result = KMS."
+  },
+  {
+    "id": "REA_S12_Q04",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking",
+    "sub_topic": "Counting Letters Between Two Specific Letters in Standard Alphabet",
+    "difficulty": "Easy",
+    "question_en": "How many letters are there in the English alphabetical series between the 8th letter from the left end and the 7th letter from the right end?",
+    "question_hi": "अंग्रेजी वर्णमाला श्रृंखला में बाएँ छोर से 8वें अक्षर और दाएँ छोर से 7वें अक्षर के बीच कितने अक्षर हैं?",
+    "image": null,
+    "options": {
+      "A": "9",
+      "B": "10",
+      "C": "11",
+      "D": "12"
+    },
+    "answer": "C",
+    "explanation": "8th from left = H (8); 7th from right = 27 - 7 = 20th from left = T (20). Letters strictly between 8th and 20th = 20 - 8 - 1 = 11."
+  },
+  {
+    "id": "REA_S12_Q05",
+    "subject": "Reasoning",
+    "topic": "Letter Position Tracking/Matching",
+    "sub_topic": "Vowel-Consonant Alphabetical Rearrangement (Vowels First, Then Consonants)",
+    "difficulty": "Moderate",
+    "question_en": "If all the vowels in the word 'EDUCATION' are arranged first in alphabetical order from left to right, followed by all the consonants in alphabetical order, which letter will be 6th from the left end?",
+    "question_hi": "यदि शब्द 'EDUCATION' के सभी स्वरों (vowels) को पहले बाएँ से दाएँ वर्णमाला क्रम में व्यवस्थित किया जाए, और उसके बाद सभी व्यंजनों (consonants) को वर्णमाला क्रम में व्यवस्थित किया जाए, तो बाएँ छोर से छठा अक्षर कौन सा होगा?",
+    "image": null,
+    "options": {
+      "A": "C",
+      "B": "D",
+      "C": "N",
+      "D": "T"
+    },
+    "answer": "A",
+    "explanation": "Vowels in EDUCATION (alphabetical): A, E, I, O, U (5 vowels). Consonants (alphabetical): C, D, N, T. Combined order: A - E - I - O - U - C - D - N - T. The 6th letter from the left is C."
+  },
+  {
+    "id": "REA_S12_Q06",
+    "subject": "Reasoning",
+    "topic": "Coding-Decoding (Extra Core)",
+    "sub_topic": "Number-to-Word / Letter-Count + Position Sum Hybrid Coding",
+    "difficulty": "Moderate",
+    "question_en": "In a certain code language, 'PEN' is coded as '38' and 'BOOK' is coded as '47'. How will 'SCALE' be coded in that same code language?",
+    "question_hi": "एक निश्चित कूट भाषा में, 'PEN' को '38' और 'BOOK' को '47' के रूप में कूटबद्ध किया जाता है। उसी भाषा में 'SCALE' को कैसे कूटबद्ध किया जाएगा?",
+    "image": null,
+    "options": {
+      "A": "41",
+      "B": "45",
+      "C": "48",
+      "D": "51"
+    },
+    "answer": "B",
+    "explanation": "Rule: (Sum of alphabetical positions) + (Number of letters). PEN = (16+5+14) + 3 = 35 + 3 = 38; BOOK = (2+15+15+11) + 4 = 43 + 4 = 47; SCALE = (19+3+1+12+5) + 5 = 40 + 5 = 45."
+  },
+  {
+    "id": "REA_S12_Q07",
+    "subject": "Reasoning",
+    "topic": "Direction and Distance",
+    "sub_topic": "Closed Loop / Square Perimeter Movement with Final Facing Direction",
+    "difficulty": "Easy",
+    "question_en": "A postman walks 20 m North from the post office, turns right and walks 30 m, then turns right and walks 35 m, then turns left and walks 15 m, and finally turns left and walks 15 m. In which direction and how far is he from the post office?",
+    "question_hi": "एक डाकिया डाकघर से 20 मीटर उत्तर की ओर चलता है, दाएँ मुड़ता है और 30 मीटर चलता है, फिर दाएँ मुड़ता है और 35 मीटर चलता है, फिर बाएँ मुड़ता है और 15 मीटर चलता है, और अंत में बाएँ मुड़ता है और 15 मीटर चलता है। वह डाकघर से किस दिशा में और कितनी दूर है?",
+    "image": null,
+    "options": {
+      "A": "35 m, East",
+      "B": "45 m, East",
+      "C": "45 m, West",
+      "D": "30 m, North"
+    },
+    "answer": "B",
+    "explanation": "Track coordinates from origin (0,0): North 20 -> (0,20); Right (East) 30 -> (30,20); Right (South) 35 -> (30,-15); Left (East) 15 -> (45,-15); Left (North) 15 -> (45,0). He is 45 m due East of the post office."
+  },
+  {
+    "id": "REA_S12_Q08",
+    "subject": "Reasoning",
+    "topic": "Blood Relation",
+    "sub_topic": "Pointing to a Photograph — Reverse Maternal/Paternal Deduction",
+    "difficulty": "Moderate",
+    "question_en": "Pointing to a boy in a photograph, Meera said, 'He is the only grandson of my mother's husband.' How is the boy related to Meera (assuming Meera has no siblings)?",
+    "question_hi": "एक तस्वीर में एक लड़के की ओर इशारा करते हुए मीरा ने कहा, 'वह मेरी माँ के पति का इकलौता पोता/नाती है।' वह लड़का मीरा से किस प्रकार संबंधित है (यह मानते हुए कि मीरा का कोई भाई-बहन नहीं है)?",
+    "image": null,
+    "options": {
+      "A": "Brother",
+      "B": "Nephew",
+      "C": "Son",
+      "D": "Cousin"
+    },
+    "answer": "C",
+    "explanation": "Meera's mother's husband = Meera's father. Since Meera has no siblings, her father's only grandson must be Meera's own Son."
+  },
+  {
+    "id": "REA_S12_Q09",
+    "subject": "Reasoning",
+    "topic": "Ranking and Order",
+    "sub_topic": "Finding Total Persons When Two Ranks & Position Ratio Are Given",
+    "difficulty": "Moderate",
+    "question_en": "In a row of girls facing North, Riya is 15th from the left end and Priya is 18th from the right end. If they interchange their positions, Priya becomes 24th from the right end. How many girls are sitting between Riya and Priya?",
+    "question_hi": "उत्तर की ओर मुख करके बैठी लड़कियों की एक पंक्ति में, रिया बाएँ छोर से 15वें स्थान पर है और प्रिया दाएँ छोर से 18वें स्थान पर है। यदि वे अपना स्थान आपस में बदल लेती हैं, तो प्रिया दाएँ छोर से 24वें स्थान पर आ जाती है। रिया और प्रिया के बीच कितनी लड़कियाँ बैठी हैं?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "answer": "B",
+    "explanation": "Priya moves from 18th from right to 24th from right (a shift of 24 - 18 = 6 places). Thus, the number of girls strictly between them = 6 - 1 = 5."
+  },
+  {
+    "id": "REA_S12_Q10",
+    "subject": "Reasoning",
+    "topic": "Coded Inequality",
+    "sub_topic": "Four-Variable Inequality with Multiple Conclusions Check",
+    "difficulty": "Moderate",
+    "question_en": "Statements: L ≥ M > N = O; P < N ≤ Q\nConclusions:\nI. L > P\nII. Q > P\nIII. M ≥ Q",
+    "question_hi": "कथन: L ≥ M > N = O; P < N ≤ Q\nनिष्कर्ष:\nI. L > P\nII. Q > P\nIII. M ≥ Q",
+    "image": null,
+    "options": {
+      "A": "Only I and II follow",
+      "B": "Only II and III follow",
+      "C": "Only I and III follow",
+      "D": "All I, II, and III follow"
+    },
+    "answer": "A",
+    "explanation": "I: L ≥ M > N > P => L > P (True). II: Q ≥ N > P => Q > P (True). III: M > N ≤ Q has opposite signs between M and Q (False). Only I and II follow."
+  },
+  {
+    "id": "REA_S12_Q11",
+    "subject": "Reasoning",
+    "topic": "Classification (Odd one Out)",
+    "sub_topic": "Number-Pair (n : n² - 1 vs n² + 1) Odd One Out",
+    "difficulty": "Easy",
+    "question_en": "Four number-pairs have been given, out of which three are alike in some manner and one is different. Select the odd one out.",
+    "question_hi": "चार संख्या-युग्म दिए गए हैं, जिनमें से तीन किसी न किसी रूप में एक जैसे हैं और एक भिन्न है। विषम का चयन कीजिए।",
+    "image": null,
+    "options": {
+      "A": "5 : 26",
+      "B": "7 : 50",
+      "C": "9 : 82",
+      "D": "11 : 120"
+    },
+    "answer": "D",
+    "explanation": "Options A (5²+1=26), B (7²+1=50), and C (9²+1=82) follow n : n² + 1, whereas D (11² - 1 = 120) follows n : n² - 1."
+  },
+  {
+    "id": "REA_S12_Q12",
+    "subject": "Reasoning",
+    "topic": "Analogy",
+    "sub_topic": "Tool / Instrument & Worker / Professional Analogy",
+    "difficulty": "Easy",
+    "question_en": "Select the option that is related to the third word in the same way as the second word is related to the first word:\nScalpel : Surgeon :: Chisel : ?",
+    "question_hi": "उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द पहले शब्द से संबंधित है:\nस्केलपेल (Scalpel) : सर्जन :: छेनी (Chisel) : ?",
+    "image": null,
+    "options": {
+      "A": "Tailor",
+      "B": "Sculptor",
+      "C": "Painter",
+      "D": "Chef"
+    },
+    "answer": "B",
+    "explanation": "A Scalpel is the precision cutting tool used by a Surgeon; similarly, a Chisel is the carving tool used by a Sculptor."
+  },
+  {
+    "id": "REA_S12_Q13",
+    "subject": "Reasoning",
+    "topic": "Inserting the Missing Character",
+    "sub_topic": "3x3 Number Matrix — Column Multiplication & Addition Pattern",
+    "difficulty": "Moderate",
+    "question_en": "Find the missing number in the following 3×3 matrix (each column follows the same rule):\nRow 1:   6  |   8  |   7\nRow 2:   5  |   4  |   9\nRow 3:  34  |  36  |   ?",
+    "question_hi": "निम्नलिखित 3×3 आव्यूह (matrix) में लुप्त संख्या ज्ञात कीजिए (प्रत्येक स्तंभ समान नियम का पालन करता है):\nपंक्ति 1:   6  |   8  |   7\nपंक्ति 2:   5  |   4  |   9\nपंक्ति 3:  34  |  36  |   ?",
+    "image": null,
+    "options": {
+      "A": "63",
+      "B": "65",
+      "C": "67",
+      "D": "70"
+    },
+    "answer": "C",
+    "explanation": "Pattern in each column: (Row 1 × Row 2) + 4 = Row 3. Col 1: (6 × 5) + 4 = 34; Col 2: (8 × 4) + 4 = 36; Col 3: (7 × 9) + 4 = 63 + 4 = 67."
+  },
+  {
+    "id": "REA_S12_Q14",
+    "subject": "Reasoning",
+    "topic": "Time Sequence Test",
+    "sub_topic": "Century Last-Day Calendar Rule (Which Day Cannot Be the Last Day of a Century)",
+    "difficulty": "Hard",
+    "question_en": "According to the Gregorian calendar rules, which of the following days of the week can NEVER be the last day of a century?",
+    "question_hi": "ग्रेगोरियन कैलेंडर नियमों के अनुसार, सप्ताह का निम्नलिखित में से कौन सा दिन कभी भी किसी शताब्दी (century) का अंतिम दिन नहीं हो सकता है?",
+    "image": null,
+    "options": {
+      "A": "Monday",
+      "B": "Wednesday",
+      "C": "Friday",
+      "D": "Tuesday"
+    },
+    "answer": "D",
+    "explanation": "Odd days in 100, 200, 300, and 400 years are 5 (Friday), 3 (Wednesday), 1 (Monday), and 0 (Sunday) respectively. Thus, a century can only end on Friday, Wednesday, Monday, or Sunday—never on Tuesday, Thursday, or Saturday."
+  },
+  {
+    "id": "REA_S12_Q15",
+    "subject": "Reasoning",
+    "topic": "Syllogism",
+    "sub_topic": "'All' + 'Some' + 'All' Positive Chain Syllogism",
+    "difficulty": "Easy",
+    "question_en": "Statements:\n1. All rivers are streams.\n2. Some streams are canals.\n3. All canals are waterways.\nConclusions:\nI. Some waterways are streams.\nII. Some rivers are canals.",
+    "question_hi": "कथन:\n1. सभी नदियाँ धाराएँ (streams) हैं।\n2. कुछ धाराएँ नहरें (canals) हैं।\n3. सभी नहरें जलमार्ग (waterways) हैं।\nनिष्कर्ष:\nI. कुछ जलमार्ग धाराएँ हैं।\nII. कुछ नदियाँ नहरें हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Some streams are canals and all canals are waterways => Some streams are waterways (converse: Some waterways are streams, I follows). Rivers and Canals have no definite overlap (II does not follow)."
+  },
+  {
+    "id": "REA_S12_Q16",
+    "subject": "Reasoning",
+    "topic": "Deriving Conclusion",
+    "sub_topic": "Evaluating Logical Conclusion from Teacher Collaborative Planning Report",
+    "difficulty": "Moderate",
+    "question_en": "Passage: 'Secondary schools that instituted weekly 45-minute peer-planning sessions for subject teachers reported higher alignment in lesson pacing and a 28% reduction in student conceptual gaps across parallel sections.'\nWhich conclusion is best supported by this passage?",
+    "question_hi": "गद्यांश: 'जिन माध्यमिक विद्यालयों ने विषय शिक्षकों के लिए साप्ताहिक 45-मिनट के सहकर्मी-योजना (peer-planning) सत्र शुरू किए, उन्होंने पाठ गति में उच्च संरेखण और समानांतर वर्गों में छात्रों की वैचारिक कमियों में 28% की कमी दर्ज की।'\nइस गद्यांश द्वारा किस निष्कर्ष का सबसे अच्छा समर्थन किया जाता है?",
+    "image": null,
+    "options": {
+      "A": "Collaborative lesson planning among teachers improves instructional consistency and student understanding.",
+      "B": "Subject teachers should never prepare lessons individually.",
+      "C": "Students in parallel sections always achieve identical exam scores.",
+      "D": "45-minute sessions eliminate the need for student textbooks."
+    },
+    "answer": "A",
+    "explanation": "Option A accurately reflects the positive relationship between collaborative teacher planning and reduced conceptual gaps."
+  },
+  {
+    "id": "REA_S12_Q17",
+    "subject": "Reasoning",
+    "topic": "Statement and Arguments",
+    "sub_topic": "Strong vs Weak Arguments on Arts & Sports Integration in Schools",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Should physical education and performing arts be given equal grading weightage alongside core academic subjects in school report cards?\nArguments:\nI. Yes, holistic education nurtures physical health, creativity, and emotional resilience alongside cognitive skills.\nII. No, because paintbrushes and footballs are round in shape.",
+    "question_hi": "कथन: क्या स्कूल रिपोर्ट कार्ड में मुख्य शैक्षणिक विषयों के साथ-साथ शारीरिक शिक्षा और प्रदर्शन कला (performing arts) को भी समान ग्रेडिंग भारांक दिया जाना चाहिए?\nतर्क:\nI. हाँ, समग्र शिक्षा संज्ञानात्मक कौशल के साथ-साथ शारीरिक स्वास्थ्य, रचनात्मकता और भावनात्मक लचीलेपन को पोषित करती है।\nII. नहीं, क्योंकि पेंटब्रश और फुटबॉल आकार में गोल होते हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Argument I is strong",
+      "B": "Only Argument II is strong",
+      "C": "Both Arguments I and II are strong",
+      "D": "Neither Argument I nor II is strong"
+    },
+    "answer": "A",
+    "explanation": "Argument I presents a sound holistic pedagogy rationale (strong), while Argument II is completely nonsensical (weak)."
+  },
+  {
+    "id": "REA_S12_Q18",
+    "subject": "Reasoning",
+    "topic": "Statement and Assumptions",
+    "sub_topic": "Implicit Assumptions in Examination Hall Instructions",
+    "difficulty": "Easy",
+    "question_en": "Statement: 'Darken only one circle completely for each question on the OMR sheet using a black or blue ballpoint pen; stray marks may lead to incorrect optical scanning.' — Exam Admit Card Instruction.\nAssumptions:\nI. Optical scanners detect dark marks inside designated circles to evaluate OMR sheets.\nII. Candidates can avoid stray marks if warned clearly in the admit card instructions.",
+    "question_hi": "कथन: 'काले या नीले बॉलपॉइंट पेन का उपयोग करके OMR शीट पर प्रत्येक प्रश्न के लिए केवल एक ही गोले को पूरी तरह से काला करें; अवांछित निशानों से गलत ऑप्टिकल स्कैनिंग हो सकती है।' — परीक्षा प्रवेश पत्र निर्देश।\nपूर्वधारणाएँ:\nI. ऑप्टिकल स्कैनर OMR शीट का मूल्यांकन करने के लिए निर्दिष्ट गोलों के अंदर गहरे निशानों का पता लगाते हैं।\nII. यदि प्रवेश पत्र के निर्देशों में स्पष्ट रूप से चेतावनी दी जाए तो उम्मीदवार अवांछित निशानों से बच सकते हैं।",
+    "image": null,
+    "options": {
+      "A": "Only Assumption I is implicit",
+      "B": "Only Assumption II is implicit",
+      "C": "Both Assumptions I and II are implicit",
+      "D": "Neither Assumption I nor II is implicit"
+    },
+    "answer": "C",
+    "explanation": "Both assumptions directly underlie the OMR instruction on the admit card."
+  },
+  {
+    "id": "REA_S12_Q19",
+    "subject": "Reasoning",
+    "topic": "Statement and Conclusion",
+    "sub_topic": "Evaluating Logical Conclusion from General Rule & Specific Instance",
+    "difficulty": "Moderate",
+    "question_en": "Statement: Every book published by Vidya Press undergoes three rounds of expert peer review, and 'Foundations of Pedagogy' is published by Vidya Press.\nConclusions:\nI. 'Foundations of Pedagogy' underwent three rounds of expert peer review.\nII. No other publisher conducts peer review for its books.",
+    "question_hi": "कथन: विद्या प्रेस द्वारा प्रकाशित प्रत्येक पुस्तक विशेषज्ञ सहकर्मी समीक्षा (expert peer review) के तीन दौर से गुजरती है, और 'फाउंडेशंस ऑफ पेडागोजी' विद्या प्रेस द्वारा प्रकाशित की गई है।\nनिष्कर्ष:\nI. 'फाउंडेशंस ऑफ पेडागोजी' विशेषज्ञ सहकर्मी समीक्षा के तीन दौर से गुजरी है।\nII. कोई भी अन्य प्रकाशक अपनी पुस्तकों के लिए सहकर्मी समीक्षा नहीं करता है।",
+    "image": null,
+    "options": {
+      "A": "Only Conclusion I follows",
+      "B": "Only Conclusion II follows",
+      "C": "Both Conclusions I and II follow",
+      "D": "Neither Conclusion I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Conclusion I follows directly by universal instantiation, whereas Conclusion II makes an unsupported claim about other publishers."
+  },
+  {
+    "id": "REA_S12_Q20",
+    "subject": "Reasoning",
+    "topic": "Statement and Course of Action",
+    "sub_topic": "Preventing Examination Paper Leak / Security Breach Action",
+    "difficulty": "Easy",
+    "question_en": "Statement: Reports surfaced that unauthorized mobile phones were smuggled into an examination hall despite standard frisking at the main gate.\nCourses of Action:\nI. The exam authority should install handheld metal detectors, signal jammers, and strict biometric verification at every exam center.\nII. All competitive examinations in the country should be permanently abolished.",
+    "question_hi": "कथन: ऐसी खबरें सामने आईं कि मुख्य द्वार पर सामान्य तलाशी के बावजूद परीक्षा हॉल के अंदर अनधिकृत मोबाइल फोन ले जाए गए।\nकार्यवाहियाँ:\nI. परीक्षा प्राधिकरण को प्रत्येक परीक्षा केंद्र पर हैंडहेल्ड मेटल डिटेक्टर, सिग्नल जैमर और सख्त बायोमेट्रिक सत्यापन स्थापित करना चाहिए।\nII. देश की सभी प्रतियोगी परीक्षाओं को स्थायी रूप से समाप्त कर दिया जाना चाहिए।",
+    "image": null,
+    "options": {
+      "A": "Only Course of Action I follows",
+      "B": "Only Course of Action II follows",
+      "C": "Both I and II follow",
+      "D": "Neither I nor II follows"
+    },
+    "answer": "A",
+    "explanation": "Upgrading security screening and electronic countermeasures (I) addresses the loophole effectively, while abolishing exams (II) is absurd."
+  },
+  {
+    "id": "REA_S12_Q21",
+    "subject": "Reasoning",
+    "topic": "Assertion and Reason",
+    "sub_topic": "Biology / Human Health Assertion-Reason Verification",
+    "difficulty": "Easy",
+    "question_en": "Assertion (A): People living at very high altitudes (above 3,500 meters) generally have a higher red blood cell (RBC) count than people living in coastal plains.\nReason (R): At high altitudes, atmospheric oxygen pressure is lower, so the body produces more RBCs and hemoglobin to maintain adequate oxygen transport to tissues.",
+    "question_hi": "अभिकथन (A): बहुत अधिक ऊँचाई (3,500 मीटर से ऊपर) पर रहने वाले लोगों में तटीय मैदानों में रहने वाले लोगों की तुलना में सामान्यतः लाल रक्त कोशिका (RBC) की संख्या अधिक होती है।\nकारण (R): अधिक ऊँचाई पर वायुमंडलीय ऑक्सीजन का दबाव कम होता है, इसलिए शरीर ऊतकों तक पर्याप्त ऑक्सीजन परिवहन बनाए रखने के लिए अधिक RBC और हीमोग्लोबिन का उत्पादन करता है।",
+    "image": null,
+    "options": {
+      "A": "Both A and R are true, and R is the correct explanation of A.",
+      "B": "Both A and R are true, but R is not the correct explanation of A.",
+      "C": "A is true, but R is false.",
+      "D": "A is false, but R is true."
+    },
+    "answer": "A",
+    "explanation": "Both Assertion and Reason are physiologically accurate, and acclimatization to lower partial pressure of oxygen directly explains the elevated RBC count."
+  },
+  {
+    "id": "REA_S12_Q22",
+    "subject": "Reasoning",
+    "topic": "Cause and Effect",
+    "sub_topic": "Reverse Cause-Effect Pair (Statement II Causes Statement I)",
+    "difficulty": "Moderate",
+    "question_en": "Statements:\nI. Water bills for households in the city dropped by an average of 30% over the past six months.\nII. The municipal utility distributed free low-flow aerator taps and fixed leaking community supply valves across all residential wards.",
+    "question_hi": "कथन:\nI. पिछले छह महीनों में शहर के परिवारों के पानी के बिलों में औसतन 30% की गिरावट आई है।\nII. नगरपालिका उपयोगिता विभाग ने सभी आवासीय वार्डों में निःशुल्क लो-फ्लो एरेटर नल वितरित किए और लीक हो रहे सामुदायिक आपूर्ति वाल्वों की मरम्मत की।",
+    "image": null,
+    "options": {
+      "A": "Statement I is the cause and Statement II is its effect.",
+      "B": "Statement II is the cause and Statement I is its effect.",
+      "C": "Both statements I and II are independent causes.",
+      "D": "Both statements I and II are effects of some common cause."
+    },
+    "answer": "B",
+    "explanation": "Installing water-saving aerators and fixing leaks (Statement II) reduced household water consumption, leading to lower water bills (Statement I)."
+  },
+  {
+    "id": "REA_S12_Q23",
+    "subject": "Reasoning",
+    "topic": "Situation Reaction Test",
+    "sub_topic": "Handling Plagiarism / Copied Homework Constructively",
+    "difficulty": "Easy",
+    "question_en": "While checking homework notebooks, you discover that two students have submitted identical word-for-word essays copied directly from the internet. What is the most constructive pedagogical response?",
+    "question_hi": "गृहकार्य की कॉपियों की जांच करते समय, आप पाते हैं कि दो छात्रों ने सीधे इंटरनेट से नकल करके शब्दशः एक जैसे निबंध जमा किए हैं। सबसे रचनात्मक शैक्षणिक प्रतिक्रिया क्या है?",
+    "image": null,
+    "options": {
+      "A": "Give them full marks so they feel happy.",
+      "B": "Tear their notebooks in front of the entire class.",
+      "C": "Speak to both students privately about academic honesty, explain how to paraphrase and cite ideas in their own words, and ask them to rewrite the essay.",
+      "D": "Ignore the copying and grade it as original work."
+    },
+    "answer": "C",
+    "explanation": "Counseling privately on academic integrity, teaching paraphrasing skills, and requiring an original rewrite turns a mistake into a lasting learning experience."
+  },
+  {
+    "id": "REA_S12_Q24",
+    "subject": "Reasoning",
+    "topic": "Eligibility Test",
+    "sub_topic": "Direct Selection Case When All Core Criteria Are Satisfied",
+    "difficulty": "Moderate",
+    "question_en": "Criteria for selecting a Science Lab Demonstrator:\n(i) B.Sc. degree in Physics, Chemistry, or Biology with at least 55% marks.\n(ii) At least 1 year of laboratory handling experience.\n(iii) Knowledge of basic lab safety and first-aid protocols.\n(iv) Age between 22 and 32 years as on 01.03.2027.\nException: If a candidate lacks (ii), but holds an M.Sc. degree with 65% or above, refer to the Principal.\n\nCase: Deepak (born on 12.06.1999) holds a B.Sc. in Chemistry with 61% marks, has 2 years of experience as a school lab assistant, and is certified in basic lab safety and first aid. What decision should be taken?",
+    "question_hi": "विज्ञान प्रयोगशाला प्रदर्शक (Science Lab Demonstrator) के चयन के मानदंड:\n(i) कम से कम 55% अंकों के साथ भौतिकी, रसायन विज्ञान या जीव विज्ञान में बी.एससी. डिग्री।\n(ii) प्रयोगशाला संचालन का कम से कम 1 वर्ष का अनुभव।\n(iii) बुनियादी प्रयोगशाला सुरक्षा और प्राथमिक चिकित्सा प्रोटोकॉल का ज्ञान।\n(iv) 01.03.2027 को आयु 22 से 32 वर्ष के बीच होनी चाहिए।\nअपवाद: यदि किसी उम्मीदवार के पास (ii) नहीं है, लेकिन उसके पास 65% या उससे अधिक अंकों के साथ एम.एससी. की डिग्री है, तो मामला प्रधानाचार्य (Principal) को भेजें।\n\nमामला: दीपक (जन्म तिथि 12.06.1999) के पास 61% अंकों के साथ रसायन विज्ञान में बी.एससी. की डिग्री है, स्कूल लैब सहायक के रूप में 2 वर्ष का अनुभव है, और वह बुनियादी लैब सुरक्षा और प्राथमिक चिकित्सा में प्रमाणित है। क्या निर्णय लिया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "The candidate is to be selected directly.",
+      "B": "The candidate is not to be selected.",
+      "C": "The case is to be referred to the Principal.",
+      "D": "Data is inadequate."
+    },
+    "answer": "A",
+    "explanation": "Deepak fulfills all four core conditions: (i) B.Sc. 61% ≥ 55%, (ii) 2 years experience ≥ 1 year, (iii) lab safety certified, (iv) Age on 01.03.2027 = 27 yrs 8 mos (between 22 and 32). Direct selection."
+  },
+  {
+    "id": "REA_S12_Q25",
+    "subject": "Reasoning",
+    "topic": "Blood Relation + Seating Hybrid (Extra Core)",
+    "sub_topic": "6 Family Members Sitting in a Straight Line Facing North",
+    "difficulty": "Hard",
+    "question_en": "Six members of a family — A, B, C, D, E, and F — are sitting in a straight row facing North.\n• B is the father of D, and B sits at the extreme left end.\n• A is the mother of D and sits third to the right of B.\n• C is the brother of B and sits immediately to the left of A.\n• E is the daughter of A and sits at the extreme right end.\n• D is an immediate neighbor of E, and F is the grandfather of D.\nWho sits between B and C?",
+    "question_hi": "एक परिवार के छह सदस्य — A, B, C, D, E और F — उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं।\n• B, D का पिता है, और B अंतिम बाएँ छोर पर बैठा है।\n• A, D की माता है और B के दाएँ तीसरे स्थान पर बैठी है।\n• C, B का भाई है और A के ठीक बाएँ बैठा है।\n• E, A की पुत्री है और अंतिम दाएँ छोर पर बैठी है।\n• D, E का निकटतम पड़ोसी है, और F, D का दादा है।\nB और C के बीच कौन बैठा है?",
+    "image": null,
+    "options": {
+      "A": "D",
+      "B": "F",
+      "C": "A",
+      "D": "E"
+    },
+    "answer": "B",
+    "explanation": "Seats 1 (leftmost) to 6 (rightmost) facing North: B = 1, A = 4 (3rd right of B), C = 3 (immediately left of A), E = 6 (extreme right), D = 5 (neighbor of E), leaving Seat 2 = F. Thus, F sits between B(1) and C(3)."
+  },
+  {
+    "id": "REA_S12_Q26",
+    "subject": "Reasoning",
+    "topic": "Dice (Opposite Face Identification)",
+    "sub_topic": "Stepped / L-Shaped Open Dice Net — Valid Folded Cube Selection",
+    "difficulty": "Moderate",
+    "question_en": "Select the cube from the given options that can be formed by folding the given stepped open dice net along the lines.",
+    "question_hi": "दिए गए विकल्पों में से उस घन का चयन कीजिए जिसे दिए गए सीढ़ीदार खुले पासे के जाल को रेखाओं के अनुदिश मोड़कर बनाया जा सकता है।",
+    "image": "practice-sets/images/reasoning/reasoning_set_12/REA_S12_Q26.svg",
+    "options": {
+      "A": "Only Option (A)",
+      "B": "Only Option (B)",
+      "C": "Only Option (C)",
+      "D": "Only Option (D)"
+    },
+    "answer": "A",
+    "explanation": "In this stepped open net, opposite pairs are: (P opposite S), (Q opposite T), and (R opposite U). Options B (P, S), C (Q, T), and D (R, U) show opposite faces adjacent. Only Option (A) (Q, R, U) shows three mutually adjacent faces.",
+    "imagePrompt": "Clean, high-resolution educational reasoning diagram on a pure white background showing an L-shaped / stepped unfolded open cube net on the left and four folded 3D isometric dice options labeled (A), (B), (C), (D) on the right. The open net has 6 squares labeled with symbols/letters: top-left square = 'P', below 'P' is 'Q', to the right of 'Q' is 'R', below 'R' is 'S', to the right of 'S' is 'T', and below 'T' is 'U'. Option (A): A 3D isometric cube showing top face = 'Q', front-left face = 'R', front-right face = 'U' (valid adjacent faces). Option (B): A 3D isometric cube showing top face = 'P', front-left face = 'S', front-right face = 'R' (invalid, P and S are opposite). Option (C): A 3D isometric cube showing top face = 'Q', front-left face = 'T', front-right face = 'R' (invalid, Q and T are opposite). Option (D): A 3D isometric cube showing top face = 'R', front-left face = 'U', front-right face = 'P' (invalid, R and U are opposite). Crisp black outlines, bold black letters centered on each square/face, minimalist flat vector style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S12_Q27",
+    "subject": "Reasoning",
+    "topic": "Analogy (Non-Verbal Figure Analogy)",
+    "sub_topic": "90-Degree Clockwise Rotation of Divided Shape & Internal Dots",
+    "difficulty": "Easy",
+    "question_en": "Select the option figure that is related to Figure 3 in the same way as Figure 2 is related to Figure 1.",
+    "question_hi": "उस विकल्प आकृति का चयन कीजिए जो आकृति 3 से उसी प्रकार संबंधित है जिस प्रकार आकृति 2 आकृति 1 से संबंधित है।",
+    "image": "practice-sets/images/reasoning/reasoning_set_12/REA_S12_Q27.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "Figure 2 is obtained by rotating Figure 1 by 90° clockwise (the horizontal divider becomes vertical, and the top 2 dots move to the right half). Rotating Figure 3 by 90° clockwise moves the top 3 dots to the right half (Option A).",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a Figure Analogy problem: 'Figure 1 : Figure 2 :: Figure 3 : ?' on the left, and four option boxes labeled (A), (B), (C), (D) on the right. Figure 1: A large square divided horizontally into two halves: top half has 2 black dots, bottom half has 1 black dot. Figure 2: A large square divided vertically into two halves: left half has 2 black dots, right half has 1 black dot (90-degree clockwise rotation). Figure 3: A large circle divided horizontally into two halves: top half has 3 black dots, bottom half is empty. Option (A): A large circle divided vertically into two halves: right half has 3 black dots, left half is empty (90-degree clockwise rotation). Option (B): A large circle divided vertically into two halves: left half has 3 black dots, right half is empty. Option (C): A large circle divided horizontally into two halves: bottom half has 3 black dots, top half is empty. Option (D): A large square divided vertically with 3 black dots on the right. Crisp black vector lines on pure white background, minimalist flat style for competitive exams."
+  },
+  {
+    "id": "REA_S12_Q28",
+    "subject": "Reasoning",
+    "topic": "Embedded Figure",
+    "sub_topic": "Finding Hidden Z-Step Lightning Bolt in Complex Geometric Grid (No Rotation)",
+    "difficulty": "Moderate",
+    "question_en": "Select the option figure in which Question Figure (X) is embedded (rotation is NOT allowed).",
+    "question_hi": "उस विकल्प आकृति का चयन कीजिए जिसमें प्रश्न आकृति (X) अंतर्निहित है (घुमाने की अनुमति नहीं है)।",
+    "image": "practice-sets/images/reasoning/reasoning_set_12/REA_S12_Q28.svg",
+    "options": {
+      "A": "Option (A)",
+      "B": "Option (B)",
+      "C": "Option (C)",
+      "D": "Option (D)"
+    },
+    "answer": "A",
+    "explanation": "Option (A) contains the exact sequence of horizontal-diagonal-horizontal-diagonal line segments forming the Z-step lightning bolt without any rotation.",
+    "imagePrompt": "Clean, high-resolution educational non-verbal reasoning diagram on a pure white background showing a 'Question Figure (X)' on the left and four option figures labeled (A), (B), (C), (D) on the right (rotation is NOT allowed). Question Figure (X) resembles a stylized lightning bolt / 'Z'-step: a top horizontal line going right, angling down-left diagonally to the middle, then going right horizontally, and angling down-left diagonally to a bottom point. Option (A): A complex geometric grid of triangles, squares, and diagonal lines where the exact Z-step lightning bolt shape is clearly embedded in the same orientation without rotation. Option (B): A symmetric wheel with 8 spokes inside two concentric circles. Option (C): Four overlapping squares arranged in a 2x2 grid with no diagonals. Option (D): A curved S-wave inside a hexagon. Crisp black vector lines on pure white background, minimalist flat style for competitive exam Reasoning."
+  },
+  {
+    "id": "REA_S12_Q29",
+    "subject": "Reasoning",
+    "topic": "Cube & Cuboid Painting (Extra Core)",
+    "sub_topic": "Opposite Faces Painted Different Colors (Red, Blue, Green) — Multi-Color Cube Count",
+    "difficulty": "Moderate",
+    "question_en": "A solid cube of side 3 cm has its pair of opposite faces painted Red, another pair of opposite faces painted Blue, and the remaining pair painted Green. It is then cut into 27 smaller cubes of side 1 cm each. How many smaller cubes have ONLY ONE face painted, and that face is RED?",
+    "question_hi": "3 सेमी भुजा वाले एक ठोस घन के विपरीत फलकों के एक जोड़े को लाल रंग से, विपरीत फलकों के दूसरे जोड़े को नीले रंग से और शेष जोड़े को हरे रंग से रंगा गया है। फिर इसे 1 सेमी भुजा वाले 27 छोटे घनों में काटा जाता है। ऐसे कितने छोटे घन हैं जिनका केवल एक फलक रंगा हुआ है, और वह फलक लाल है?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "4",
+      "D": "6"
+    },
+    "answer": "B",
+    "explanation": "n = 3 / 1 = 3. On each face, 1-face painted cubes = (n - 2)² = (3 - 2)² = 1 central cube. Since there are 2 opposite faces painted Red, total 1-face Red cubes = 2 × 1 = 2."
+  },
+  {
+    "id": "REA_S12_Q30",
+    "subject": "Reasoning",
+    "topic": "Venn Diagram (Extra Core)",
+    "sub_topic": "Three-Entity Logical Relationship (Authors, Teachers, Men)",
+    "difficulty": "Easy",
+    "question_en": "Which Venn diagram best represents the relationship among: 'Authors', 'Teachers', and 'Men'?",
+    "question_hi": "निम्नलिखित के बीच संबंध को कौन सा वेन आरेख सबसे अच्छी तरह दर्शाता है: 'लेखक (Authors)', 'शिक्षक (Teachers)' और 'पुरुष (Men)'?",
+    "image": null,
+    "options": {
+      "A": "Three mutually intersecting circles (some authors are teachers, some teachers are men, some authors are men, and some belong to all three).",
+      "B": "Three concentric circles.",
+      "C": "Two separate circles inside one large circle.",
+      "D": "Three completely separate circles."
+    },
+    "answer": "A",
+    "explanation": "Authors, Teachers, and Men partially overlap with each other in every pair as well as all three together, represented by three mutually intersecting circles."
+  }
+]
