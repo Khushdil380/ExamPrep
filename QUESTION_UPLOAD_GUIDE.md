@@ -44,7 +44,7 @@ Aptitude ke 26 sets ab yahan hain:
 
 `practice-sets/aptitude/sets/aptitude_set_01.json`
 
-`data/sample-daily-practice-set.json` bilingual format dikhata hai: `question_en`, `question_hi`, A–D keys wala `options` object, `answer`, `topic`, `sub_topic`, aur `explanation`. Naya subject—jaise `general-awareness`, `hindi`, `english`, ya `reasoning`—add karne ke liye usi format ki JSON files us subject ke `sets` folder mein rakhein. UI subject ko folder se aur set ko JSON filename se identify karti hai. Har set ke andar question IDs unique rakhein.
+`data/sample-daily-practice-set.json` bilingual format dikhata hai: `question_en`, `question_hi`, A–D keys wala `options` object, `answer`, `topic`, `sub_topic`, aur `explanation`. English- ya Hindi-only set mein doosri language ka question text `null` ho sakta hai; UI available text par fallback karti hai. Naya subject—jaise `general-awareness`, `hindi`, `english`, ya `reasoning`—add karne ke liye usi format ki JSON files us subject ke `sets` folder mein rakhein. UI subject ko folder se aur set ko JSON filename se identify karti hai. Har set ke andar question IDs unique rakhein.
 
 ### Question images
 

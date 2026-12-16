@@ -89,9 +89,17 @@ def _validate_questions(path, questions):
             raise ValueError(f"{label} options must contain exactly A, B, C, and D.")
         if question.get("answer") not in question["options"]:
             raise ValueError(f"{label} answer must match one of its option ids.")
-        for field in ("topic", "sub_topic", "question_en", "question_hi"):
+        for field in ("topic", "sub_topic"):
             if not isinstance(question.get(field), str) or not question[field].strip():
                 raise ValueError(f"{label} needs non-empty {field} text.")
+        if not any(
+            isinstance(question.get(field), str) and question[field].strip()
+            for field in ("question_en", "question_hi")
+        ):
+            raise ValueError(f"{label} needs non-empty question_en or question_hi text.")
+        for field in ("question_en", "question_hi"):
+            if question[field] is not None and not isinstance(question[field], str):
+                raise ValueError(f"{label} {field} must be a string or null.")
 
 
 def _safe_asset_path(image_path, source_path, root_dir, practice_dir):
@@ -209,6 +217,12 @@ def build_catalog(practice_dir=PRACTICE_DIR):
     subjects = []
     updated_sets = []
     generated_assets = []
+    existing_subject_orders = [
+        subject["order"]
+        for subject in previous_subjects.values()
+        if isinstance(subject.get("order"), int) and not isinstance(subject.get("order"), bool)
+    ]
+    next_subject_order = max(existing_subject_orders, default=0) + 1
 
     for subject_dir in sorted(
         (path for path in practice_dir.iterdir()
@@ -261,7 +275,11 @@ def build_catalog(practice_dir=PRACTICE_DIR):
             )
 
         if sets:
-            subject_order = previous_subject.get("order", len(subjects) + 1)
+            if "order" in previous_subject:
+                subject_order = previous_subject["order"]
+            else:
+                subject_order = next_subject_order
+                next_subject_order += 1
             subjects.append(
                 {
                     "id": subject_id,

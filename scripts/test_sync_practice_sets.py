@@ -97,6 +97,51 @@ class PracticeSetTests(unittest.TestCase):
         self.assertEqual(subject["sets"][0]["name"], "Fractions and DI")
         self.assertEqual(subject["sets"][0]["order"], 4)
 
+    def test_assigns_new_subjects_after_existing_orders(self):
+        catalog_path = self.practice_dir / "index.json"
+        catalog_path.write_text(json.dumps({
+            "subjects": [
+                {"id": "aptitude", "name": "Aptitude", "order": 1, "sets": []},
+                {"id": "reasoning", "name": "Reasoning", "order": 2, "sets": []},
+            ]
+        }), encoding="utf-8")
+        for subject_id in ("english", "general-awareness", "hindi", "reasoning"):
+            subject_sets = self.practice_dir / subject_id / "sets"
+            subject_sets.mkdir(parents=True)
+            (subject_sets / f"{subject_id}_set_01.json").write_text(
+                json.dumps([question(f"{subject_id}_Q01")]), encoding="utf-8"
+            )
+
+        catalog, _, _ = build_catalog(self.practice_dir)
+
+        subject_orders = {subject["id"]: subject["order"] for subject in catalog["subjects"]}
+        self.assertEqual(subject_orders, {
+            "english": 3,
+            "general-awareness": 4,
+            "hindi": 5,
+            "reasoning": 2,
+        })
+        self.assertEqual(len(set(subject_orders.values())), len(subject_orders))
+
+    def test_accepts_single_language_questions_but_rejects_missing_both(self):
+        english_question = question("ENG_S01_Q01")
+        english_question["question_hi"] = None
+        hindi_question = question("HIN_S01_Q01")
+        hindi_question["question_en"] = None
+        source = self.sets_dir / "aptitude_set_01.json"
+        source.write_text(
+            json.dumps([english_question, hindi_question]), encoding="utf-8"
+        )
+
+        catalog, _, _ = build_catalog(self.practice_dir)
+
+        self.assertEqual(catalog["subjects"][0]["sets"][0]["questionCount"], 2)
+
+        english_question["question_en"] = None
+        source.write_text(json.dumps([english_question]), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "question_en or question_hi"):
+            build_catalog(self.practice_dir)
+
     def test_renders_pie_chart_values_as_valid_svg(self):
         svg = render_chart(PIE_PROMPT)
 
