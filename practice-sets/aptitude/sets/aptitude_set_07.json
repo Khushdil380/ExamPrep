@@ -1,0 +1,546 @@
+[
+  {
+    "id": "APT_S07_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "SSC CGL PYQ Pattern - Divisibility by 8 and 5 Simultaneously",
+    "difficulty": "Moderate",
+    "question_en": "Which digits should come in place of * and # respectively, if the 7-digit number 62684*# is completely divisible by both 8 and 5?",
+    "question_hi": "यदि 7-अंकों की संख्या 62684*#, 8 और 5 दोनों से पूर्णतः विभाज्य है, तो * और # के स्थान पर क्रमशः कौन से अंक आने चाहिए?",
+    "image": null,
+    "options": {
+      "A": "2 and 0",
+      "B": "4 and 0",
+      "C": "5 and 0",
+      "D": "0 and 5"
+    },
+    "answer": "B",
+    "explanation": "For divisibility by both 8 and 5, the number must be divisible by 40, so the last digit # must be 0. Now, for divisibility by 8, the last three digits 4*0 must be divisible by 8. Testing options: 440 / 8 = 55 (exact), whereas 420 and 450 are not divisible by 8. Thus, * = 4 and # = 0."
+  },
+  {
+    "id": "APT_S07_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "SSC CGL PYQ Pattern - Algebraic BODMAS & Square Identity",
+    "difficulty": "Easy",
+    "question_en": "Simplify: [(3.6)² - (1.4)²] / [3.6 + 1.4] + (2.5 × 0.8)",
+    "question_hi": "सरल कीजिए: [(3.6)² - (1.4)²] / [3.6 + 1.4] + (2.5 × 0.8)",
+    "image": null,
+    "options": {
+      "A": "3.2",
+      "B": "4.2",
+      "C": "4.6",
+      "D": "5.2"
+    },
+    "answer": "B",
+    "explanation": "[(3.6)² - (1.4)²] / (3.6 + 1.4) = 3.6 - 1.4 = 2.2. Adding 2.5 × 0.8 (= 2.0) gives 2.2 + 2.0 = 4.2."
+  },
+  {
+    "id": "APT_S07_Q03",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "SSC CGL PYQ Pattern - Net Percentage Change (Equal Increase & Decrease)",
+    "difficulty": "Easy",
+    "question_en": "The salary of an employee was first increased by 20% and then decreased by 20%. What is the net percentage change in his salary?",
+    "question_hi": "एक कर्मचारी के वेतन में पहले 20% की वृद्धि की गई और फिर 20% की कमी की गई। उसके वेतन में शुद्ध प्रतिशत परिवर्तन क्या है?",
+    "image": null,
+    "options": {
+      "A": "4% increase",
+      "B": "4% decrease",
+      "C": "2% decrease",
+      "D": "No change"
+    },
+    "answer": "B",
+    "explanation": "Net % change = (+20 - 20) + [(20 × -20) / 100] = -400 / 100 = -4% (i.e., 4% decrease)."
+  },
+  {
+    "id": "APT_S07_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "SSC CGL PYQ Pattern - Valid Votes & Rejected Votes in Election",
+    "difficulty": "Moderate",
+    "question_en": "In an election between two candidates, 15% of the registered voters did not cast their votes, and 120 votes were declared invalid. The winner secured 52% of the valid votes and won by a majority of 240 votes. Find the total number of registered voters.",
+    "question_hi": "दो उम्मीदवारों के बीच एक चुनाव में, 15% पंजीकृत मतदाताओं ने अपना वोट नहीं डाला, और 120 वोट अवैध घोषित किए गए। विजेता ने वैध वोटों का 52% प्राप्त किया और 240 वोटों के बहुमत से जीत हासिल की। पंजीकृत मतदाताओं की कुल संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "6,800",
+      "B": "7,000",
+      "C": "7,200",
+      "D": "7,500"
+    },
+    "answer": "C",
+    "explanation": "Winner got 52% of valid votes => Loser got 48% of valid votes. Margin = 4% of valid votes = 240 => Valid votes = (240 / 4) × 100 = 6,000. Cast votes = 6,000 + 120 = 6,120. Since 85% of registered voters cast votes: 0.85 × Total = 6,120 => Total = 6120 / 0.85 = 7,200."
+  },
+  {
+    "id": "APT_S07_Q05",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "SSC CGL PYQ Pattern - Proportional Division with Fraction Shares",
+    "difficulty": "Moderate",
+    "question_en": "A sum of ₹6,200 is divided among A, B, and C in the ratio 1/2 : 1/3 : 1/5. Find the difference between the shares of A and C.",
+    "question_hi": "₹6,200 की राशि को A, B और C के बीच 1/2 : 1/3 : 1/5 के अनुपात में विभाजित किया जाता है। A और C के हिस्सों के बीच का अंतर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹1,500",
+      "B": "₹1,800",
+      "C": "₹2,000",
+      "D": "₹2,400"
+    },
+    "answer": "B",
+    "explanation": "Multiply ratio by LCM(2, 3, 5) = 30 => A : B : C = 15 : 10 : 6 (Total = 31 units). 31 units = ₹6,200 => 1 unit = ₹200. Difference between A and C = (15 - 6) × 200 = 9 × 200 = ₹1,800."
+  },
+  {
+    "id": "APT_S07_Q06",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "SSC CGL PYQ Pattern - Past & Future Fractional Age Multiples",
+    "difficulty": "Hard",
+    "question_en": "Seven years ago, a mother was four times as old as her daughter was at that time. Four years from now, the mother will be two-and-a-half (2.5) times as old as her daughter will then be. Find the sum of the present ages of the mother and her daughter.",
+    "question_hi": "सात वर्ष पहले, एक माँ की आयु उस समय उसकी बेटी की आयु की चार गुना थी। अब से चार वर्ष बाद, माँ की आयु उस समय उसकी बेटी की आयु की ढाई (2.5) गुना हो जाएगी। माँ और उसकी बेटी की वर्तमान आयु का योग ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "63 years",
+      "B": "69 years",
+      "C": "73 years",
+      "D": "77 years"
+    },
+    "answer": "B",
+    "explanation": "Let 7 years ago daughter = x, mother = 4x. Present ages: daughter = x + 7, mother = 4x + 7. Four years hence: (4x + 11) = 2.5(x + 11) => 4x + 11 = 2.5x + 27.5 => 1.5x = 16.5 => x = 11. Present ages = 18 and 51. Sum = 18 + 51 = 69 years."
+  },
+  {
+    "id": "APT_S07_Q07",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "SSC CGL PYQ Pattern - Marked Price, Discount & Profit %",
+    "difficulty": "Easy",
+    "question_en": "The marked price of a smartwatch is ₹2,400. A shopkeeper sells it after giving a discount of 10% and still earns a profit of 8%. What is the cost price of the smartwatch?",
+    "question_hi": "एक स्मार्टवॉच का अंकित मूल्य ₹2,400 है। एक दुकानदार इसे 10% की छूट देने के बाद बेचता है और फिर भी 8% का लाभ कमाता है। स्मार्टवॉच का क्रय मूल्य क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹1,800",
+      "B": "₹1,950",
+      "C": "₹2,000",
+      "D": "₹2,100"
+    },
+    "answer": "C",
+    "explanation": "SP = 2400 × 0.90 = ₹2,160. Since profit = 8%, CP = 2160 / 1.08 = ₹2,000."
+  },
+  {
+    "id": "APT_S07_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "SSC CGL PYQ Pattern - Sequential Profit on Re-invested Amount",
+    "difficulty": "Moderate",
+    "question_en": "Aman bought an item for ₹12,000 and sold it at a loss of 20%. With that amount, he purchased another item and sold it at a gain of 30%. What is his overall gain or loss in rupees?",
+    "question_hi": "अमन ने ₹12,000 में एक वस्तु खरीदी और उसे 20% की हानि पर बेच दिया। उस प्राप्त राशि से उसने एक और वस्तु खरीदी और उसे 30% के लाभ पर बेच दिया। रुपये में उसका कुल लाभ या हानि क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹480 gain",
+      "B": "₹480 loss",
+      "C": "₹600 gain",
+      "D": "₹720 gain"
+    },
+    "answer": "A",
+    "explanation": "First SP = 12,000 × 0.80 = ₹9,600. Second SP = 9,600 × 1.30 = ₹12,480. Overall gain = 12,480 - 12,000 = ₹480."
+  },
+  {
+    "id": "APT_S07_Q09",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "SSC CGL PYQ Pattern - Finding Principal from Amount, Rate & Time",
+    "difficulty": "Easy",
+    "question_en": "A certain sum of money amounts to ₹15,400 in 6 years at 9% per annum simple interest. What is the principal sum?",
+    "question_hi": "एक निश्चित धनराशि 9% वार्षिक साधारण ब्याज की दर से 6 वर्षों में ₹15,400 हो जाती है। मूलधन क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹9,500",
+      "B": "₹10,000",
+      "C": "₹10,500",
+      "D": "₹11,000"
+    },
+    "answer": "B",
+    "explanation": "Total SI % = 9% × 6 = 54%. Amount = 154% of P = 15,400 => P = 15,400 / 1.54 = ₹10,000."
+  },
+  {
+    "id": "APT_S07_Q10",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "SSC CGL PYQ Pattern - CI for Fractional Years (2 Years 6 Months)",
+    "difficulty": "Hard",
+    "question_en": "Find the compound interest on ₹10,000 at 10% per annum for 2 years 6 months, compounded annually.",
+    "question_hi": "₹10,000 पर 10% वार्षिक दर से 2 वर्ष 6 महीने के लिए चक्रवृद्धि ब्याज ज्ञात कीजिए, जबकि ब्याज वार्षिक रूप से संयोजित होता है।",
+    "image": null,
+    "options": {
+      "A": "₹2,650",
+      "B": "₹2,705",
+      "C": "₹2,750",
+      "D": "₹2,810"
+    },
+    "answer": "B",
+    "explanation": "For 2 full years at 10%, factor = (1.1)² = 1.21. For remaining 6 months (1/2 year), rate = 10% / 2 = 5% (factor = 1.05). Amount = 10,000 × 1.21 × 1.05 = ₹12,705. CI = 12,705 - 10,000 = ₹2,705."
+  },
+  {
+    "id": "APT_S07_Q11",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "SSC CGL PYQ Pattern - Finding Ratio x : y of Two Mixtures",
+    "difficulty": "Moderate",
+    "question_en": "Vessel A contains milk and water in the ratio 4 : 5, while Vessel B contains milk and water in the ratio 2 : 1. If x liters of mixture from A is mixed with y liters of mixture from B, the ratio of milk to water in the resulting mixture becomes 8 : 5. Find the ratio x : y.",
+    "question_hi": "बर्तन A में दूध और पानी का अनुपात 4 : 5 है, जबकि बर्तन B में दूध और पानी का अनुपात 2 : 1 है। यदि A के x लीटर मिश्रण को B के y लीटर मिश्रण के साथ मिलाया जाता है, तो परिणामी मिश्रण में दूध और पानी का अनुपात 8 : 5 हो जाता है। अनुपात x : y ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "3 : 10",
+      "B": "5 : 6",
+      "C": "2 : 5",
+      "D": "3 : 4"
+    },
+    "answer": "A",
+    "explanation": "Milk concentration: A = 4/9, B = 2/3, Final = 8/13. By Alligation: x : y = (2/3 - 8/13) : (8/13 - 4/9) = (2/39) : (20/117) = 6 : 20 = 3 : 10."
+  },
+  {
+    "id": "APT_S07_Q12",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "SSC CGL PYQ Pattern - Average of Squares of First N Natural Numbers",
+    "difficulty": "Moderate",
+    "question_en": "What is the average of the squares of the first 19 natural numbers?",
+    "question_hi": "प्रथम 19 प्राकृत संख्याओं के वर्गों का औसत क्या है?",
+    "image": null,
+    "options": {
+      "A": "120",
+      "B": "130",
+      "C": "140",
+      "D": "150"
+    },
+    "answer": "B",
+    "explanation": "Average of squares of first n natural numbers = [(n + 1)(2n + 1)] / 6 = [(19 + 1)(38 + 1)] / 6 = (20 × 39) / 6 = 780 / 6 = 130."
+  },
+  {
+    "id": "APT_S07_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "SSC CGL PYQ Pattern - Person Leaving Group (Change in Average Weight)",
+    "difficulty": "Easy",
+    "question_en": "The average weight of 15 members in a club is 64 kg. When one member leaves the club, the average weight decreases by 500 grams. What is the weight of the member who left?",
+    "question_hi": "एक क्लब में 15 सदस्यों का औसत भार 64 किग्रा है। जब एक सदस्य क्लब छोड़ देता है, तो औसत भार 500 ग्राम कम हो जाता है। क्लब छोड़ने वाले सदस्य का भार क्या है?",
+    "image": null,
+    "options": {
+      "A": "68 kg",
+      "B": "70 kg",
+      "C": "71 kg",
+      "D": "72 kg"
+    },
+    "answer": "C",
+    "explanation": "Weight of member who left = Old average + (Remaining members × Decrease in avg) = 64 + (14 × 0.5 kg) = 64 + 7 = 71 kg."
+  },
+  {
+    "id": "APT_S07_Q14",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "SSC CGL PYQ Pattern - Assisted Every Third Day by B and C",
+    "difficulty": "Hard",
+    "question_en": "A can do a piece of work in 20 days, B in 30 days, and C in 60 days. In how many days can A do the work if he is assisted by B and C on every third day?",
+    "question_hi": "A किसी कार्य को 20 दिनों में, B 30 दिनों में, और C 60 दिनों में कर सकता है। यदि हर तीसरे दिन B और C द्वारा A की सहायता की जाए, तो A उस कार्य को कितने दिनों में पूरा कर सकता है?",
+    "image": null,
+    "options": {
+      "A": "12 days",
+      "B": "15 days",
+      "C": "16 days",
+      "D": "18 days"
+    },
+    "answer": "B",
+    "explanation": "Total work = LCM(20, 30, 60) = 60 units. A = 3/day, B = 2/day, C = 1/day. Day 1 (A) = 3, Day 2 (A) = 3, Day 3 (A+B+C) = 6. Total in 3 days = 12 units. Time for 60 units = (60 / 12) × 3 = 15 days."
+  },
+  {
+    "id": "APT_S07_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "SSC CGL PYQ Pattern - Working Together vs Individual Time",
+    "difficulty": "Easy",
+    "question_en": "A and B together can finish a work in 12 days, while A alone can finish it in 20 days. In how many days can B alone finish the same work?",
+    "question_hi": "A और B मिलकर एक कार्य को 12 दिनों में पूरा कर सकते हैं, जबकि A अकेले इसे 20 दिनों में पूरा कर सकता है। B अकेले उसी कार्य को कितने दिनों में पूरा कर सकता है?",
+    "image": null,
+    "options": {
+      "A": "24 days",
+      "B": "25 days",
+      "C": "30 days",
+      "D": "35 days"
+    },
+    "answer": "C",
+    "explanation": "B alone = (20 × 12) / (20 - 12) = 240 / 8 = 30 days."
+  },
+  {
+    "id": "APT_S07_Q16",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "SSC CGL PYQ Pattern - Circular Track First Meeting in Same Direction",
+    "difficulty": "Moderate",
+    "question_en": "Two runners A and B start running simultaneously from the same point in the same direction on a circular track of length 1,200 meters at speeds of 18 km/h and 27 km/h respectively. After how much time will they meet for the first time?",
+    "question_hi": "दो धावक A और B, 1,200 मीटर लंबाई के एक वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में क्रमशः 18 किमी/घंटा और 27 किमी/घंटा की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "image": null,
+    "options": {
+      "A": "6 minutes",
+      "B": "8 minutes",
+      "C": "9 minutes",
+      "D": "10 minutes"
+    },
+    "answer": "B",
+    "explanation": "Relative speed = (27 - 18) km/h = 9 × (5/18) = 2.5 m/s. Time for first meeting = Track length / Relative speed = 1200 / 2.5 = 480 seconds = 8 minutes."
+  },
+  {
+    "id": "APT_S07_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "SSC CGL PYQ Pattern - Relative Speed of Two Trains Passing Each Other",
+    "difficulty": "Moderate",
+    "question_en": "Two trains of lengths 210 m and 190 m are running in the same direction on parallel tracks at speeds of 84 km/h and 48 km/h respectively. How long will the faster train take to cross the slower train completely?",
+    "question_hi": "210 मीटर और 190 मीटर लंबाई की दो ट्रेनें समानांतर पटरियों पर एक ही दिशा में क्रमशः 84 किमी/घंटा और 48 किमी/घंटा की गति से चल रही हैं। तेज ट्रेन को धीमी ट्रेन को पूरी तरह पार करने में कितना समय लगेगा?",
+    "image": null,
+    "options": {
+      "A": "35 seconds",
+      "B": "40 seconds",
+      "C": "45 seconds",
+      "D": "50 seconds"
+    },
+    "answer": "B",
+    "explanation": "Total distance = 210 + 190 = 400 m. Relative speed = (84 - 48) × (5/18) = 36 × (5/18) = 10 m/s. Time = 400 / 10 = 40 seconds."
+  },
+  {
+    "id": "APT_S07_Q18",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "SSC CGL PYQ Pattern - Rectangular Sheet Rolled Along Breadth to Cylinder",
+    "difficulty": "Moderate",
+    "question_en": "A rectangular piece of paper is 50 cm long and 22 cm wide. If a right circular cylinder is formed by rolling the paper along its breadth (so breadth becomes circumference), what is the volume of the cylinder? (Take π = 22/7)",
+    "question_hi": "कागज का एक आयताकार टुकड़ा 50 सेमी लंबा और 22 सेमी चौड़ा है। यदि कागज को उसकी चौड़ाई के अनुदिश मोड़कर एक लम्ब वृत्तीय बेलन बनाया जाता है (जिससे चौड़ाई परिधि बन जाती है), तो बेलन का आयतन क्या है? (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "1,825 cm³",
+      "B": "1,925 cm³",
+      "C": "2,025 cm³",
+      "D": "2,125 cm³"
+    },
+    "answer": "B",
+    "explanation": "Circumference 2πr = 22 => 2 × (22/7) × r = 22 => r = 3.5 cm. Height h = 50 cm. Volume = πr²h = (22/7) × 3.5 × 3.5 × 50 = 1,925 cm³."
+  },
+  {
+    "id": "APT_S07_Q19",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "SSC CGL PYQ Pattern - Melting Large Sphere into Small Spheres",
+    "difficulty": "Easy",
+    "question_en": "A solid metallic sphere of radius 10.5 cm is melted and recast into smaller solid spheres each of radius 3.5 cm. How many small spheres are formed?",
+    "question_hi": "10.5 सेमी त्रिज्या वाले एक ठोस धातु के गोले को पिघलाकर 3.5 सेमी त्रिज्या वाले छोटे ठोस गोलों में ढाला जाता है। कितने छोटे गोले बनते हैं?",
+    "image": null,
+    "options": {
+      "A": "9",
+      "B": "18",
+      "C": "27",
+      "D": "36"
+    },
+    "answer": "C",
+    "explanation": "Number of spheres = (R / r)³ = (10.5 / 3.5)³ = 3³ = 27."
+  },
+  {
+    "id": "APT_S07_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "SSC CGL PYQ Pattern - Right-Angled Isosceles Triangle Hypotenuse",
+    "difficulty": "Moderate",
+    "question_en": "A right-angled isosceles triangle has an area of 50 cm². What is the length of its hypotenuse?",
+    "question_hi": "एक समकोण समद्विबाहु त्रिभुज (Right-angled Isosceles Triangle) का क्षेत्रफल 50 सेमी² है। इसके कर्ण (hypotenuse) की लंबाई क्या है?",
+    "image": null,
+    "options": {
+      "A": "10 cm",
+      "B": "10√2 cm",
+      "C": "12√2 cm",
+      "D": "15 cm"
+    },
+    "answer": "B",
+    "explanation": "Area = (1/2) × a × a = 50 => a² = 100 => a = 10 cm. Hypotenuse = a√2 = 10√2 cm."
+  },
+  {
+    "id": "APT_S07_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "SSC CGL PYQ Pattern - Ratio of Surface Areas of Two Spheres",
+    "difficulty": "Easy",
+    "question_en": "If the ratio of the volumes of two spheres is 27 : 64, what is the ratio of their total surface areas?",
+    "question_hi": "यदि दो गोलों के आयतनों का अनुपात 27 : 64 है, तो उनके कुल पृष्ठीय क्षेत्रफलों का अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "3 : 4",
+      "B": "6 : 8",
+      "C": "9 : 16",
+      "D": "16 : 9"
+    },
+    "answer": "C",
+    "explanation": "Ratio of radii = ∛27 : ∛64 = 3 : 4. Ratio of surface areas = 3² : 4² = 9 : 16."
+  },
+  {
+    "id": "APT_S07_Q22",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "SSC CGL PYQ Pattern - Perimeter of Square from Quadratic Area Expression",
+    "difficulty": "Moderate",
+    "question_en": "The area of a square is given by (16x² + 40x + 25) square units, where x > 0. Find the perimeter of the square.",
+    "question_hi": "एक वर्ग का क्षेत्रफल (16x² + 40x + 25) वर्ग इकाई दिया गया है, जहाँ x > 0 है। वर्ग का परिमाप ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "16x + 20",
+      "B": "12x + 15",
+      "C": "20x + 16",
+      "D": "8x + 10"
+    },
+    "answer": "A",
+    "explanation": "16x² + 40x + 25 = (4x + 5)², so side of square = (4x + 5). Perimeter = 4 × (4x + 5) = 16x + 20."
+  },
+  {
+    "id": "APT_S07_Q23",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "SSC CGL PYQ Pattern - Finding (x - y)/(x + y) from x² + y² and xy",
+    "difficulty": "Moderate",
+    "question_en": "If x > y > 0, x² + y² = 280, and xy = 120, find the value of (x - y) / (x + y).",
+    "question_hi": "यदि x > y > 0, x² + y² = 280 और xy = 120 है, तो (x - y) / (x + y) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "1 / √13",
+      "B": "1 / √15",
+      "C": "√13",
+      "D": "√15"
+    },
+    "answer": "A",
+    "explanation": "(x - y)² = x² + y² - 2xy = 280 - 240 = 40 => x - y = √40. (x + y)² = x² + y² + 2xy = 280 + 240 = 520 => x + y = √520. Ratio = √(40 / 520) = √(1 / 13) = 1 / √13."
+  },
+  {
+    "id": "APT_S07_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "SSC CGL PYQ Pattern - Finding x⁵ + 1/x⁵ from x + 1/x",
+    "difficulty": "Hard",
+    "question_en": "If x + 1/x = 3, find the value of x⁵ + 1/x⁵.",
+    "question_hi": "यदि x + 1/x = 3 है, तो x⁵ + 1/x⁵ का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "121",
+      "B": "123",
+      "C": "126",
+      "D": "129"
+    },
+    "answer": "B",
+    "explanation": "x² + 1/x² = 3² - 2 = 7. x³ + 1/x³ = 3³ - 3(3) = 18. x⁵ + 1/x⁵ = (x² + 1/x²)(x³ + 1/x³) - (x + 1/x) = (7 × 18) - 3 = 126 - 3 = 123."
+  },
+  {
+    "id": "APT_S07_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "SSC CGL PYQ Pattern - Comparing Cubic Binomial Coefficients",
+    "difficulty": "Moderate",
+    "question_en": "If (8x³ - 27y³) ÷ (2x - 3y) = Ax² + Bxy + Cy², then find the value of (2A + B - C).",
+    "question_hi": "यदि (8x³ - 27y³) ÷ (2x - 3y) = Ax² + Bxy + Cy² है, तो (2A + B - C) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "7",
+      "D": "9"
+    },
+    "answer": "B",
+    "explanation": "(2x)³ - (3y)³ = (2x - 3y)(4x² + 6xy + 9y²). Comparing coefficients: A = 4, B = 6, C = 9. Thus, 2A + B - C = 2(4) + 6 - 9 = 8 + 6 - 9 = 5."
+  },
+  {
+    "id": "APT_S07_Q26",
+    "subject": "Aptitude",
+    "topic": "Partnership",
+    "sub_topic": "SSC CGL PYQ Pattern - Simple Interest on Capital Before Profit Split",
+    "difficulty": "Moderate",
+    "question_en": "X and Y invest ₹50,000 and ₹70,000 respectively in a business. As per agreement, each partner gets 10% simple interest per annum on their capital out of the annual profit, and the remaining profit is divided equally. If the total annual profit is ₹32,000, what is X's total share?",
+    "question_hi": "X और Y एक व्यवसाय में क्रमशः ₹50,000 और ₹70,000 का निवेश करते हैं। समझौते के अनुसार, प्रत्येक भागीदार को वार्षिक लाभ में से अपनी पूंजी पर 10% वार्षिक साधारण ब्याज मिलता है, और शेष लाभ बराबर विभाजित किया जाता है। यदि कुल वार्षिक लाभ ₹32,000 है, तो X का कुल हिस्सा क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹14,000",
+      "B": "₹15,000",
+      "C": "₹16,000",
+      "D": "₹17,000"
+    },
+    "answer": "B",
+    "explanation": "Interest to X = 10% of 50,000 = ₹5,000; Interest to Y = 10% of 70,000 = ₹7,000. Remaining profit = 32,000 - 12,000 = ₹20,000, split equally (₹10,000 each). X's total share = 5,000 + 10,000 = ₹15,000."
+  },
+  {
+    "id": "APT_S07_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Grouped Bar Graph DI - Ratio of Boys to Girls",
+    "difficulty": "Easy",
+    "question_en": "Study the grouped bar graph showing the number of Boys and Girls appeared in competitive exams from four colleges: College A (Boys: 320, Girls: 280), College B (Boys: 400, Girls: 350), College C (Boys: 260, Girls: 340), College D (Boys: 440, Girls: 360). What is the ratio of the total number of Boys from all four colleges to the total number of Girls from all four colleges?",
+    "question_hi": "चार कॉलेजों से प्रतियोगी परीक्षाओं में उपस्थित होने वाले लड़कों और लड़कियों की संख्या दर्शाने वाले समूहीकृत दंड आरेख (Grouped Bar Graph) का अध्ययन करें: कॉलेज A (लड़के: 320, लड़कियाँ: 280), कॉलेज B (लड़के: 400, लड़कियाँ: 350), कॉलेज C (लड़के: 260, लड़कियाँ: 340), कॉलेज D (लड़के: 440, लड़कियाँ: 360)। सभी चार कॉलेजों से लड़कों की कुल संख्या का लड़कियों की कुल संख्या से अनुपात क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_07/APT_S07_Q27.svg",
+    "options": {
+      "A": "141 : 133",
+      "B": "142 : 133",
+      "C": "143 : 135",
+      "D": "145 : 133"
+    },
+    "answer": "B",
+    "explanation": "Total Boys = 320 + 400 + 260 + 440 = 1,420. Total Girls = 280 + 350 + 340 + 360 = 1,330. Ratio = 1420 : 1330 = 142 : 133.",
+    "imagePrompt": "Clean, high-resolution educational grouped bar chart on a pure white background titled 'Number of Boys and Girls Appeared in Competitive Exams from Four Colleges (A, B, C, D)'. X-axis labeled 'Colleges' with groups: College A, College B, College C, College D. Y-axis labeled 'Number of Students' ranging from 0 to 500 with gridlines at intervals of 100. Two bars per college with legend at top: Blue bar for Boys, Orange bar for Girls. Exact data labels printed above each bar: College A (Boys: 320, Girls: 280), College B (Boys: 400, Girls: 350), College C (Boys: 260, Girls: 340), College D (Boys: 440, Girls: 360). Minimalist, crisp flat vector style suitable for SSC CGL Data Interpretation."
+  },
+  {
+    "id": "APT_S07_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Grouped Bar Graph DI - Percentage Comparison",
+    "difficulty": "Moderate",
+    "question_en": "Based on the grouped bar graph (College A: B-320, G-280; College B: B-400, G-350; College C: B-260, G-340; College D: B-440, G-360), the number of Girls from College D is what percentage of the total students appeared from College B?",
+    "question_hi": "समूहीकृत दंड आरेख के आधार पर (कॉलेज A: B-320, G-280; कॉलेज B: B-400, G-350; कॉलेज C: B-260, G-340; कॉलेज D: B-440, G-360), कॉलेज D से लड़कियों की संख्या कॉलेज B से उपस्थित कुल छात्रों की संख्या का कितना प्रतिशत है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_07/APT_S07_Q27.svg",
+    "options": {
+      "A": "45%",
+      "B": "48%",
+      "C": "50%",
+      "D": "52%"
+    },
+    "answer": "B",
+    "explanation": "Girls from College D = 360. Total students from College B = 400 + 350 = 750. Percentage = (360 / 750) × 100 = 48%.",
+    "imagePrompt": "Clean, high-resolution educational grouped bar chart on a pure white background titled 'Number of Boys and Girls Appeared in Competitive Exams from Four Colleges (A, B, C, D)'. X-axis labeled 'Colleges' with groups: College A, College B, College C, College D. Y-axis labeled 'Number of Students' ranging from 0 to 500 with gridlines at intervals of 100. Two bars per college with legend at top: Blue bar for Boys, Orange bar for Girls. Exact data labels printed above each bar: College A (Boys: 320, Girls: 280), College B (Boys: 400, Girls: 350), College C (Boys: 260, Girls: 340), College D (Boys: 440, Girls: 360). Minimalist, crisp flat vector style suitable for SSC CGL Data Interpretation."
+  },
+  {
+    "id": "APT_S07_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Grouped Bar Graph DI - Difference Between Colleges",
+    "difficulty": "Easy",
+    "question_en": "Based on the grouped bar graph (College A: B-320, G-280; College B: B-400, G-350; College C: B-260, G-340; College D: B-440, G-360), find the difference between the total students from College D and the total students from College A.",
+    "question_hi": "समूहीकृत दंड आरेख के आधार पर (कॉलेज A: B-320, G-280; कॉलेज B: B-400, G-350; कॉलेज C: B-260, G-340; कॉलेज D: B-440, G-360), कॉलेज D के कुल छात्रों और कॉलेज A के कुल छात्रों के बीच अंतर ज्ञात कीजिए।",
+    "image": "practice-sets/images/aptitude/aptitude_set_07/APT_S07_Q27.svg",
+    "options": {
+      "A": "150",
+      "B": "180",
+      "C": "200",
+      "D": "220"
+    },
+    "answer": "C",
+    "explanation": "Total in College D = 440 + 360 = 800. Total in College A = 320 + 280 = 600. Difference = 800 - 600 = 200.",
+    "imagePrompt": "Clean, high-resolution educational grouped bar chart on a pure white background titled 'Number of Boys and Girls Appeared in Competitive Exams from Four Colleges (A, B, C, D)'. X-axis labeled 'Colleges' with groups: College A, College B, College C, College D. Y-axis labeled 'Number of Students' ranging from 0 to 500 with gridlines at intervals of 100. Two bars per college with legend at top: Blue bar for Boys, Orange bar for Girls. Exact data labels printed above each bar: College A (Boys: 320, Girls: 280), College B (Boys: 400, Girls: 350), College C (Boys: 260, Girls: 340), College D (Boys: 440, Girls: 360). Minimalist, crisp flat vector style suitable for SSC CGL Data Interpretation."
+  },
+  {
+    "id": "APT_S07_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Grouped Bar Graph DI - Average of Boys",
+    "difficulty": "Moderate",
+    "question_en": "Based on the grouped bar graph (College A: B-320, G-280; College B: B-400, G-350; College C: B-260, G-340; College D: B-440, G-360), what is the average number of Boys appeared per college across all four colleges?",
+    "question_hi": "समूहीकृत दंड आरेख के आधार पर (कॉलेज A: B-320, G-280; कॉलेज B: B-400, G-350; कॉलेज C: B-260, G-340; कॉलेज D: B-440, G-360), सभी चार कॉलेजों में प्रति कॉलेज उपस्थित लड़कों की औसत संख्या क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_07/APT_S07_Q27.svg",
+    "options": {
+      "A": "345",
+      "B": "350",
+      "C": "355",
+      "D": "360"
+    },
+    "answer": "C",
+    "explanation": "Total Boys = 320 + 400 + 260 + 440 = 1,420. Average = 1,420 / 4 = 355.",
+    "imagePrompt": "Clean, high-resolution educational grouped bar chart on a pure white background titled 'Number of Boys and Girls Appeared in Competitive Exams from Four Colleges (A, B, C, D)'. X-axis labeled 'Colleges' with groups: College A, College B, College C, College D. Y-axis labeled 'Number of Students' ranging from 0 to 500 with gridlines at intervals of 100. Two bars per college with legend at top: Blue bar for Boys, Orange bar for Girls. Exact data labels printed above each bar: College A (Boys: 320, Girls: 280), College B (Boys: 400, Girls: 350), College C (Boys: 260, Girls: 340), College D (Boys: 440, Girls: 360). Minimalist, crisp flat vector style suitable for SSC CGL Data Interpretation."
+  }
+]

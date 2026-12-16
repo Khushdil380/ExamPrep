@@ -1,0 +1,542 @@
+[
+  {
+    "id": "APT_S10_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Sum of Even and Odd Factors of a Number",
+    "difficulty": "Hard",
+    "question_en": "Find the sum of all odd positive factors of 240.",
+    "question_hi": "240 के सभी विषम धनात्मक गुणनखंडों (odd factors) का योग ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "18",
+      "B": "20",
+      "C": "24",
+      "D": "30"
+    },
+    "answer": "C",
+    "explanation": "Prime factorization of 240 = 2⁴ × 3¹ × 5¹. To find the sum of odd factors, ignore powers of 2: (3⁰ + 3¹) × (5⁰ + 5¹) = (1 + 3) × (1 + 5) = 4 × 6 = 24."
+  },
+  {
+    "id": "APT_S10_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Number of Pairs with Given HCF and Sum",
+    "difficulty": "Moderate",
+    "question_en": "The sum of two positive integers is 108 and their HCF is 9. How many such unordered pairs of numbers are possible?",
+    "question_hi": "दो धनात्मक पूर्णांकों का योग 108 है और उनका म.स. (HCF) 9 है। ऐसी संख्याओं के कितने अव्यवस्थित जोड़े (pairs) संभव हैं?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "Let numbers be 9a and 9b where HCF(a, b) = 1. 9(a + b) = 108 => a + b = 12. Coprime pairs (a, b) summing to 12 are (1, 11) and (5, 7). Thus, 2 pairs are possible."
+  },
+  {
+    "id": "APT_S10_Q03",
+    "subject": "Aptitude",
+    "topic": "Decimal",
+    "sub_topic": "Decimal Division & Approximation in Fraction Form",
+    "difficulty": "Easy",
+    "question_en": "Simplify: (0.064 × 0.25) ÷ (0.04 × 0.08)",
+    "question_hi": "सरल कीजिए: (0.064 × 0.25) ÷ (0.04 × 0.08)",
+    "image": null,
+    "options": {
+      "A": "0.5",
+      "B": "5",
+      "C": "50",
+      "D": "500"
+    },
+    "answer": "B",
+    "explanation": "Numerator has 3 + 2 = 5 decimal places (64 × 25 = 1600 => 0.01600). Denominator has 2 + 2 = 4 decimal places (4 × 8 = 32 => 0.0032). 0.0160 / 0.0032 = 160 / 32 = 5."
+  },
+  {
+    "id": "APT_S10_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Successive Spending on Rent, Food & Education",
+    "difficulty": "Moderate",
+    "question_en": "Rakesh spends 20% of his monthly salary on house rent, 25% of the remaining on household expenses, and 10% of the still remaining on books. If he is left with ₹16,200, what is his monthly salary?",
+    "question_hi": "राकेश अपने मासिक वेतन का 20% घर के किराए पर, शेष का 25% घरेलू खर्चों पर, और अभी भी बचे हुए का 10% किताबों पर खर्च करता है। यदि उसके पास ₹16,200 बचते हैं, तो उसका मासिक वेतन क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹25,000",
+      "B": "₹28,000",
+      "C": "₹30,000",
+      "D": "₹32,000"
+    },
+    "answer": "C",
+    "explanation": "Remaining factor = 0.80 × 0.75 × 0.90 = 0.54. Given 0.54 × Salary = 16,200 => Salary = 16,200 / 0.54 = ₹30,000."
+  },
+  {
+    "id": "APT_S10_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Comparison of Three Numbers via Percentages",
+    "difficulty": "Easy",
+    "question_en": "Two numbers are respectively 20% and 50% more than a third number. What percentage is the first number of the second number?",
+    "question_hi": "दो संख्याएँ तीसरी संख्या से क्रमशः 20% और 50% अधिक हैं। पहली संख्या दूसरी संख्या का कितना प्रतिशत है?",
+    "image": null,
+    "options": {
+      "A": "75%",
+      "B": "80%",
+      "C": "85%",
+      "D": "90%"
+    },
+    "answer": "B",
+    "explanation": "Let 3rd number = 100. Then 1st = 120, 2nd = 150. Required % = (120 / 150) × 100 = 80%."
+  },
+  {
+    "id": "APT_S10_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Alloy / Gold-Copper Mixing Ratio to Form New Ratio",
+    "difficulty": "Moderate",
+    "question_en": "Two alloys contain gold and copper in the ratios 7 : 2 and 7 : 11 respectively. If equal quantities of both alloys are melted to form a third alloy, what is the ratio of gold to copper in the third alloy?",
+    "question_hi": "दो मिश्रधातुओं में सोना और ताँबा क्रमशः 7 : 2 और 7 : 11 के अनुपात में है। यदि तीसरी मिश्रधातु बनाने के लिए दोनों मिश्रधातुओं की समान मात्रा पिघलाई जाती है, तो तीसरी मिश्रधातु में सोने और ताँबे का अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "5 : 7",
+      "B": "7 : 5",
+      "C": "9 : 7",
+      "D": "14 : 13"
+    },
+    "answer": "B",
+    "explanation": "Alloy 1 total = 9 parts (multiply by 2 => 14 : 4). Alloy 2 total = 18 parts (7 : 11). Adding equal weights: Gold : Copper = (14 + 7) : (4 + 11) = 21 : 15 = 7 : 5."
+  },
+  {
+    "id": "APT_S10_Q07",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Ratio of Ages T1 Years Ago and T2 Years Hence",
+    "difficulty": "Easy",
+    "question_en": "Six years ago, the ratio of the ages of Kunal and Sagar was 6 : 5. Four years hence, the ratio of their ages will be 11 : 10. What is Sagar's present age?",
+    "question_hi": "छह वर्ष पहले, कुणाल और सागर की आयु का अनुपात 6 : 5 था। चार वर्ष बाद, उनकी आयु का अनुपात 11 : 10 हो जाएगा। सागर की वर्तमान आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "14 years",
+      "B": "16 years",
+      "C": "18 years",
+      "D": "20 years"
+    },
+    "answer": "B",
+    "explanation": "Difference in ratio units is constant (11 - 6 = 5 units; 10 - 5 = 5 units). Total time gap = 6 + 4 = 10 years => 5 units = 10 years => 1 unit = 2 years. Sagar's age 6 years ago = 5 × 2 = 10 years. Present age = 10 + 6 = 16 years."
+  },
+  {
+    "id": "APT_S10_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "CP of Two Articles Given, Sold at Same SP",
+    "difficulty": "Moderate",
+    "question_en": "A trader bought two fans for a total of ₹4,100. He sold one at a profit of 20% and the other at a loss of 15%. If the selling price of both fans was the same, find the cost price of the fan sold at a profit.",
+    "question_hi": "एक व्यापारी ने कुल ₹4,100 में दो पंखे खरीदे। उसने एक को 20% के लाभ पर और दूसरे को 15% की हानि पर बेचा। यदि दोनों पंखों का विक्रय मूल्य समान था, तो लाभ पर बेचे गए पंखे का क्रय मूल्य ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹1,500",
+      "B": "₹1,615",
+      "C": "₹1,700",
+      "D": "₹2,200"
+    },
+    "answer": "C",
+    "explanation": "120% of CP1 = 85% of CP2 => CP1 / CP2 = 85 / 120 = 17 / 24 (Total = 41 units). 41 units = ₹4,100 => 1 unit = ₹100. CP1 (sold at profit) = 17 × 100 = ₹1,700."
+  },
+  {
+    "id": "APT_S10_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Discount Allowed on Marked Price vs No Discount Profit %",
+    "difficulty": "Moderate",
+    "question_en": "A shopkeeper earns a profit of 17% after allowing a discount of 10% on the marked price. What would be his profit percentage if he sold the article at the marked price without any discount?",
+    "question_hi": "एक दुकानदार अंकित मूल्य पर 10% की छूट देने के बाद 17% का लाभ कमाता है। यदि वह बिना किसी छूट के वस्तु को अंकित मूल्य पर बेचता, तो उसका लाभ प्रतिशत क्या होता?",
+    "image": null,
+    "options": {
+      "A": "27%",
+      "B": "28%",
+      "C": "30%",
+      "D": "33%"
+    },
+    "answer": "C",
+    "explanation": "Let CP = 100 => SP = 117. Since SP is 90% of MP, MP = 117 / 0.90 = 130. If sold at MP (130), Profit % = (130 - 100) / 100 = 30%."
+  },
+  {
+    "id": "APT_S10_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Splitting Sum into Two Rates to Get Known Total Annual Interest",
+    "difficulty": "Moderate",
+    "question_en": "A sum of ₹10,000 is lent partly at 8% per annum and the remaining at 10% per annum simple interest. If the total yearly interest received is ₹880, how much money was lent at 10%?",
+    "question_hi": "₹10,000 की राशि का कुछ भाग 8% वार्षिक और शेष भाग 10% वार्षिक साधारण ब्याज पर उधार दिया जाता है। यदि प्राप्त कुल वार्षिक ब्याज ₹880 है, तो 10% की दर पर कितना धन उधार दिया गया था?",
+    "image": null,
+    "options": {
+      "A": "₹3,500",
+      "B": "₹4,000",
+      "C": "₹5,000",
+      "D": "₹6,000"
+    },
+    "answer": "B",
+    "explanation": "Overall effective rate = (880 / 10,000) × 100 = 8.8%. By Alligation: Ratio of sums at 8% and 10% = (10 - 8.8) : (8.8 - 8) = 1.2 : 0.8 = 3 : 2. Sum at 10% = (2 / 5) × 10,000 = ₹4,000."
+  },
+  {
+    "id": "APT_S10_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Ratio of Amounts at End of Consecutive Years (Finding Principal)",
+    "difficulty": "Hard",
+    "question_en": "A sum of money at compound interest amounts to ₹4,800 in 3 years and to ₹6,000 in 6 years. What is the original principal sum?",
+    "question_hi": "चक्रवृद्धि ब्याज पर एक धनराशि 3 वर्षों में ₹4,800 और 6 वर्षों में ₹6,000 हो जाती है। मूलधन क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹3,600",
+      "B": "₹3,840",
+      "C": "₹4,000",
+      "D": "₹4,200"
+    },
+    "answer": "B",
+    "explanation": "In CI, for equal time intervals (3 years each), P / A1 = A1 / A2 => P = (A1)² / A2 = (4800 × 4800) / 6000 = 4800 × 0.8 = ₹3,840."
+  },
+  {
+    "id": "APT_S10_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Average Cost of Mixture of Two Varieties of Tea",
+    "difficulty": "Easy",
+    "question_en": "In what ratio must a grocer mix two varieties of tea worth ₹180 per kg and ₹240 per kg so that by selling the mixture at ₹242 per kg he may gain 10%?",
+    "question_hi": "एक पंसारी को ₹180 प्रति किग्रा और ₹240 प्रति किग्रा वाली दो किस्मों की चाय को किस अनुपात में मिलाना चाहिए ताकि मिश्रण को ₹242 प्रति किग्रा पर बेचने पर उसे 10% का लाभ हो?",
+    "image": null,
+    "options": {
+      "A": "1 : 2",
+      "B": "2 : 1",
+      "C": "2 : 3",
+      "D": "3 : 2"
+    },
+    "answer": "A",
+    "explanation": "CP of mixture = 242 / 1.10 = ₹220/kg. By Alligation: (240 - 220) : (220 - 180) = 20 : 40 = 1 : 2."
+  },
+  {
+    "id": "APT_S10_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average Age of Family Members Including Newborn",
+    "difficulty": "Moderate",
+    "question_en": "Five years ago, the average age of a family of 4 members was 24 years. A baby having been born in the meantime, the average age of the family is the same today. What is the present age of the baby?",
+    "question_hi": "पाँच वर्ष पहले, 4 सदस्यों वाले एक परिवार की औसत आयु 24 वर्ष थी। इस बीच एक बच्चे का जन्म होने से, आज भी परिवार की औसत आयु उतनी ही है। बच्चे की वर्तमान आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "2 years",
+      "B": "3 years",
+      "C": "4 years",
+      "D": "5 years"
+    },
+    "answer": "C",
+    "explanation": "Sum of present ages of 4 members = (24 × 4) + (4 × 5) = 96 + 20 = 116 years. Present sum of 5 members (including baby) = 24 × 5 = 120 years. Baby's age = 120 - 116 = 4 years."
+  },
+  {
+    "id": "APT_S10_Q14",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Efficiency Percentage Comparison (A is X% Less Efficient)",
+    "difficulty": "Moderate",
+    "question_en": "B is 20% less efficient than A. If A and B together can finish a piece of work in 20 days, in how many days can B alone finish the work?",
+    "question_hi": "B, A से 20% कम कुशल है। यदि A और B मिलकर किसी कार्य को 20 दिनों में पूरा कर सकते हैं, तो B अकेले उस कार्य को कितने दिनों में पूरा कर सकता है?",
+    "image": null,
+    "options": {
+      "A": "36 days",
+      "B": "40 days",
+      "C": "45 days",
+      "D": "50 days"
+    },
+    "answer": "C",
+    "explanation": "Efficiency ratio A : B = 100 : 80 = 5 : 4. Combined efficiency = 9 units/day. Total work = 9 × 20 = 180 units. Days for B alone = 180 / 4 = 45 days."
+  },
+  {
+    "id": "APT_S10_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Contractor Increasing Workforce to Finish on Time",
+    "difficulty": "Hard",
+    "question_en": "A contractor undertook to finish a road in 40 days and employed 25 men. After 24 days, he found that only one-third (1/3) of the road was completed. How many extra men should he employ so that the work is finished on time?",
+    "question_hi": "एक ठेकेदार ने 40 दिनों में एक सड़क बनाने का ठेका लिया और 25 पुरुषों को काम पर लगाया। 24 दिनों के बाद, उसने पाया कि सड़क का केवल एक-तिहाई (1/3) हिस्सा ही पूरा हुआ है। समय पर काम पूरा करने के लिए उसे कितने अतिरिक्त पुरुषों को काम पर लगाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "50",
+      "B": "65",
+      "C": "75",
+      "D": "100"
+    },
+    "answer": "A",
+    "explanation": "(M1 × D1) / W1 = (M2 × D2) / W2 => (25 × 24) / (1/3) = (M2 × 16) / (2/3) => 600 × 3 = (16 M2 × 3) / 2 => 1800 = 24 M2 => M2 = 75 total men. Extra men needed = 75 - 25 = 50."
+  },
+  {
+    "id": "APT_S10_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Diameter Ratio & Flow Rate of Pipes",
+    "difficulty": "Moderate",
+    "question_en": "The rate of flow of water through a circular pipe is proportional to the square of its internal diameter. If a pipe of diameter 2 cm fills a tank in 45 minutes, how long will a pipe of diameter 3 cm take to fill the same tank?",
+    "question_hi": "एक वृत्ताकार पाइप से पानी के प्रवाह की दर उसके आंतरिक व्यास के वर्ग के अनुक्रमानुपाती होती है। यदि 2 सेमी व्यास वाला एक पाइप एक टंकी को 45 मिनट में भरता है, तो 3 सेमी व्यास वाला पाइप उसी टंकी को भरने में कितना समय लेगा?",
+    "image": null,
+    "options": {
+      "A": "15 minutes",
+      "B": "20 minutes",
+      "C": "25 minutes",
+      "D": "30 minutes"
+    },
+    "answer": "B",
+    "explanation": "Flow rate ratio = 2² : 3² = 4 : 9 => Time ratio = 9 : 4. Given 9 units = 45 mins => 1 unit = 5 mins. Time for 3 cm pipe = 4 × 5 = 20 minutes."
+  },
+  {
+    "id": "APT_S10_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Chasing / Overtaking with Time Delay (Start After 2 Hours)",
+    "difficulty": "Moderate",
+    "question_en": "A goods train leaves a station at 6:00 AM at a speed of 45 km/h. Two hours later, an express train leaves the same station in the same direction at 60 km/h. At what distance from the station will the express train overtake the goods train?",
+    "question_hi": "एक मालगाड़ी सुबह 6:00 बजे 45 किमी/घंटा की गति से एक स्टेशन से निकलती है। दो घंटे बाद, एक एक्सप्रेस ट्रेन उसी दिशा में 60 किमी/घंटा की गति से उसी स्टेशन से निकलती है। स्टेशन से कितनी दूरी पर एक्सप्रेस ट्रेन मालगाड़ी से आगे निकल जाएगी?",
+    "image": null,
+    "options": {
+      "A": "270 km",
+      "B": "300 km",
+      "C": "330 km",
+      "D": "360 km"
+    },
+    "answer": "D",
+    "explanation": "Head start of goods train in 2 hours = 45 × 2 = 90 km. Relative speed = 60 - 45 = 15 km/h. Time to catch = 90 / 15 = 6 hours. Distance from station = 60 × 6 = 360 km."
+  },
+  {
+    "id": "APT_S10_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Speed Increase/Decrease Effect on Journey Time (Distance Formula)",
+    "difficulty": "Moderate",
+    "question_en": "A car covers a certain distance at a uniform speed. If the speed had been 10 km/h faster, it would have taken 1 hour less. If the speed had been 10 km/h slower, it would have taken 1.5 hours more. Find the distance.",
+    "question_hi": "एक कार एकसमान चाल से एक निश्चित दूरी तय करती है। यदि चाल 10 किमी/घंटा तेज होती, तो उसे 1 घंटा कम समय लगता। यदि चाल 10 किमी/घंटा धीमी होती, तो उसे 1.5 घंटे अधिक लगते। दूरी ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "240 km",
+      "B": "300 km",
+      "C": "360 km",
+      "D": "400 km"
+    },
+    "answer": "B",
+    "explanation": "Distance = [S(S+10)/10] × 1 = [S(S-10)/10] × 1.5 => 2(S + 10) = 3(S - 10) => 2S + 20 = 3S - 30 => S = 50 km/h. Distance = [50 × 60 / 10] × 1 = 300 km."
+  },
+  {
+    "id": "APT_S10_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Upstream vs Downstream Time Difference for Same Distance",
+    "difficulty": "Easy",
+    "question_en": "A boat rows 24 km upstream and 24 km downstream. If the speed of the boat in still water is 9 km/h and the speed of the stream is 3 km/h, find the difference between the upstream time and downstream time.",
+    "question_hi": "एक नाव धारा के प्रतिकूल 24 किमी और धारा के अनुकूल 24 किमी चलती है। यदि शांत जल में नाव की चाल 9 किमी/घंटा है और धारा की चाल 3 किमी/घंटा है, तो धारा के प्रतिकूल समय और धारा के अनुकूल समय के बीच का अंतर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "1.5 hours",
+      "B": "2.0 hours",
+      "C": "2.5 hours",
+      "D": "3.0 hours"
+    },
+    "answer": "B",
+    "explanation": "Upstream speed = 9 - 3 = 6 km/h => Time = 24 / 6 = 4 hours. Downstream speed = 9 + 3 = 12 km/h => Time = 24 / 12 = 2 hours. Difference = 4 - 2 = 2.0 hours."
+  },
+  {
+    "id": "APT_S10_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Diagonal & Area of Square Comparison",
+    "difficulty": "Easy",
+    "question_en": "The diagonal of a square is 14√2 cm. What is the area of another square whose perimeter is double the perimeter of the first square?",
+    "question_hi": "एक वर्ग का विकर्ण 14√2 सेमी है। एक अन्य वर्ग का क्षेत्रफल क्या है जिसका परिमाप पहले वर्ग के परिमाप का दोगुना है?",
+    "image": null,
+    "options": {
+      "A": "392 cm²",
+      "B": "576 cm²",
+      "C": "784 cm²",
+      "D": "841 cm²"
+    },
+    "answer": "C",
+    "explanation": "Diagonal d1 = a1√2 = 14√2 => side a1 = 14 cm. Perimeter is doubled => side a2 = 2 × 14 = 28 cm. Area of second square = 28² = 784 cm²."
+  },
+  {
+    "id": "APT_S10_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Parallelogram from Base & Altitude",
+    "difficulty": "Easy",
+    "question_en": "The base of a parallelogram is twice its height. If the area of the parallelogram is 288 cm², find its base.",
+    "question_hi": "एक समांतर चतुर्भुज (Parallelogram) का आधार उसकी ऊँचाई का दोगुना है। यदि समांतर चतुर्भुज का क्षेत्रफल 288 सेमी² है, तो इसका आधार ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "12 cm",
+      "B": "18 cm",
+      "C": "24 cm",
+      "D": "36 cm"
+    },
+    "answer": "C",
+    "explanation": "Let height = h, base = 2h. Area = 2h × h = 2h² = 288 => h² = 144 => h = 12 cm. Base = 2 × 12 = 24 cm."
+  },
+  {
+    "id": "APT_S10_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Cost of Canvas for Conical Tent",
+    "difficulty": "Moderate",
+    "question_en": "A conical tent has a base radius of 7 m and a slant height of 15 m. Find the cost of canvas required to make the tent at ₹40 per square meter. (Take π = 22/7)",
+    "question_hi": "एक शंक्वाकार तंबू के आधार की त्रिज्या 7 मीटर और तिर्यक ऊँचाई 15 मीटर है। ₹40 प्रति वर्ग मीटर की दर से तंबू बनाने के लिए आवश्यक कैनवास की लागत ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "₹12,400",
+      "B": "₹13,200",
+      "C": "₹14,000",
+      "D": "₹14,800"
+    },
+    "answer": "B",
+    "explanation": "CSA of cone = πrl = (22/7) × 7 × 15 = 330 m². Total cost = 330 × 40 = ₹13,200."
+  },
+  {
+    "id": "APT_S10_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Rise in Water Level When Cube is Submerged in Cuboid Tank",
+    "difficulty": "Moderate",
+    "question_en": "A rectangular tank is 25 cm long and 20 cm wide and contains water to a certain depth. If a solid iron cube of edge 10 cm is completely submerged in the water, by how much will the water level rise?",
+    "question_hi": "एक आयताकार टैंक 25 सेमी लंबा और 20 सेमी चौड़ा है और इसमें एक निश्चित गहराई तक पानी भरा है। यदि 10 सेमी किनारे वाला एक ठोस लोहे का घन पानी में पूरी तरह डुबो दिया जाए, तो पानी का स्तर कितना ऊपर उठ जाएगा?",
+    "image": null,
+    "options": {
+      "A": "1.5 cm",
+      "B": "2.0 cm",
+      "C": "2.5 cm",
+      "D": "4.0 cm"
+    },
+    "answer": "B",
+    "explanation": "Volume displaced = Volume of cube = 10³ = 1,000 cm³. Rise in water level = Volume / Base area = 1,000 / (25 × 20) = 1,000 / 500 = 2.0 cm."
+  },
+  {
+    "id": "APT_S10_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding Value of (2x + 1/3x) by Scaling Equation",
+    "difficulty": "Moderate",
+    "question_en": "If 3x + 1/(2x) = 6, find the value of 4x² + 1/(9x²).",
+    "question_hi": "यदि 3x + 1/(2x) = 6 है, तो 4x² + 1/(9x²) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "40/3",
+      "B": "44/3",
+      "C": "46/3",
+      "D": "50/3"
+    },
+    "answer": "B",
+    "explanation": "Multiply given equation by (2/3): 2x + 1/(3x) = 6 × (2/3) = 4. Squaring both sides: 4x² + 1/(9x²) + 2(2x)(1/3x) = 16 => 4x² + 1/(9x²) = 16 - 4/3 = 44/3."
+  },
+  {
+    "id": "APT_S10_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Nature of Roots of Quadratic Equation (Discriminant)",
+    "difficulty": "Moderate",
+    "question_en": "If the quadratic equation 3x² - kx + 12 = 0 has real and equal roots, what is the positive value of k?",
+    "question_hi": "यदि द्विघात समीकरण 3x² - kx + 12 = 0 के मूल वास्तविक और समान हैं, तो k का धनात्मक मान क्या है?",
+    "image": null,
+    "options": {
+      "A": "6",
+      "B": "9",
+      "C": "12",
+      "D": "15"
+    },
+    "answer": "C",
+    "explanation": "For real and equal roots, Discriminant D = b² - 4ac = 0 => (-k)² - 4(3)(12) = 0 => k² = 144 => k = 12 (positive value)."
+  },
+  {
+    "id": "APT_S10_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Exponential Power Equation Solving",
+    "difficulty": "Easy",
+    "question_en": "If 3^(x + 2) + 3^(x) = 90, find the value of x.",
+    "question_hi": "यदि 3^(x + 2) + 3^(x) = 90 है, तो x का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "Take 3^x common: 3^x × (3² + 1) = 90 => 3^x × 10 = 90 => 3^x = 9 = 3² => x = 2."
+  },
+  {
+    "id": "APT_S10_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Library Books Category & Issued/Available Split",
+    "difficulty": "Moderate",
+    "question_en": "Read the caselet carefully and answer the question: A university library has a total of 2,500 books across three sections: Science, Arts, and Commerce. 40% of the total books belong to Science, 36% belong to Arts, and the remaining belong to Commerce. Currently, 30% of Science books, 25% of Arts books, and 50% of Commerce books are issued to students. How many total books are currently available (unissued) in the library?",
+    "question_hi": "निम्नलिखित केसलेट को ध्यानपूर्वक पढ़ें और प्रश्न का उत्तर दें: एक विश्वविद्यालय पुस्तकालय में तीन खंडों: विज्ञान (Science), कला (Arts) और वाणिज्य (Commerce) में कुल 2,500 पुस्तकें हैं। कुल पुस्तकों में से 40% विज्ञान की हैं, 36% कला की हैं, और शेष वाणिज्य की हैं। वर्तमान में, विज्ञान की 30% पुस्तकें, कला की 25% पुस्तकें और वाणिज्य की 50% पुस्तकें छात्रों को जारी (issued) की गई हैं। पुस्तकालय में वर्तमान में कुल कितनी पुस्तकें उपलब्ध (बिना जारी की हुई) हैं?",
+    "image": null,
+    "options": {
+      "A": "1,625",
+      "B": "1,675",
+      "C": "1,725",
+      "D": "1,775"
+    },
+    "answer": "B",
+    "explanation": "Science = 40% of 2500 = 1000 (Available 70% = 700). Arts = 36% of 2500 = 900 (Available 75% = 675). Commerce = 24% of 2500 = 600 (Available 50% = 300). Total available = 700 + 675 + 300 = 1,675."
+  },
+  {
+    "id": "APT_S10_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Ratio of Issued Books",
+    "difficulty": "Easy",
+    "question_en": "Based on the university library data (2,500 books: Science = 1,000 [30% issued], Arts = 900 [25% issued], Commerce = 600 [50% issued]), what is the ratio of issued Science books to issued Arts books?",
+    "question_hi": "विश्वविद्यालय पुस्तकालय के डेटा के आधार पर (2,500 पुस्तकें: विज्ञान = 1,000 [30% जारी], कला = 900 [25% जारी], वाणिज्य = 600 [50% जारी]), जारी की गई विज्ञान की पुस्तकों का जारी की गई कला की पुस्तकों से अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "3 : 2",
+      "B": "4 : 3",
+      "C": "5 : 4",
+      "D": "6 : 5"
+    },
+    "answer": "B",
+    "explanation": "Issued Science = 30% of 1000 = 300. Issued Arts = 25% of 900 = 225. Ratio = 300 : 225 = 4 : 3."
+  },
+  {
+    "id": "APT_S10_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Percentage Difference",
+    "difficulty": "Moderate",
+    "question_en": "Based on the university library data (2,500 books: Science = 1,000 [30% issued], Arts = 900 [25% issued], Commerce = 600 [50% issued]), the number of available Commerce books is what percentage less than the number of available Science books?",
+    "question_hi": "विश्वविद्यालय पुस्तकालय के डेटा के आधार पर (2,500 पुस्तकें: विज्ञान = 1,000 [30% जारी], कला = 900 [25% जारी], वाणिज्य = 600 [50% जारी]), उपलब्ध वाणिज्य पुस्तकों की संख्या उपलब्ध विज्ञान पुस्तकों की संख्या से कितने प्रतिशत कम है?",
+    "image": null,
+    "options": {
+      "A": "52.14%",
+      "B": "55.00%",
+      "C": "57.14%",
+      "D": "60.00%"
+    },
+    "answer": "C",
+    "explanation": "Available Commerce = 300; Available Science = 700. Percentage less = [(700 - 300) / 700] × 100 = (400 / 700) × 100 = 57.14%."
+  },
+  {
+    "id": "APT_S10_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Average Issued Books",
+    "difficulty": "Moderate",
+    "question_en": "Based on the university library data (2,500 books: Science = 1,000 [30% issued], Arts = 900 [25% issued], Commerce = 600 [50% issued]), find the average number of issued books per section across the three sections.",
+    "question_hi": "विश्वविद्यालय पुस्तकालय के डेटा के आधार पर (2,500 पुस्तकें: विज्ञान = 1,000 [30% जारी], कला = 900 [25% जारी], वाणिज्य = 600 [50% जारी]), तीनों खंडों में प्रति खंड जारी की गई पुस्तकों की औसत संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "250",
+      "B": "275",
+      "C": "300",
+      "D": "325"
+    },
+    "answer": "B",
+    "explanation": "Issued books: Science = 300, Arts = 225, Commerce = 300. Total issued = 300 + 225 + 300 = 825. Average = 825 / 3 = 275."
+  }
+]

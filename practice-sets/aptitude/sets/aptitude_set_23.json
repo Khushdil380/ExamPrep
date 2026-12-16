@@ -1,0 +1,546 @@
+[
+  {
+    "id": "APT_S23_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Divisibility by 88 (Simultaneous Divisibility by 8 and 11)",
+    "difficulty": "Moderate",
+    "question_en": "If the 7-digit number 64x29y6 is completely divisible by 88, what is the largest possible value of (3x + 2y)?",
+    "question_hi": "यदि 7-अंकों की संख्या 64x29y6, 88 से पूर्णतः विभाज्य है, तो (3x + 2y) का अधिकतम संभव मान क्या है?",
+    "image": null,
+    "options": {
+      "A": "19",
+      "B": "21",
+      "C": "23",
+      "D": "25"
+    },
+    "answer": "C",
+    "explanation": "For divisibility by 8, last 3 digits 9y6 must be divisible by 8 => possible values of y are 3 and 7. Take largest y = 7. For divisibility by 11: (6 + 9 + x + 6) - (7 + 2 + 4) = (21 + x) - 13 = 8 + x = multiple of 11 => x = 3. Largest (3x + 2y) = 3(3) + 2(7) = 9 + 14 = 23."
+  },
+  {
+    "id": "APT_S23_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Smallest Number Added to Make Sum Divisible by 3, 4, 5 and 6",
+    "difficulty": "Easy",
+    "question_en": "What is the least positive integer that must be added to 1,057 so that the sum is completely divisible by 3, 4, 5, and 6?",
+    "question_hi": "1,057 में कौन सा सबसे छोटा धनात्मक पूर्णांक जोड़ा जाना चाहिए ताकि योगफल 3, 4, 5 और 6 से पूर्णतः विभाज्य हो?",
+    "image": null,
+    "options": {
+      "A": "17",
+      "B": "23",
+      "C": "37",
+      "D": "43"
+    },
+    "answer": "B",
+    "explanation": "LCM(3, 4, 5, 6) = 60. Divide 1,057 by 60: 1,057 = 60 × 17 + 37 (remainder = 37). Least number to add = 60 - 37 = 23."
+  },
+  {
+    "id": "APT_S23_Q03",
+    "subject": "Aptitude",
+    "topic": "Fraction",
+    "sub_topic": "Finding Fraction Between Two Fractions / Sum of Fraction & Its Reciprocal",
+    "difficulty": "Moderate",
+    "question_en": "The sum of a positive fraction and its reciprocal is 2(1/20) [i.e., 41/20]. What is the positive difference between the fraction and its reciprocal?",
+    "question_hi": "एक धनात्मक भिन्न और उसके व्युत्क्रम (reciprocal) का योग 2(1/20) [अर्थात् 41/20] है। भिन्न और उसके व्युत्क्रम के बीच का धनात्मक अंतर क्या है?",
+    "image": null,
+    "options": {
+      "A": "7/20",
+      "B": "9/20",
+      "C": "11/20",
+      "D": "13/20"
+    },
+    "answer": "B",
+    "explanation": "Let fraction = x. x + 1/x = 41/20. Using (x - 1/x)² = (x + 1/x)² - 4 = (41/20)² - 4 = (1681 - 1600)/400 = 81/400 => x - 1/x = 9/20 (fractions are 5/4 and 4/5)."
+  },
+  {
+    "id": "APT_S23_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage Allocation of Salary — Remaining Spent on Education & Food",
+    "difficulty": "Moderate",
+    "question_en": "A man spends 20% of his monthly income on rent, 25% of the remaining on food, and 30% of what is still left on his children's education. If he is finally left with ₹12,600, what is his monthly income?",
+    "question_hi": "एक व्यक्ति अपनी मासिक आय का 20% किराए पर, शेष का 25% भोजन पर, और जो बचता है उसका 30% अपने बच्चों की शिक्षा पर खर्च करता है। यदि उसके पास अंततः ₹12,600 बचते हैं, तो उसकी मासिक आय क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹25,000",
+      "B": "₹28,000",
+      "C": "₹30,000",
+      "D": "₹32,000"
+    },
+    "answer": "C",
+    "explanation": "Income × 0.80 × 0.75 × 0.70 = 12,600 => Income × 0.42 = 12,600 => Income = 12,600 / 0.42 = ₹30,000."
+  },
+  {
+    "id": "APT_S23_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage of Candidates Passing in English, Maths & Both (Venn Diagram)",
+    "difficulty": "Easy",
+    "question_en": "In a recruitment test, 68% of candidates passed in English, 62% passed in Mathematics, and 40% passed in both subjects. What percentage of candidates failed in both subjects?",
+    "question_hi": "एक भर्ती परीक्षा में, 68% उम्मीदवार अंग्रेजी में उत्तीर्ण हुए, 62% गणित में उत्तीर्ण हुए, और 40% दोनों विषयों में उत्तीर्ण हुए। कितने प्रतिशत उम्मीदवार दोनों विषयों में अनुत्तीर्ण हुए?",
+    "image": null,
+    "options": {
+      "A": "8%",
+      "B": "10%",
+      "C": "12%",
+      "D": "15%"
+    },
+    "answer": "B",
+    "explanation": "Passed in at least one subject = 68% + 62% - 40% = 90%. Failed in both = 100% - 90% = 10%."
+  },
+  {
+    "id": "APT_S23_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Ratio of Two Numbers When X% of First Equals Y% of Second",
+    "difficulty": "Easy",
+    "question_en": "If 35% of P is equal to 25% of Q, and 40% of Q is equal to 30% of R, find the ratio P : Q : R.",
+    "question_hi": "यदि P का 35%, Q के 25% के बराबर है, और Q का 40%, R के 30% के बराबर है, तो P : Q : R का अनुपात ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "15 : 21 : 28",
+      "B": "15 : 20 : 28",
+      "C": "12 : 21 : 28",
+      "D": "15 : 21 : 25"
+    },
+    "answer": "A",
+    "explanation": "35P = 25Q => P : Q = 5 : 7 = 15 : 21. 40Q = 30R => Q : R = 3 : 4 = 21 : 28. Combining gives P : Q : R = 15 : 21 : 28."
+  },
+  {
+    "id": "APT_S23_Q07",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Sum of Present Ages of Mother, Father & Son — Finding Son's Age",
+    "difficulty": "Moderate",
+    "question_en": "The sum of the present ages of a father, mother, and their son is 99 years. Eight years ago, the ratio of their ages was 7 : 6 : 2. What is the present age of the son?",
+    "question_hi": "एक पिता, माता और उनके पुत्र की वर्तमान आयु का योग 99 वर्ष है। आठ वर्ष पहले, उनकी आयु का अनुपात 7 : 6 : 2 था। पुत्र की वर्तमान आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "14 years",
+      "B": "16 years",
+      "C": "18 years",
+      "D": "20 years"
+    },
+    "answer": "C",
+    "explanation": "8 years ago, sum of ages = 99 - (3 × 8) = 75 years. Ratio sum = 7 + 6 + 2 = 15 units = 75 => 1 unit = 5 years. Son's age 8 years ago = 2 × 5 = 10 years. Present age = 10 + 8 = 18 years."
+  },
+  {
+    "id": "APT_S23_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Selling Price Same — One Sold at 20% Profit, Second at 25% Profit (Total CP Given)",
+    "difficulty": "Moderate",
+    "question_en": "A shopkeeper bought two chairs for a total of ₹2,940. He sold the first chair at a profit of 20% and the second chair at a profit of 25%. If the selling prices of both chairs were equal, find the cost price of the first chair.",
+    "question_hi": "एक दुकानदार ने कुल ₹2,940 में दो कुर्सियाँ खरीदीं। उसने पहली कुर्सी को 20% के लाभ पर और दूसरी कुर्सी को 25% के लाभ पर बेचा। यदि दोनों कुर्सियों का विक्रय मूल्य समान था, तो पहली कुर्सी का क्रय मूल्य ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹1,400",
+      "B": "₹1,450",
+      "C": "₹1,500",
+      "D": "₹1,550"
+    },
+    "answer": "C",
+    "explanation": "1.20 × CP1 = 1.25 × CP2 => CP1 / CP2 = 125 / 120 = 25 / 24 (Total = 49 units). CP1 = (25 / 49) × 2,940 = 25 × 60 = ₹1,500."
+  },
+  {
+    "id": "APT_S23_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Discount Allowed on Marked Price — Finding Marked Price When Profit in Rupees Given",
+    "difficulty": "Moderate",
+    "question_en": "A dealer allows a discount of 10% on the marked price of a mixer grinder and still makes a profit of 20%. If his net gain on the sale is ₹360, find the marked price of the mixer grinder.",
+    "question_hi": "एक डीलर मिक्सर ग्राइंडर के अंकित मूल्य पर 10% की छूट देता है और फिर भी 20% का लाभ कमाता है। यदि बिक्री पर उसका शुद्ध लाभ ₹360 है, तो मिक्सर ग्राइंडर का अंकित मूल्य ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹2,400",
+      "B": "₹2,500",
+      "C": "₹2,571.43",
+      "D": "₹2,600"
+    },
+    "answer": "A",
+    "explanation": "20% of CP = ₹360 => CP = ₹1,800 => SP = 1,800 + 360 = ₹2,160. Since SP = 90% of MP, MP = 2,160 / 0.90 = ₹2,400."
+  },
+  {
+    "id": "APT_S23_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Sum Lent at Simple Interest — Rate Increased by 3% Yields ₹540 More in 3 Years",
+    "difficulty": "Easy",
+    "question_en": "A sum of money was put at simple interest at a certain rate for 3 years. Had it been put at a 3% higher rate, it would have fetched ₹540 more. Find the principal sum.",
+    "question_hi": "एक धनराशि को एक निश्चित दर पर 3 वर्षों के लिए साधारण ब्याज पर रखा गया। यदि इसे 3% अधिक दर पर रखा जाता, तो इससे ₹540 अधिक प्राप्त होते। मूलधन ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹5,000",
+      "B": "₹5,500",
+      "C": "₹6,000",
+      "D": "₹6,500"
+    },
+    "answer": "C",
+    "explanation": "Extra interest % = 3% × 3 years = 9% of P = ₹540 => P = (540 / 9) × 100 = ₹6,000."
+  },
+  {
+    "id": "APT_S23_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Compound Interest on ₹P for 2 Years 4 Months (Fractional Year CI)",
+    "difficulty": "Hard",
+    "question_en": "Find the compound interest on ₹12,000 for 2 years 4 months at 15% per annum, compounded annually.",
+    "question_hi": "₹12,000 पर 2 वर्ष 4 महीने के लिए 15% प्रति वर्ष की दर से चक्रवृद्धि ब्याज ज्ञात कीजिए, जबकि ब्याज वार्षिक रूप से संयोजित होता है।",
+    "image": null,
+    "options": {
+      "A": "₹4,580.50",
+      "B": "₹4,663.50",
+      "C": "₹4,720.00",
+      "D": "₹4,815.50"
+    },
+    "answer": "B",
+    "explanation": "For 2 full years at 15%, factor = (23/20)² = 529/400. For 4 months (1/3 year), rate = 15% × (1/3) = 5%, factor = 21/20. Amount = 12,000 × (529/400) × (21/20) = 30 × 529 × 1.05 = 15,870 × 1.05 = ₹16,663.50. CI = 16,663.50 - 12,000 = ₹4,663.50."
+  },
+  {
+    "id": "APT_S23_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Mixing Three Varieties of Pulses in Ratio 2 : 3 : 5 (Finding Mean Price)",
+    "difficulty": "Moderate",
+    "question_en": "Three varieties of lentils costing ₹60/kg, ₹75/kg, and ₹90/kg are mixed in the ratio 2 : 3 : 5 respectively. What is the cost price per kilogram of the resulting mixture?",
+    "question_hi": "₹60/किग्रा, ₹75/किग्रा और ₹90/किग्रा मूल्य वाली तीन प्रकार की दालों को क्रमशः 2 : 3 : 5 के अनुपात में मिलाया जाता है। परिणामी मिश्रण का प्रति किलोग्राम क्रय मूल्य क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹78.50/kg",
+      "B": "₹79.50/kg",
+      "C": "₹80.50/kg",
+      "D": "₹81.00/kg"
+    },
+    "answer": "B",
+    "explanation": "Weighted average CP = [(2 × 60) + (3 × 75) + (5 × 90)] / (2 + 3 + 5) = (120 + 225 + 450) / 10 = 795 / 10 = ₹79.50/kg."
+  },
+  {
+    "id": "APT_S23_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average Age of Committee Unchanged When Older Member Replaced by Younger",
+    "difficulty": "Easy",
+    "question_en": "The average age of a committee of 8 members is the same today as it was 3 years ago because an older member was replaced by a younger member. By how many years is the new member younger than the replaced member?",
+    "question_hi": "8 सदस्यों की एक समिति की औसत आयु आज भी उतनी ही है जितनी 3 वर्ष पहले थी क्योंकि एक पुराने सदस्य के स्थान पर एक युवा सदस्य को शामिल किया गया है। नया सदस्य प्रतिस्थापित सदस्य से कितने वर्ष छोटा है?",
+    "image": null,
+    "options": {
+      "A": "18 years",
+      "B": "21 years",
+      "C": "24 years",
+      "D": "27 years"
+    },
+    "answer": "C",
+    "explanation": "Over 3 years, the total age of 8 members would naturally increase by 8 × 3 = 24 years. Since the average is unchanged, the new member must be 24 years younger."
+  },
+  {
+    "id": "APT_S23_Q14",
+    "subject": "Aptitude",
+    "topic": "Partnership",
+    "sub_topic": "Three Partners — Investment Ratio Given & Time Period Ratio Given",
+    "difficulty": "Easy",
+    "question_en": "A, B, and C invest capitals in the ratio 3 : 5 : 7, and the time periods for which they invest are in the ratio 4 : 3 : 2 respectively. What is the ratio of their profits at the end of the business term?",
+    "question_hi": "A, B और C, 3 : 5 : 7 के अनुपात में पूंजी निवेश करते हैं, और उनके निवेश की समय अवधि क्रमशः 4 : 3 : 2 के अनुपात में है। व्यवसाय की अवधि के अंत में उनके लाभों का अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "12 : 15 : 14",
+      "B": "6 : 5 : 7",
+      "C": "12 : 10 : 14",
+      "D": "9 : 15 : 14"
+    },
+    "answer": "A",
+    "explanation": "Profit ratio = (C1 × T1) : (C2 × T2) : (C3 × T3) = (3 × 4) : (5 × 3) : (7 × 2) = 12 : 15 : 14."
+  },
+  {
+    "id": "APT_S23_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "A and B Complete Work for Fixed Contract Wages (Finding B's Wage Share)",
+    "difficulty": "Moderate",
+    "question_en": "A can do a piece of work in 6 days and B in 8 days. With the help of C, they completed the work in 3 days and earned ₹3,200. How much money should C be paid?",
+    "question_hi": "A एक कार्य को 6 दिनों में और B इसे 8 दिनों में कर सकता है। C की सहायता से, उन्होंने कार्य को 3 दिनों में पूरा किया और ₹3,200 कमाए। C को कितना धन दिया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "₹350",
+      "B": "₹400",
+      "C": "₹450",
+      "D": "₹500"
+    },
+    "answer": "B",
+    "explanation": "Total work = 24 units. A = 4/day, B = 3/day, (A+B+C) = 24 / 3 = 8/day => C = 8 - (4 + 3) = 1 unit/day. Efficiency ratio A : B : C = 4 : 3 : 1 (Total = 8). C's share = (1 / 8) × 3,200 = ₹400."
+  },
+  {
+    "id": "APT_S23_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Two Pipes Fill in X & Y Hours — Opened Simultaneously, When Should First Pipe Close?",
+    "difficulty": "Hard",
+    "question_en": "Two pipes P and Q can fill a cistern in 24 minutes and 32 minutes respectively. If both pipes are opened together, after how many minutes should Pipe Q be closed so that the cistern is completely filled in 18 minutes?",
+    "question_hi": "दो पाइप P और Q एक टंकी को क्रमशः 24 मिनट और 32 मिनट में भर सकते हैं। यदि दोनों पाइप एक साथ खोले जाएं, तो पाइप Q को कितने मिनट बाद बंद कर देना चाहिए ताकि टंकी 18 मिनट में पूरी तरह भर जाए?",
+    "image": null,
+    "options": {
+      "A": "6 minutes",
+      "B": "8 minutes",
+      "C": "10 minutes",
+      "D": "12 minutes"
+    },
+    "answer": "B",
+    "explanation": "Capacity = LCM(24, 32) = 96 units. P = 4/min, Q = 3/min. Pipe P runs for the full 18 minutes and fills 18 × 4 = 72 units. Remaining 96 - 72 = 24 units must be filled by Q in 24 / 3 = 8 minutes. Thus, Q is closed after 8 minutes."
+  },
+  {
+    "id": "APT_S23_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Two Cars Starting Simultaneously from Two Cities Toward Each Other (Meeting Time)",
+    "difficulty": "Easy",
+    "question_en": "Two stations A and B are 360 km apart. A train starts from A towards B at 50 km/h and at the same time another train starts from B towards A at 70 km/h. At what distance from station A will the two trains meet?",
+    "question_hi": "दो स्टेशन A और B एक-दूसरे से 360 किमी दूर हैं। एक ट्रेन A से B की ओर 50 किमी/घंटा की गति से चलती है और उसी समय एक अन्य ट्रेन B से A की ओर 70 किमी/घंटा की गति से चलती है। स्टेशन A से कितनी दूरी पर दोनों ट्रेनें मिलेंगी?",
+    "image": null,
+    "options": {
+      "A": "120 km",
+      "B": "140 km",
+      "C": "150 km",
+      "D": "180 km"
+    },
+    "answer": "C",
+    "explanation": "Meeting time = 360 / (50 + 70) = 360 / 120 = 3 hours. Distance from A = 50 × 3 = 150 km."
+  },
+  {
+    "id": "APT_S23_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Man Standing on a Platform — Train Crosses Man in T1 Sec & Platform in T2 Sec",
+    "difficulty": "Moderate",
+    "question_en": "A train running at 54 km/h crosses a man standing on a railway platform in 12 seconds and crosses the entire platform in 30 seconds. What is the length of the platform?",
+    "question_hi": "54 किमी/घंटा की गति से चल रही एक ट्रेन रेलवे प्लेटफॉर्म पर खड़े एक व्यक्ति को 12 सेकंड में पार करती है और पूरे प्लेटफॉर्म को 30 सेकंड में पार करती है। प्लेटफॉर्म की लंबाई क्या है?",
+    "image": null,
+    "options": {
+      "A": "240 m",
+      "B": "250 m",
+      "C": "270 m",
+      "D": "300 m"
+    },
+    "answer": "C",
+    "explanation": "Speed = 54 × (5/18) = 15 m/s. Extra time to cover platform length = 30 - 12 = 18 seconds. Platform length = 15 × 18 = 270 m."
+  },
+  {
+    "id": "APT_S23_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Boat Speed in Still Water & Stream Speed — Upstream Time Ratio",
+    "difficulty": "Moderate",
+    "question_en": "A boat can row 36 km downstream in 3 hours and 24 km upstream in 4 hours. How much time will it take to travel 45 km in still water?",
+    "question_hi": "एक नाव धारा के अनुकूल 36 किमी 3 घंटे में और धारा के प्रतिकूल 24 किमी 4 घंटे में चल सकती है। शांत जल में 45 किमी की यात्रा करने में इसे कितना समय लगेगा?",
+    "image": null,
+    "options": {
+      "A": "4 hours",
+      "B": "4.5 hours",
+      "C": "5 hours",
+      "D": "5.5 hours"
+    },
+    "answer": "C",
+    "explanation": "Downstream D = 36 / 3 = 12 km/h; Upstream U = 24 / 4 = 6 km/h. Still water speed B = (12 + 6) / 2 = 9 km/h. Time for 45 km = 45 / 9 = 5 hours."
+  },
+  {
+    "id": "APT_S23_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Perimeter & Area of Rhombus Given Both Diagonals",
+    "difficulty": "Moderate",
+    "question_en": "The lengths of the two diagonals of a rhombus are 16 cm and 30 cm. Find the perimeter of the rhombus.",
+    "question_hi": "एक समचतुर्भुज (Rhombus) के दो विकर्णों की लंबाई 16 सेमी और 30 सेमी है। समचतुर्भुज का परिमाप ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "60 cm",
+      "B": "64 cm",
+      "C": "68 cm",
+      "D": "72 cm"
+    },
+    "answer": "C",
+    "explanation": "Half-diagonals = 8 cm and 15 cm. Side of rhombus = √(8² + 15²) = 17 cm. Perimeter = 4 × 17 = 68 cm."
+  },
+  {
+    "id": "APT_S23_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Circular Ring Given Inner & Outer Circumferences",
+    "difficulty": "Hard",
+    "question_en": "The inner and outer circumferences of a circular race track are 220 m and 264 m respectively. Find the width of the track. (Take π = 22/7)",
+    "question_hi": "एक वृत्ताकार रेस ट्रैक की आंतरिक और बाहरी परिधि क्रमशः 220 मीटर और 264 मीटर है। ट्रैक की चौड़ाई ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "5 m",
+      "B": "7 m",
+      "C": "10.5 m",
+      "D": "14 m"
+    },
+    "answer": "B",
+    "explanation": "2π(R - r) = 264 - 220 = 44 => 2 × (22/7) × (R - r) = 44 => Width (R - r) = 7 meters."
+  },
+  {
+    "id": "APT_S23_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Volume of Cuboid Given Length, Breadth & Height Ratio and TSA",
+    "difficulty": "Moderate",
+    "question_en": "The length, breadth, and height of a rectangular box are in the ratio 3 : 2 : 1. If the total surface area of the box is 352 cm², find its volume.",
+    "question_hi": "एक आयताकार डिब्बे की लंबाई, चौड़ाई और ऊँचाई 3 : 2 : 1 के अनुपात में हैं। यदि डिब्बे का कुल पृष्ठीय क्षेत्रफल 352 सेमी² है, तो इसका आयतन ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "288 cm³",
+      "B": "348 cm³",
+      "C": "384 cm³",
+      "D": "432 cm³"
+    },
+    "answer": "C",
+    "explanation": "Let dimensions be 3x, 2x, x. TSA = 2(6x² + 2x² + 3x²) = 22x² = 352 => x² = 16 => x = 4. Dimensions = 12, 8, 4 cm. Volume = 12 × 8 × 4 = 384 cm³."
+  },
+  {
+    "id": "APT_S23_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Ratio of Volumes of Cone & Cylinder Having Equal Base Radius & Height",
+    "difficulty": "Easy",
+    "question_en": "A right circular cylinder and a right circular cone have the same base radius and the same vertical height. If the volume of the cylinder is 450 cm³, what is the volume of the cone?",
+    "question_hi": "एक लम्ब वृत्तीय बेलन और एक लम्ब वृत्तीय शंकु के आधार की त्रिज्या और ऊर्ध्वाधर ऊँचाई समान है। यदि बेलन का आयतन 450 सेमी³ है, तो शंकु का आयतन क्या है?",
+    "image": null,
+    "options": {
+      "A": "150 cm³",
+      "B": "225 cm³",
+      "C": "300 cm³",
+      "D": "900 cm³"
+    },
+    "answer": "A",
+    "explanation": "Volume of cone = (1/3) × Volume of cylinder = 450 / 3 = 150 cm³."
+  },
+  {
+    "id": "APT_S23_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding (x + 1/x) When (x⁴ + 1/x⁴) is Given",
+    "difficulty": "Moderate",
+    "question_en": "If x > 0 and x⁴ + 1/x⁴ = 47, find the value of (x + 1/x).",
+    "question_hi": "यदि x > 0 और x⁴ + 1/x⁴ = 47 है, तो (x + 1/x) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "7"
+    },
+    "answer": "A",
+    "explanation": "(x² + 1/x²)² = x⁴ + 1/x⁴ + 2 = 47 + 2 = 49 => x² + 1/x² = 7. Again, (x + 1/x)² = 7 + 2 = 9 => x + 1/x = 3."
+  },
+  {
+    "id": "APT_S23_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Surd Fraction (√5 + √3)/(√5 - √3) + (√5 - √3)/(√5 + √3)",
+    "difficulty": "Moderate",
+    "question_en": "Evaluate: (√5 + √3)/(√5 - √3) + (√5 - √3)/(√5 + √3)",
+    "question_hi": "मान ज्ञात कीजिए: (√5 + √3)/(√5 - √3) + (√5 - √3)/(√5 + √3)",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "8",
+      "D": "16"
+    },
+    "answer": "C",
+    "explanation": "Using [(√a + √b)/(√a - √b)] + [(√a - √b)/(√a + √b)] = 2(a + b) / (a - b) = 2(5 + 3) / (5 - 3) = 16 / 2 = 8."
+  },
+  {
+    "id": "APT_S23_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Exponential Equation with Base Change (9^(n) × 3^2 × 3^n - 27^n) / (3^(3m) × 2^3) = 1/27",
+    "difficulty": "Moderate",
+    "question_en": "If (5^x × 25^(x+1)) ÷ 5^(2x-1) = 625, find the value of x.",
+    "question_hi": "यदि (5^x × 25^(x+1)) ÷ 5^(2x-1) = 625 है, तो x का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "answer": "B",
+    "explanation": "Convert all terms to base 5: 5^[x + 2(x + 1) - (2x - 1)] = 5⁴ => x + 2x + 2 - 2x + 1 = 4 => x + 3 = 4 => x = 1."
+  },
+  {
+    "id": "APT_S23_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Percentage Pie Chart DI - Amount Allocated to Specific Department",
+    "difficulty": "Easy",
+    "question_en": "Study the pie chart showing the percentage distribution of an annual school budget of ₹50 lakhs across five departments: Teacher Salaries (42%), Infrastructure & Labs (24%), Digital & Smart Classrooms (16%), Library & Sports (10%), Student Welfare & Scholarships (8%). How much money (in ₹ lakhs) is allocated to Digital & Smart Classrooms?",
+    "question_hi": "₹50 लाख के वार्षिक स्कूल बजट के पाँच विभागों में प्रतिशत वितरण को दर्शाने वाले पाई चार्ट का अध्ययन करें: शिक्षक वेतन (42%), बुनियादी ढाँचा और प्रयोगशालाएँ (24%), डिजिटल और स्मार्ट क्लासरूम (16%), पुस्तकालय और खेल (10%), छात्र कल्याण और छात्रवृत्ति (8%)। डिजिटल और स्मार्ट क्लासरूम के लिए कितनी राशि (₹ लाख में) आवंटित की गई है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_23/APT_S23_Q27.svg",
+    "options": {
+      "A": "₹6.5 lakhs",
+      "B": "₹7.5 lakhs",
+      "C": "₹8.0 lakhs",
+      "D": "₹9.0 lakhs"
+    },
+    "answer": "C",
+    "explanation": "16% of ₹50 lakhs = 0.16 × 50 = ₹8.0 lakhs.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Percentage Distribution of Annual Budget Allocated to Five School Departments (Total Budget = ₹50 Lakhs)'. Five distinct colored slices with clear outer labels showing department name and percentage share: Teacher Salaries = 42% (Royal Blue), Infrastructure & Labs = 24% (Orange), Digital & Smart Classrooms = 16% (Emerald Green), Library & Sports = 10% (Purple), Student Welfare & Scholarships = 8% (Teal). Minimalist, crisp flat vector style with high-contrast black labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S23_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Percentage Pie Chart DI - Central Angle of Combined Sectors",
+    "difficulty": "Moderate",
+    "question_en": "Based on the budget pie chart (Teacher Salaries: 42%, Infrastructure & Labs: 24%, Digital & Smart Classrooms: 16%, Library & Sports: 10%, Student Welfare & Scholarships: 8%), what is the combined central angle subtended by Infrastructure & Labs and Library & Sports together?",
+    "question_hi": "बजट पाई चार्ट के आधार पर (शिक्षक वेतन: 42%, बुनियादी ढाँचा और प्रयोगशालाएँ: 24%, डिजिटल और स्मार्ट क्लासरूम: 16%, पुस्तकालय और खेल: 10%, छात्र कल्याण और छात्रवृत्ति: 8%), बुनियादी ढाँचा और प्रयोगशालाएँ तथा पुस्तकालय और खेल द्वारा मिलाकर बनाया गया संयुक्त केंद्रीय कोण क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_23/APT_S23_Q27.svg",
+    "options": {
+      "A": "115.2°",
+      "B": "120.4°",
+      "C": "122.4°",
+      "D": "126.0°"
+    },
+    "answer": "C",
+    "explanation": "Combined % = 24% + 10% = 34%. Central angle = 34% of 360° = 0.34 × 360° = 122.4°.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Percentage Distribution of Annual Budget Allocated to Five School Departments (Total Budget = ₹50 Lakhs)'. Five distinct colored slices with clear outer labels showing department name and percentage share: Teacher Salaries = 42% (Royal Blue), Infrastructure & Labs = 24% (Orange), Digital & Smart Classrooms = 16% (Emerald Green), Library & Sports = 10% (Purple), Student Welfare & Scholarships = 8% (Teal). Minimalist, crisp flat vector style with high-contrast black labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S23_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Percentage Pie Chart DI - Difference Between Allocations in Rupees",
+    "difficulty": "Easy",
+    "question_en": "Based on the budget pie chart (Total Budget = ₹50 lakhs; Teacher Salaries: 42%, Student Welfare & Scholarships: 8%), by how much (in ₹ lakhs) does the allocation for Teacher Salaries exceed that for Student Welfare & Scholarships?",
+    "question_hi": "बजट पाई चार्ट के आधार पर (कुल बजट = ₹50 लाख; शिक्षक वेतन: 42%, छात्र कल्याण और छात्रवृत्ति: 8%), शिक्षक वेतन का आवंटन छात्र कल्याण और छात्रवृत्ति के आवंटन से कितना (₹ लाख में) अधिक है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_23/APT_S23_Q27.svg",
+    "options": {
+      "A": "₹15 lakhs",
+      "B": "₹16 lakhs",
+      "C": "₹17 lakhs",
+      "D": "₹18 lakhs"
+    },
+    "answer": "C",
+    "explanation": "Difference in % = 42% - 8% = 34%. Amount = 34% of ₹50 lakhs = ₹17 lakhs.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Percentage Distribution of Annual Budget Allocated to Five School Departments (Total Budget = ₹50 Lakhs)'. Five distinct colored slices with clear outer labels showing department name and percentage share: Teacher Salaries = 42% (Royal Blue), Infrastructure & Labs = 24% (Orange), Digital & Smart Classrooms = 16% (Emerald Green), Library & Sports = 10% (Purple), Student Welfare & Scholarships = 8% (Teal). Minimalist, crisp flat vector style with high-contrast black labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S23_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Percentage Pie Chart DI - Percentage Revision Impact on Library & Sports",
+    "difficulty": "Moderate",
+    "question_en": "Based on the budget pie chart (Total Budget = ₹50 lakhs; Library & Sports: 10%), if the allocation for Library & Sports is increased by 25% next year, what will be the new amount (in ₹ lakhs) allocated to Library & Sports?",
+    "question_hi": "बजट पाई चार्ट के आधार पर (कुल बजट = ₹50 लाख; पुस्तकालय और खेल: 10%), यदि अगले वर्ष पुस्तकालय और खेल के आवंटन में 25% की वृद्धि की जाती है, तो पुस्तकालय और खेल को आवंटित नई राशि (₹ लाख में) क्या होगी?",
+    "image": "practice-sets/images/aptitude/aptitude_set_23/APT_S23_Q27.svg",
+    "options": {
+      "A": "₹5.75 lakhs",
+      "B": "₹6.00 lakhs",
+      "C": "₹6.25 lakhs",
+      "D": "₹6.50 lakhs"
+    },
+    "answer": "C",
+    "explanation": "Current allocation = 10% of 50 = ₹5.0 lakhs. After 25% increase = 5.0 × 1.25 = ₹6.25 lakhs.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Percentage Distribution of Annual Budget Allocated to Five School Departments (Total Budget = ₹50 Lakhs)'. Five distinct colored slices with clear outer labels showing department name and percentage share: Teacher Salaries = 42% (Royal Blue), Infrastructure & Labs = 24% (Orange), Digital & Smart Classrooms = 16% (Emerald Green), Library & Sports = 10% (Purple), Student Welfare & Scholarships = 8% (Teal). Minimalist, crisp flat vector style with high-contrast black labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  }
+]

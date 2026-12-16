@@ -1,0 +1,546 @@
+[
+  {
+    "id": "APT_S22_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Divisibility by 99 (Simultaneous Divisibility by 9 and 11)",
+    "difficulty": "Moderate",
+    "question_en": "If the 6-digit number 53x42y is completely divisible by 99, find the value of (x + y).",
+    "question_hi": "यदि 6-अंकों की संख्या 53x42y, 99 से पूर्णतः विभाज्य है, तो (x + y) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "7",
+      "C": "9",
+      "D": "11"
+    },
+    "answer": "A",
+    "explanation": "For divisibility by 99, the number must be divisible by both 9 and 11. Divisibility by 11: (y + 4 + 3) - (2 + x + 5) = y - x = 0 => x = y. Divisibility by 9: 5 + 3 + x + 4 + 2 + y = 14 + 2x = multiple of 9 => 14 + 2x = 18 => x = 2, y = 2. Thus, x + y = 4."
+  },
+  {
+    "id": "APT_S22_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Finding Two Numbers Given Their Sum and LCM",
+    "difficulty": "Moderate",
+    "question_en": "The sum of two positive integers is 52 and their LCM is 168. Find the absolute difference between the two numbers.",
+    "question_hi": "दो धनात्मक पूर्णांकों का योग 52 है और उनका ल.स. (LCM) 168 है। दोनों संख्याओं के बीच का निरपेक्ष अंतर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "8",
+      "D": "12"
+    },
+    "answer": "A",
+    "explanation": "HCF(Sum, LCM) = HCF(52, 168) = 4. Let numbers be 4a and 4b where a + b = 13 and ab = 168 / 4 = 42. Solving gives a = 7, b = 6 => Numbers are 28 and 24. Difference = 28 - 24 = 4."
+  },
+  {
+    "id": "APT_S22_Q03",
+    "subject": "Aptitude",
+    "topic": "Decimal",
+    "sub_topic": "Simplification of Repeating Decimal Subtraction (0.73̄ - 0.28̄)",
+    "difficulty": "Easy",
+    "question_en": "Evaluate: 0.73̄ - 0.28̄ (where the bar is only over the second decimal digit)",
+    "question_hi": "मान ज्ञात कीजिए: 0.73̄ - 0.28̄ (जहाँ बार केवल दूसरे दशमलव अंक के ऊपर है)",
+    "image": null,
+    "options": {
+      "A": "4/9",
+      "B": "9/20",
+      "C": "41/90",
+      "D": "45/99"
+    },
+    "answer": "A",
+    "explanation": "0.73̄ = (73 - 7) / 90 = 66 / 90. 0.28̄ = (28 - 2) / 90 = 26 / 90. Difference = (66 - 26) / 90 = 40 / 90 = 4 / 9."
+  },
+  {
+    "id": "APT_S22_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Reduction in Price — Finding Both Original and Reduced Price",
+    "difficulty": "Moderate",
+    "question_en": "A reduction of 25% in the price of apples enables a buyer to purchase 3 kg more apples for ₹360. Find the reduced price of apples per kilogram.",
+    "question_hi": "सेब की कीमत में 25% की कमी होने से एक खरीदार ₹360 में 3 किग्रा अधिक सेब खरीद पाता है। प्रति किलोग्राम सेब का घटा हुआ मूल्य ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹25/kg",
+      "B": "₹30/kg",
+      "C": "₹35/kg",
+      "D": "₹40/kg"
+    },
+    "answer": "B",
+    "explanation": "Reduced price = (25% of ₹360) / 3 kg = ₹90 / 3 = ₹30/kg."
+  },
+  {
+    "id": "APT_S22_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage of Voters Who Did Not Vote & Invalid Votes",
+    "difficulty": "Moderate",
+    "question_en": "In a panchayat election between two candidates, 10% of the registered voters did not cast their votes, and 60 votes were declared invalid. The winning candidate received 47% of the total registered voters and won by 308 votes. Find the total number of registered voters.",
+    "question_hi": "दो उम्मीदवारों के बीच हुए एक पंचायत चुनाव में, पंजीकृत मतदाताओं में से 10% ने अपना वोट नहीं डाला, और 60 वोट अवैध घोषित किए गए। विजयी उम्मीदवार को कुल पंजीकृत मतदाताओं का 47% प्राप्त हुआ और वह 308 वोटों से जीत गया। पंजीकृत मतदाताओं की कुल संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "6,000",
+      "B": "6,200",
+      "C": "6,400",
+      "D": "6,500"
+    },
+    "answer": "B",
+    "explanation": "Let total voters = 100x. Votes polled = 90x. Valid votes = 90x - 60. Winner = 47x => Loser = (90x - 60) - 47x = 43x - 60. Margin = 47x - (43x - 60) = 4x + 60 = 308 => 4x = 248 => x = 62. Total voters = 100 × 62 = 6,200."
+  },
+  {
+    "id": "APT_S22_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Ratio of Two Numbers — Adding X to First and Subtracting Y from Second",
+    "difficulty": "Moderate",
+    "question_en": "Two numbers are in the ratio 4 : 5. If 6 is added to the first number and 6 is subtracted from the second number, the ratio becomes 5 : 4. Find the sum of the two numbers.",
+    "question_hi": "दो संख्याएँ 4 : 5 के अनुपात में हैं। यदि पहली संख्या में 6 जोड़ा जाए और दूसरी संख्या में से 6 घटाया जाए, तो अनुपात 5 : 4 हो जाता है। दोनों संख्याओं का योग ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "45",
+      "B": "54",
+      "C": "63",
+      "D": "72"
+    },
+    "answer": "B",
+    "explanation": "(4x + 6) / (5x - 6) = 5 / 4 => 16x + 24 = 25x - 30 => 9x = 54 => x = 6. Sum = 4x + 5x = 9x = 54."
+  },
+  {
+    "id": "APT_S22_Q07",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Product of Present Ages & Ratio of Ages",
+    "difficulty": "Easy",
+    "question_en": "The ratio of the present ages of two brothers is 3 : 4 and the product of their present ages is 432. What will be the ratio of their ages after 6 years?",
+    "question_hi": "दो भाइयों की वर्तमान आयु का अनुपात 3 : 4 है और उनकी वर्तमान आयु का गुणनफल 432 है। 6 वर्ष बाद उनकी आयु का अनुपात क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "4 : 5",
+      "B": "5 : 6",
+      "C": "6 : 7",
+      "D": "7 : 8"
+    },
+    "answer": "A",
+    "explanation": "3x × 4x = 12x² = 432 => x² = 36 => x = 6. Present ages = 18 and 24 years. After 6 years = 24 and 30 => Ratio = 24 : 30 = 4 : 5."
+  },
+  {
+    "id": "APT_S22_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Buying Two Items for Total ₹X — One Sold at Profit %, One at Loss % (No Profit No Loss)",
+    "difficulty": "Moderate",
+    "question_en": "A trader buys two fans for a total of ₹3,600. He sells the first fan at a profit of 15% and the second fan at a loss of 9%. If on the whole transaction he neither gains nor loses, find the cost price of the first fan.",
+    "question_hi": "एक व्यापारी कुल ₹3,600 में दो पंखे खरीदता है। वह पहले पंखे को 15% के लाभ पर और दूसरे पंखे को 9% की हानि पर बेचता है। यदि पूरे सौदे में उसे न तो लाभ होता है और न ही हानि, तो पहले पंखे का क्रय मूल्य ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹1,200",
+      "B": "₹1,350",
+      "C": "₹1,500",
+      "D": "₹1,650"
+    },
+    "answer": "B",
+    "explanation": "By Alligation (overall = 0%): CP1 : CP2 = (0 - (-9)) : (15 - 0) = 9 : 15 = 3 : 5 (Total = 8 units). CP of 1st fan = (3 / 8) × 3,600 = ₹1,350."
+  },
+  {
+    "id": "APT_S22_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Dishonest Dealer Buys Using 10% More & Sells Using 10% Less Weight",
+    "difficulty": "Hard",
+    "question_en": "A dishonest dealer cheats to the extent of 10% while buying as well as while selling, by using false weights. What is his total actual profit percentage?",
+    "question_hi": "एक बेईमान व्यापारी गलत बाटों का उपयोग करके खरीदते समय और बेचते समय दोनों बार 10% तक की बेईमानी करता है। उसका कुल वास्तविक लाभ प्रतिशत क्या है?",
+    "image": null,
+    "options": {
+      "A": "20%",
+      "B": "21%",
+      "C": "22.22%",
+      "D": "25%"
+    },
+    "answer": "C",
+    "explanation": "While buying, he takes 1100g for the price of 1000g. While selling, he gives 900g for the price of 1000g. Effective gain % = [(1100 - 900) / 900] × 100 = (200 / 900) × 100 = 22.22%."
+  },
+  {
+    "id": "APT_S22_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Simple Interest on Sum at R% — Principal & Interest Ratio Given",
+    "difficulty": "Easy",
+    "question_en": "If the ratio of the principal to the simple interest accrued on it after 5 years is 10 : 3, what is the rate of interest per annum?",
+    "question_hi": "यदि मूलधन और उस पर 5 वर्षों के बाद अर्जित साधारण ब्याज का अनुपात 10 : 3 है, तो वार्षिक ब्याज दर क्या है?",
+    "image": null,
+    "options": {
+      "A": "5%",
+      "B": "6%",
+      "C": "7.5%",
+      "D": "8%"
+    },
+    "answer": "B",
+    "explanation": "Let P = 10, SI = 3, T = 5. Rate R = (3 × 100) / (10 × 5) = 300 / 50 = 6%."
+  },
+  {
+    "id": "APT_S22_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Difference Between CI & SI for 2 Years — Finding Rate % When Principal & Diff Given",
+    "difficulty": "Moderate",
+    "question_en": "The difference between the compound interest and the simple interest on ₹15,000 for 2 years is ₹96. Find the annual rate of interest.",
+    "question_hi": "₹15,000 पर 2 वर्षों के लिए चक्रवृद्धि ब्याज और साधारण ब्याज के बीच का अंतर ₹96 है। वार्षिक ब्याज दर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "6%",
+      "B": "7%",
+      "C": "8%",
+      "D": "9%"
+    },
+    "answer": "C",
+    "explanation": "Diff = P × (R / 100)² => 96 = 15,000 × (R² / 10,000) => R² = (96 × 10,000) / 15,000 = 64 => R = 8%."
+  },
+  {
+    "id": "APT_S22_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Adding Pure Spirit to Spirit-Water Mixture to Reach Target Percentage",
+    "difficulty": "Moderate",
+    "question_en": "A 60-liter mixture of spirit and water contains 20% spirit. How much pure spirit must be added to this mixture so that the spirit concentration becomes 40%?",
+    "question_hi": "स्पिरिट और पानी के 60-लीटर मिश्रण में 20% स्पिरिट है। इस मिश्रण में कितना शुद्ध स्पिरिट मिलाया जाना चाहिए ताकि स्पिरिट की सांद्रता 40% हो जाए?",
+    "image": null,
+    "options": {
+      "A": "15 liters",
+      "B": "18 liters",
+      "C": "20 liters",
+      "D": "24 liters"
+    },
+    "answer": "C",
+    "explanation": "Water remains constant: 80% of 60 L = 48 L. In the new mixture, water is 60% => 60% of New Total = 48 L => New Total = 48 / 0.60 = 80 L. Spirit added = 80 - 60 = 20 liters."
+  },
+  {
+    "id": "APT_S22_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average of 11 Numbers — First 6 vs Last 6 (Overlapping Middle Number)",
+    "difficulty": "Moderate",
+    "question_en": "The average of 11 observations is 50. If the average of the first 6 observations is 48 and that of the last 6 observations is 54, find the 6th observation.",
+    "question_hi": "11 प्रेक्षणों (observations) का औसत 50 है। यदि पहले 6 प्रेक्षणों का औसत 48 है और अंतिम 6 प्रेक्षणों का औसत 54 है, तो 6वाँ प्रेक्षण ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "58",
+      "B": "60",
+      "C": "62",
+      "D": "64"
+    },
+    "answer": "C",
+    "explanation": "6th observation = (6 × 48) + (6 × 54) - (11 × 50) = 288 + 324 - 550 = 612 - 550 = 62."
+  },
+  {
+    "id": "APT_S22_Q14",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Contractor Hiring Extra Men After Half Time Elapsed",
+    "difficulty": "Hard",
+    "question_en": "A contractor undertook to complete a road project in 40 days and employed 30 men. After 24 days, he found that only half of the road was completed. How many additional men must he employ so that the project is completed on time?",
+    "question_hi": "एक ठेकेदार ने 40 दिनों में एक सड़क परियोजना को पूरा करने का ठेका लिया और 30 पुरुषों को काम पर लगाया। 24 दिनों के बाद, उसने पाया कि केवल आधी सड़क ही पूरी हुई है। परियोजना समय पर पूरी हो जाए, इसके लिए उसे कितने अतिरिक्त पुरुषों को काम पर लगाना होगा?",
+    "image": null,
+    "options": {
+      "A": "12",
+      "B": "15",
+      "C": "18",
+      "D": "20"
+    },
+    "answer": "B",
+    "explanation": "Remaining work = 1/2 (same as work already done). Remaining days = 40 - 24 = 16 days. Using M1 × D1 = M2 × D2: 30 × 24 = M2 × 16 => M2 = 720 / 16 = 45 men. Additional men = 45 - 30 = 15."
+  },
+  {
+    "id": "APT_S22_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "A Works Twice as Fast as B — Combined Time vs Individual Time",
+    "difficulty": "Easy",
+    "question_en": "A is twice as good a workman as B and together they finish a piece of work in 14 days. In how many days can B alone finish the work?",
+    "question_hi": "A, B से दोगुना अच्छा कारीगर है और वे दोनों मिलकर एक कार्य को 14 दिनों में पूरा करते हैं। B अकेले उस कार्य को कितने दिनों में पूरा कर सकता है?",
+    "image": null,
+    "options": {
+      "A": "21 days",
+      "B": "28 days",
+      "C": "35 days",
+      "D": "42 days"
+    },
+    "answer": "D",
+    "explanation": "Efficiency A : B = 2 : 1 (Total = 3 units/day). Total work = 3 × 14 = 42 units. Days for B alone = 42 / 1 = 42 days."
+  },
+  {
+    "id": "APT_S22_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Bucket Capacity Problem — 12 Buckets vs 18 Smaller Buckets",
+    "difficulty": "Easy",
+    "question_en": "15 buckets of water fill a tank when the capacity of each bucket is 12 liters. How many buckets will be needed to fill the same tank if the capacity of each bucket is reduced to 9 liters?",
+    "question_hi": "जब प्रत्येक बाल्टी की धारिता 12 लीटर है, तो 15 बाल्टी पानी से एक टंकी भर जाती है। यदि प्रत्येक बाल्टी की धारिता घटाकर 9 लीटर कर दी जाए, तो उसी टंकी को भरने के लिए कितनी बाल्टियों की आवश्यकता होगी?",
+    "image": null,
+    "options": {
+      "A": "18",
+      "B": "20",
+      "C": "22",
+      "D": "24"
+    },
+    "answer": "B",
+    "explanation": "Total tank capacity = 15 × 12 = 180 liters. Number of 9-liter buckets needed = 180 / 9 = 20."
+  },
+  {
+    "id": "APT_S22_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Distance Covered When Walking vs Riding One Way & Riding Both Ways",
+    "difficulty": "Moderate",
+    "question_en": "A man takes 6 hours 30 minutes in walking to a certain place and riding back. He would have gained 2 hours 10 minutes by riding both ways. How long would he take to walk both ways?",
+    "question_hi": "एक व्यक्ति को एक निश्चित स्थान तक पैदल जाने और सवारी करके वापस आने में 6 घंटे 30 मिनट लगते हैं। दोनों तरफ सवारी करने पर उसे 2 घंटे 10 मिनट की बचत होती। उसे दोनों तरफ पैदल चलने में कितना समय लगेगा?",
+    "image": null,
+    "options": {
+      "A": "8 hours 20 minutes",
+      "B": "8 hours 40 minutes",
+      "C": "9 hours",
+      "D": "9 hours 10 minutes"
+    },
+    "answer": "B",
+    "explanation": "Walk + Ride = 6h 30m. Double both sides: 2 Walk + 2 Ride = 13h 00m. Since 2 Ride = 6h 30m - 2h 10m = 4h 20m, 2 Walk = 13h 00m - 4h 20m = 8 hours 40 minutes."
+  },
+  {
+    "id": "APT_S22_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Speed Given — Crossing a Standing Man vs Crossing a Tunnel",
+    "difficulty": "Moderate",
+    "question_en": "A train passes a standing man in 8 seconds and passes a 264-meter-long tunnel in 20 seconds. Find the speed of the train in km/h.",
+    "question_hi": "एक ट्रेन एक खड़े व्यक्ति को 8 सेकंड में पार करती है और 264 मीटर लंबी सुरंग को 20 सेकंड में पार करती है। किमी/घंटा में ट्रेन की गति ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "72 km/h",
+      "B": "75.6 km/h",
+      "C": "79.2 km/h",
+      "D": "81 km/h"
+    },
+    "answer": "C",
+    "explanation": "Extra time for 264 m tunnel = 20 - 8 = 12 seconds => Speed = 264 / 12 = 22 m/s = 22 × (18/5) = 79.2 km/h."
+  },
+  {
+    "id": "APT_S22_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Upstream Speed vs Downstream Speed — Finding Time for Still Water Journey",
+    "difficulty": "Easy",
+    "question_en": "A boat goes 24 km downstream in 2 hours and 16 km upstream in 2 hours. What is the speed of the stream?",
+    "question_hi": "एक नाव धारा के अनुकूल 24 किमी 2 घंटे में और धारा के प्रतिकूल 16 किमी 2 घंटे में जाती है। धारा की चाल क्या है?",
+    "image": null,
+    "options": {
+      "A": "1 km/h",
+      "B": "2 km/h",
+      "C": "3 km/h",
+      "D": "4 km/h"
+    },
+    "answer": "B",
+    "explanation": "Downstream D = 24 / 2 = 12 km/h; Upstream U = 16 / 2 = 8 km/h. Stream speed = (D - U) / 2 = (12 - 8) / 2 = 2 km/h."
+  },
+  {
+    "id": "APT_S22_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Equilateral Triangle Given Altitude / Height",
+    "difficulty": "Moderate",
+    "question_en": "If the altitude (height) of an equilateral triangle is 6√3 cm, find the area of the equilateral triangle.",
+    "question_hi": "यदि एक समबाहु त्रिभुज की ऊँचाई (altitude) 6√3 सेमी है, तो समबाहु त्रिभुज का क्षेत्रफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "24√3 cm²",
+      "B": "30√3 cm²",
+      "C": "36√3 cm²",
+      "D": "48√3 cm²"
+    },
+    "answer": "C",
+    "explanation": "Height h = (√3 / 2)a = 6√3 => side a = 12 cm. Area = (√3 / 4)a² = (√3 / 4) × 144 = 36√3 cm²."
+  },
+  {
+    "id": "APT_S22_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Perimeter of Semicircle Given Area",
+    "difficulty": "Moderate",
+    "question_en": "The area of a semicircular field is 308 m². Find the perimeter of the semicircular field. (Take π = 22/7)",
+    "question_hi": "एक अर्धवृत्ताकार मैदान का क्षेत्रफल 308 वर्ग मीटर है। अर्धवृत्ताकार मैदान का परिमाप ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "64 m",
+      "B": "72 m",
+      "C": "80 m",
+      "D": "88 m"
+    },
+    "answer": "B",
+    "explanation": "(1/2)πr² = 308 => (1/2) × (22/7) × r² = 308 => r² = (308 × 14) / 22 = 196 => r = 14 m. Perimeter of semicircle = πr + 2r = (22/7)×14 + 28 = 44 + 28 = 72 m."
+  },
+  {
+    "id": "APT_S22_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Volume of Cylinder Equal to Volume of Cube",
+    "difficulty": "Moderate",
+    "question_en": "A solid metal cube of edge 11 cm is melted and recast into a right circular cylinder of radius 7 cm. Find the height of the cylinder. (Take π = 22/7)",
+    "question_hi": "11 सेमी किनारे वाले एक ठोस धातु के घन को पिघलाकर 7 सेमी त्रिज्या वाले एक लम्ब वृत्तीय बेलन में ढाला जाता है। बेलन की ऊँचाई ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "7.5 cm",
+      "B": "8.0 cm",
+      "C": "8.65 cm",
+      "D": "9.0 cm"
+    },
+    "answer": "C",
+    "explanation": "πr²h = a³ => (22/7) × 7 × 7 × h = 11³ = 1,331 => 154h = 1,331 => h = 1,331 / 154 = 121 / 14 = 8.64 cm (≈ 8.65 cm)."
+  },
+  {
+    "id": "APT_S22_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Total Surface Area of Solid Hemisphere Given Radius",
+    "difficulty": "Easy",
+    "question_en": "Find the total surface area of a solid hemisphere of radius 7 cm. (Take π = 22/7)",
+    "question_hi": "7 सेमी त्रिज्या वाले एक ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "308 cm²",
+      "B": "462 cm²",
+      "C": "512 cm²",
+      "D": "616 cm²"
+    },
+    "answer": "B",
+    "explanation": "TSA of solid hemisphere = 3πr² = 3 × (22/7) × 7 × 7 = 66 × 7 = 462 cm²."
+  },
+  {
+    "id": "APT_S22_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding Value of (x³ - y³) Given (x - y) and xy",
+    "difficulty": "Easy",
+    "question_en": "If x - y = 5 and xy = 14, find the value of (x³ - y³).",
+    "question_hi": "यदि x - y = 5 और xy = 14 है, तो (x³ - y³) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "315",
+      "B": "335",
+      "C": "355",
+      "D": "375"
+    },
+    "answer": "B",
+    "explanation": "x³ - y³ = (x - y)³ + 3xy(x - y) = 5³ + 3(14)(5) = 125 + 210 = 335."
+  },
+  {
+    "id": "APT_S22_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Algebraic Expression Using (a + b)³ + (a - b)³",
+    "difficulty": "Moderate",
+    "question_en": "Simplify: [(x + 2)³ + (x - 2)³] ÷ (x² + 12)",
+    "question_hi": "सरल कीजिए: [(x + 2)³ + (x - 2)³] ÷ (x² + 12)",
+    "image": null,
+    "options": {
+      "A": "2",
+      "B": "x",
+      "C": "2x",
+      "D": "4x"
+    },
+    "answer": "C",
+    "explanation": "(a + b)³ + (a - b)³ = 2a(a² + 3b²). Here a = x, b = 2 => Numerator = 2x(x² + 12). Dividing by (x² + 12) gives 2x."
+  },
+  {
+    "id": "APT_S22_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding Minimum Value of Quadratic Expression (ax² + bx + c)",
+    "difficulty": "Hard",
+    "question_en": "What is the minimum value of the quadratic expression: f(x) = x² - 6x + 14 for all real values of x?",
+    "question_hi": "x के सभी वास्तविक मानों के लिए द्विघात व्यंजक f(x) = x² - 6x + 14 का न्यूनतम मान क्या है?",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "Complete the square: f(x) = (x² - 6x + 9) + 5 = (x - 3)² + 5. Since (x - 3)² ≥ 0, minimum value = 0 + 5 = 5 (at x = 3)."
+  },
+  {
+    "id": "APT_S22_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Grouped Bar Graph DI - Highest Qualification Percentage Year",
+    "difficulty": "Moderate",
+    "question_en": "Study the grouped bar chart showing candidates Appeared and Qualified (in thousands) in a State Teacher Eligibility Test from 2020 to 2024: 2020 (Appeared: 60, Qualified: 18), 2021 (Appeared: 75, Qualified: 25), 2022 (Appeared: 80, Qualified: 32), 2023 (Appeared: 90, Qualified: 36), 2024 (Appeared: 85, Qualified: 34). In which year was the qualification percentage (Qualified / Appeared × 100) the lowest?",
+    "question_hi": "2020 से 2024 तक राज्य शिक्षक पात्रता परीक्षा में उपस्थित और उत्तीर्ण उम्मीदवारों (हजारों में) को दर्शाने वाले समूहीकृत बार चार्ट का अध्ययन करें: 2020 (उपस्थित: 60, उत्तीर्ण: 18), 2021 (उपस्थित: 75, उत्तीर्ण: 25), 2022 (उपस्थित: 80, उत्तीर्ण: 32), 2023 (उपस्थित: 90, उत्तीर्ण: 36), 2024 (उपस्थित: 85, उत्तीर्ण: 34)। किस वर्ष उत्तीर्ण प्रतिशत (उत्तीर्ण / उपस्थित × 100) सबसे कम था?",
+    "image": "practice-sets/images/aptitude/aptitude_set_22/APT_S22_Q27.svg",
+    "options": {
+      "A": "2020",
+      "B": "2021",
+      "C": "2022",
+      "D": "2023"
+    },
+    "answer": "A",
+    "explanation": "Qualification %: 2020 = 18/60 = 30%; 2021 = 25/75 = 33.33%; 2022 = 32/80 = 40%; 2023 = 36/90 = 40%; 2024 = 34/85 = 40%. Lowest was in 2020 (30%).",
+    "imagePrompt": "Clean, high-resolution educational grouped bar chart on a pure white background titled 'Number of Candidates Appeared and Qualified in a State Teacher Eligibility Test (2020 to 2024, in Thousands)'. X-axis labeled 'Year' with groups: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Candidates (in Thousands)' ranging from 0 to 100 with gridlines at intervals of 20. Two side-by-side bars per year with legend at top: Royal Blue for Appeared, Emerald Green for Qualified, with exact values printed clearly above each bar: 2020 (Appeared: 60, Qualified: 18), 2021 (Appeared: 75, Qualified: 25), 2022 (Appeared: 80, Qualified: 32), 2023 (Appeared: 90, Qualified: 36), 2024 (Appeared: 85, Qualified: 34). Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S22_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Grouped Bar Graph DI - Total Non-Qualified Candidates Across 5 Years",
+    "difficulty": "Easy",
+    "question_en": "Based on the grouped bar chart (Appeared vs Qualified in thousands: 2020 [60, 18], 2021 [75, 25], 2022 [80, 32], 2023 [90, 36], 2024 [85, 34]), how many total candidates did NOT qualify across all five years?",
+    "question_hi": "समूहीकृत बार चार्ट के आधार पर (उपस्थित बनाम उत्तीर्ण हजारों में: 2020 [60, 18], 2021 [75, 25], 2022 [80, 32], 2023 [90, 36], 2024 [85, 34]), सभी पाँच वर्षों में मिलाकर कुल कितने उम्मीदवार उत्तीर्ण नहीं हुए?",
+    "image": "practice-sets/images/aptitude/aptitude_set_22/APT_S22_Q27.svg",
+    "options": {
+      "A": "235,000",
+      "B": "240,000",
+      "C": "245,000",
+      "D": "250,000"
+    },
+    "answer": "C",
+    "explanation": "Total Appeared = (60 + 75 + 80 + 90 + 85) thousand = 390,000. Total Qualified = (18 + 25 + 32 + 36 + 34) thousand = 145,000. Non-qualified = 390,000 - 145,000 = 245,000.",
+    "imagePrompt": "Clean, high-resolution educational grouped bar chart on a pure white background titled 'Number of Candidates Appeared and Qualified in a State Teacher Eligibility Test (2020 to 2024, in Thousands)'. X-axis labeled 'Year' with groups: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Candidates (in Thousands)' ranging from 0 to 100 with gridlines at intervals of 20. Two side-by-side bars per year with legend at top: Royal Blue for Appeared, Emerald Green for Qualified, with exact values printed clearly above each bar: 2020 (Appeared: 60, Qualified: 18), 2021 (Appeared: 75, Qualified: 25), 2022 (Appeared: 80, Qualified: 32), 2023 (Appeared: 90, Qualified: 36), 2024 (Appeared: 85, Qualified: 34). Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S22_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Grouped Bar Graph DI - Ratio of Qualified in 2021 to 2023",
+    "difficulty": "Easy",
+    "question_en": "Based on the grouped bar chart (Qualified in thousands: 2020 = 18, 2021 = 25, 2022 = 32, 2023 = 36, 2024 = 34), what is the ratio of the number of qualified candidates in 2021 to the number of qualified candidates in 2023?",
+    "question_hi": "समूहीकृत बार चार्ट के आधार पर (उत्तीर्ण हजारों में: 2020 = 18, 2021 = 25, 2022 = 32, 2023 = 36, 2024 = 34), 2021 में उत्तीर्ण उम्मीदवारों की संख्या का 2023 में उत्तीर्ण उम्मीदवारों की संख्या से अनुपात क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_22/APT_S22_Q27.svg",
+    "options": {
+      "A": "5 : 6",
+      "B": "5 : 7",
+      "C": "25 : 36",
+      "D": "25 : 34"
+    },
+    "answer": "C",
+    "explanation": "Ratio = 25,000 : 36,000 = 25 : 36.",
+    "imagePrompt": "Clean, high-resolution educational grouped bar chart on a pure white background titled 'Number of Candidates Appeared and Qualified in a State Teacher Eligibility Test (2020 to 2024, in Thousands)'. X-axis labeled 'Year' with groups: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Candidates (in Thousands)' ranging from 0 to 100 with gridlines at intervals of 20. Two side-by-side bars per year with legend at top: Royal Blue for Appeared, Emerald Green for Qualified, with exact values printed clearly above each bar: 2020 (Appeared: 60, Qualified: 18), 2021 (Appeared: 75, Qualified: 25), 2022 (Appeared: 80, Qualified: 32), 2023 (Appeared: 90, Qualified: 36), 2024 (Appeared: 85, Qualified: 34). Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S22_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Grouped Bar Graph DI - Percentage Increase in Qualified Candidates (2020 to 2024)",
+    "difficulty": "Moderate",
+    "question_en": "Based on the grouped bar chart (Qualified in thousands: 2020 = 18, 2024 = 34), by what approximate percentage did the number of qualified candidates increase from 2020 to 2024?",
+    "question_hi": "समूहीकृत बार चार्ट के आधार पर (उत्तीर्ण हजारों में: 2020 = 18, 2024 = 34), 2020 से 2024 तक उत्तीर्ण उम्मीदवारों की संख्या में लगभग कितने प्रतिशत की वृद्धि हुई?",
+    "image": "practice-sets/images/aptitude/aptitude_set_22/APT_S22_Q27.svg",
+    "options": {
+      "A": "82.45%",
+      "B": "85.60%",
+      "C": "88.89%",
+      "D": "92.25%"
+    },
+    "answer": "C",
+    "explanation": "Increase = 34 - 18 = 16 thousand. Percentage increase = (16 / 18) × 100 = (8 / 9) × 100 = 88.89%.",
+    "imagePrompt": "Clean, high-resolution educational grouped bar chart on a pure white background titled 'Number of Candidates Appeared and Qualified in a State Teacher Eligibility Test (2020 to 2024, in Thousands)'. X-axis labeled 'Year' with groups: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Candidates (in Thousands)' ranging from 0 to 100 with gridlines at intervals of 20. Two side-by-side bars per year with legend at top: Royal Blue for Appeared, Emerald Green for Qualified, with exact values printed clearly above each bar: 2020 (Appeared: 60, Qualified: 18), 2021 (Appeared: 75, Qualified: 25), 2022 (Appeared: 80, Qualified: 32), 2023 (Appeared: 90, Qualified: 36), 2024 (Appeared: 85, Qualified: 34). Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  }
+]

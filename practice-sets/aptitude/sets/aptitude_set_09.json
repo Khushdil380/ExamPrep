@@ -1,0 +1,546 @@
+[
+  {
+    "id": "APT_S09_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Remainder When Divisor is a Factor of Previous Divisor",
+    "difficulty": "Easy",
+    "question_en": "A number when divided by 119 leaves a remainder of 19. What will be the remainder when the same number is divided by 17?",
+    "question_hi": "एक संख्या को 119 से विभाजित करने पर 19 शेष बचता है। उसी संख्या को 17 से विभाजित करने पर शेषफल क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "5",
+      "D": "12"
+    },
+    "answer": "A",
+    "explanation": "Since 119 is completely divisible by 17 (119 = 17 × 7), divide the previous remainder 19 directly by 17: 19 = 17 × 1 + 2. Hence, remainder = 2."
+  },
+  {
+    "id": "APT_S09_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Sum of First N Odd / Even Natural Numbers & Difference",
+    "difficulty": "Easy",
+    "question_en": "What is the difference between the sum of the first 25 even natural numbers and the sum of the first 25 odd natural numbers?",
+    "question_hi": "प्रथम 25 सम प्राकृत संख्याओं के योग और प्रथम 25 विषम प्राकृत संख्याओं के योग के बीच का अंतर क्या है?",
+    "image": null,
+    "options": {
+      "A": "20",
+      "B": "25",
+      "C": "50",
+      "D": "625"
+    },
+    "answer": "B",
+    "explanation": "Sum of first n even numbers = n(n + 1) = 25 × 26 = 650. Sum of first n odd numbers = n² = 25² = 625. Difference = 650 - 625 = 25."
+  },
+  {
+    "id": "APT_S09_Q03",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Greatest Side of Square Tiles to Pave Rectangular Floor (HCF)",
+    "difficulty": "Moderate",
+    "question_en": "A rectangular courtyard is 18 m 72 cm long and 13 m 20 cm broad. It is to be paved with square tiles of the same size. Find the least possible number of such tiles required.",
+    "question_hi": "एक आयताकार आँगन 18 मीटर 72 सेमी लंबा और 13 मीटर 20 सेमी चौड़ा है। इस पर समान आकार की वर्गाकार टाइलें लगाई जानी हैं। ऐसी आवश्यक टाइलों की न्यूनतम संभव संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "4290",
+      "B": "4320",
+      "C": "4560",
+      "D": "4890"
+    },
+    "answer": "A",
+    "explanation": "Length = 1872 cm, Breadth = 1320 cm. Side of largest square tile = HCF(1872, 1320) = 24 cm. Least number of tiles = (1872 × 1320) / (24 × 24) = 78 × 55 = 4,290."
+  },
+  {
+    "id": "APT_S09_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage Error Due to Wrong Multiplier (3/5 instead of 5/3)",
+    "difficulty": "Easy",
+    "question_en": "A student multiplied a number by 3/5 instead of 5/3. What is the percentage error in the calculation?",
+    "question_hi": "एक छात्र ने एक संख्या को 5/3 के बजाय 3/5 से गुणा कर दिया। गणना में प्रतिशत त्रुटि क्या है?",
+    "image": null,
+    "options": {
+      "A": "36%",
+      "B": "44%",
+      "C": "54%",
+      "D": "64%"
+    },
+    "answer": "D",
+    "explanation": "Let the number be LCM(5, 3) = 15. Correct result = 15 × (5/3) = 25. Wrong result = 15 × (3/5) = 9. Error = 25 - 9 = 16. Percentage error = (16 / 25) × 100 = 64%."
+  },
+  {
+    "id": "APT_S09_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Successive Percentage Increase & Decrease (3 Steps)",
+    "difficulty": "Moderate",
+    "question_en": "The price of an electronic gadget is increased by 25%, then decreased by 20%, and again increased by 10%. What is the overall percentage change in its price?",
+    "question_hi": "एक इलेक्ट्रॉनिक गैजेट की कीमत में पहले 25% की वृद्धि की जाती है, फिर 20% की कमी की जाती है, और पुनः 10% की वृद्धि की जाती है। इसकी कीमत में कुल प्रतिशत परिवर्तन क्या है?",
+    "image": null,
+    "options": {
+      "A": "8% increase",
+      "B": "10% increase",
+      "C": "12% increase",
+      "D": "15% increase"
+    },
+    "answer": "B",
+    "explanation": "Let initial price = 100. Final price = 100 × 1.25 × 0.80 × 1.10 = 110. Net change = +10% (10% increase)."
+  },
+  {
+    "id": "APT_S09_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Ratio of Sum, Difference & Product of Two Numbers",
+    "difficulty": "Moderate",
+    "question_en": "The sum, difference, and product of two positive numbers are in the ratio 7 : 1 : 24. Find the product of the two numbers.",
+    "question_hi": "दो धनात्मक संख्याओं का योग, अंतर और गुणनफल 7 : 1 : 24 के अनुपात में हैं। दोनों संख्याओं का गुणनफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "36",
+      "B": "48",
+      "C": "64",
+      "D": "72"
+    },
+    "answer": "B",
+    "explanation": "Let a + b = 7k and a - b = 1k => a = 4k, b = 3k. Product ab = 12k² = 24k => k = 2. Product = 24 × 2 = 48 (Numbers are 8 and 6)."
+  },
+  {
+    "id": "APT_S09_Q07",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Father's Age Equals Sum of Ages of Three Children",
+    "difficulty": "Moderate",
+    "question_en": "The present age of a father is equal to the sum of the present ages of his three children. After 40 years, the sum of the ages of the three children will be twice the age of the father. What is the present age of the father?",
+    "question_hi": "एक पिता की वर्तमान आयु उसके तीन बच्चों की वर्तमान आयु के योग के बराबर है। 40 वर्ष बाद, तीनों बच्चों की आयु का योग पिता की आयु का दोगुना हो जाएगा। पिता की वर्तमान आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "30 years",
+      "B": "35 years",
+      "C": "40 years",
+      "D": "45 years"
+    },
+    "answer": "C",
+    "explanation": "Let father's present age = F, sum of 3 children's ages = F. After 40 years: Sum of children = F + 3(40) = F + 120; Father = F + 40. Given F + 120 = 2(F + 40) => F + 120 = 2F + 80 => F = 40 years."
+  },
+  {
+    "id": "APT_S09_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Profit Doubled When Selling Price is Increased",
+    "difficulty": "Easy",
+    "question_en": "If the selling price of an article is doubled, the profit triples. Find the initial profit percentage.",
+    "question_hi": "यदि किसी वस्तु का विक्रय मूल्य दोगुना कर दिया जाए, तो लाभ तिगुना हो जाता है। प्रारंभिक लाभ प्रतिशत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "50%",
+      "B": "75%",
+      "C": "100%",
+      "D": "150%"
+    },
+    "answer": "C",
+    "explanation": "2(SP) - CP = 3(SP - CP) => 2SP - CP = 3SP - 3CP => SP = 2CP. Profit % = [(2CP - CP) / CP] × 100 = 100%."
+  },
+  {
+    "id": "APT_S09_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Faulty Balance While Both Buying and Selling",
+    "difficulty": "Hard",
+    "question_en": "A dishonest dealer cheats to the extent of 10% while buying as well as while selling, by using false weights. What is his total actual profit percentage?",
+    "question_hi": "एक बेईमान व्यापारी गलत बाटों का उपयोग करके खरीदते समय और बेचते समय दोनों बार 10% की बेईमानी करता है। उसका कुल वास्तविक लाभ प्रतिशत क्या है?",
+    "image": null,
+    "options": {
+      "A": "20%",
+      "B": "21%",
+      "C": "22.22%",
+      "D": "25%"
+    },
+    "answer": "C",
+    "explanation": "While buying, he takes 1100g for price of 1000g. While selling, he gives 900g for price of 1000g. Effective ratio = (1100/1000) × (1000/900) = 11/9. Profit % = [(11 - 9) / 9] × 100 = 200 / 9 = 22.22%."
+  },
+  {
+    "id": "APT_S09_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Difference in SI Between Two Rates Over Different Periods",
+    "difficulty": "Moderate",
+    "question_en": "The simple interest on a certain sum for 5 years at 12% per annum is ₹1,200 more than the simple interest on the same sum for 4 years at 10% per annum. Find the sum.",
+    "question_hi": "एक निश्चित राशि पर 12% वार्षिक दर से 5 वर्षों का साधारण ब्याज, उसी राशि पर 10% वार्षिक दर से 4 वर्षों के साधारण ब्याज से ₹1,200 अधिक है। वह राशि ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹6,000",
+      "B": "₹6,500",
+      "C": "₹6,666.67",
+      "D": "₹7,500"
+    },
+    "answer": "A",
+    "explanation": "SI1 % = 12% × 5 = 60%. SI2 % = 10% × 4 = 40%. Difference = 20% of P = ₹1,200 => P = (1200 / 20) × 100 = ₹6,000."
+  },
+  {
+    "id": "APT_S09_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Quarterly Compounding of Interest",
+    "difficulty": "Moderate",
+    "question_en": "Find the compound interest on ₹16,000 at 20% per annum for 9 months, compounded quarterly.",
+    "question_hi": "₹16,000 पर 20% वार्षिक दर से 9 महीने के लिए चक्रवृद्धि ब्याज ज्ञात कीजिए, जबकि ब्याज त्रैमासिक (quarterly) संयोजित होता है।",
+    "image": null,
+    "options": {
+      "A": "₹2,400",
+      "B": "₹2,522",
+      "C": "₹2,640",
+      "D": "₹2,722"
+    },
+    "answer": "B",
+    "explanation": "Quarterly rate = 20% / 4 = 5%, time = 9 months = 3 quarters. Amount = 16,000 × (21/20)³ = 16,000 × (9261 / 8000) = 2 × 9261 = ₹18,522. CI = 18,522 - 16,000 = ₹2,522."
+  },
+  {
+    "id": "APT_S09_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Profit by Selling Water-Mixed Milk at Cost Price",
+    "difficulty": "Easy",
+    "question_en": "In what ratio must water be mixed with milk to gain 25% on selling the mixture at cost price?",
+    "question_hi": "मिश्रण को क्रय मूल्य पर बेचने पर 25% का लाभ प्राप्त करने के लिए दूध में पानी किस अनुपात में मिलाया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "1 : 3",
+      "B": "1 : 4",
+      "C": "1 : 5",
+      "D": "2 : 5"
+    },
+    "answer": "B",
+    "explanation": "Profit comes solely from free water added: Water : Milk = Profit% : 100 = 25 : 100 = 1 : 4."
+  },
+  {
+    "id": "APT_S09_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average Speed / Weighted Average of Three Groups",
+    "difficulty": "Moderate",
+    "question_en": "Three sections A, B, and C of Class 10 have 30, 40, and 50 students respectively. Their average marks in Science are 70, 65, and 60 respectively. Find the combined average marks of all three sections together.",
+    "question_hi": "कक्षा 10 के तीन वर्गों A, B और C में क्रमशः 30, 40 और 50 छात्र हैं। विज्ञान में उनके औसत अंक क्रमशः 70, 65 और 60 हैं। तीनों वर्गों के मिलाकर संयुक्त औसत अंक ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "63.50",
+      "B": "64.17",
+      "C": "65.00",
+      "D": "65.83"
+    },
+    "answer": "B",
+    "explanation": "Total marks = (30 × 70) + (40 × 65) + (50 × 60) = 2100 + 2600 + 3000 = 7,700. Total students = 120. Combined average = 7,700 / 120 = 64.17."
+  },
+  {
+    "id": "APT_S09_Q14",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Time Taken Together vs Individual Extra Days (√(ab) Formula)",
+    "difficulty": "Hard",
+    "question_en": "A alone takes 8 hours more to complete a job than the time taken by A and B together. B alone takes 4.5 hours more to complete the same job than the time taken by A and B together. In how many hours can A and B together complete the job?",
+    "question_hi": "A अकेले एक कार्य को पूरा करने में A और B द्वारा एक साथ लिए गए समय से 8 घंटे अधिक लेता है। B अकेले उसी कार्य को पूरा करने में A और B द्वारा एक साथ लिए गए समय से 4.5 घंटे अधिक लेता है। A और B मिलकर कार्य को कितने घंटे में पूरा कर सकते हैं?",
+    "image": null,
+    "options": {
+      "A": "5 hours",
+      "B": "6 hours",
+      "C": "7.5 hours",
+      "D": "8 hours"
+    },
+    "answer": "B",
+    "explanation": "When A takes 'a' extra hrs and B takes 'b' extra hrs than (A+B), combined time = √(a × b) = √(8 × 4.5) = √36 = 6 hours."
+  },
+  {
+    "id": "APT_S09_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Men and Boys Efficiency Equation",
+    "difficulty": "Moderate",
+    "question_en": "6 men and 8 boys can do a piece of work in 10 days, while 26 men and 48 boys can do the same in 2 days. What is the ratio of the daily work done by 1 man to that of 1 boy?",
+    "question_hi": "6 पुरुष और 8 लड़के एक कार्य को 10 दिनों में कर सकते हैं, जबकि 26 पुरुष और 48 लड़के उसी कार्य को 2 दिनों में कर सकते हैं। 1 पुरुष द्वारा किए गए दैनिक कार्य का 1 लड़के द्वारा किए गए दैनिक कार्य से अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "2 : 1",
+      "B": "3 : 1",
+      "C": "3 : 2",
+      "D": "4 : 1"
+    },
+    "answer": "A",
+    "explanation": "10(6M + 8B) = 2(26M + 48B) => 60M + 80B = 52M + 96B => 8M = 16B => M : B = 2 : 1."
+  },
+  {
+    "id": "APT_S09_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Two Pipes Working Together + Leak Emptying Time",
+    "difficulty": "Moderate",
+    "question_en": "Two pipes can fill a cistern separately in 10 hours and 15 hours. They are opened together, but due to a leak at the bottom, it takes 1 hour more to fill the cistern. If the cistern is full, in how many hours will the leak alone empty it?",
+    "question_hi": "दो पाइप एक टंकी को अलग-अलग 10 घंटे और 15 घंटे में भर सकते हैं। उन्हें एक साथ खोला जाता है, लेकिन तली में रिसाव के कारण टंकी को भरने में 1 घंटा अधिक लगता है। यदि टंकी भरी हुई है, तो अकेला रिसाव इसे कितने घंटे में खाली कर देगा?",
+    "image": null,
+    "options": {
+      "A": "36 hours",
+      "B": "40 hours",
+      "C": "42 hours",
+      "D": "48 hours"
+    },
+    "answer": "C",
+    "explanation": "Normal time for both pipes = (10 × 15)/(10 + 15) = 6 hours. With leak, time = 6 + 1 = 7 hours. Leak emptying time = (6 × 7) / (7 - 6) = 42 hours."
+  },
+  {
+    "id": "APT_S09_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Two Cars Starting at Right Angles (Pythagoras Distance)",
+    "difficulty": "Moderate",
+    "question_en": "Two cars start simultaneously from a junction along two roads perpendicular to each other at speeds of 36 km/h and 48 km/h respectively. What will be the shortest distance between them after 15 seconds?",
+    "question_hi": "दो कारें एक चौराहे से एक-दूसरे के लंबवत दो सड़कों पर क्रमशः 36 किमी/घंटा और 48 किमी/घंटा की गति से एक साथ चलना शुरू करती हैं। 15 सेकंड के बाद उनके बीच की न्यूनतम दूरी क्या होगी?",
+    "image": null,
+    "options": {
+      "A": "200 m",
+      "B": "225 m",
+      "C": "250 m",
+      "D": "300 m"
+    },
+    "answer": "C",
+    "explanation": "Speeds in m/s: 36 × 5/18 = 10 m/s; 48 × 5/18 = 40/3 m/s. Distances in 15s: d1 = 150 m, d2 = 200 m. Shortest distance = √(150² + 200²) = 250 m."
+  },
+  {
+    "id": "APT_S09_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Crossing Two Platforms of Different Lengths",
+    "difficulty": "Moderate",
+    "question_en": "A train passes a 120-meter-long platform in 15 seconds and a 180-meter-long platform in 18 seconds. Find the speed of the train in km/h.",
+    "question_hi": "एक ट्रेन 120 मीटर लंबे प्लेटफॉर्म को 15 सेकंड में और 180 मीटर लंबे प्लेटफॉर्म को 18 सेकंड में पार करती है। किमी/घंटा में ट्रेन की चाल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "60 km/h",
+      "B": "68 km/h",
+      "C": "72 km/h",
+      "D": "75 km/h"
+    },
+    "answer": "C",
+    "explanation": "Speed = (180 - 120) / (18 - 15) = 60 / 3 = 20 m/s. In km/h = 20 × (18/5) = 72 km/h."
+  },
+  {
+    "id": "APT_S09_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Swimmer Speed in Still Water from Downstream/Upstream Ratio",
+    "difficulty": "Easy",
+    "question_en": "A swimmer can swim downstream at 14 km/h and upstream at 8 km/h. Find the speed of the current.",
+    "question_hi": "एक तैराक धारा के अनुकूल 14 किमी/घंटा और धारा के प्रतिकूल 8 किमी/घंटा की गति से तैर सकता है। धारा की गति ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "2 km/h",
+      "B": "3 km/h",
+      "C": "4 km/h",
+      "D": "6 km/h"
+    },
+    "answer": "B",
+    "explanation": "Speed of current = (Downstream - Upstream) / 2 = (14 - 8) / 2 = 3 km/h."
+  },
+  {
+    "id": "APT_S09_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Number of Revolutions of a Wheel",
+    "difficulty": "Moderate",
+    "question_en": "The diameter of the wheel of a bicycle is 70 cm. How many complete revolutions will it make to travel a distance of 1.1 kilometers? (Take π = 22/7)",
+    "question_hi": "एक साइकिल के पहिये का व्यास 70 सेमी है। 1.1 किलोमीटर की दूरी तय करने के लिए यह कितने पूर्ण चक्कर लगाएगा? (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "400",
+      "B": "450",
+      "C": "500",
+      "D": "550"
+    },
+    "answer": "C",
+    "explanation": "Circumference = πd = (22/7) × 70 = 220 cm = 2.2 m. Total distance = 1.1 km = 1,100 m. Revolutions = 1100 / 2.2 = 500."
+  },
+  {
+    "id": "APT_S09_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Triangle Using Heron's Formula",
+    "difficulty": "Easy",
+    "question_en": "The sides of a triangular park are 13 m, 14 m, and 15 m. Find the area of the park.",
+    "question_hi": "एक त्रिभुजाकार पार्क की भुजाएँ 13 मीटर, 14 मीटर और 15 मीटर हैं। पार्क का क्षेत्रफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "78 m²",
+      "B": "84 m²",
+      "C": "91 m²",
+      "D": "96 m²"
+    },
+    "answer": "B",
+    "explanation": "Semi-perimeter s = (13 + 14 + 15) / 2 = 21 m. Area = √[21 × (21-13) × (21-14) × (21-15)] = √(21 × 8 × 7 × 6) = √7056 = 84 m²."
+  },
+  {
+    "id": "APT_S09_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Volume of Cone from Base Circumference & Height",
+    "difficulty": "Moderate",
+    "question_en": "The circumference of the base of a conical tent is 44 m and its vertical height is 9 m. Find the volume of air inside the tent. (Take π = 22/7)",
+    "question_hi": "एक शंक्वाकार तंबू के आधार की परिधि 44 मीटर है और इसकी ऊर्ध्वाधर ऊँचाई 9 मीटर है। तंबू के अंदर हवा का आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "424 m³",
+      "B": "462 m³",
+      "C": "484 m³",
+      "D": "528 m³"
+    },
+    "answer": "B",
+    "explanation": "2πr = 44 => 2 × (22/7) × r = 44 => r = 7 m. Volume = (1/3)πr²h = (1/3) × (22/7) × 7 × 7 × 9 = 22 × 21 = 462 m³."
+  },
+  {
+    "id": "APT_S09_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Surface Area of Cuboid Formed by Joining Three Cubes",
+    "difficulty": "Hard",
+    "question_en": "Three cubes each of side 5 cm are joined end-to-end in a row to form a cuboid. What is the total surface area of the resulting cuboid?",
+    "question_hi": "5 सेमी भुजा वाले तीन घनों को एक पंक्ति में सिरे से सिरा मिलाकर एक घनाभ (Cuboid) बनाया जाता है। परिणामी घनाभ का कुल पृष्ठीय क्षेत्रफल क्या है?",
+    "image": null,
+    "options": {
+      "A": "300 cm²",
+      "B": "325 cm²",
+      "C": "350 cm²",
+      "D": "375 cm²"
+    },
+    "answer": "C",
+    "explanation": "Resulting cuboid dimensions: l = 15 cm, b = 5 cm, h = 5 cm. TSA = 2(lb + bh + hl) = 2(75 + 25 + 75) = 2 × 175 = 350 cm²."
+  },
+  {
+    "id": "APT_S09_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding (x - 1/x) from (x + 1/x)",
+    "difficulty": "Moderate",
+    "question_en": "If x > 1 and x + 1/x = √29, find the value of (x - 1/x).",
+    "question_hi": "यदि x > 1 और x + 1/x = √29 है, तो (x - 1/x) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "√21"
+    },
+    "answer": "C",
+    "explanation": "(x - 1/x)² = (x + 1/x)² - 4 = (√29)² - 4 = 29 - 4 = 25 => x - 1/x = 5."
+  },
+  {
+    "id": "APT_S09_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding (a² + b² + c²) from (a + b + c) and (ab + bc + ca)",
+    "difficulty": "Easy",
+    "question_en": "If a + b + c = 15 and ab + bc + ca = 71, find the value of (a² + b² + c²).",
+    "question_hi": "यदि a + b + c = 15 और ab + bc + ca = 71 है, तो (a² + b² + c²) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "79",
+      "B": "83",
+      "C": "87",
+      "D": "91"
+    },
+    "answer": "B",
+    "explanation": "a² + b² + c² = (a + b + c)² - 2(ab + bc + ca) = 15² - 2(71) = 225 - 142 = 83."
+  },
+  {
+    "id": "APT_S09_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Exponent Fraction Base",
+    "difficulty": "Moderate",
+    "question_en": "Find the value of: (243)^(0.16) × (243)^(0.04)",
+    "question_hi": "मान ज्ञात कीजिए: (243)^(0.16) × (243)^(0.04)",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "9",
+      "C": "27",
+      "D": "81"
+    },
+    "answer": "A",
+    "explanation": "(243)^(0.16 + 0.04) = (243)^(0.20) = (3^5)^(1/5) = 3^1 = 3."
+  },
+  {
+    "id": "APT_S09_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Dual Line Graph DI - Profit Percentage on Expenditure",
+    "difficulty": "Moderate",
+    "question_en": "Study the dual-line graph showing Income and Expenditure (in ₹ Lakhs) of a company from 2020 to 2024: Income = [2020: 45, 2021: 60, 2022: 55, 2023: 80, 2024: 95]; Expenditure = [2020: 30, 2021: 45, 2022: 50, 2023: 60, 2024: 70]. If Profit% = [(Income - Expenditure) / Expenditure] × 100, in which year was the profit percentage the highest?",
+    "question_hi": "2020 से 2024 तक एक कंपनी की आय और व्यय (₹ लाख में) दर्शाने वाले दोहरे रेखा आरेख (Dual-Line Graph) का अध्ययन करें: आय = [2020: 45, 2021: 60, 2022: 55, 2023: 80, 2024: 95]; व्यय = [2020: 30, 2021: 45, 2022: 50, 2023: 60, 2024: 70]। यदि लाभ% = [(आय - व्यय) / व्यय] × 100 है, तो किस वर्ष लाभ प्रतिशत सबसे अधिक था?",
+    "image": "practice-sets/images/aptitude/aptitude_set_09/APT_S09_Q27.svg",
+    "options": {
+      "A": "2020",
+      "B": "2021",
+      "C": "2023",
+      "D": "2024"
+    },
+    "answer": "A",
+    "explanation": "2020: (15/30)×100 = 50%. 2021: (15/45)×100 = 33.33%. 2022: (5/50)×100 = 10%. 2023: (20/60)×100 = 33.33%. 2024: (25/70)×100 = 35.71%. Highest was in 2020 (50%).",
+    "imagePrompt": "Clean, high-resolution educational dual-line graph on a pure white background titled 'Income and Expenditure (in ₹ Lakhs) of a Company Over Five Years (2020–2024)'. X-axis labeled 'Year' with points: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Amount (in ₹ Lakhs)' ranging from 0 to 100 with gridlines at intervals of 20. Two distinct lines with legend at top: Solid Blue line with circular markers for Income [(2020, 45), (2021, 60), (2022, 55), (2023, 80), (2024, 95)], and Dashed Orange line with square markers for Expenditure [(2020, 30), (2021, 45), (2022, 50), (2023, 60), (2024, 70)], with exact data labels printed clearly near each marker. Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S09_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Dual Line Graph DI - Total Profit Across 5 Years",
+    "difficulty": "Easy",
+    "question_en": "Based on the dual-line graph (Income: [45, 60, 55, 80, 95] Lakhs; Expenditure: [30, 45, 50, 60, 70] Lakhs from 2020 to 2024), what is the total profit (Income - Expenditure) earned by the company over all five years together?",
+    "question_hi": "दोहरे रेखा आरेख के आधार पर (2020 से 2024 तक आय: [45, 60, 55, 80, 95] लाख; व्यय: [30, 45, 50, 60, 70] लाख), सभी पाँच वर्षों में मिलाकर कंपनी द्वारा अर्जित कुल लाभ (आय - व्यय) क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_09/APT_S09_Q27.svg",
+    "options": {
+      "A": "₹75 Lakhs",
+      "B": "₹80 Lakhs",
+      "C": "₹85 Lakhs",
+      "D": "₹90 Lakhs"
+    },
+    "answer": "B",
+    "explanation": "Total Income = 45 + 60 + 55 + 80 + 95 = 335 Lakhs. Total Expenditure = 30 + 45 + 50 + 60 + 70 = 255 Lakhs. Total Profit = 335 - 255 = ₹80 Lakhs.",
+    "imagePrompt": "Clean, high-resolution educational dual-line graph on a pure white background titled 'Income and Expenditure (in ₹ Lakhs) of a Company Over Five Years (2020–2024)'. X-axis labeled 'Year' with points: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Amount (in ₹ Lakhs)' ranging from 0 to 100 with gridlines at intervals of 20. Two distinct lines with legend at top: Solid Blue line with circular markers for Income [(2020, 45), (2021, 60), (2022, 55), (2023, 80), (2024, 95)], and Dashed Orange line with square markers for Expenditure [(2020, 30), (2021, 45), (2022, 50), (2023, 60), (2024, 70)], with exact data labels printed clearly near each marker. Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S09_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Dual Line Graph DI - Ratio of Expenditure to Income",
+    "difficulty": "Moderate",
+    "question_en": "Based on the dual-line graph (Income: [2020: 45, 2021: 60, 2022: 55, 2023: 80, 2024: 95]; Expenditure: [2020: 30, 2021: 45, 2022: 50, 2023: 60, 2024: 70]), what is the ratio of total expenditure in 2021 and 2022 together to the total income in 2023 and 2024 together?",
+    "question_hi": "दोहरे रेखा आरेख के आधार पर (आय: [2020: 45, 2021: 60, 2022: 55, 2023: 80, 2024: 95]; व्यय: [2020: 30, 2021: 45, 2022: 50, 2023: 60, 2024: 70]), 2021 और 2022 में मिलाकर कुल व्यय का 2023 और 2024 में मिलाकर कुल आय से अनुपात क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_09/APT_S09_Q27.svg",
+    "options": {
+      "A": "17 : 35",
+      "B": "19 : 35",
+      "C": "19 : 36",
+      "D": "21 : 35"
+    },
+    "answer": "B",
+    "explanation": "Expenditure (2021 + 2022) = 45 + 50 = 95 Lakhs. Income (2023 + 2024) = 80 + 95 = 175 Lakhs. Ratio = 95 : 175 = 19 : 35.",
+    "imagePrompt": "Clean, high-resolution educational dual-line graph on a pure white background titled 'Income and Expenditure (in ₹ Lakhs) of a Company Over Five Years (2020–2024)'. X-axis labeled 'Year' with points: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Amount (in ₹ Lakhs)' ranging from 0 to 100 with gridlines at intervals of 20. Two distinct lines with legend at top: Solid Blue line with circular markers for Income [(2020, 45), (2021, 60), (2022, 55), (2023, 80), (2024, 95)], and Dashed Orange line with square markers for Expenditure [(2020, 30), (2021, 45), (2022, 50), (2023, 60), (2024, 70)], with exact data labels printed clearly near each marker. Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S09_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Dual Line Graph DI - Average Income",
+    "difficulty": "Easy",
+    "question_en": "Based on the dual-line graph (Income: [2020: 45, 2021: 60, 2022: 55, 2023: 80, 2024: 95] Lakhs), what is the average annual income of the company across the five years?",
+    "question_hi": "दोहरे रेखा आरेख के आधार पर (आय: [2020: 45, 2021: 60, 2022: 55, 2023: 80, 2024: 95] लाख), पाँच वर्षों में कंपनी की औसत वार्षिक आय क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_09/APT_S09_Q27.svg",
+    "options": {
+      "A": "₹65 Lakhs",
+      "B": "₹67 Lakhs",
+      "C": "₹69 Lakhs",
+      "D": "₹71 Lakhs"
+    },
+    "answer": "B",
+    "explanation": "Total Income = 45 + 60 + 55 + 80 + 95 = 335 Lakhs. Average = 335 / 5 = ₹67 Lakhs.",
+    "imagePrompt": "Clean, high-resolution educational dual-line graph on a pure white background titled 'Income and Expenditure (in ₹ Lakhs) of a Company Over Five Years (2020–2024)'. X-axis labeled 'Year' with points: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Amount (in ₹ Lakhs)' ranging from 0 to 100 with gridlines at intervals of 20. Two distinct lines with legend at top: Solid Blue line with circular markers for Income [(2020, 45), (2021, 60), (2022, 55), (2023, 80), (2024, 95)], and Dashed Orange line with square markers for Expenditure [(2020, 30), (2021, 45), (2022, 50), (2023, 60), (2024, 70)], with exact data labels printed clearly near each marker. Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  }
+]

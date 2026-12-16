@@ -1,0 +1,542 @@
+[
+  {
+    "id": "APT_S01_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "BODMAS with Fractions",
+    "difficulty": "Easy",
+    "question_en": "Simplify: 3/4 of (16/27 + 2/9) ÷ (4/9 - 1/3) + 1/2",
+    "question_hi": "सरल कीजिए: (16/27 + 2/9) का 3/4 ÷ (4/9 - 1/3) + 1/2",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "11/2",
+      "D": "13/2"
+    },
+    "answer": "B",
+    "explanation": "16/27 + 2/9 = 22/27. 3/4 * 22/27 = 11/18. 4/9 - 1/3 = 1/9. (11/18) ÷ (1/9) = 11/2. 11/2 + 1/2 = 12/2 = 6."
+  },
+  {
+    "id": "APT_S01_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Bell / Traffic Light LCM",
+    "difficulty": "Moderate",
+    "question_en": "Four bells ring at intervals of 6, 8, 12, and 18 seconds respectively. If they start ringing together at 9:00 AM, how many times will they ring together in the next 12 minutes (excluding the start at 9:00 AM)?",
+    "question_hi": "चार घंटियाँ क्रमशः 6, 8, 12 और 18 सेकंड के अंतराल पर बजती हैं। यदि वे सुबह 9:00 बजे एक साथ बजना शुरू करती हैं, तो अगले 12 मिनट में वे कितनी बार एक साथ बजेंगी (सुबह 9:00 बजे की शुरुआत को छोड़कर)?",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "9",
+      "C": "10",
+      "D": "11"
+    },
+    "answer": "C",
+    "explanation": "LCM(6, 8, 12, 18) = 72 seconds. Total time = 12 minutes = 720 seconds. Number of times they ring together = 720 / 72 = 10 times."
+  },
+  {
+    "id": "APT_S01_Q03",
+    "subject": "Aptitude",
+    "topic": "Decimal",
+    "sub_topic": "Recurring Decimal to Fraction",
+    "difficulty": "Easy",
+    "question_en": "Express the recurring decimal 0.4777... in the form of p/q (simplest fraction).",
+    "question_hi": "आवर्ती दशमलव 0.4777... को p/q (सरलतम भिन्न) के रूप में व्यक्त कीजिए।",
+    "image": null,
+    "options": {
+      "A": "43/90",
+      "B": "47/90",
+      "C": "43/99",
+      "D": "47/99"
+    },
+    "answer": "A",
+    "explanation": "0.47̅ = (47 - 4) / 90 = 43 / 90."
+  },
+  {
+    "id": "APT_S01_Q04",
+    "subject": "Aptitude",
+    "topic": "Fraction",
+    "sub_topic": "Word Problem on Remaining Part",
+    "difficulty": "Moderate",
+    "question_en": "A person spends 1/3 of his monthly income on rent, 2/5 of the remaining on food, and saves ₹7,200. What is his monthly income?",
+    "question_hi": "एक व्यक्ति अपनी मासिक आय का 1/3 किराए पर, शेष का 2/5 भोजन पर खर्च करता है, और ₹7,200 की बचत करता है। उसकी मासिक आय क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹16,000",
+      "B": "₹18,000",
+      "C": "₹20,000",
+      "D": "₹21,600"
+    },
+    "answer": "B",
+    "explanation": "Remaining after rent = 1 - 1/3 = 2/3. Spent on food = (2/5)*(2/3) = 4/15. Final remaining = 2/3 - 4/15 = 6/15 = 2/5. Given (2/5)x = 7200 => x = 7200 * 5 / 2 = ₹18,000."
+  },
+  {
+    "id": "APT_S01_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Election Based",
+    "difficulty": "Moderate",
+    "question_en": "In an election between two candidates, 10% of the voters did not cast their votes, and 60 votes were declared invalid. The winning candidate secured 47% of the total voters on the list and won by 308 votes. Find the total number of voters on the list.",
+    "question_hi": "दो उम्मीदवारों के बीच एक चुनाव में, 10% मतदाताओं ने अपना वोट नहीं डाला, और 60 वोट अवैध घोषित किए गए। विजयी उम्मीदवार ने सूची के कुल मतदाताओं का 47% प्राप्त किया और 308 वोटों से जीत हासिल की। सूची में कुल मतदाताओं की संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "5,800",
+      "B": "6,000",
+      "C": "6,200",
+      "D": "6,500"
+    },
+    "answer": "C",
+    "explanation": "Let total voters = 100x. Votes cast = 90x. Valid votes = 90x - 60. Winner = 47x. Loser = (90x - 60) - 47x = 43x - 60. Margin: 47x - (43x - 60) = 308 => 4x + 60 = 308 => 4x = 248 => x = 62. Total = 6,200."
+  },
+  {
+    "id": "APT_S01_Q06",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Price-Consumption Expenditure Balance",
+    "difficulty": "Easy",
+    "question_en": "If the price of sugar increases by 25%, by what percentage should a family reduce its consumption so that the expenditure on sugar remains unchanged?",
+    "question_hi": "यदि चीनी की कीमत में 25% की वृद्धि होती है, तो एक परिवार को अपनी खपत में कितने प्रतिशत की कमी करनी चाहिए ताकि चीनी पर होने वाला व्यय अपरिवर्तित रहे?",
+    "image": null,
+    "options": {
+      "A": "16.67%",
+      "B": "20%",
+      "C": "22.5%",
+      "D": "25%"
+    },
+    "answer": "B",
+    "explanation": "Percentage reduction = [25 / (100 + 25)] * 100 = (25 / 125) * 100 = 20%."
+  },
+  {
+    "id": "APT_S01_Q07",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Coins and Denomination in Bag",
+    "difficulty": "Moderate",
+    "question_en": "A bag contains ₹1, 50 paise, and 25 paise coins in the ratio 5 : 6 : 8. If the total amount in the bag is ₹420, find the number of 50 paise coins.",
+    "question_hi": "एक बैग में ₹1, 50 पैसे और 25 पैसे के सिक्के 5 : 6 : 8 के अनुपात में हैं। यदि बैग में कुल राशि ₹420 है, तो 50 पैसे के सिक्कों की संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "210",
+      "B": "240",
+      "C": "252",
+      "D": "300"
+    },
+    "answer": "C",
+    "explanation": "Value ratio = (5*1) : (6*0.5) : (8*0.25) = 5 : 3 : 2. Total parts = 10. Value of 50p coins = (3/10)*420 = ₹126. Number of 50p coins = 126 * 2 = 252."
+  },
+  {
+    "id": "APT_S01_Q08",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Mean and Third Proportional",
+    "difficulty": "Easy",
+    "question_en": "Find the ratio of the mean proportional between 9 and 16 to the third proportional to 4 and 6.",
+    "question_hi": "9 और 16 के मध्यानुपाती तथा 4 और 6 के तृतीयानुपाती का अनुपात ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "3 : 4",
+      "B": "4 : 3",
+      "C": "2 : 3",
+      "D": "3 : 2"
+    },
+    "answer": "B",
+    "explanation": "Mean proportional of 9 and 16 = √(9*16) = 12. Third proportional of 4 and 6 = 6²/4 = 36/4 = 9. Required ratio = 12 : 9 = 4 : 3."
+  },
+  {
+    "id": "APT_S01_Q09",
+    "subject": "Aptitude",
+    "topic": "Variation",
+    "sub_topic": "Direct and Inverse Joint Variation",
+    "difficulty": "Hard",
+    "question_en": "A variable X varies directly as Y and inversely as the square of Z. When Y = 8 and Z = 2, the value of X is 10. What will be the value of X when Y = 18 and Z = 3?",
+    "question_hi": "एक चर X, Y के अनुक्रमानुपाती है और Z के वर्ग के व्युत्क्रमानुपाती है। जब Y = 8 और Z = 2 है, तो X का मान 10 है। जब Y = 18 और Z = 3 होगा, तो X का मान क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "10",
+      "C": "12",
+      "D": "15"
+    },
+    "answer": "B",
+    "explanation": "X = k * Y / Z². Putting values: 10 = k * 8 / 2² => 10 = 2k => k = 5. Now for Y = 18, Z = 3: X = 5 * 18 / 3² = 90 / 9 = 10."
+  },
+  {
+    "id": "APT_S01_Q10",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Present and Future Ratio",
+    "difficulty": "Easy",
+    "question_en": "The ratio of the present ages of Ananya and Bhavna is 4 : 5. After 8 years, the ratio of their ages will become 5 : 6. What is Ananya's present age?",
+    "question_hi": "अनन्या और भावना की वर्तमान आयु का अनुपात 4 : 5 है। 8 वर्ष बाद, उनकी आयु का अनुपात 5 : 6 हो जाएगा। अनन्या की वर्तमान आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "24 years",
+      "B": "28 years",
+      "C": "32 years",
+      "D": "36 years"
+    },
+    "answer": "C",
+    "explanation": "Difference in ratio units is constant (5-4 = 1 and 6-5 = 1). 1 unit = 8 years. Ananya's present age = 4 * 8 = 32 years."
+  },
+  {
+    "id": "APT_S01_Q11",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Dishonest Shopkeeper (False Weight)",
+    "difficulty": "Moderate",
+    "question_en": "A dishonest shopkeeper professes to sell his goods at cost price, but he uses a weight of 800 grams instead of 1 kilogram. Find his actual profit percentage.",
+    "question_hi": "एक बेईमान दुकानदार अपने सामान को क्रय मूल्य पर बेचने का दावा करता है, लेकिन वह 1 किलोग्राम के स्थान पर 800 ग्राम के बाट का उपयोग करता है। उसका वास्तविक लाभ प्रतिशत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "20%",
+      "B": "22.5%",
+      "C": "25%",
+      "D": "30%"
+    },
+    "answer": "C",
+    "explanation": "Profit % = [(True weight - False weight) / False weight] * 100 = [(1000 - 800) / 800] * 100 = (200 / 800) * 100 = 25%."
+  },
+  {
+    "id": "APT_S01_Q12",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Successive Discounts & Marked Price",
+    "difficulty": "Moderate",
+    "question_en": "An article is marked at ₹2,000. A shopkeeper offers two successive discounts of 20% and 10% on it. If he still makes a profit of 20%, what is the cost price of the article?",
+    "question_hi": "एक वस्तु पर ₹2,000 अंकित है। एक दुकानदार इस पर 20% और 10% की दो क्रमिक छूट देता है। यदि वह अभी भी 20% का लाभ कमाता है, तो वस्तु का क्रय मूल्य क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹1,150",
+      "B": "₹1,200",
+      "C": "₹1,250",
+      "D": "₹1,320"
+    },
+    "answer": "B",
+    "explanation": "SP = 2000 * 0.80 * 0.90 = ₹1,440. Since profit = 20%, CP = 1440 / 1.20 = ₹1,200."
+  },
+  {
+    "id": "APT_S01_Q13",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Money Becomes N Times in T Years",
+    "difficulty": "Easy",
+    "question_en": "A sum of money triples itself in 16 years at simple interest. In how many years will it become 5 times itself at the same rate of interest?",
+    "question_hi": "साधारण ब्याज पर कोई धनराशि 16 वर्षों में स्वयं की तीन गुना हो जाती है। समान ब्याज दर पर यह कितने वर्षों में स्वयं की 5 गुना हो जाएगी?",
+    "image": null,
+    "options": {
+      "A": "24 years",
+      "B": "28 years",
+      "C": "32 years",
+      "D": "36 years"
+    },
+    "answer": "C",
+    "explanation": "For tripling, SI = 2P in 16 years => 1P interest takes 8 years. To become 5 times, SI = 4P, which takes 4 * 8 = 32 years."
+  },
+  {
+    "id": "APT_S01_Q14",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Difference Between CI and SI for 2 Years",
+    "difficulty": "Moderate",
+    "question_en": "The difference between the compound interest and simple interest on a certain sum of money at 10% per annum for 2 years is ₹65. Find the principal sum.",
+    "question_hi": "एक निश्चित धनराशि पर 10% वार्षिक ब्याज की दर से 2 वर्षों के लिए चक्रवृद्धि ब्याज और साधारण ब्याज के बीच का अंतर ₹65 है। मूलधन ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹6,000",
+      "B": "₹6,500",
+      "C": "₹7,000",
+      "D": "₹7,500"
+    },
+    "answer": "B",
+    "explanation": "Difference for 2 years = P * (R/100)² => 65 = P * (10/100)² => 65 = P / 100 => P = ₹6,500."
+  },
+  {
+    "id": "APT_S01_Q15",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Mixing Two Solutions in Given Ratio",
+    "difficulty": "Moderate",
+    "question_en": "Two vessels A and B contain milk and water in the ratios 4 : 3 and 2 : 3 respectively. In what ratio should the liquids from both vessels be mixed to obtain a new mixture containing half milk and half water?",
+    "question_hi": "दो बर्तनों A और B में दूध और पानी का अनुपात क्रमशः 4 : 3 और 2 : 3 है। दोनों बर्तनों के तरल पदार्थों को किस अनुपात में मिलाया जाना चाहिए ताकि प्राप्त नए मिश्रण में आधा दूध और आधा पानी हो?",
+    "image": null,
+    "options": {
+      "A": "5 : 7",
+      "B": "7 : 5",
+      "C": "4 : 5",
+      "D": "5 : 4"
+    },
+    "answer": "B",
+    "explanation": "Milk fraction in A = 4/7, in B = 2/5, in mixture = 1/2. By Alligation: (1/2 - 2/5) : (4/7 - 1/2) = (1/10) : (1/14) = 14 : 10 = 7 : 5."
+  },
+  {
+    "id": "APT_S01_Q16",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Replacement of a Person",
+    "difficulty": "Moderate",
+    "question_en": "The average weight of 24 students in a class is 35 kg. If the weight of the teacher is included, the average weight increases by 400 grams. What is the weight of the teacher?",
+    "question_hi": "एक कक्षा में 24 छात्रों का औसत भार 35 किग्रा है। यदि शिक्षक का भार भी शामिल कर लिया जाए, तो औसत भार 400 ग्राम बढ़ जाता है। शिक्षक का भार क्या है?",
+    "image": null,
+    "options": {
+      "A": "44 kg",
+      "B": "45 kg",
+      "C": "46 kg",
+      "D": "47 kg"
+    },
+    "answer": "B",
+    "explanation": "Teacher's weight = Old average + (Total members * Increase) = 35 + (25 * 0.4 kg) = 35 + 10 = 45 kg."
+  },
+  {
+    "id": "APT_S01_Q17",
+    "subject": "Aptitude",
+    "topic": "Partnership",
+    "sub_topic": "Joining / Leaving After X Months",
+    "difficulty": "Moderate",
+    "question_en": "P started a business by investing ₹45,000. After 3 months, Q joined him with a capital of ₹60,000. At the end of the year, the total profit was ₹24,000. What is Q's share in the profit?",
+    "question_hi": "P ने ₹45,000 का निवेश करके एक व्यवसाय शुरू किया। 3 महीने बाद, Q ₹60,000 की पूंजी के साथ उसके साथ जुड़ गया। वर्ष के अंत में कुल लाभ ₹24,000 था। लाभ में Q का हिस्सा क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹10,000",
+      "B": "₹11,000",
+      "C": "₹12,000",
+      "D": "₹13,500"
+    },
+    "answer": "C",
+    "explanation": "Profit ratio P : Q = (45000 * 12) : (60000 * 9) = 540000 : 540000 = 1 : 1. Therefore, Q's share = 24000 / 2 = ₹12,000."
+  },
+  {
+    "id": "APT_S01_Q18",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Alternate Days Work",
+    "difficulty": "Hard",
+    "question_en": "A can complete a piece of work in 12 days and B can complete the same work in 15 days. If they work on alternate days starting with A, in how many days will the whole work be completed?",
+    "question_hi": "A किसी कार्य को 12 दिनों में पूरा कर सकता है और B उसी कार्य को 15 दिनों में पूरा कर सकता है। यदि वे A से शुरू करते हुए एकांतर दिनों (alternate days) में कार्य करते हैं, तो पूरा कार्य कितने दिनों में समाप्त होगा?",
+    "image": null,
+    "options": {
+      "A": "13 days",
+      "B": "13.25 days",
+      "C": "13.5 days",
+      "D": "14 days"
+    },
+    "answer": "B",
+    "explanation": "Total work = LCM(12, 15) = 60 units. A = 5 units/day, B = 4 units/day. In 2 days (A+B) = 9 units. In 12 days = 54 units. Day 13 (A) does 5 units (total 59). Remaining 1 unit done by B in 1/4 = 0.25 days. Total = 13.25 days."
+  },
+  {
+    "id": "APT_S01_Q19",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "MDH Formula (Men-Days-Hours)",
+    "difficulty": "Easy",
+    "question_en": "If 15 workers can build a wall in 12 days working 8 hours a day, how many workers are required to build the same wall in 10 days working 6 hours a day?",
+    "question_hi": "यदि 15 मजदूर प्रतिदिन 8 घंटे काम करके एक दीवार 12 दिनों में बना सकते हैं, तो प्रतिदिन 6 घंटे काम करके उसी दीवार को 10 दिनों में बनाने के लिए कितने मजदूरों की आवश्यकता होगी?",
+    "image": null,
+    "options": {
+      "A": "20",
+      "B": "22",
+      "C": "24",
+      "D": "25"
+    },
+    "answer": "C",
+    "explanation": "M1 * D1 * H1 = M2 * D2 * H2 => 15 * 12 * 8 = M2 * 10 * 6 => 1440 = 60 * M2 => M2 = 24 workers."
+  },
+  {
+    "id": "APT_S01_Q20",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Two Inlet and One Outlet Pipe",
+    "difficulty": "Moderate",
+    "question_en": "Pipe A can fill a tank in 20 minutes and Pipe B can fill it in 30 minutes, while an outlet Pipe C can empty the full tank in 15 minutes. If all three pipes are opened together, how long will it take to fill the tank?",
+    "question_hi": "पाइप A एक टंकी को 20 मिनट में भर सकता है और पाइप B इसे 30 मिनट में भर सकता है, जबकि एक निकासी पाइप C भरी हुई टंकी को 15 मिनट में खाली कर सकता है। यदि तीनों पाइप एक साथ खोल दिए जाएं, तो टंकी को भरने में कितना समय लगेगा?",
+    "image": null,
+    "options": {
+      "A": "45 minutes",
+      "B": "50 minutes",
+      "C": "60 minutes",
+      "D": "75 minutes"
+    },
+    "answer": "C",
+    "explanation": "Capacity = LCM(20, 30, 15) = 60 units. A = +3, B = +2, C = -4. Net rate = 3 + 2 - 4 = +1 unit/min. Time = 60 / 1 = 60 minutes."
+  },
+  {
+    "id": "APT_S01_Q21",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Crossing a Platform",
+    "difficulty": "Moderate",
+    "question_en": "A 180-meter-long train running at a speed of 72 km/h crosses a platform in 25 seconds. What is the length of the platform?",
+    "question_hi": "72 किमी/घंटा की गति से चल रही 180 मीटर लंबी एक ट्रेन एक प्लेटफॉर्म को 25 सेकंड में पार करती है। प्लेटफॉर्म की लंबाई क्या है?",
+    "image": null,
+    "options": {
+      "A": "300 m",
+      "B": "320 m",
+      "C": "340 m",
+      "D": "360 m"
+    },
+    "answer": "B",
+    "explanation": "Speed = 72 * (5/18) = 20 m/s. Total distance covered = 20 * 25 = 500 m. Platform length = 500 - 180 = 320 m."
+  },
+  {
+    "id": "APT_S01_Q22",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Early / Late Reaching Destination",
+    "difficulty": "Moderate",
+    "question_en": "Walking at 4 km/h, a student reaches his school 10 minutes late. Next day, he walks at 5 km/h and reaches 5 minutes early. Find the distance between his house and school.",
+    "question_hi": "4 किमी/घंटा की चाल से चलने पर एक छात्र अपने स्कूल 10 मिनट देरी से पहुँचता है। अगले दिन वह 5 किमी/घंटा की चाल से चलता है और 5 मिनट पहले पहुँच जाता है। उसके घर और स्कूल के बीच की दूरी ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "4 km",
+      "B": "5 km",
+      "C": "6 km",
+      "D": "7.5 km"
+    },
+    "answer": "B",
+    "explanation": "Distance = [(S1 * S2) / (S2 - S1)] * Δt = [(4 * 5) / (5 - 4)] * (15 / 60) = 20 * (1/4) = 5 km."
+  },
+  {
+    "id": "APT_S01_Q23",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Downstream and Upstream Speed",
+    "difficulty": "Moderate",
+    "question_en": "A boat covers 36 km downstream in 3 hours and 24 km upstream in 4 hours. Find the speed of the boat in still water.",
+    "question_hi": "एक नाव धारा के अनुकूल 36 किमी की दूरी 3 घंटे में और धारा के प्रतिकूल 24 किमी की दूरी 4 घंटे में तय करती है। शांत जल में नाव की चाल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "7 km/h",
+      "B": "8 km/h",
+      "C": "9 km/h",
+      "D": "10 km/h"
+    },
+    "answer": "C",
+    "explanation": "Downstream speed (D) = 36/3 = 12 km/h. Upstream speed (U) = 24/4 = 6 km/h. Speed in still water = (D + U)/2 = (12 + 6)/2 = 9 km/h."
+  },
+  {
+    "id": "APT_S01_Q24",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Rectangular Park Path Area",
+    "difficulty": "Moderate",
+    "question_en": "A rectangular garden is 40 m long and 30 m wide. A path of uniform width 2.5 m runs around the outside of the garden. Find the area of the path.",
+    "question_hi": "एक आयताकार बगीचा 40 मीटर लंबा और 30 मीटर चौड़ा है। बगीचे के बाहर चारों ओर 2.5 मीटर एकसमान चौड़ाई का एक रास्ता बना है। रास्ते का क्षेत्रफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "325 m²",
+      "B": "350 m²",
+      "C": "375 m²",
+      "D": "400 m²"
+    },
+    "answer": "C",
+    "explanation": "Outer length = 40 + 5 = 45 m, Outer width = 30 + 5 = 35 m. Area of path = (45 * 35) - (40 * 30) = 1575 - 1200 = 375 m²."
+  },
+  {
+    "id": "APT_S01_Q25",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Melting Sphere into Cones",
+    "difficulty": "Hard",
+    "question_en": "A solid metallic sphere of radius 6 cm is melted and recast into small solid cones of radius 3 cm and height 4 cm. How many such cones can be formed?",
+    "question_hi": "6 सेमी त्रिज्या वाले एक ठोस धातु के गोले को पिघलाकर 3 सेमी त्रिज्या और 4 सेमी ऊँचाई वाले छोटे ठोस शंकुओं में ढाला जाता है। ऐसे कितने शंकु बनाए जा सकते हैं?",
+    "image": null,
+    "options": {
+      "A": "18",
+      "B": "24",
+      "C": "27",
+      "D": "32"
+    },
+    "answer": "B",
+    "explanation": "Number of cones = Volume of Sphere / Volume of 1 Cone = [(4/3)π(6)³] / [(1/3)π(3)²(4)] = (4 * 216) / (9 * 4) = 216 / 9 = 24 cones."
+  },
+  {
+    "id": "APT_S01_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Algebraic Identity (x + 1/x)",
+    "difficulty": "Easy",
+    "question_en": "If x + 1/x = 5, find the value of x³ + 1/x³.",
+    "question_hi": "यदि x + 1/x = 5 है, तो x³ + 1/x³ का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "110",
+      "B": "115",
+      "C": "120",
+      "D": "125"
+    },
+    "answer": "A",
+    "explanation": "If x + 1/x = k, then x³ + 1/x³ = k³ - 3k = 5³ - 3(5) = 125 - 15 = 110."
+  },
+  {
+    "id": "APT_S01_Q27",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Laws of Exponents & Indices",
+    "difficulty": "Moderate",
+    "question_en": "Find the value of x if (2/3)^(2x - 1) = (27/8)^(x - 3).",
+    "question_hi": "यदि (2/3)^(2x - 1) = (27/8)^(x - 3) है, तो x का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "(27/8)^(x-3) = [(3/2)³]^(x-3) = (2/3)^(-3x + 9). Equating powers: 2x - 1 = -3x + 9 => 5x = 10 => x = 2."
+  },
+  {
+    "id": "APT_S01_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Percentage",
+    "difficulty": "Moderate",
+    "question_en": "Study the table showing the number of students enrolled in four courses across three institutes (A, B, C) and answer the question: What percentage of total students in Institute B are enrolled in B.Ed?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>Institute</th><th>B.Ed</th><th>D.El.Ed</th><th>M.Ed</th><th>CTET Prep</th></tr><tr><td>A</td><td>180</td><td>120</td><td>60</td><td>140</td></tr><tr><td>B</td><td>150</td><td>200</td><td>50</td><td>100</td></tr><tr><td>C</td><td>210</td><td>140</td><td>70</td><td>180</td></tr></table>",
+    "question_hi": "तीन संस्थानों (A, B, C) में चार पाठ्यक्रमों में नामांकित छात्रों की संख्या दर्शाने वाली तालिका का अध्ययन करें और प्रश्न का उत्तर दें: संस्थान B के कुल छात्रों में से कितने प्रतिशत B.Ed में नामांकित हैं?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>संस्थान</th><th>B.Ed</th><th>D.El.Ed</th><th>M.Ed</th><th>CTET Prep</th></tr><tr><td>A</td><td>180</td><td>120</td><td>60</td><td>140</td></tr><tr><td>B</td><td>150</td><td>200</td><td>50</td><td>100</td></tr><tr><td>C</td><td>210</td><td>140</td><td>70</td><td>180</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "25%",
+      "B": "30%",
+      "C": "35%",
+      "D": "40%"
+    },
+    "answer": "B",
+    "explanation": "Total students in Institute B = 150 + 200 + 50 + 100 = 500. B.Ed students in B = 150. Percentage = (150 / 500) * 100 = 30%."
+  },
+  {
+    "id": "APT_S01_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Ratio",
+    "difficulty": "Moderate",
+    "question_en": "Based on the table below, what is the ratio of the total number of students in M.Ed across all three institutes to the total number of students in D.El.Ed across all three institutes?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>Institute</th><th>B.Ed</th><th>D.El.Ed</th><th>M.Ed</th><th>CTET Prep</th></tr><tr><td>A</td><td>180</td><td>120</td><td>60</td><td>140</td></tr><tr><td>B</td><td>150</td><td>200</td><td>50</td><td>100</td></tr><tr><td>C</td><td>210</td><td>140</td><td>70</td><td>180</td></tr></table>",
+    "question_hi": "नीचे दी गई तालिका के आधार पर, तीनों संस्थानों में M.Ed के कुल छात्रों की संख्या का तीनों संस्थानों में D.El.Ed के कुल छात्रों की संख्या से अनुपात क्या है?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>संस्थान</th><th>B.Ed</th><th>D.El.Ed</th><th>M.Ed</th><th>CTET Prep</th></tr><tr><td>A</td><td>180</td><td>120</td><td>60</td><td>140</td></tr><tr><td>B</td><td>150</td><td>200</td><td>50</td><td>100</td></tr><tr><td>C</td><td>210</td><td>140</td><td>70</td><td>180</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "9 : 23",
+      "B": "18 : 45",
+      "C": "2 : 5",
+      "D": "9 : 22"
+    },
+    "answer": "A",
+    "explanation": "Total M.Ed = 60 + 50 + 70 = 180. Total D.El.Ed = 120 + 200 + 140 = 460. Ratio = 180 : 460 = 9 : 23."
+  },
+  {
+    "id": "APT_S01_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Average",
+    "difficulty": "Easy",
+    "question_en": "Based on the table below, find the average number of students enrolled in B.Ed per institute.<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>Institute</th><th>B.Ed</th><th>D.El.Ed</th><th>M.Ed</th><th>CTET Prep</th></tr><tr><td>A</td><td>180</td><td>120</td><td>60</td><td>140</td></tr><tr><td>B</td><td>150</td><td>200</td><td>50</td><td>100</td></tr><tr><td>C</td><td>210</td><td>140</td><td>70</td><td>180</td></tr></table>",
+    "question_hi": "नीचे दी गई तालिका के आधार पर, प्रति संस्थान B.Ed में नामांकित छात्रों की औसत संख्या ज्ञात कीजिए।<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>संस्थान</th><th>B.Ed</th><th>D.El.Ed</th><th>M.Ed</th><th>CTET Prep</th></tr><tr><td>A</td><td>180</td><td>120</td><td>60</td><td>140</td></tr><tr><td>B</td><td>150</td><td>200</td><td>50</td><td>100</td></tr><tr><td>C</td><td>210</td><td>140</td><td>70</td><td>180</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "170",
+      "B": "175",
+      "C": "180",
+      "D": "185"
+    },
+    "answer": "C",
+    "explanation": "Total B.Ed students = 180 + 150 + 210 = 540. Average = 540 / 3 = 180."
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "APT_S21_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Sum of Squares of First N Natural Numbers",
+    "difficulty": "Easy",
+    "question_en": "Find the sum of the squares of the first 15 natural numbers: 1² + 2² + 3² + ... + 15²",
+    "question_hi": "प्रथम 15 प्राकृत संख्याओं के वर्गों का योग ज्ञात कीजिए: 1² + 2² + 3² + ... + 15²",
+    "image": null,
+    "options": {
+      "A": "1,015",
+      "B": "1,240",
+      "C": "1,360",
+      "D": "1,440"
+    },
+    "answer": "B",
+    "explanation": "Sum = n(n + 1)(2n + 1) / 6 = (15 × 16 × 31) / 6 = 5 × 8 × 31 = 1,240."
+  },
+  {
+    "id": "APT_S21_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "HCF of Three Numbers Using Factorization / Difference Method",
+    "difficulty": "Easy",
+    "question_en": "Find the HCF of 204, 306, and 442.",
+    "question_hi": "204, 306 और 442 का म.स. (HCF) ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "17",
+      "B": "34",
+      "C": "51",
+      "D": "68"
+    },
+    "answer": "B",
+    "explanation": "204 = 34 × 6; 306 = 34 × 9; 442 = 34 × 13. Since HCF(6, 9, 13) = 1, HCF = 34."
+  },
+  {
+    "id": "APT_S21_Q03",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Remainder When (2^31) is Divided by 5 (Cyclicity / Modular Arithmetic)",
+    "difficulty": "Moderate",
+    "question_en": "What is the remainder when 2^31 is divided by 5?",
+    "question_hi": "2^31 को 5 से विभाजित करने पर शेषफल क्या है?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "C",
+    "explanation": "2² = 4 ≡ -1 (mod 5). Rewrite 2^31 = (2²)^15 × 2 = 4^15 × 2 ≡ (-1)^15 × 2 = -2 ≡ 3 (mod 5). Remainder = 3."
+  },
+  {
+    "id": "APT_S21_Q04",
+    "subject": "Aptitude",
+    "topic": "Fraction",
+    "sub_topic": "Word Problem on Fraction of Remainder (Spending / Journey Distance)",
+    "difficulty": "Moderate",
+    "question_en": "A traveler covers 2/5 of his total journey by train, 1/3 of the remaining journey by bus, and the last 24 km by auto-rickshaw. What is the total distance of his journey?",
+    "question_hi": "एक यात्री अपनी कुल यात्रा का 2/5 भाग ट्रेन से, शेष यात्रा का 1/3 भाग बस से, और अंतिम 24 किमी ऑटो-रिक्शा से तय करता है। उसकी यात्रा की कुल दूरी क्या है?",
+    "image": null,
+    "options": {
+      "A": "54 km",
+      "B": "60 km",
+      "C": "72 km",
+      "D": "90 km"
+    },
+    "answer": "B",
+    "explanation": "After train (2/5), remaining = 3/5. Bus covers (1/3) of (3/5) = 1/5. Remaining for auto = 3/5 - 1/5 = 2/5 of Total = 24 km => Total = (24 × 5) / 2 = 60 km."
+  },
+  {
+    "id": "APT_S21_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Comparing Two Quantities — A is X% More Than B, B is How Much % Less Than A",
+    "difficulty": "Easy",
+    "question_en": "If Aman's salary is 25% more than Bimal's salary, by what percentage is Bimal's salary less than Aman's salary?",
+    "question_hi": "यदि अमन का वेतन बिमल के वेतन से 25% अधिक है, तो बिमल का वेतन अमन के वेतन से कितने प्रतिशत कम है?",
+    "image": null,
+    "options": {
+      "A": "15%",
+      "B": "20%",
+      "C": "22.5%",
+      "D": "25%"
+    },
+    "answer": "B",
+    "explanation": "Less % = [R / (100 + R)] × 100 = (25 / 125) × 100 = 20%."
+  },
+  {
+    "id": "APT_S21_Q06",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Mixture of Alcohol & Water — Evaporating Water to Increase Alcohol %",
+    "difficulty": "Hard",
+    "question_en": "A 20-liter solution of alcohol and water contains 15% alcohol. How many liters of pure water must be evaporated from this solution so that the remaining solution contains 25% alcohol?",
+    "question_hi": "अल्कोहल और पानी के 20-लीटर घोल में 15% अल्कोहल है। इस घोल से कितने लीटर शुद्ध पानी वाष्पित (evaporate) किया जाना चाहिए ताकि शेष घोल में 25% अल्कोहल हो?",
+    "image": null,
+    "options": {
+      "A": "6 liters",
+      "B": "8 liters",
+      "C": "10 liters",
+      "D": "12 liters"
+    },
+    "answer": "B",
+    "explanation": "Alcohol remains constant: 15% of 20 L = 3 L. In the new solution, 25% of New Volume = 3 L => New Volume = 3 / 0.25 = 12 L. Water evaporated = 20 - 12 = 8 liters."
+  },
+  {
+    "id": "APT_S21_Q07",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Ratio of Total Marks & Pass-Fail Candidates in an Exam",
+    "difficulty": "Moderate",
+    "question_en": "In a university entrance test, the ratio of selected to unselected candidates was 14 : 25. If 35 less candidates had applied and 10 less had been selected, the ratio of selected to unselected would have been 3 : 5. Find the total number of candidates who originally applied.",
+    "question_hi": "एक विश्वविद्यालय प्रवेश परीक्षा में, चयनित और अचयनित उम्मीदवारों का अनुपात 14 : 25 था। यदि 35 कम उम्मीदवारों ने आवेदन किया होता और 10 कम चयनित हुए होते, तो चयनित और अचयनित का अनुपात 3 : 5 होता। मूल रूप से आवेदन करने वाले उम्मीदवारों की कुल संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "180",
+      "B": "195",
+      "C": "210",
+      "D": "225"
+    },
+    "answer": "B",
+    "explanation": "Originally: Selected = 14x, Total = 39x. New: Selected = 14x - 10, Total = 39x - 35. New ratio Selected : Total = 3 : (3 + 5) = 3 : 8. Cross-multiplying: 8(14x - 10) = 3(39x - 35) => 112x - 80 = 117x - 105 => 5x = 25 => x = 5. Total applied = 39 × 5 = 195."
+  },
+  {
+    "id": "APT_S21_Q08",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Age of Father Equals Square / Multiple — Ratio 10 Years Ago vs 10 Years Hence",
+    "difficulty": "Moderate",
+    "question_en": "Ten years ago, a father was thrice as old as his son. Ten years hence, the father will be twice as old as his son. What is the ratio of their present ages?",
+    "question_hi": "दस वर्ष पहले, एक पिता की आयु उसके पुत्र की आयु की तीन गुना थी। दस वर्ष बाद, पिता की आयु उसके पुत्र की आयु की दोगुनी होगी। उनकी वर्तमान आयु का अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "5 : 2",
+      "B": "7 : 3",
+      "C": "8 : 3",
+      "D": "9 : 4"
+    },
+    "answer": "B",
+    "explanation": "10 yrs ago: F : S = 3 : 1 (diff = 2). 10 yrs hence: F : S = 2 : 1 = 4 : 2 (diff = 2). Increase = 1 unit = 20 years. 10 yrs ago: F = 60, S = 20. Present: F = 70, S = 30 => Ratio = 7 : 3."
+  },
+  {
+    "id": "APT_S21_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Single Discount Equivalent to Three Successive Discounts (20%, 10%, 5%)",
+    "difficulty": "Moderate",
+    "question_en": "Find the single equivalent discount for three successive discounts of 20%, 10%, and 5%.",
+    "question_hi": "20%, 10% और 5% की तीन क्रमिक छूटों के समतुल्य एकल छूट ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "31.6%",
+      "B": "32.4%",
+      "C": "33.2%",
+      "D": "35.0%"
+    },
+    "answer": "A",
+    "explanation": "Net SP factor = 0.80 × 0.90 × 0.95 = 0.72 × 0.95 = 0.684. Single equivalent discount = (1 - 0.684) × 100 = 31.6%."
+  },
+  {
+    "id": "APT_S21_Q10",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Selling Price & Cost Price Both Given — Percentage Profit on Selling Price vs Cost Price",
+    "difficulty": "Easy",
+    "question_en": "A shopkeeper buys a table for ₹3,200 and sells it for ₹3,840. What is his profit percentage?",
+    "question_hi": "एक दुकानदार ₹3,200 में एक मेज खरीदता है और इसे ₹3,840 में बेचता है। उसका लाभ प्रतिशत क्या है?",
+    "image": null,
+    "options": {
+      "A": "16%",
+      "B": "18%",
+      "C": "20%",
+      "D": "25%"
+    },
+    "answer": "C",
+    "explanation": "Profit = 3,840 - 3,200 = ₹640. Profit % = (640 / 3,200) × 100 = 20%."
+  },
+  {
+    "id": "APT_S21_Q11",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Simple Interest on ₹P at R% for T Months (Time in Months Conversion)",
+    "difficulty": "Easy",
+    "question_en": "Find the simple interest on ₹7,500 at 8% per annum for 9 months.",
+    "question_hi": "₹7,500 पर 8% प्रति वर्ष की दर से 9 महीने का साधारण ब्याज ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹400",
+      "B": "₹450",
+      "C": "₹480",
+      "D": "₹540"
+    },
+    "answer": "B",
+    "explanation": "Time = 9 / 12 = 3/4 year. SI = (7,500 × 8 × 3) / (100 × 4) = 75 × 2 × 3 = ₹450."
+  },
+  {
+    "id": "APT_S21_Q12",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Compound Interest for 1 Year 6 Months Compounded Half-Yearly",
+    "difficulty": "Moderate",
+    "question_en": "Find the compound interest on ₹16,000 for 1 year 6 months at 10% per annum, compounded half-yearly.",
+    "question_hi": "₹16,000 पर 1 वर्ष 6 महीने के लिए 10% प्रति वर्ष की दर से चक्रवृद्धि ब्याज ज्ञात कीजिए, जबकि ब्याज अर्ध-वार्षिक रूप से संयोजित होता है।",
+    "image": null,
+    "options": {
+      "A": "₹2,480",
+      "B": "₹2,522",
+      "C": "₹2,560",
+      "D": "₹2,640"
+    },
+    "answer": "B",
+    "explanation": "Half-yearly rate = 5%, periods n = 3 half-years. Amount = 16,000 × (21/20)³ = 16,000 × (9,261 / 8,000) = 2 × 9,261 = ₹18,522. CI = 18,522 - 16,000 = ₹2,522."
+  },
+  {
+    "id": "APT_S21_Q13",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Ratio of Two Alloys Mixed to Get Equal Ratio (1 : 1) of Copper & Zinc",
+    "difficulty": "Hard",
+    "question_en": "Alloy A contains copper and zinc in the ratio 4 : 3, and Alloy B contains copper and zinc in the ratio 5 : 2. In what ratio should Alloy A and Alloy B be melted together to form a new alloy containing copper and zinc in the ratio 13 : 8?",
+    "question_hi": "मिश्रधातु A में तांबा और जस्ता 4 : 3 के अनुपात में है, और मिश्रधातु B में तांबा और जस्ता 5 : 2 के अनुपात में है। तांबा और जस्ता 13 : 8 के अनुपात वाली एक नई मिश्रधातु बनाने के लिए मिश्रधातु A और मिश्रधातु B को किस अनुपात में पिघलाकर मिलाया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "1 : 2",
+      "B": "2 : 1",
+      "C": "3 : 4",
+      "D": "4 : 3"
+    },
+    "answer": "B",
+    "explanation": "Copper fractions: Alloy A = 4/7 = 12/21; Alloy B = 5/7 = 15/21; Mixture = 13/21. By Alligation: Qty(A) : Qty(B) = (15/21 - 13/21) : (13/21 - 12/21) = 2/21 : 1/21 = 2 : 1."
+  },
+  {
+    "id": "APT_S21_Q14",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average of First N Multiples of a Number",
+    "difficulty": "Easy",
+    "question_en": "What is the average of the first 12 multiples of 7?",
+    "question_hi": "7 के प्रथम 12 गुणजों (multiples) का औसत क्या है?",
+    "image": null,
+    "options": {
+      "A": "42",
+      "B": "45.5",
+      "C": "49",
+      "D": "52.5"
+    },
+    "answer": "B",
+    "explanation": "First multiple = 7, 12th multiple = 84. Since it is an AP, Average = (First + Last) / 2 = (7 + 84) / 2 = 91 / 2 = 45.5."
+  },
+  {
+    "id": "APT_S21_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "A, B, C Working Together — Finding Share of Work Done by B",
+    "difficulty": "Moderate",
+    "question_en": "A, B, and C can individually complete a task in 10, 12, and 15 days respectively. If they work together to complete the task, what fraction of the total work is done by B?",
+    "question_hi": "A, B और C व्यक्तिगत रूप से एक कार्य को क्रमशः 10, 12 और 15 दिनों में पूरा कर सकते हैं। यदि वे कार्य को पूरा करने के लिए एक साथ काम करते हैं, तो कुल कार्य का कितना भाग B द्वारा किया जाता है?",
+    "image": null,
+    "options": {
+      "A": "1/4",
+      "B": "1/3",
+      "C": "2/5",
+      "D": "5/12"
+    },
+    "answer": "B",
+    "explanation": "Total work = 60 units. Daily efficiencies: A = 6, B = 5, C = 4 (Total = 15 units/day). B's fraction of work = 5 / 15 = 1 / 3."
+  },
+  {
+    "id": "APT_S21_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Two Pipes Fill in X & Y Hours — Third Pipe Empties, All Opened for T Hours",
+    "difficulty": "Moderate",
+    "question_en": "Pipes A and B can fill a tank in 6 hours and 12 hours respectively, while Pipe C can empty the full tank in 8 hours. If all three pipes are opened together for 4 hours and then Pipe C is closed, how much additional time will Pipes A and B take to fill the remaining tank?",
+    "question_hi": "पाइप A और B एक टंकी को क्रमशः 6 घंटे और 12 घंटे में भर सकते हैं, जबकि पाइप C भरी हुई टंकी को 8 घंटे में खाली कर सकता है। यदि तीनों पाइपों को 4 घंटे के लिए एक साथ खोला जाता है और फिर पाइप C को बंद कर दिया जाता है, तो शेष टंकी को भरने में पाइप A और B को कितना अतिरिक्त समय लगेगा?",
+    "image": null,
+    "options": {
+      "A": "1 hour 30 minutes",
+      "B": "2 hours",
+      "C": "2 hours 30 minutes",
+      "D": "3 hours"
+    },
+    "answer": "B",
+    "explanation": "Capacity = 24 units. A = +4, B = +2, C = -3. In 4 hrs, net filled = (4 + 2 - 3) × 4 = 12 units. Remaining = 24 - 12 = 12 units. Now (A + B) fill at 6 units/hr => Additional time = 12 / 6 = 2 hours."
+  },
+  {
+    "id": "APT_S21_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Car Speed Increases After Every Hour (Arithmetic Progression Distance)",
+    "difficulty": "Moderate",
+    "question_en": "A car starts at a speed of 40 km/h and increases its speed by 5 km/h at the end of every single hour. How much total distance will the car cover in 6 hours?",
+    "question_hi": "एक कार 40 किमी/घंटा की गति से चलना शुरू करती है और प्रत्येक घंटे के अंत में अपनी गति 5 किमी/घंटा बढ़ा लेती है। कार 6 घंटे में कुल कितनी दूरी तय करेगी?",
+    "image": null,
+    "options": {
+      "A": "300 km",
+      "B": "315 km",
+      "C": "330 km",
+      "D": "345 km"
+    },
+    "answer": "B",
+    "explanation": "Distances per hour: 40, 45, 50, 55, 60, 65 km. Sum of AP = (6 / 2) × (40 + 65) = 3 × 105 = 315 km."
+  },
+  {
+    "id": "APT_S21_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Crossing Platform — Finding Platform Length When Train Speed & Time Are Given",
+    "difficulty": "Easy",
+    "question_en": "A 220-meter-long train running at 72 km/h crosses a railway platform in 25 seconds. What is the length of the platform?",
+    "question_hi": "72 किमी/घंटा की गति से चल रही 220 मीटर लंबी एक ट्रेन एक रेलवे प्लेटफॉर्म को 25 सेकंड में पार करती है। प्लेटफॉर्म की लंबाई क्या है?",
+    "image": null,
+    "options": {
+      "A": "250 m",
+      "B": "280 m",
+      "C": "300 m",
+      "D": "320 m"
+    },
+    "answer": "B",
+    "explanation": "Speed = 72 × (5/18) = 20 m/s. Total distance = 20 × 25 = 500 m. Platform length = 500 - 220 = 280 m."
+  },
+  {
+    "id": "APT_S21_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Ratio of Downstream Speed to Upstream Speed Given Boat & Stream Speeds",
+    "difficulty": "Easy",
+    "question_en": "If the speed of a boat in still water is 18 km/h and the speed of the current is 6 km/h, what is the ratio of the time taken to travel a fixed distance downstream to the time taken to travel the same distance upstream?",
+    "question_hi": "यदि शांत जल में एक नाव की चाल 18 किमी/घंटा है और धारा की चाल 6 किमी/घंटा है, तो धारा के अनुकूल एक निश्चित दूरी तय करने में लिए गए समय का धारा के प्रतिकूल समान दूरी तय करने में लिए गए समय से अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "1 : 2",
+      "B": "2 : 1",
+      "C": "2 : 3",
+      "D": "3 : 2"
+    },
+    "answer": "A",
+    "explanation": "Downstream speed = 18 + 6 = 24 km/h; Upstream speed = 18 - 6 = 12 km/h. Speed ratio D : U = 24 : 12 = 2 : 1 => Time ratio D : U = 1 : 2."
+  },
+  {
+    "id": "APT_S21_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Right-Angled Triangle Given Two Perpendicular Sides & Altitude on Hypotenuse",
+    "difficulty": "Hard",
+    "question_en": "In a right-angled triangle, the lengths of the two legs containing the right angle are 15 cm and 20 cm. Find the length of the perpendicular drawn from the right-angle vertex to the hypotenuse.",
+    "question_hi": "एक समकोण त्रिभुज में, समकोण बनाने वाली दो भुजाओं की लंबाई 15 सेमी और 20 सेमी है। समकोण शीर्ष से कर्ण (hypotenuse) पर डाले गए लंब की लंबाई ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "10 cm",
+      "B": "12 cm",
+      "C": "12.5 cm",
+      "D": "14 cm"
+    },
+    "answer": "B",
+    "explanation": "Hypotenuse = √(15² + 20²) = 25 cm. Perpendicular to hypotenuse p = (Base × Height) / Hypotenuse = (15 × 20) / 25 = 300 / 25 = 12 cm."
+  },
+  {
+    "id": "APT_S21_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Square When Diagonal is Increased by X%",
+    "difficulty": "Moderate",
+    "question_en": "If the diagonal of a square is increased by 20%, by what percentage will the area of the square increase?",
+    "question_hi": "यदि एक वर्ग के विकर्ण (diagonal) में 20% की वृद्धि की जाती है, तो वर्ग के क्षेत्रफल में कितने प्रतिशत की वृद्धि होगी?",
+    "image": null,
+    "options": {
+      "A": "20%",
+      "B": "40%",
+      "C": "44%",
+      "D": "48%"
+    },
+    "answer": "C",
+    "explanation": "Area of square = d² / 2, so Area ∝ d². Percentage increase = 20 + 20 + (20 × 20)/100 = 44%."
+  },
+  {
+    "id": "APT_S21_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Total Surface Area of Hollow Cylinder Open at Both Ends",
+    "difficulty": "Moderate",
+    "question_en": "Find the volume of a right circular cylinder whose base circumference is 44 cm and vertical height is 10 cm. (Take π = 22/7)",
+    "question_hi": "एक लम्ब वृत्तीय बेलन का आयतन ज्ञात कीजिए जिसके आधार की परिधि 44 सेमी और ऊर्ध्वाधर ऊँचाई 10 सेमी है। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "1,320 cm³",
+      "B": "1,440 cm³",
+      "C": "1,540 cm³",
+      "D": "1,680 cm³"
+    },
+    "answer": "C",
+    "explanation": "2πr = 44 => 2 × (22/7) × r = 44 => r = 7 cm. Volume = πr²h = (22/7) × 7 × 7 × 10 = 1,540 cm³."
+  },
+  {
+    "id": "APT_S21_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Edge of Cube When Diagonal of Cube is Given",
+    "difficulty": "Moderate",
+    "question_en": "If the length of the main diagonal of a cube is 9√3 cm, what is the volume of the cube?",
+    "question_hi": "यदि एक घन के मुख्य विकर्ण की लंबाई 9√3 सेमी है, तो घन का आयतन क्या है?",
+    "image": null,
+    "options": {
+      "A": "243 cm³",
+      "B": "486 cm³",
+      "C": "729 cm³",
+      "D": "810 cm³"
+    },
+    "answer": "C",
+    "explanation": "Diagonal of cube = a√3 = 9√3 => edge a = 9 cm. Volume = a³ = 9³ = 729 cm³."
+  },
+  {
+    "id": "APT_S21_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding (x - y) Given (x + y) and (x² - y²)",
+    "difficulty": "Easy",
+    "question_en": "If x² - y² = 108 and x + y = 18, find the value of (x² + y²).",
+    "question_hi": "यदि x² - y² = 108 और x + y = 18 है, तो (x² + y²) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "162",
+      "B": "180",
+      "C": "198",
+      "D": "216"
+    },
+    "answer": "B",
+    "explanation": "x - y = (x² - y²) / (x + y) = 108 / 18 = 6. Now 2(x² + y²) = (x + y)² + (x - y)² = 18² + 6² = 324 + 36 = 360 => x² + y² = 180."
+  },
+  {
+    "id": "APT_S21_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Exponential Fraction ((25)^(3/2) × (243)^(2/5)) / ((16)^(3/4) × (8)^(4/3))",
+    "difficulty": "Moderate",
+    "question_en": "Evaluate: [(25)^(3/2) × (243)^(2/5)] ÷ [(16)^(3/4) × (8)^(4/3)]",
+    "question_hi": "मान ज्ञात कीजिए: [(25)^(3/2) × (243)^(2/5)] ÷ [(16)^(3/4) × (8)^(4/3)]",
+    "image": null,
+    "options": {
+      "A": "1125/128",
+      "B": "125/16",
+      "C": "375/64",
+      "D": "625/64"
+    },
+    "answer": "A",
+    "explanation": "(25)^(3/2) = 5³ = 125; (243)^(2/5) = 3² = 9; (16)^(3/4) = 2³ = 8; (8)^(4/3) = 2⁴ = 16. Result = (125 × 9) / (8 × 16) = 1125 / 128."
+  },
+  {
+    "id": "APT_S21_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding Value of k When One Root of Quadratic Equation is Double the Other",
+    "difficulty": "Moderate",
+    "question_en": "If one root of the quadratic equation 2x² - 9x + k = 0 is double the other root, find the value of k.",
+    "question_hi": "यदि द्विघात समीकरण 2x² - 9x + k = 0 का एक मूल दूसरे मूल का दोगुना है, तो k का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "6",
+      "B": "8",
+      "C": "9",
+      "D": "12"
+    },
+    "answer": "C",
+    "explanation": "Let roots be α and 2α. Sum = 3α = 9/2 => α = 3/2 (roots are 3/2 and 3). Product = (3/2) × 3 = 9/2 = k / 2 => k = 9."
+  },
+  {
+    "id": "APT_S21_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Total Marks Scored by a Student Across Subjects",
+    "difficulty": "Easy",
+    "question_en": "Study the table showing marks obtained by four students (Ankit, Bhavna, Chetan, Divya) in four subjects (each out of 100) and answer the question: Which student scored the highest overall percentage across all four subjects?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>Student</th><th>Maths (100)</th><th>Science (100)</th><th>English (100)</th><th>Hindi (100)</th></tr><tr><td>Ankit</td><td>88</td><td>76</td><td>72</td><td>84</td></tr><tr><td>Bhavna</td><td>82</td><td>85</td><td>80</td><td>79</td></tr><tr><td>Chetan</td><td>92</td><td>88</td><td>74</td><td>78</td></tr><tr><td>Divya</td><td>78</td><td>82</td><td>86</td><td>82</td></tr></table>",
+    "question_hi": "चार विषयों (प्रत्येक 100 में से) में चार छात्रों (अंकित, भावना, चेतन, दिव्या) द्वारा प्राप्त अंकों को दर्शाने वाली तालिका का अध्ययन करें और प्रश्न का उत्तर दें: सभी चार विषयों में किस छात्र ने सबसे अधिक कुल प्रतिशत अंक प्राप्त किए?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>छात्र</th><th>गणित (100)</th><th>विज्ञान (100)</th><th>अंग्रेजी (100)</th><th>हिंदी (100)</th></tr><tr><td>अंकित</td><td>88</td><td>76</td><td>72</td><td>84</td></tr><tr><td>भावना</td><td>82</td><td>85</td><td>80</td><td>79</td></tr><tr><td>चेतन</td><td>92</td><td>88</td><td>74</td><td>78</td></tr><tr><td>दिव्या</td><td>78</td><td>82</td><td>86</td><td>82</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "Ankit",
+      "B": "Bhavna",
+      "C": "Chetan",
+      "D": "Divya"
+    },
+    "answer": "C",
+    "explanation": "Totals (out of 400): Ankit = 320, Bhavna = 326, Chetan = 332, Divya = 328. Highest is Chetan (332/400 = 83%)."
+  },
+  {
+    "id": "APT_S21_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Subject Average Across All Students",
+    "difficulty": "Easy",
+    "question_en": "Based on the marks table below, what is the average score of all four students in Science?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>Student</th><th>Maths (100)</th><th>Science (100)</th><th>English (100)</th><th>Hindi (100)</th></tr><tr><td>Ankit</td><td>88</td><td>76</td><td>72</td><td>84</td></tr><tr><td>Bhavna</td><td>82</td><td>85</td><td>80</td><td>79</td></tr><tr><td>Chetan</td><td>92</td><td>88</td><td>74</td><td>78</td></tr><tr><td>Divya</td><td>78</td><td>82</td><td>86</td><td>82</td></tr></table>",
+    "question_hi": "नीचे दी गई अंक तालिका के आधार पर, विज्ञान (Science) में सभी चार छात्रों का औसत स्कोर क्या है?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>छात्र</th><th>गणित (100)</th><th>विज्ञान (100)</th><th>अंग्रेजी (100)</th><th>हिंदी (100)</th></tr><tr><td>अंकित</td><td>88</td><td>76</td><td>72</td><td>84</td></tr><tr><td>भावना</td><td>82</td><td>85</td><td>80</td><td>79</td></tr><tr><td>चेतन</td><td>92</td><td>88</td><td>74</td><td>78</td></tr><tr><td>दिव्या</td><td>78</td><td>82</td><td>86</td><td>82</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "81.50",
+      "B": "82.25",
+      "C": "82.75",
+      "D": "83.50"
+    },
+    "answer": "C",
+    "explanation": "Science total = 76 + 85 + 88 + 82 = 331. Average = 331 / 4 = 82.75."
+  },
+  {
+    "id": "APT_S21_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Percentage Comparison Between Two Students in Maths",
+    "difficulty": "Moderate",
+    "question_en": "Based on the marks table below, Chetan's marks in Maths are approximately what percentage more than Divya's marks in Maths?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>Student</th><th>Maths (100)</th><th>Science (100)</th><th>English (100)</th><th>Hindi (100)</th></tr><tr><td>Ankit</td><td>88</td><td>76</td><td>72</td><td>84</td></tr><tr><td>Bhavna</td><td>82</td><td>85</td><td>80</td><td>79</td></tr><tr><td>Chetan</td><td>92</td><td>88</td><td>74</td><td>78</td></tr><tr><td>Divya</td><td>78</td><td>82</td><td>86</td><td>82</td></tr></table>",
+    "question_hi": "नीचे दी गई अंक तालिका के आधार पर, गणित में चेतन के अंक गणित में दिव्या के अंकों से लगभग कितने प्रतिशत अधिक हैं?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>छात्र</th><th>गणित (100)</th><th>विज्ञान (100)</th><th>अंग्रेजी (100)</th><th>हिंदी (100)</th></tr><tr><td>अंकित</td><td>88</td><td>76</td><td>72</td><td>84</td></tr><tr><td>भावना</td><td>82</td><td>85</td><td>80</td><td>79</td></tr><tr><td>चेतन</td><td>92</td><td>88</td><td>74</td><td>78</td></tr><tr><td>दिव्या</td><td>78</td><td>82</td><td>86</td><td>82</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "15.22%",
+      "B": "16.67%",
+      "C": "17.95%",
+      "D": "18.50%"
+    },
+    "answer": "C",
+    "explanation": "Chetan Maths = 92, Divya Maths = 78. Percentage more = [(92 - 78) / 78] × 100 = (14 / 78) × 100 = 17.95%."
+  },
+  {
+    "id": "APT_S21_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Ratio of Total Marks in English to Hindi",
+    "difficulty": "Moderate",
+    "question_en": "Based on the marks table below, what is the ratio of total marks scored by all four students in English to the total marks scored by all four students in Hindi?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>Student</th><th>Maths (100)</th><th>Science (100)</th><th>English (100)</th><th>Hindi (100)</th></tr><tr><td>Ankit</td><td>88</td><td>76</td><td>72</td><td>84</td></tr><tr><td>Bhavna</td><td>82</td><td>85</td><td>80</td><td>79</td></tr><tr><td>Chetan</td><td>92</td><td>88</td><td>74</td><td>78</td></tr><tr><td>Divya</td><td>78</td><td>82</td><td>86</td><td>82</td></tr></table>",
+    "question_hi": "नीचे दी गई अंक तालिका के आधार पर, सभी चार छात्रों द्वारा अंग्रेजी में प्राप्त कुल अंकों का हिंदी में प्राप्त कुल अंकों से अनुपात क्या है?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>छात्र</th><th>गणित (100)</th><th>विज्ञान (100)</th><th>अंग्रेजी (100)</th><th>हिंदी (100)</th></tr><tr><td>अंकित</td><td>88</td><td>76</td><td>72</td><td>84</td></tr><tr><td>भावना</td><td>82</td><td>85</td><td>80</td><td>79</td></tr><tr><td>चेतन</td><td>92</td><td>88</td><td>74</td><td>78</td></tr><tr><td>दिव्या</td><td>78</td><td>82</td><td>86</td><td>82</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "312 : 323",
+      "B": "310 : 323",
+      "C": "312 : 325",
+      "D": "314 : 323"
+    },
+    "answer": "A",
+    "explanation": "English total = 72 + 80 + 74 + 86 = 312. Hindi total = 84 + 79 + 78 + 82 = 323. Ratio = 312 : 323."
+  }
+]

@@ -78,7 +78,10 @@ const Exam = (() => {
     ].filter(Boolean);
     document.getElementById('qMeta').innerHTML = metaParts.join('');
     document.getElementById('qCounter').textContent = `Question ${_idx + 1} of ${_qs.length}`;
-    document.getElementById('qText').textContent = q.question;
+    const questionText = document.getElementById('qText');
+    if (q._questionHtml) questionText.innerHTML = UI.sanitizeQuestionHtml(q._questionHtml);
+    else questionText.textContent = q.question;
+    _renderVisual(q);
 
     // Options
     const res    = _responses[q.id];
@@ -122,6 +125,37 @@ const Exam = (() => {
     document.getElementById('btnClearMobile').hidden = res === undefined;
 
     _renderPalette();
+  }
+
+  function _renderVisual(question) {
+    const container = document.getElementById('questionVisual');
+    container.replaceChildren();
+
+    if (question.image) {
+      const figure = document.createElement('figure');
+      figure.className = 'question-visual-card';
+      const image = document.createElement('img');
+      image.src = question.image;
+      image.alt = 'Question chart or diagram';
+      image.loading = 'lazy';
+      image.addEventListener('error', () => {
+        image.hidden = true;
+        const message = document.createElement('figcaption');
+        message.textContent = 'This question image could not be loaded.';
+        figure.appendChild(message);
+      }, { once: true });
+      figure.appendChild(image);
+      container.appendChild(figure);
+    } else if (question._imagePrompt) {
+      const details = document.createElement('details');
+      details.className = 'question-image-prompt';
+      const summary = document.createElement('summary');
+      summary.textContent = 'Image description';
+      const description = document.createElement('p');
+      description.textContent = question._imagePrompt;
+      details.append(summary, description);
+      container.appendChild(details);
+    }
   }
 
   function _select(optId) {

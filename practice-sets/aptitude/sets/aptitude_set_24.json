@@ -1,0 +1,546 @@
+[
+  {
+    "id": "APT_S24_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Remainder When Polynomial (x^31 + 31) is Divided by (x + 1)",
+    "difficulty": "Moderate",
+    "question_en": "What will be the remainder when (67^67 + 67) is divided by 68?",
+    "question_hi": "(67^67 + 67) को 68 से विभाजित करने पर शेषफल क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "65",
+      "C": "66",
+      "D": "67"
+    },
+    "answer": "C",
+    "explanation": "67 ≡ -1 (mod 68). Therefore, 67^67 + 67 ≡ (-1)^67 + (-1) = -1 - 1 = -2 ≡ 66 (mod 68). Remainder = 66."
+  },
+  {
+    "id": "APT_S24_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "HCF of Decimal Numbers (1.08, 0.36, 0.9)",
+    "difficulty": "Easy",
+    "question_en": "Find the HCF of 1.08, 0.36, and 0.9.",
+    "question_hi": "1.08, 0.36 और 0.9 का म.स. (HCF) ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "0.03",
+      "B": "0.09",
+      "C": "0.18",
+      "D": "1.8"
+    },
+    "answer": "C",
+    "explanation": "Equalize decimal places: 1.08, 0.36, 0.90 (i.e., 108/100, 36/100, 90/100). HCF(108, 36, 90) = 18. Divide by 100 => 0.18."
+  },
+  {
+    "id": "APT_S24_Q03",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Finding Quotient & Remainder in Division (Dividend = Divisor × Quotient + Remainder)",
+    "difficulty": "Moderate",
+    "question_en": "In a division sum, the divisor is 10 times the quotient and 5 times the remainder. If the remainder is 46, what is the dividend?",
+    "question_hi": "भाग के एक प्रश्न में, भाजक (divisor) भागफल का 10 गुना और शेषफल का 5 गुना है। यदि शेषफल 46 है, तो भाज्य (dividend) क्या है?",
+    "image": null,
+    "options": {
+      "A": "4,236",
+      "B": "4,336",
+      "C": "5,296",
+      "D": "5,336"
+    },
+    "answer": "D",
+    "explanation": "Remainder = 46 => Divisor = 5 × 46 = 230 => Quotient = 230 / 10 = 23. Dividend = (230 × 23) + 46 = 5,290 + 46 = 5,336."
+  },
+  {
+    "id": "APT_S24_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage Error in Area of Circle Due to Measuring Radius Excessively",
+    "difficulty": "Easy",
+    "question_en": "While measuring the radius of a circular disc, an error of 4% in excess is made. What is the percentage error in the calculated area of the disc?",
+    "question_hi": "एक वृत्ताकार डिस्क की त्रिज्या मापते समय 4% अधिक की त्रुटि हो जाती है। डिस्क के परिकलित क्षेत्रफल में प्रतिशत त्रुटि क्या है?",
+    "image": null,
+    "options": {
+      "A": "8.00%",
+      "B": "8.16%",
+      "C": "8.32%",
+      "D": "16.00%"
+    },
+    "answer": "B",
+    "explanation": "Area ∝ r². Percentage error = 4 + 4 + (4 × 4)/100 = 8 + 0.16 = 8.16%."
+  },
+  {
+    "id": "APT_S24_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Income Tax Rate Increase vs Net Income Decrease",
+    "difficulty": "Hard",
+    "question_en": "If the income tax is increased by 19%, the net income is reduced by 1%. What is the rate of income tax?",
+    "question_hi": "यदि आयकर में 19% की वृद्धि की जाती है, तो शुद्ध आय (net income) में 1% की कमी हो जाती है। आयकर की दर क्या है?",
+    "image": null,
+    "options": {
+      "A": "4%",
+      "B": "5%",
+      "C": "6%",
+      "D": "8%"
+    },
+    "answer": "B",
+    "explanation": "19% of Tax = 1% of Net Income => Tax / Net Income = 1 / 19. Gross Income = Tax + Net Income = 1 + 19 = 20 units. Tax rate = (1 / 20) × 100 = 5%."
+  },
+  {
+    "id": "APT_S24_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Dividing Money Among A, B, C — A Gets ₹X More Than B, B Gets ₹Y More Than C",
+    "difficulty": "Easy",
+    "question_en": "A sum of ₹5,300 is divided among A, B, and C in such a way that A gets ₹700 more than what B gets, and B gets ₹800 more than what C gets. What is the ratio of their shares (A : B : C)?",
+    "question_hi": "₹5,300 की राशि को A, B और C के बीच इस प्रकार विभाजित किया जाता है कि A को B से ₹700 अधिक मिलते हैं, और B को C से ₹800 अधिक मिलते हैं। उनके हिस्सों का अनुपात (A : B : C) क्या है?",
+    "image": null,
+    "options": {
+      "A": "16 : 9 : 18",
+      "B": "25 : 18 : 10",
+      "C": "18 : 25 : 10",
+      "D": "25 : 10 : 18"
+    },
+    "answer": "B",
+    "explanation": "Let C = x => B = x + 800 => A = x + 1,500. Sum = 3x + 2,300 = 5,300 => 3x = 3,000 => x = 1,000. Shares: A = 2,500, B = 1,800, C = 1,000 => Ratio = 25 : 18 : 10."
+  },
+  {
+    "id": "APT_S24_Q07",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Difference of Ages Constant — Ratio of Ages 4 Years Ago vs 4 Years Hence",
+    "difficulty": "Moderate",
+    "question_en": "Four years ago, the ratio of the ages of A and B was 2 : 3, and after four years it will become 5 : 7. Find their present ages.",
+    "question_hi": "चार वर्ष पहले, A और B की आयु का अनुपात 2 : 3 था, और चार वर्ष बाद यह 5 : 7 हो जाएगा। उनकी वर्तमान आयु ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "32 years and 48 years",
+      "B": "36 years and 52 years",
+      "C": "40 years and 56 years",
+      "D": "44 years and 60 years"
+    },
+    "answer": "B",
+    "explanation": "4 yrs ago: 2 : 3 (diff = 1) = 4 : 6 (diff = 2). 4 yrs hence: 5 : 7 (diff = 2). Increase = 1 unit = 8 years. 4 yrs ago: A = 32, B = 48. Present ages = 36 years and 52 years."
+  },
+  {
+    "id": "APT_S24_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Selling Article at 4/5 of Actual Selling Price Incurs 12% Loss — Profit % at Actual SP",
+    "difficulty": "Moderate",
+    "question_en": "By selling an article at 4/5 of its marked selling price, a trader incurs a loss of 12%. What will be his profit percentage if he sells the article at its full marked selling price?",
+    "question_hi": "किसी वस्तु को उसके निर्धारित विक्रय मूल्य के 4/5 भाग पर बेचने से एक व्यापारी को 12% की हानि होती है। यदि वह वस्तु को उसके पूरे निर्धारित विक्रय मूल्य पर बेचता है, तो उसका लाभ प्रतिशत क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "8%",
+      "B": "10%",
+      "C": "12%",
+      "D": "15%"
+    },
+    "answer": "B",
+    "explanation": "(4/5) × SP = 88% of CP => SP = (88 × 5) / 4 = 110% of CP. Thus, selling at full SP yields a 10% profit."
+  },
+  {
+    "id": "APT_S24_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "CP of 20 Articles = SP of X Articles (25% Profit — Finding X)",
+    "difficulty": "Easy",
+    "question_en": "The cost price of 20 articles is equal to the selling price of x articles. If the profit earned is 25%, find the value of x.",
+    "question_hi": "20 वस्तुओं का क्रय मूल्य x वस्तुओं के विक्रय मूल्य के बराबर है। यदि अर्जित लाभ 25% है, तो x का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "14",
+      "B": "15",
+      "C": "16",
+      "D": "18"
+    },
+    "answer": "C",
+    "explanation": "20 CP = x SP => SP / CP = 20 / x = 125 / 100 = 5 / 4 => x = (20 × 4) / 5 = 16."
+  },
+  {
+    "id": "APT_S24_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Equal Simple Interest on Two Sums at Different Rates & Time Periods",
+    "difficulty": "Moderate",
+    "question_en": "A sum of ₹15,500 is lent out into two parts, one at 8% and another one at 6%. If the total annual income from interest is ₹1,060, find the money lent at 8%.",
+    "question_hi": "₹15,500 की राशि को दो भागों में उधार दिया जाता है, एक भाग 8% पर और दूसरा 6% पर। यदि ब्याज से कुल वार्षिक आय ₹1,060 है, तो 8% पर उधार दी गई राशि ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹6,000",
+      "B": "₹6,500",
+      "C": "₹7,000",
+      "D": "₹7,500"
+    },
+    "answer": "B",
+    "explanation": "If all ₹15,500 were lent at 6%, interest = 6% of 15,500 = ₹930. Extra interest = 1,060 - 930 = ₹130 due to 2% extra rate on the 8% part. 2% of P1 = 130 => P1 = (130 / 2) × 100 = ₹6,500."
+  },
+  {
+    "id": "APT_S24_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Compound Interest on ₹P at 20% p.a. Compounded Quarterly for 9 Months",
+    "difficulty": "Moderate",
+    "question_en": "Find the compound interest on ₹16,000 for 9 months at 20% per annum, compounded quarterly.",
+    "question_hi": "₹16,000 पर 9 महीने के लिए 20% प्रति वर्ष की दर से चक्रवृद्धि ब्याज ज्ञात कीजिए, जबकि ब्याज त्रैमासिक (quarterly) रूप से संयोजित होता है।",
+    "image": null,
+    "options": {
+      "A": "₹2,400",
+      "B": "₹2,522",
+      "C": "₹2,640",
+      "D": "₹2,722"
+    },
+    "answer": "B",
+    "explanation": "Quarterly rate = 20% / 4 = 5%, periods n = 3 quarters. Amount = 16,000 × (21/20)³ = 16,000 × (9,261 / 8,000) = ₹18,522. CI = 18,522 - 16,000 = ₹2,522."
+  },
+  {
+    "id": "APT_S24_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Vessel Contains Milk & Water — Fraction Drawn Off & Replaced with Water",
+    "difficulty": "Hard",
+    "question_en": "A vessel is filled with liquid, 3 parts of which are water and 5 parts syrup. How much of the mixture must be drawn off and replaced with water so that the mixture may be half water and half syrup?",
+    "question_hi": "एक बर्तन तरल से भरा है, जिसमें 3 भाग पानी और 5 भाग सिरप है। मिश्रण का कितना भाग निकाला जाना चाहिए और पानी से प्रतिस्थापित किया जाना चाहिए ताकि मिश्रण में आधा पानी और आधा सिरप हो जाए?",
+    "image": null,
+    "options": {
+      "A": "1/3",
+      "B": "1/4",
+      "C": "1/5",
+      "D": "1/7"
+    },
+    "answer": "C",
+    "explanation": "Initial syrup fraction = 5 / 8. Target syrup fraction = 1 / 2 = 4 / 8. Since syrup reduces from 5 parts to 4 parts out of 8, fraction of mixture drawn off and replaced with water = (5 - 4) / 5 = 1 / 5."
+  },
+  {
+    "id": "APT_S24_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average Age of Husband, Wife & Child 3 Years Ago vs Wife & Child 5 Years Ago",
+    "difficulty": "Moderate",
+    "question_en": "The average age of a husband, wife, and their child 3 years ago was 27 years, and that of the wife and the child 5 years ago was 20 years. What is the present age of the husband?",
+    "question_hi": "3 वर्ष पहले पति, पत्नी और उनके बच्चे की औसत आयु 27 वर्ष थी, और 5 वर्ष पहले पत्नी और बच्चे की औसत आयु 20 वर्ष थी। पति की वर्तमान आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "36 years",
+      "B": "38 years",
+      "C": "40 years",
+      "D": "42 years"
+    },
+    "answer": "C",
+    "explanation": "Present sum (H + W + C) = (27 × 3) + (3 × 3) = 81 + 9 = 90 years. Present sum (W + C) = (20 × 2) + (2 × 5) = 40 + 10 = 50 years. Husband's present age = 90 - 50 = 40 years."
+  },
+  {
+    "id": "APT_S24_Q14",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "A and B Working Together — A Leaves 3 Days Before Completion (Total Days)",
+    "difficulty": "Moderate",
+    "question_en": "A can finish a work in 18 days and B can do the same work in 15 days. B worked for 10 days and left the job. In how many days can A alone finish the remaining work?",
+    "question_hi": "A एक कार्य को 18 दिनों में पूरा कर सकता है और B उसी कार्य को 15 दिनों में कर सकता है। B ने 10 दिनों तक काम किया और नौकरी छोड़ दी। A अकेले शेष कार्य को कितने दिनों में पूरा कर सकता है?",
+    "image": null,
+    "options": {
+      "A": "5 days",
+      "B": "6 days",
+      "C": "7 days",
+      "D": "8 days"
+    },
+    "answer": "B",
+    "explanation": "Total work = 90 units. A = 5/day, B = 6/day. In 10 days, B completes 6 × 10 = 60 units. Remaining = 30 units completed by A alone in 30 / 5 = 6 days."
+  },
+  {
+    "id": "APT_S24_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Work Done by 6 Men & 8 Boys vs 26 Men & 48 Boys (M-B Equation)",
+    "difficulty": "Hard",
+    "question_en": "If 6 men and 8 boys can do a piece of work in 10 days while 26 men and 48 boys can do the same in 2 days, find the time taken by 15 men and 20 boys in doing the same type of work.",
+    "question_hi": "यदि 6 पुरुष और 8 लड़के एक कार्य को 10 दिनों में कर सकते हैं जबकि 26 पुरुष और 48 लड़के उसी कार्य को 2 दिनों में कर सकते हैं, तो 15 पुरुषों और 20 लड़कों द्वारा उसी प्रकार के कार्य को करने में लिया गया समय ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "4 days",
+      "B": "5 days",
+      "C": "6 days",
+      "D": "8 days"
+    },
+    "answer": "A",
+    "explanation": "Notice that (15 men + 20 boys) is exactly 2.5 times (6 men + 8 boys)! Since workforce is 2.5 times, time required = 10 / 2.5 = 4 days."
+  },
+  {
+    "id": "APT_S24_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Three Taps A, B, C — Tap A Open All Time, B and C Open Alternately Each Hour",
+    "difficulty": "Moderate",
+    "question_en": "Three taps A, B, and C can fill a tank in 12, 15, and 20 hours respectively. If A is open all the time and B and C are open for one hour each alternately (starting with B), in how many hours will the tank be full?",
+    "question_hi": "तीन नल A, B और C एक टंकी को क्रमशः 12, 15 और 20 घंटे में भर सकते हैं। यदि A हर समय खुला रहता है और B और C बारी-बारी से एक-एक घंटे के लिए खुले रहते हैं (B से शुरू करते हुए), तो टंकी कितने घंटे में भर जाएगी?",
+    "image": null,
+    "options": {
+      "A": "6 hours",
+      "B": "6.5 hours",
+      "C": "7 hours",
+      "D": "7.5 hours"
+    },
+    "answer": "C",
+    "explanation": "Capacity = 60 units. A = 5, B = 4, C = 3. Hour 1 (A + B) = 9 units; Hour 2 (A + C) = 8 units => 2-hour cycle = 17 units. In 3 cycles (6 hrs) = 51 units filled. Remaining = 9 units filled in Hour 7 by (A + B) = 9 units. Total time = 7 hours."
+  },
+  {
+    "id": "APT_S24_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Thief & Policeman Chase — Distance Covered by Thief Before Being Caught",
+    "difficulty": "Easy",
+    "question_en": "A thief is noticed by a policeman from a distance of 200 m. The thief starts running and the policeman chases him. The thief and the policeman run at the speeds of 10 km/h and 11 km/h respectively. What is the distance between them after 6 minutes?",
+    "question_hi": "एक पुलिसकर्मी 200 मीटर की दूरी से एक चोर को देखता है। चोर भागने लगता है और पुलिसकर्मी उसका पीछा करता है। चोर और पुलिसकर्मी क्रमशः 10 किमी/घंटा और 11 किमी/घंटा की गति से दौड़ते हैं। 6 मिनट बाद उनके बीच की दूरी क्या है?",
+    "image": null,
+    "options": {
+      "A": "100 m",
+      "B": "120 m",
+      "C": "150 m",
+      "D": "180 m"
+    },
+    "answer": "A",
+    "explanation": "Relative speed = 11 - 10 = 1 km/h = 1,000 m / 60 min. Distance closed in 6 mins = (1,000 / 60) × 6 = 100 m. Remaining distance = 200 - 100 = 100 m."
+  },
+  {
+    "id": "APT_S24_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Two Trains Running on Parallel Tracks in Opposite Directions (Finding Speed of Second)",
+    "difficulty": "Moderate",
+    "question_en": "Two trains 137 meters and 163 meters in length are running towards each other on parallel lines, one at the rate of 42 km/h and another at 48 km/h. In what time will they be clear of each other from the moment they meet?",
+    "question_hi": "137 मीटर और 163 मीटर लंबाई की दो ट्रेनें समानांतर पटरियों पर एक-दूसरे की ओर क्रमशः 42 किमी/घंटा और 48 किमी/घंटा की गति से चल रही हैं। मिलने के क्षण से वे कितने समय में एक-दूसरे को पूरी तरह पार कर लेंगी?",
+    "image": null,
+    "options": {
+      "A": "10 seconds",
+      "B": "12 seconds",
+      "C": "14 seconds",
+      "D": "15 seconds"
+    },
+    "answer": "B",
+    "explanation": "Total distance = 137 + 163 = 300 m. Relative speed = (42 + 48) × (5/18) = 90 × (5/18) = 25 m/s. Time = 300 / 25 = 12 seconds."
+  },
+  {
+    "id": "APT_S24_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Boat Speed in Still Water 15 km/h — Downstream vs Upstream Time Difference",
+    "difficulty": "Easy",
+    "question_en": "The speed of a boat in still water is 15 km/h and the rate of current is 3 km/h. The distance travelled downstream in 12 minutes is:",
+    "question_hi": "शांत जल में एक नाव की चाल 15 किमी/घंटा है और धारा की गति 3 किमी/घंटा है। 12 मिनट में धारा के अनुकूल तय की गई दूरी क्या है?",
+    "image": null,
+    "options": {
+      "A": "1.2 km",
+      "B": "1.8 km",
+      "C": "2.4 km",
+      "D": "3.6 km"
+    },
+    "answer": "D",
+    "explanation": "Downstream speed = 15 + 3 = 18 km/h. Time = 12 / 60 = 1/5 hour. Distance = 18 × (1/5) = 3.6 km."
+  },
+  {
+    "id": "APT_S24_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Circle Inscribed in an Equilateral Triangle",
+    "difficulty": "Moderate",
+    "question_en": "Find the area of the incircle (circle inscribed inside) of an equilateral triangle of side 6 cm. (Leave answer in terms of π)",
+    "question_hi": "6 सेमी भुजा वाले एक समबाहु त्रिभुज के अंतःवृत्त (incircle) का क्षेत्रफल ज्ञात कीजिए। (उत्तर π के पदों में दें)",
+    "image": null,
+    "options": {
+      "A": "2π cm²",
+      "B": "3π cm²",
+      "C": "4π cm²",
+      "D": "6π cm²"
+    },
+    "answer": "B",
+    "explanation": "Inradius of equilateral triangle r = a / (2√3) = 6 / (2√3) = √3 cm. Area of incircle = πr² = π(√3)² = 3π cm²."
+  },
+  {
+    "id": "APT_S24_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Length of Diagonal of Rectangle Given Perimeter & Area",
+    "difficulty": "Moderate",
+    "question_en": "The perimeter of a rectangle is 46 cm and its area is 120 cm². Find the length of its diagonal.",
+    "question_hi": "एक आयत का परिमाप 46 सेमी है और इसका क्षेत्रफल 120 सेमी² है। इसके विकर्ण (diagonal) की लंबाई ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "15 cm",
+      "B": "16 cm",
+      "C": "17 cm",
+      "D": "18 cm"
+    },
+    "answer": "C",
+    "explanation": "l + b = 46 / 2 = 23; lb = 120. Diagonal d = √(l² + b²) = √[(l + b)² - 2lb] = √[23² - 2(120)] = √[529 - 240] = √289 = 17 cm."
+  },
+  {
+    "id": "APT_S24_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Volume of Water Flowing Out of a Cylindrical Pipe per Minute",
+    "difficulty": "Moderate",
+    "question_en": "Water flows through a cylindrical pipe of internal radius 7 cm at the rate of 5 meters per second. How many liters of water are discharged by the pipe in 1 minute? (Take π = 22/7; 1,000 cm³ = 1 liter)",
+    "question_hi": "7 सेमी आंतरिक त्रिज्या वाले एक बेलनाकार पाइप से 5 मीटर प्रति सेकंड की दर से पानी बहता है। 1 मिनट में पाइप द्वारा कितने लीटर पानी निकाला जाता है? (π = 22/7 लें; 1,000 सेमी³ = 1 लीटर)",
+    "image": null,
+    "options": {
+      "A": "4,260 liters",
+      "B": "4,620 liters",
+      "C": "4,840 liters",
+      "D": "5,280 liters"
+    },
+    "answer": "B",
+    "explanation": "Length of water column in 1 min (60s) = 5 × 60 = 300 m = 30,000 cm. Volume = πr²h = (22/7) × 7 × 7 × 30,000 = 154 × 30,000 = 4,620,000 cm³ = 4,620 liters."
+  },
+  {
+    "id": "APT_S24_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Ratio of Total Surface Areas of Cube and Sphere of Equal Volume",
+    "difficulty": "Easy",
+    "question_en": "What is the volume of a sphere whose diameter is 21 cm? (Take π = 22/7)",
+    "question_hi": "21 सेमी व्यास वाले एक गोले का आयतन क्या है? (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "4,410 cm³",
+      "B": "4,620 cm³",
+      "C": "4,851 cm³",
+      "D": "5,120 cm³"
+    },
+    "answer": "C",
+    "explanation": "Radius r = 21 / 2 cm. Volume = (4/3)πr³ = (4/3) × (22/7) × (21/2) × (21/2) × (21/2) = 11 × 21 × 21 = 4,851 cm³."
+  },
+  {
+    "id": "APT_S24_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Algebraic Identity (a³ - b³) / (a² + ab + b²)",
+    "difficulty": "Easy",
+    "question_en": "Evaluate: [(0.87)³ - (0.13)³] ÷ [(0.87)² + 0.87 × 0.13 + (0.13)²]",
+    "question_hi": "मान ज्ञात कीजिए: [(0.87)³ - (0.13)³] ÷ [(0.87)² + 0.87 × 0.13 + (0.13)²]",
+    "image": null,
+    "options": {
+      "A": "0.64",
+      "B": "0.74",
+      "C": "0.84",
+      "D": "1.00"
+    },
+    "answer": "B",
+    "explanation": "Using (a³ - b³) / (a² + ab + b²) = a - b = 0.87 - 0.13 = 0.74."
+  },
+  {
+    "id": "APT_S24_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding Value of (2x + 1/(3x)) Given (3x + 1/(2x) = 6)",
+    "difficulty": "Moderate",
+    "question_en": "If 3x + 1/(2x) = 6, find the value of [2x + 1/(3x)].",
+    "question_hi": "यदि 3x + 1/(2x) = 6 है, तो [2x + 1/(3x)] का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "6",
+      "D": "9"
+    },
+    "answer": "B",
+    "explanation": "Multiply the entire equation 3x + 1/(2x) = 6 by (2/3): (2/3)(3x) + (2/3)[1/(2x)] = (2/3)(6) => 2x + 1/(3x) = 4."
+  },
+  {
+    "id": "APT_S24_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Solving Surd Equation √(x + 15) + √x = 15",
+    "difficulty": "Moderate",
+    "question_en": "If √(x + 15) + √x = 15 (where x > 0), find the value of x.",
+    "question_hi": "यदि √(x + 15) + √x = 15 (जहाँ x > 0) है, तो x का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "36",
+      "B": "49",
+      "C": "64",
+      "D": "81"
+    },
+    "answer": "B",
+    "explanation": "Since [√(x + 15) + √x][√(x + 15) - √x] = (x + 15) - x = 15, and first factor = 15, we get √(x + 15) - √x = 1. Subtracting gives 2√x = 14 => √x = 7 => x = 49."
+  },
+  {
+    "id": "APT_S24_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Dual-Line Graph DI - Average Science Books Issued",
+    "difficulty": "Easy",
+    "question_en": "Study the dual-line graph showing the number of books issued in Science and Arts sections of a library from 2020 to 2024: Science [2020: 450, 2021: 520, 2022: 600, 2023: 750, 2024: 880]; Arts [2020: 550, 2021: 480, 2022: 650, 2023: 600, 2024: 720]. What is the average number of Science books issued per year over the 5-year period?",
+    "question_hi": "2020 से 2024 तक एक पुस्तकालय के विज्ञान और कला अनुभागों में जारी की गई पुस्तकों की संख्या दर्शाने वाले दोहरे रेखा आरेख का अध्ययन करें: विज्ञान [2020: 450, 2021: 520, 2022: 600, 2023: 750, 2024: 880]; कला [2020: 550, 2021: 480, 2022: 650, 2023: 600, 2024: 720]। 5 वर्ष की अवधि में प्रति वर्ष जारी की गई विज्ञान की पुस्तकों की औसत संख्या क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_24/APT_S24_Q27.svg",
+    "options": {
+      "A": "620",
+      "B": "640",
+      "C": "650",
+      "D": "660"
+    },
+    "answer": "B",
+    "explanation": "Total Science books = 450 + 520 + 600 + 750 + 880 = 3,200. Average = 3,200 / 5 = 640.",
+    "imagePrompt": "Clean, high-resolution educational dual-line graph on a pure white background titled 'Number of Books Issued in Science and Arts Sections of a Library (2020 to 2024)'. X-axis labeled 'Year' with points: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Number of Books Issued' ranging from 0 to 1,000 with gridlines at intervals of 200. Two distinct solid lines with legend at top: Royal Blue line with circular markers for Science Books, and Crimson Orange line with square markers for Arts Books, with exact values printed clearly near each data point: Science Books: (2020, 450), (2021, 520), (2022, 600), (2023, 750), (2024, 880). Arts Books: (2020, 550), (2021, 480), (2022, 650), (2023, 600), (2024, 720). Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S24_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Dual-Line Graph DI - Difference Between Total Science & Total Arts Books",
+    "difficulty": "Moderate",
+    "question_en": "Based on the dual-line graph (Science: [450, 520, 600, 750, 880]; Arts: [550, 480, 650, 600, 720]), what is the difference between the total number of Science books issued and the total number of Arts books issued across all five years?",
+    "question_hi": "दोहरे रेखा आरेख के आधार पर (विज्ञान: [450, 520, 600, 750, 880]; कला: [550, 480, 650, 600, 720]), सभी पाँच वर्षों में जारी की गई विज्ञान की पुस्तकों की कुल संख्या और कला की पुस्तकों की कुल संख्या के बीच क्या अंतर है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_24/APT_S24_Q27.svg",
+    "options": {
+      "A": "150",
+      "B": "200",
+      "C": "250",
+      "D": "300"
+    },
+    "answer": "B",
+    "explanation": "Total Science = 3,200. Total Arts = 550 + 480 + 650 + 600 + 720 = 3,000. Difference = 3,200 - 3,000 = 200.",
+    "imagePrompt": "Clean, high-resolution educational dual-line graph on a pure white background titled 'Number of Books Issued in Science and Arts Sections of a Library (2020 to 2024)'. X-axis labeled 'Year' with points: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Number of Books Issued' ranging from 0 to 1,000 with gridlines at intervals of 200. Two distinct solid lines with legend at top: Royal Blue line with circular markers for Science Books, and Crimson Orange line with square markers for Arts Books, with exact values printed clearly near each data point: Science Books: (2020, 450), (2021, 520), (2022, 600), (2023, 750), (2024, 880). Arts Books: (2020, 550), (2021, 480), (2022, 650), (2023, 600), (2024, 720). Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S24_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Dual-Line Graph DI - Percentage Increase in Science Books (2020 to 2024)",
+    "difficulty": "Moderate",
+    "question_en": "Based on the dual-line graph (Science books: 2020 = 450, 2024 = 880), by what approximate percentage did the number of Science books issued increase from 2020 to 2024?",
+    "question_hi": "दोहरे रेखा आरेख के आधार पर (विज्ञान पुस्तकें: 2020 = 450, 2024 = 880), 2020 से 2024 तक जारी की गई विज्ञान की पुस्तकों की संख्या में लगभग कितने प्रतिशत की वृद्धि हुई?",
+    "image": "practice-sets/images/aptitude/aptitude_set_24/APT_S24_Q27.svg",
+    "options": {
+      "A": "91.11%",
+      "B": "93.33%",
+      "C": "95.56%",
+      "D": "97.78%"
+    },
+    "answer": "C",
+    "explanation": "Increase = 880 - 450 = 430. Percentage increase = (430 / 450) × 100 = (43 / 45) × 100 = 95.56%.",
+    "imagePrompt": "Clean, high-resolution educational dual-line graph on a pure white background titled 'Number of Books Issued in Science and Arts Sections of a Library (2020 to 2024)'. X-axis labeled 'Year' with points: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Number of Books Issued' ranging from 0 to 1,000 with gridlines at intervals of 200. Two distinct solid lines with legend at top: Royal Blue line with circular markers for Science Books, and Crimson Orange line with square markers for Arts Books, with exact values printed clearly near each data point: Science Books: (2020, 450), (2021, 520), (2022, 600), (2023, 750), (2024, 880). Arts Books: (2020, 550), (2021, 480), (2022, 650), (2023, 600), (2024, 720). Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S24_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Dual-Line Graph DI - Ratio of Combined Books in 2021 to 2023",
+    "difficulty": "Easy",
+    "question_en": "Based on the dual-line graph (2021: Science = 520, Arts = 480; 2023: Science = 750, Arts = 600), what is the ratio of total books issued (Science + Arts) in 2021 to total books issued in 2023?",
+    "question_hi": "दोहरे रेखा आरेख के आधार पर (2021: विज्ञान = 520, कला = 480; 2023: विज्ञान = 750, कला = 600), 2021 में जारी की गई कुल पुस्तकों (विज्ञान + कला) का 2023 में जारी की गई कुल पुस्तकों से अनुपात क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_24/APT_S24_Q27.svg",
+    "options": {
+      "A": "10 : 13",
+      "B": "20 : 27",
+      "C": "25 : 27",
+      "D": "4 : 5"
+    },
+    "answer": "B",
+    "explanation": "2021 total = 520 + 480 = 1,000. 2023 total = 750 + 600 = 1,350. Ratio = 1,000 : 1,350 = 20 : 27.",
+    "imagePrompt": "Clean, high-resolution educational dual-line graph on a pure white background titled 'Number of Books Issued in Science and Arts Sections of a Library (2020 to 2024)'. X-axis labeled 'Year' with points: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Number of Books Issued' ranging from 0 to 1,000 with gridlines at intervals of 200. Two distinct solid lines with legend at top: Royal Blue line with circular markers for Science Books, and Crimson Orange line with square markers for Arts Books, with exact values printed clearly near each data point: Science Books: (2020, 450), (2021, 520), (2022, 600), (2023, 750), (2024, 880). Arts Books: (2020, 550), (2021, 480), (2022, 650), (2023, 600), (2024, 720). Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "APT_S15_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Greatest 4-Digit Number Divisible by LCM with Common Remainder",
+    "difficulty": "Moderate",
+    "question_en": "Find the greatest 4-digit number which when divided by 12, 15, 18, and 27 leaves a remainder of 7 in each case.",
+    "question_hi": "4 अंकों की वह सबसे बड़ी संख्या ज्ञात कीजिए जिसे 12, 15, 18 और 27 से विभाजित करने पर प्रत्येक स्थिति में 7 शेष बचता है।",
+    "image": null,
+    "options": {
+      "A": "9720",
+      "B": "9727",
+      "C": "9936",
+      "D": "9943"
+    },
+    "answer": "B",
+    "explanation": "LCM(12, 15, 18, 27) = 540. Greatest 4-digit multiple of 540: 9999 ÷ 540 = 18 remainder 279 => 9999 - 279 = 9720. Adding common remainder 7 gives 9720 + 7 = 9,727."
+  },
+  {
+    "id": "APT_S15_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Divisibility by 11 (Alternating Digit Sum Property)",
+    "difficulty": "Easy",
+    "question_en": "If the 6-digit number 479x25 is completely divisible by 11, what is the value of the digit x?",
+    "question_hi": "यदि 6-अंकों की संख्या 479x25, 11 से पूर्णतः विभाज्य है, तो अंक x का मान क्या है?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "C",
+    "explanation": "Sum of odd-positioned digits from right = 5 + x + 7 = 12 + x. Sum of even-positioned digits = 2 + 9 + 4 = 15. Difference = 15 - (12 + x) = 3 - x. For divisibility by 11, 3 - x = 0 => x = 3."
+  },
+  {
+    "id": "APT_S15_Q03",
+    "subject": "Aptitude",
+    "topic": "Fraction",
+    "sub_topic": "Numerator & Denominator Percentage Change to Find Original Fraction",
+    "difficulty": "Moderate",
+    "question_en": "If the numerator of a fraction is increased by 200% and the denominator is increased by 150%, the resultant fraction becomes 9/10. What is the original fraction?",
+    "question_hi": "यदि किसी भिन्न के अंश (numerator) में 200% की वृद्धि की जाती है और हर (denominator) में 150% की वृद्धि की जाती है, तो परिणामी भिन्न 9/10 हो जाती है। मूल भिन्न क्या है?",
+    "image": null,
+    "options": {
+      "A": "3/4",
+      "B": "3/5",
+      "C": "4/5",
+      "D": "5/8"
+    },
+    "answer": "A",
+    "explanation": "Let original fraction = x / y. Increasing by 200% means 300% of x (3x); increasing by 150% means 250% of y (2.5y). (3x) / (2.5y) = 9 / 10 => x / y = (9 × 2.5) / (10 × 3) = 22.5 / 30 = 3 / 4."
+  },
+  {
+    "id": "APT_S15_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Passing Marks Percentage — One Fails by X Marks, Another Scores Y More",
+    "difficulty": "Easy",
+    "question_en": "In an examination, a candidate who secures 32% of the maximum marks fails by 16 marks, while another candidate who secures 40% of the maximum marks gets 24 marks more than the minimum passing marks. Find the maximum marks of the examination.",
+    "question_hi": "एक परीक्षा में, अधिकतम अंकों का 32% प्राप्त करने वाला एक उम्मीदवार 16 अंकों से अनुत्तीर्ण हो जाता है, जबकि अधिकतम अंकों का 40% प्राप्त करने वाला एक अन्य उम्मीदवार न्यूनतम उत्तीर्ण अंकों से 24 अंक अधिक प्राप्त करता है। परीक्षा के अधिकतम अंक ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "400",
+      "B": "450",
+      "C": "500",
+      "D": "600"
+    },
+    "answer": "C",
+    "explanation": "Difference in % = 40% - 32% = 8% of Max Marks. Difference in marks = 16 + 24 = 40. 8% = 40 => 100% = (40 / 8) × 100 = 500."
+  },
+  {
+    "id": "APT_S15_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage Reduction in Price Due to Tax/Rebate on Sugar Consumption",
+    "difficulty": "Moderate",
+    "question_en": "Due to a 20% fall in the price of wheat, a family can buy 5 kg more wheat for ₹600. What was the original price of wheat per kg?",
+    "question_hi": "गेहूँ की कीमत में 20% की गिरावट के कारण, एक परिवार ₹600 में 5 किग्रा अधिक गेहूँ खरीद सकता है। प्रति किग्रा गेहूँ का मूल मूल्य क्या था?",
+    "image": null,
+    "options": {
+      "A": "₹24/kg",
+      "B": "₹25/kg",
+      "C": "₹30/kg",
+      "D": "₹32/kg"
+    },
+    "answer": "C",
+    "explanation": "20% of ₹600 = ₹120 buys 5 kg at the reduced price => Reduced price = 120 / 5 = ₹24/kg. Since ₹24 is 80% of original price, Original price = 24 / 0.80 = ₹30/kg."
+  },
+  {
+    "id": "APT_S15_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Ratio of Two Numbers After Percentage Increase in Both",
+    "difficulty": "Easy",
+    "question_en": "The ratio of the number of boys to girls in a school is 4 : 5. If the number of boys increases by 25% and the number of girls increases by 20%, what will be the new ratio of boys to girls?",
+    "question_hi": "एक स्कूल में लड़कों और लड़कियों की संख्या का अनुपात 4 : 5 है। यदि लड़कों की संख्या में 25% की वृद्धि होती है और लड़कियों की संख्या में 20% की वृद्धि होती है, तो लड़कों और लड़कियों का नया अनुपात क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "5 : 6",
+      "B": "6 : 7",
+      "C": "4 : 5",
+      "D": "7 : 8"
+    },
+    "answer": "A",
+    "explanation": "New ratio = (4 × 1.25) : (5 × 1.20) = 5 : 6."
+  },
+  {
+    "id": "APT_S15_Q07",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Average Age of Couple at Marriage + Child Born Later",
+    "difficulty": "Moderate",
+    "question_en": "The average age of a husband and wife was 25 years at the time of their marriage. After 6 years, they have a 1-year-old child. What is the present average age of the family of three?",
+    "question_hi": "विवाह के समय पति और पत्नी की औसत आयु 25 वर्ष थी। 6 वर्ष बाद, उनका 1 वर्ष का एक बच्चा है। तीन सदस्यों वाले इस परिवार की वर्तमान औसत आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "19 years",
+      "B": "20 years",
+      "C": "21 years",
+      "D": "22 years"
+    },
+    "answer": "C",
+    "explanation": "At marriage, sum of husband + wife = 25 × 2 = 50 years. After 6 years, sum of husband + wife = 50 + 12 = 62 years. Including 1-year-old child, total sum = 62 + 1 = 63 years. Present average = 63 / 3 = 21 years."
+  },
+  {
+    "id": "APT_S15_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Markup Percentage Above CP to Earn Desired Profit After Discount",
+    "difficulty": "Moderate",
+    "question_en": "How much percent above the cost price should a shopkeeper mark his goods so that after allowing a discount of 20% on the marked price, he still gains 12%?",
+    "question_hi": "एक दुकानदार को अपने माल पर क्रय मूल्य से कितने प्रतिशत अधिक मूल्य अंकित करना चाहिए ताकि अंकित मूल्य पर 20% की छूट देने के बाद भी उसे 12% का लाभ हो?",
+    "image": null,
+    "options": {
+      "A": "32%",
+      "B": "36%",
+      "C": "40%",
+      "D": "44%"
+    },
+    "answer": "C",
+    "explanation": "MP / CP = (100 + Profit%) / (100 - Discount%) = (100 + 12) / (100 - 20) = 112 / 80 = 7 / 5 = 1.40 => Markup = 40% above CP."
+  },
+  {
+    "id": "APT_S15_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Successive Discounts — Finding First Discount When Second & Net SP Are Given",
+    "difficulty": "Hard",
+    "question_en": "The marked price of an air cooler is ₹15,000. It is sold for ₹11,220 after two successive discounts. If the first discount is 15%, what is the second discount percentage?",
+    "question_hi": "एक एयर कूलर का अंकित मूल्य ₹15,000 है। दो क्रमिक छूटों के बाद इसे ₹11,220 में बेचा जाता है। यदि पहली छूट 15% है, तो दूसरी छूट प्रतिशत क्या है?",
+    "image": null,
+    "options": {
+      "A": "10%",
+      "B": "12%",
+      "C": "14%",
+      "D": "15%"
+    },
+    "answer": "B",
+    "explanation": "Price after 1st discount (15%) = 15,000 × 0.85 = ₹12,750. Second discount = 12,750 - 11,220 = ₹1,530. Second discount % = (1530 / 12750) × 100 = 12%."
+  },
+  {
+    "id": "APT_S15_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Time Required for Sum to Grow at Given SI Rate",
+    "difficulty": "Easy",
+    "question_en": "In how many years will ₹4,500 yield a simple interest of ₹1,620 at 6% per annum?",
+    "question_hi": "6% वार्षिक साधारण ब्याज की दर से ₹4,500 पर कितने वर्षों में ₹1,620 का साधारण ब्याज प्राप्त होगा?",
+    "image": null,
+    "options": {
+      "A": "5 years",
+      "B": "6 years",
+      "C": "7 years",
+      "D": "8 years"
+    },
+    "answer": "B",
+    "explanation": "Time = (SI × 100) / (P × R) = (1620 × 100) / (4500 × 6) = 1620 / 270 = 6 years."
+  },
+  {
+    "id": "APT_S15_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Difference Between CI and SI for 3 Years (Exact Ratio Formula)",
+    "difficulty": "Hard",
+    "question_en": "If the difference between the compound interest and simple interest on a certain sum of money for 3 years at 10% per annum is ₹93, find the principal sum.",
+    "question_hi": "यदि एक निश्चित धनराशि पर 10% वार्षिक दर से 3 वर्षों के लिए चक्रवृद्धि ब्याज और साधारण ब्याज के बीच का अंतर ₹93 है, तो मूलधन ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹2,500",
+      "B": "₹3,000",
+      "C": "₹3,500",
+      "D": "₹4,000"
+    },
+    "answer": "B",
+    "explanation": "At 10% for 3 years, SI = 30% and CI = 33.1% => Difference = 3.1% of P = ₹93 => P = (93 / 3.1) × 100 = ₹3,000."
+  },
+  {
+    "id": "APT_S15_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Ratio of Water to Milk When Mixture is Sold at Loss/Profit",
+    "difficulty": "Moderate",
+    "question_en": "A milkman mixes water with milk and sells the mixture at ₹45 per liter, thereby making a profit of 25%. If pure milk costs ₹48 per liter and water is free, find the ratio of milk to water in the mixture.",
+    "question_hi": "एक दूधवाला दूध में पानी मिलाता है और मिश्रण को ₹45 प्रति लीटर की दर से बेचता है, जिससे उसे 25% का लाभ होता है। यदि शुद्ध दूध की कीमत ₹48 प्रति लीटर है और पानी निःशुल्क है, तो मिश्रण में दूध और पानी का अनुपात ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "2 : 1",
+      "B": "3 : 1",
+      "C": "4 : 1",
+      "D": "5 : 1"
+    },
+    "answer": "B",
+    "explanation": "CP of mixture = 45 / 1.25 = ₹36/L. By Alligation between Pure Milk (₹48) and Water (₹0) for mean ₹36: Milk : Water = (36 - 0) : (48 - 36) = 36 : 12 = 3 : 1."
+  },
+  {
+    "id": "APT_S15_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average Marks of Passed vs Failed Candidates",
+    "difficulty": "Moderate",
+    "question_en": "The average marks obtained by 120 candidates in a recruitment test was 35. If the average marks of passed candidates was 39 and that of failed candidates was 15, what is the number of candidates who passed the test?",
+    "question_hi": "एक भर्ती परीक्षा में 120 उम्मीदवारों द्वारा प्राप्त औसत अंक 35 थे। यदि उत्तीर्ण उम्मीदवारों के औसत अंक 39 थे और अनुत्तीर्ण उम्मीदवारों के औसत अंक 15 थे, तो परीक्षा उत्तीर्ण करने वाले उम्मीदवारों की संख्या क्या है?",
+    "image": null,
+    "options": {
+      "A": "90",
+      "B": "95",
+      "C": "100",
+      "D": "105"
+    },
+    "answer": "C",
+    "explanation": "By Alligation: Passed : Failed = (35 - 15) : (39 - 35) = 20 : 4 = 5 : 1 (Total = 6 parts). Passed candidates = (5 / 6) × 120 = 100."
+  },
+  {
+    "id": "APT_S15_Q14",
+    "subject": "Aptitude",
+    "topic": "Partnership",
+    "sub_topic": "Sleeping Partner vs Working Partner Profit Sharing",
+    "difficulty": "Moderate",
+    "question_en": "P and Q invest ₹30,000 and ₹50,000 respectively in a business. P is a working partner and gets 20% of the total annual profit for managing the business, while the remaining profit is divided in the ratio of their capitals. If P receives a total of ₹20,000, what was the total annual profit?",
+    "question_hi": "P और Q एक व्यवसाय में क्रमशः ₹30,000 और ₹50,000 का निवेश करते हैं। P एक सक्रिय भागीदार है और व्यवसाय के प्रबंधन के लिए कुल वार्षिक लाभ का 20% प्राप्त करता है, जबकि शेष लाभ उनकी पूंजी के अनुपात में विभाजित किया जाता है। यदि P को कुल ₹20,000 प्राप्त होते हैं, तो कुल वार्षिक लाभ क्या था?",
+    "image": null,
+    "options": {
+      "A": "₹36,000",
+      "B": "₹38,500",
+      "C": "₹40,000",
+      "D": "₹42,000"
+    },
+    "answer": "C",
+    "explanation": "Capital ratio P : Q = 30 : 50 = 3 : 5. Let total profit = 100x. P gets 20x (salary) + (3/8) of 80x = 20x + 30x = 50x. Given 50x = ₹20,000 => 100x = ₹40,000."
+  },
+  {
+    "id": "APT_S15_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Two Workers Working Together — Finding Individual Time from Ratio",
+    "difficulty": "Easy",
+    "question_en": "The ratio of the time taken by A and B to complete a work individually is 3 : 4. If together they can finish the work in 12 days, how many days will A alone take to finish the work?",
+    "question_hi": "A और B द्वारा व्यक्तिगत रूप से एक कार्य को पूरा करने में लिए गए समय का अनुपात 3 : 4 है। यदि वे मिलकर कार्य को 12 दिनों में पूरा कर सकते हैं, तो A अकेले कार्य को पूरा करने में कितने दिन लेगा?",
+    "image": null,
+    "options": {
+      "A": "18 days",
+      "B": "21 days",
+      "C": "24 days",
+      "D": "28 days"
+    },
+    "answer": "B",
+    "explanation": "Time ratio = 3 : 4 => Efficiency ratio = 4 : 3 (Combined = 7 units/day). Total work = 7 × 12 = 84 units. Time for A alone = 84 / 4 = 21 days."
+  },
+  {
+    "id": "APT_S15_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Pipe A Fills 3 Times Faster Than Pipe B",
+    "difficulty": "Easy",
+    "question_en": "Pipe A can fill a tank 3 times as fast as Pipe B. If both pipes together can fill the tank in 36 minutes, how much time will Pipe B alone take to fill the tank?",
+    "question_hi": "पाइप A एक टंकी को पाइप B की तुलना में 3 गुना तेजी से भर सकता है। यदि दोनों पाइप मिलकर टंकी को 36 मिनट में भर सकते हैं, तो पाइप B अकेले टंकी को भरने में कितना समय लेगा?",
+    "image": null,
+    "options": {
+      "A": "108 minutes",
+      "B": "120 minutes",
+      "C": "144 minutes",
+      "D": "160 minutes"
+    },
+    "answer": "C",
+    "explanation": "Efficiency A : B = 3 : 1 (Total = 4 units/min). Capacity = 4 × 36 = 144 units. Time for B alone = 144 / 1 = 144 minutes."
+  },
+  {
+    "id": "APT_S15_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Excluding Stoppages vs Including Stoppages Speed (Stoppage Minutes/Hour)",
+    "difficulty": "Moderate",
+    "question_en": "Excluding stoppages, the speed of an express bus is 60 km/h and including stoppages, it is 48 km/h. For how many minutes does the bus stop per hour?",
+    "question_hi": "ठहरावों (stoppages) को छोड़कर, एक एक्सप्रेस बस की गति 60 किमी/घंटा है और ठहरावों सहित, यह 48 किमी/घंटा है। बस प्रति घंटे कितने मिनट रुकती है?",
+    "image": null,
+    "options": {
+      "A": "10 minutes",
+      "B": "12 minutes",
+      "C": "15 minutes",
+      "D": "18 minutes"
+    },
+    "answer": "B",
+    "explanation": "Stoppage time per hour = [(60 - 48) / 60] × 60 minutes = (12 / 60) × 60 = 12 minutes."
+  },
+  {
+    "id": "APT_S15_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Crossing Two Men Walking in Same Direction at Different Speeds",
+    "difficulty": "Hard",
+    "question_en": "A train passes two persons walking in the same direction in which the train is going at speeds of 4 km/h and 6 km/h in 9 seconds and 10 seconds respectively. Find the length of the train.",
+    "question_hi": "एक ट्रेन उसी दिशा में 4 किमी/घंटा और 6 किमी/घंटा की गति से चल रहे दो व्यक्तियों को क्रमशः 9 सेकंड और 10 सेकंड में पार करती है, जिस दिशा में ट्रेन जा रही है। ट्रेन की लंबाई ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "45 m",
+      "B": "50 m",
+      "C": "55 m",
+      "D": "60 m"
+    },
+    "answer": "B",
+    "explanation": "Let train speed = S km/h. Length L = (S - 4) × (5/18) × 9 = (S - 6) × (5/18) × 10 => 9(S - 4) = 10(S - 6) => 9S - 36 = 10S - 60 => S = 24 km/h. Length L = (24 - 4) × (5/18) × 9 = 20 × (5/2) = 50 meters."
+  },
+  {
+    "id": "APT_S15_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Man Rowing Against Current & Returning to Starting Point",
+    "difficulty": "Moderate",
+    "question_en": "A man can row at 10 km/h in still water. If the river is flowing at 2 km/h, it takes him 2.5 hours to row to a place and come back. How far is the place?",
+    "question_hi": "एक व्यक्ति शांत जल में 10 किमी/घंटा की गति से नाव चला सकता है। यदि नदी 2 किमी/घंटा की गति से बह रही है, तो उसे एक स्थान पर जाने और वापस आने में 2.5 घंटे लगते हैं। वह स्थान कितनी दूर है?",
+    "image": null,
+    "options": {
+      "A": "10 km",
+      "B": "12 km",
+      "C": "14 km",
+      "D": "15 km"
+    },
+    "answer": "B",
+    "explanation": "Downstream speed D = 12 km/h, Upstream speed U = 8 km/h. Distance = [Total Time × (D × U)] / (D + U) = [2.5 × (12 × 8)] / (12 + 8) = (2.5 × 96) / 20 = 240 / 20 = 12 km."
+  },
+  {
+    "id": "APT_S15_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Sector of a Circle Given Radius & Central Angle",
+    "difficulty": "Moderate",
+    "question_en": "Find the area of a sector of a circle with radius 21 cm if the central angle of the sector is 120°. (Take π = 22/7)",
+    "question_hi": "21 सेमी त्रिज्या वाले एक वृत्त के त्रिज्यखंड (sector) का क्षेत्रफल ज्ञात कीजिए यदि त्रिज्यखंड का केंद्रीय कोण 120° है। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "441 cm²",
+      "B": "462 cm²",
+      "C": "484 cm²",
+      "D": "528 cm²"
+    },
+    "answer": "B",
+    "explanation": "Area of sector = (θ / 360°) × πr² = (120 / 360) × (22/7) × 21 × 21 = (1/3) × 22 × 63 = 22 × 21 = 462 cm²."
+  },
+  {
+    "id": "APT_S15_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Ring / Circular Path Between Two Concentric Circles",
+    "difficulty": "Easy",
+    "question_en": "The inner and outer radii of a circular track are 14 m and 21 m respectively. Find the area of the track. (Take π = 22/7)",
+    "question_hi": "एक वृत्ताकार ट्रैक की आंतरिक और बाहरी त्रिज्याएँ क्रमशः 14 मीटर और 21 मीटर हैं। ट्रैक का क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "660 m²",
+      "B": "770 m²",
+      "C": "880 m²",
+      "D": "924 m²"
+    },
+    "answer": "B",
+    "explanation": "Area = π(R² - r²) = (22/7) × (21 + 14)(21 - 14) = (22/7) × 35 × 7 = 22 × 35 = 770 m²."
+  },
+  {
+    "id": "APT_S15_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Slant Height & Total Surface Area of Right Circular Cone",
+    "difficulty": "Moderate",
+    "question_en": "The base radius of a right circular cone is 6 cm and its vertical height is 8 cm. Find its total surface area. (Take π = 3.14)",
+    "question_hi": "एक लम्ब वृत्तीय शंकु के आधार की त्रिज्या 6 सेमी है और इसकी ऊर्ध्वाधर ऊँचाई 8 सेमी है। इसका कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (π = 3.14 लें)",
+    "image": null,
+    "options": {
+      "A": "282.60 cm²",
+      "B": "301.44 cm²",
+      "C": "314.00 cm²",
+      "D": "326.56 cm²"
+    },
+    "answer": "B",
+    "explanation": "Slant height l = √(6² + 8²) = 10 cm. TSA = πr(l + r) = 3.14 × 6 × (10 + 6) = 3.14 × 96 = 301.44 cm²."
+  },
+  {
+    "id": "APT_S15_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Number of Bricks Required to Build a Wall (With Mortar Deduction)",
+    "difficulty": "Moderate",
+    "question_en": "A wall 10 m long, 4 m high, and 30 cm thick is to be constructed using bricks each measuring 25 cm × 12 cm × 10 cm. How many bricks will be required?",
+    "question_hi": "10 मीटर लंबी, 4 मीटर ऊँची और 30 सेमी मोटी एक दीवार का निर्माण 25 सेमी × 12 सेमी × 10 सेमी माप वाली ईंटों का उपयोग करके किया जाना है। कितनी ईंटों की आवश्यकता होगी?",
+    "image": null,
+    "options": {
+      "A": "3,500",
+      "B": "4,000",
+      "C": "4,500",
+      "D": "5,000"
+    },
+    "answer": "B",
+    "explanation": "Volume of wall = 1000 × 400 × 30 cm³. Volume of 1 brick = 25 × 12 × 10 = 3,000 cm³. Number of bricks = (1000 × 400 × 30) / 3000 = 4,000."
+  },
+  {
+    "id": "APT_S15_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding (x⁴ + 1/x⁴) from (x - 1/x)",
+    "difficulty": "Moderate",
+    "question_en": "If x - 1/x = 3, find the value of x⁴ + 1/x⁴.",
+    "question_hi": "यदि x - 1/x = 3 है, तो x⁴ + 1/x⁴ का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "115",
+      "B": "119",
+      "C": "121",
+      "D": "123"
+    },
+    "answer": "B",
+    "explanation": "x² + 1/x² = 3² + 2 = 11. Squaring again: x⁴ + 1/x⁴ = 11² - 2 = 121 - 2 = 119."
+  },
+  {
+    "id": "APT_S15_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Solving System of Two Linear Equations with Fraction Variables (1/x, 1/y)",
+    "difficulty": "Moderate",
+    "question_en": "If 2/x + 3/y = 13 and 5/x - 4/y = -2 (where x ≠ 0, y ≠ 0), find the value of (x + y).",
+    "question_hi": "यदि 2/x + 3/y = 13 और 5/x - 4/y = -2 (जहाँ x ≠ 0, y ≠ 0) है, तो (x + y) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "5/6",
+      "B": "7/12",
+      "C": "1",
+      "D": "5"
+    },
+    "answer": "A",
+    "explanation": "Let 1/x = u, 1/y = v. 2u + 3v = 13 and 5u - 4v = -2. Multiply first by 4 & second by 3 and add: (8u + 15u) = 52 - 6 => 23u = 46 => u = 2 => x = 1/2. Substitute u = 2: 4 + 3v = 13 => v = 3 => y = 1/3. x + y = 1/2 + 1/3 = 5/6."
+  },
+  {
+    "id": "APT_S15_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Radical Product Using Difference of Squares",
+    "difficulty": "Easy",
+    "question_en": "Evaluate: (√7 + √5)(√7 - √5) + (√11 + √3)(√11 - √3)",
+    "question_hi": "मान ज्ञात कीजिए: (√7 + √5)(√7 - √5) + (√11 + √3)(√11 - √3)",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "10",
+      "C": "12",
+      "D": "14"
+    },
+    "answer": "B",
+    "explanation": "(7 - 5) + (11 - 3) = 2 + 8 = 10."
+  },
+  {
+    "id": "APT_S15_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Hospital Patients Split Across Departments & Gender",
+    "difficulty": "Moderate",
+    "question_en": "Read the caselet carefully and answer the question: On a given day, a multi-specialty hospital attended to 1,200 outpatients across three departments: Cardiology, Orthopedics, and Pediatrics. 35% of the total patients visited Orthopedics, while the ratio of patients visiting Cardiology to Pediatrics was 7 : 6. In Cardiology, 60% of the patients were males; in Orthopedics, the ratio of male to female patients was 4 : 3; and in Pediatrics, 45% of the patients were females. How many total female patients visited the hospital across all three departments?",
+    "question_hi": "निम्नलिखित केसलेट को ध्यानपूर्वक पढ़ें और प्रश्न का उत्तर दें: एक निश्चित दिन पर, एक मल्टी-स्पेशलिटी अस्पताल में तीन विभागों: कार्डियोलॉजी, ऑर्थोपेडिक्स और पीडियाट्रिक्स में 1,200 बाह्य रोगियों (outpatients) का इलाज किया गया। कुल रोगियों में से 35% ऑर्थोपेडिक्स में गए, जबकि कार्डियोलॉजी और पीडियाट्रिक्स में जाने वाले रोगियों का अनुपात 7 : 6 था। कार्डियोलॉजी में 60% रोगी पुरुष थे; ऑर्थोपेडिक्स में पुरुष और महिला रोगियों का अनुपात 4 : 3 था; और पीडियाट्रिक्स में 45% रोगी महिलाएँ थीं। सभी तीन विभागों में मिलाकर कुल कितनी महिला रोगी अस्पताल आईं?",
+    "image": null,
+    "options": {
+      "A": "490",
+      "B": "510",
+      "C": "530",
+      "D": "550"
+    },
+    "answer": "B",
+    "explanation": "Orthopedics = 35% of 1200 = 420 (Females = (3/7)×420 = 180). Remaining = 780 split 7 : 6 => Cardiology = 420 (Females 40% = 168), Pediatrics = 360 (Females 45% = 162). Total females = 180 + 168 + 162 = 510."
+  },
+  {
+    "id": "APT_S15_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Ratio of Male Patients",
+    "difficulty": "Easy",
+    "question_en": "Based on the hospital data (1,200 patients: Cardiology = 420 [60% males], Orthopedics = 420 [M:F = 4:3], Pediatrics = 360 [45% females]), what is the ratio of male patients in Cardiology to male patients in Orthopedics?",
+    "question_hi": "अस्पताल के डेटा के आधार पर (1,200 रोगी: कार्डियोलॉजी = 420 [60% पुरुष], ऑर्थोपेडिक्स = 420 [M:F = 4:3], पीडियाट्रिक्स = 360 [45% महिलाएँ]), कार्डियोलॉजी में पुरुष रोगियों का ऑर्थोपेडिक्स में पुरुष रोगियों से अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "6 : 5",
+      "B": "7 : 6",
+      "C": "21 : 20",
+      "D": "14 : 13"
+    },
+    "answer": "C",
+    "explanation": "Cardiology males = 60% of 420 = 252. Orthopedics males = (4/7) × 420 = 240. Ratio = 252 : 240 = 21 : 20."
+  },
+  {
+    "id": "APT_S15_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Percentage Difference",
+    "difficulty": "Moderate",
+    "question_en": "Based on the hospital data (Cardiology = 420 [252 M, 168 F], Orthopedics = 420 [240 M, 180 F], Pediatrics = 360 [198 M, 162 F]), the number of male patients in Pediatrics is what percentage of the total patients in Cardiology?",
+    "question_hi": "अस्पताल के डेटा के आधार पर (कार्डियोलॉजी = 420 [252 M, 168 F], ऑर्थोपेडिक्स = 420 [240 M, 180 F], पीडियाट्रिक्स = 360 [198 M, 162 F]), पीडियाट्रिक्स में पुरुष रोगियों की संख्या कार्डियोलॉजी में कुल रोगियों की संख्या का कितना प्रतिशत है?",
+    "image": null,
+    "options": {
+      "A": "45.00%",
+      "B": "47.14%",
+      "C": "48.50%",
+      "D": "50.00%"
+    },
+    "answer": "B",
+    "explanation": "Pediatrics males = 55% of 360 = 198. Cardiology total = 420. Percentage = (198 / 420) × 100 = 47.14%."
+  },
+  {
+    "id": "APT_S15_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Difference Between Total Males and Total Females",
+    "difficulty": "Easy",
+    "question_en": "Based on the hospital data (1,200 total patients, of which 510 are females), by how many does the total number of male patients exceed the total number of female patients?",
+    "question_hi": "अस्पताल के डेटा के आधार पर (कुल 1,200 रोगी, जिनमें से 510 महिलाएँ हैं), पुरुष रोगियों की कुल संख्या महिला रोगियों की कुल संख्या से कितनी अधिक है?",
+    "image": null,
+    "options": {
+      "A": "160",
+      "B": "170",
+      "C": "180",
+      "D": "190"
+    },
+    "answer": "C",
+    "explanation": "Total males = 1,200 - 510 = 690. Difference = 690 - 510 = 180."
+  }
+]

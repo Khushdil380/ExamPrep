@@ -1,0 +1,545 @@
+[
+  {
+    "id": "APT_S02_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Unit Digit & Cyclicity",
+    "difficulty": "Easy",
+    "question_en": "Find the unit digit in the product: (247)^38 × (513)^25 × (684)^19",
+    "question_hi": "गुणनफल (247)^38 × (513)^25 × (684)^19 में इकाई का अंक ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "6",
+      "D": "8"
+    },
+    "answer": "D",
+    "explanation": "Unit digit of 7^38 = unit digit of 7^(38 mod 4) = 7^2 = 9. Unit digit of 3^25 = 3^(25 mod 4) = 3^1 = 3. Unit digit of 4^19 (odd power) = 4. Product of unit digits = 9 × 3 × 4 = 108 -> unit digit is 8."
+  },
+  {
+    "id": "APT_S02_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Ratio-Based HCF and LCM",
+    "difficulty": "Moderate",
+    "question_en": "Two numbers are in the ratio 3 : 4, and their LCM is 180. What is the sum of the two numbers?",
+    "question_hi": "दो संख्याएँ 3 : 4 के अनुपात में हैं, और उनका ल.स. (LCM) 180 है। दोनों संख्याओं का योग क्या है?",
+    "image": null,
+    "options": {
+      "A": "90",
+      "B": "105",
+      "C": "120",
+      "D": "135"
+    },
+    "answer": "B",
+    "explanation": "Let the numbers be 3x and 4x, where x is their HCF. LCM = 12x = 180 => x = 15. Numbers are 45 and 60. Sum = 45 + 60 = 105."
+  },
+  {
+    "id": "APT_S02_Q03",
+    "subject": "Aptitude",
+    "topic": "Decimal",
+    "sub_topic": "Addition of Mixed Recurring Decimals",
+    "difficulty": "Moderate",
+    "question_en": "Evaluate: 0.36̅ + 0.24̅ (where the bar is only on the second digit after the decimal, i.e., 0.3666... + 0.2444...)",
+    "question_hi": "मान ज्ञात कीजिए: 0.36̅ + 0.24̅ (अर्थात् 0.3666... + 0.2444...)",
+    "image": null,
+    "options": {
+      "A": "11/18",
+      "B": "5/9",
+      "C": "7/12",
+      "D": "13/18"
+    },
+    "answer": "A",
+    "explanation": "0.36̅ = (36 - 3)/90 = 33/90. 0.24̅ = (24 - 2)/90 = 22/90. Sum = (33 + 22)/90 = 55/90 = 11/18."
+  },
+  {
+    "id": "APT_S02_Q04",
+    "subject": "Aptitude",
+    "topic": "Fraction",
+    "sub_topic": "Continued (Ladder) Fraction",
+    "difficulty": "Moderate",
+    "question_en": "Simplify the continued fraction: 1 + 1 / [2 + 1 / (3 + 1/4)]",
+    "question_hi": "सतत भिन्न को सरल कीजिए: 1 + 1 / [2 + 1 / (3 + 1/4)]",
+    "image": null,
+    "options": {
+      "A": "39/30",
+      "B": "43/30",
+      "C": "47/30",
+      "D": "51/30"
+    },
+    "answer": "B",
+    "explanation": "3 + 1/4 = 13/4. Then 2 + 4/13 = 30/13. Finally 1 + 13/30 = 43/30."
+  },
+  {
+    "id": "APT_S02_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Pass/Fail Marks & Venn Diagram",
+    "difficulty": "Moderate",
+    "question_en": "In an examination, 65% of students passed in Mathematics, 55% passed in English, and 35% passed in both subjects. If 60 students failed in both subjects, find the total number of students who appeared in the exam.",
+    "question_hi": "एक परीक्षा में, 65% छात्र गणित में उत्तीर्ण हुए, 55% अंग्रेजी में उत्तीर्ण हुए, और 35% दोनों विषयों में उत्तीर्ण हुए। यदि 60 छात्र दोनों विषयों में अनुत्तीर्ण रहे, तो परीक्षा में बैठने वाले छात्रों की कुल संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "360",
+      "B": "400",
+      "C": "450",
+      "D": "500"
+    },
+    "answer": "B",
+    "explanation": "Passed in at least one subject = 65% + 55% - 35% = 85%. Failed in both = 100% - 85% = 15%. Given 15% of Total = 60 => Total = (60 / 15) × 100 = 400."
+  },
+  {
+    "id": "APT_S02_Q06",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Population Depreciation / Growth",
+    "difficulty": "Easy",
+    "question_en": "The population of a town is 25,000. It increases by 10% in the first year and decreases by 20% in the second year. What is the population of the town after 2 years?",
+    "question_hi": "एक कस्बे की जनसंख्या 25,000 है। पहले वर्ष में इसमें 10% की वृद्धि होती है और दूसरे वर्ष में 20% की कमी होती है। 2 वर्ष बाद कस्बे की जनसंख्या क्या होगी?",
+    "image": null,
+    "options": {
+      "A": "21,500",
+      "B": "22,000",
+      "C": "22,500",
+      "D": "23,000"
+    },
+    "answer": "B",
+    "explanation": "Population after 2 years = 25000 × (110/100) × (80/100) = 25000 × 1.1 × 0.8 = 22,000."
+  },
+  {
+    "id": "APT_S02_Q07",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Income, Expenditure & Savings Ratio",
+    "difficulty": "Hard",
+    "question_en": "The ratio of monthly incomes of Ravi and Suresh is 5 : 4, and the ratio of their monthly expenditures is 3 : 2. If each of them saves ₹4,000 per month, find Ravi's monthly income.",
+    "question_hi": "रवि और सुरेश की मासिक आय का अनुपात 5 : 4 है, और उनके मासिक व्यय का अनुपात 3 : 2 है। यदि उनमें से प्रत्येक प्रति माह ₹4,000 की बचत करता है, तो रवि की मासिक आय ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹8,000",
+      "B": "₹10,000",
+      "C": "₹12,000",
+      "D": "₹15,000"
+    },
+    "answer": "B",
+    "explanation": "Difference in income ratio (5 - 3 = 2 units) and expenditure ratio (4 - 2 = 2 units) is equal. 2 units = ₹4,000 => 1 unit = ₹2,000. Ravi's income = 5 × 2000 = ₹10,000."
+  },
+  {
+    "id": "APT_S02_Q08",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Combining Ratios (A:B and B:C)",
+    "difficulty": "Easy",
+    "question_en": "If A : B = 2 : 3 and B : C = 5 : 7, find the ratio A : B : C.",
+    "question_hi": "यदि A : B = 2 : 3 और B : C = 5 : 7 है, तो अनुपात A : B : C ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "10 : 15 : 21",
+      "B": "6 : 15 : 21",
+      "C": "10 : 15 : 14",
+      "D": "2 : 15 : 7"
+    },
+    "answer": "A",
+    "explanation": "Make B equal in both ratios: A:B = (2×5):(3×5) = 10:15, and B:C = (5×3):(7×3) = 15:21. Thus A : B : C = 10 : 15 : 21."
+  },
+  {
+    "id": "APT_S02_Q09",
+    "subject": "Aptitude",
+    "topic": "Variation",
+    "sub_topic": "Inverse Variation (Men-Days Practical)",
+    "difficulty": "Easy",
+    "question_en": "The time taken to complete a project varies inversely with the number of engineers assigned. If 12 engineers can complete the project in 15 days, how many days will 18 engineers take to complete the same project?",
+    "question_hi": "एक प्रोजेक्ट को पूरा करने में लगने वाला समय नियुक्त इंजीनियरों की संख्या के व्युत्क्रमानुपाती होता है। यदि 12 इंजीनियर प्रोजेक्ट को 15 दिनों में पूरा कर सकते हैं, तो 18 इंजीनियर उसी प्रोजेक्ट को पूरा करने में कितने दिन लेंगे?",
+    "image": null,
+    "options": {
+      "A": "8 days",
+      "B": "9 days",
+      "C": "10 days",
+      "D": "12 days"
+    },
+    "answer": "C",
+    "explanation": "T ∝ 1/N => T1 × N1 = T2 × N2 => 15 × 12 = T2 × 18 => T2 = 180 / 18 = 10 days."
+  },
+  {
+    "id": "APT_S02_Q10",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Sum and Ratio of Ages",
+    "difficulty": "Moderate",
+    "question_en": "The sum of the present ages of a father and his son is 56 years. Four years ago, the father's age was 3 times the age of his son. What is the son's present age?",
+    "question_hi": "एक पिता और उसके पुत्र की वर्तमान आयु का योग 56 वर्ष है। चार वर्ष पहले, पिता की आयु उसके पुत्र की आयु की 3 गुना थी। पुत्र की वर्तमान आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "14 years",
+      "B": "16 years",
+      "C": "18 years",
+      "D": "20 years"
+    },
+    "answer": "B",
+    "explanation": "Sum of their ages 4 years ago = 56 - 8 = 48 years. Ratio 4 years ago = 3 : 1 (Total 4 units). 4 units = 48 => 1 unit = 12 years (son's age 4 years ago). Son's present age = 12 + 4 = 16 years."
+  },
+  {
+    "id": "APT_S02_Q11",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Two Articles Sold at Same SP (One Profit, One Loss)",
+    "difficulty": "Moderate",
+    "question_en": "A shopkeeper sold two mobile phones for ₹9,900 each. On one he gained 10%, and on the other he lost 10%. Find his overall profit or loss percentage in the whole transaction.",
+    "question_hi": "एक दुकानदार ने दो मोबाइल फोन ₹9,900 प्रत्येक की दर से बेचे। एक पर उसे 10% का लाभ हुआ, और दूसरे पर 10% की हानि हुई। पूरे लेन-देन में उसका कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "No profit, no loss",
+      "B": "1% profit",
+      "C": "1% loss",
+      "D": "2% loss"
+    },
+    "answer": "C",
+    "explanation": "When two items are sold at the same SP with equal profit% and loss% (x%), there is always a net loss of (x²/100)% = (10²/100)% = 1% loss."
+  },
+  {
+    "id": "APT_S02_Q12",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "CP of M Articles Equals SP of N Articles",
+    "difficulty": "Easy",
+    "question_en": "If the cost price of 18 pens is equal to the selling price of 15 pens, find the gain percentage.",
+    "question_hi": "यदि 18 पेनों का क्रय मूल्य 15 पेनों के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "16.67%",
+      "B": "20%",
+      "C": "25%",
+      "D": "30%"
+    },
+    "answer": "B",
+    "explanation": "18 × CP = 15 × SP => CP/SP = 15/18 = 5/6. Gain % = [(6 - 5)/5] × 100 = 20%."
+  },
+  {
+    "id": "APT_S02_Q13",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Different Rates for Different Time Periods",
+    "difficulty": "Moderate",
+    "question_en": "A sum of ₹8,000 is lent out at simple interest. The rate of interest is 6% per annum for the first 2 years, 8% per annum for the next 3 years, and 10% per annum for the period beyond 5 years. Find the total simple interest at the end of 7 years.",
+    "question_hi": "₹8,000 की एक राशि साधारण ब्याज पर उधार दी जाती है। ब्याज की दर पहले 2 वर्षों के लिए 6% वार्षिक, अगले 3 वर्षों के लिए 8% वार्षिक, और 5 वर्ष से अधिक की अवधि के लिए 10% वार्षिक है। 7 वर्षों के अंत में कुल साधारण ब्याज ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹4,240",
+      "B": "₹4,480",
+      "C": "₹4,640",
+      "D": "₹4,800"
+    },
+    "answer": "B",
+    "explanation": "Total effective rate = (6% × 2) + (8% × 3) + (10% × 2) = 12% + 24% + 20% = 56%. Total SI = 56% of 8000 = 0.56 × 8000 = ₹4,480."
+  },
+  {
+    "id": "APT_S02_Q14",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Half-Yearly Compounding",
+    "difficulty": "Moderate",
+    "question_en": "Find the compound interest on ₹10,000 at 20% per annum for 1 year, compounded half-yearly.",
+    "question_hi": "₹10,000 पर 20% वार्षिक दर से 1 वर्ष के लिए चक्रवृद्धि ब्याज ज्ञात कीजिए, जबकि ब्याज अर्धवार्षिक संयोजित होता है।",
+    "image": null,
+    "options": {
+      "A": "₹2,000",
+      "B": "₹2,050",
+      "C": "₹2,100",
+      "D": "₹2,200"
+    },
+    "answer": "C",
+    "explanation": "Half-yearly rate = 20%/2 = 10%, time = 2 half-years. Amount = 10000 × (1.1)² = ₹12,100. CI = 12100 - 10000 = ₹2,100."
+  },
+  {
+    "id": "APT_S02_Q15",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Adding Water to Change Ratio",
+    "difficulty": "Moderate",
+    "question_en": "A 60-liter mixture of milk and water contains milk and water in the ratio 3 : 2. How much water should be added to the mixture so that the ratio of milk to water becomes 1 : 1?",
+    "question_hi": "दूध और पानी के 60 लीटर मिश्रण में दूध और पानी का अनुपात 3 : 2 है। मिश्रण में कितना पानी मिलाया जाना चाहिए ताकि दूध और पानी का अनुपात 1 : 1 हो जाए?",
+    "image": null,
+    "options": {
+      "A": "10 liters",
+      "B": "12 liters",
+      "C": "15 liters",
+      "D": "18 liters"
+    },
+    "answer": "B",
+    "explanation": "Initially: Milk = (3/5)×60 = 36 L, Water = 24 L. To make ratio 1:1, Water must equal Milk (36 L). Water to add = 36 - 24 = 12 liters."
+  },
+  {
+    "id": "APT_S02_Q16",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Wrong Entry Correction",
+    "difficulty": "Easy",
+    "question_en": "The average marks of 20 students were calculated as 68. Later, it was found that the marks of one student were wrongly read as 42 instead of 82. Find the correct average.",
+    "question_hi": "20 छात्रों के औसत अंक 68 परिकलित किए गए थे। बाद में, यह पाया गया कि एक छात्र के अंक गलती से 82 के स्थान पर 42 पढ़ लिए गए थे। सही औसत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "69",
+      "B": "70",
+      "C": "71",
+      "D": "72"
+    },
+    "answer": "B",
+    "explanation": "Net increase in sum = 82 - 42 = +40. Increase in average = 40 / 20 = +2. Correct average = 68 + 2 = 70."
+  },
+  {
+    "id": "APT_S02_Q17",
+    "subject": "Aptitude",
+    "topic": "Partnership",
+    "sub_topic": "Profit Ratio Given to Find Investment Ratio",
+    "difficulty": "Moderate",
+    "question_en": "A and B entered into a partnership. A invested for 8 months and B invested for 10 months. If they shared the profit at the end of the business in the ratio 4 : 5, what is the ratio of their investments?",
+    "question_hi": "A और B ने एक साझेदारी की। A ने 8 महीने के लिए और B ने 10 महीने के लिए निवेश किया। यदि उन्होंने व्यवसाय के अंत में 4 : 5 के अनुपात में लाभ साझा किया, तो उनके निवेश का अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "1 : 1",
+      "B": "2 : 3",
+      "C": "4 : 5",
+      "D": "5 : 4"
+    },
+    "answer": "A",
+    "explanation": "Investment ratio = (Profit_A / Time_A) : (Profit_B / Time_B) = (4/8) : (5/10) = 1/2 : 1/2 = 1 : 1."
+  },
+  {
+    "id": "APT_S02_Q18",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Efficiency Ratio Based",
+    "difficulty": "Moderate",
+    "question_en": "A is 50% more efficient than B. If B alone can complete a task in 30 days, in how many days can A and B together complete the same task?",
+    "question_hi": "A, B से 50% अधिक कुशल है। यदि B अकेले किसी कार्य को 30 दिनों में पूरा कर सकता है, तो A और B मिलकर उसी कार्य को कितने दिनों में पूरा कर सकते हैं?",
+    "image": null,
+    "options": {
+      "A": "10 days",
+      "B": "12 days",
+      "C": "15 days",
+      "D": "18 days"
+    },
+    "answer": "B",
+    "explanation": "Efficiency ratio A : B = 150 : 100 = 3 : 2. Total work = B's efficiency × B's days = 2 × 30 = 60 units. Combined efficiency = 3 + 2 = 5 units/day. Days = 60 / 5 = 12 days."
+  },
+  {
+    "id": "APT_S02_Q19",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Leaving Work Before Completion",
+    "difficulty": "Hard",
+    "question_en": "X and Y can complete a piece of work in 18 days and 24 days respectively. They started working together, but X left 3 days before the completion of the work. In how many total days was the work completed?",
+    "question_hi": "X और Y किसी कार्य को क्रमशः 18 दिनों और 24 दिनों में पूरा कर सकते हैं। उन्होंने एक साथ काम करना शुरू किया, लेकिन X ने काम पूरा होने से 3 दिन पहले काम छोड़ दिया। कार्य कुल कितने दिनों में पूरा हुआ?",
+    "image": null,
+    "options": {
+      "A": "10 days",
+      "B": "12 days",
+      "C": "14 days",
+      "D": "15 days"
+    },
+    "answer": "B",
+    "explanation": "Total work = LCM(18, 24) = 72 units. X = 4 units/day, Y = 3 units/day. Add X's 3 days of work (4 × 3 = 12 units) to total work: 72 + 12 = 84 units. Total days = 84 / (4 + 3) = 84 / 7 = 12 days."
+  },
+  {
+    "id": "APT_S02_Q20",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Capacity of Tank via Leak Rate",
+    "difficulty": "Moderate",
+    "question_en": "A leak in the bottom of a tank can empty the full tank in 12 hours. An inlet pipe fills water at the rate of 4 liters per minute. When the tank is full, the inlet is opened and due to the leak, the tank is emptied in 20 hours. What is the capacity of the tank?",
+    "question_hi": "एक टंकी की तली में एक रिसाव भरी हुई टंकी को 12 घंटे में खाली कर सकता है। एक भरने वाला पाइप 4 लीटर प्रति मिनट की दर से पानी भरता है। जब टंकी भरी होती है, तो भरने वाला पाइप खोला जाता है और रिसाव के कारण टंकी 20 घंटे में खाली हो जाती है। टंकी की धारिता क्या है?",
+    "image": null,
+    "options": {
+      "A": "6,000 liters",
+      "B": "7,200 liters",
+      "C": "8,400 liters",
+      "D": "9,600 liters"
+    },
+    "answer": "B",
+    "explanation": "Inlet pipe filling time = (12 × 20) / (20 - 12) = 240 / 8 = 30 hours. Capacity = 30 hours × 60 min × 4 liters/min = 7,200 liters."
+  },
+  {
+    "id": "APT_S02_Q21",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Average Speed for Equal Distances",
+    "difficulty": "Easy",
+    "question_en": "A car travels from City A to City B at a speed of 40 km/h and returns from City B to City A at a speed of 60 km/h. What is the average speed of the car for the entire journey?",
+    "question_hi": "एक कार शहर A से शहर B तक 40 किमी/घंटा की चाल से जाती है और शहर B से शहर A तक 60 किमी/घंटा की चाल से वापस आती है। पूरी यात्रा के लिए कार की औसत चाल क्या है?",
+    "image": null,
+    "options": {
+      "A": "45 km/h",
+      "B": "48 km/h",
+      "C": "50 km/h",
+      "D": "52 km/h"
+    },
+    "answer": "B",
+    "explanation": "Average speed = (2 × S1 × S2) / (S1 + S2) = (2 × 40 × 60) / (40 + 60) = 4800 / 100 = 48 km/h."
+  },
+  {
+    "id": "APT_S02_Q22",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Thief and Police Relative Speed",
+    "difficulty": "Moderate",
+    "question_en": "A thief is spotted by a policeman from a distance of 200 meters. When the policeman starts chasing, the thief also starts running. If the speed of the thief is 10 km/h and that of the policeman is 12 km/h, how far will the thief have run before he is overtaken?",
+    "question_hi": "एक पुलिसकर्मी 200 मीटर की दूरी से एक चोर को देखता है। जब पुलिसकर्मी पीछा करना शुरू करता है, तो चोर भी भागने लगता है। यदि चोर की चाल 10 किमी/घंटा है और पुलिसकर्मी की चाल 12 किमी/घंटा है, तो पकड़े जाने से पहले चोर कितनी दूर भाग चुका होगा?",
+    "image": null,
+    "options": {
+      "A": "800 m",
+      "B": "900 m",
+      "C": "1,000 m",
+      "D": "1,200 m"
+    },
+    "answer": "C",
+    "explanation": "Relative speed = 12 - 10 = 2 km/h. Time to catch = 0.2 km / 2 km/h = 0.1 hours. Distance run by thief = 10 km/h × 0.1 h = 1 km = 1,000 meters."
+  },
+  {
+    "id": "APT_S02_Q23",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Equal Distance Upstream and Downstream",
+    "difficulty": "Moderate",
+    "question_en": "The speed of a boat in still water is 15 km/h and the rate of current is 3 km/h. Find the total time taken by the boat to go 36 km downstream and return to the starting point.",
+    "question_hi": "शांत जल में एक नाव की चाल 15 किमी/घंटा है और धारा की गति 3 किमी/घंटा है। नाव द्वारा धारा के अनुकूल 36 किमी जाने और प्रारंभिक बिंदु पर वापस आने में लिया गया कुल समय ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "4.5 hours",
+      "B": "5 hours",
+      "C": "5.5 hours",
+      "D": "6 hours"
+    },
+    "answer": "B",
+    "explanation": "Downstream speed = 15 + 3 = 18 km/h; time = 36/18 = 2 hours. Upstream speed = 15 - 3 = 12 km/h; time = 36/12 = 3 hours. Total time = 2 + 3 = 5 hours."
+  },
+  {
+    "id": "APT_S02_Q24",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Circle from Circumference",
+    "difficulty": "Moderate",
+    "question_en": "A wire bent in the form of a square of side 22 cm is rebent to form a circle. Find the area of the circle. (Take π = 22/7)",
+    "question_hi": "22 सेमी भुजा वाले एक वर्ग के रूप में मुड़े हुए तार को पुनः मोड़कर एक वृत्त बनाया जाता है। वृत्त का क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "484 cm²",
+      "B": "516 cm²",
+      "C": "616 cm²",
+      "D": "644 cm²"
+    },
+    "answer": "C",
+    "explanation": "Perimeter of square = 4 × 22 = 88 cm = Circumference of circle (2πr). 2 × (22/7) × r = 88 => r = 14 cm. Area = (22/7) × 14 × 14 = 616 cm²."
+  },
+  {
+    "id": "APT_S02_Q25",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Curved Surface Area of Cylinder",
+    "difficulty": "Moderate",
+    "question_en": "The ratio of the radius and height of a right circular cylinder is 2 : 3 and its volume is 1,293.6 cm³. Find the curved surface area of the cylinder. (Take π = 22/7)",
+    "question_hi": "एक लम्ब वृत्तीय बेलन की त्रिज्या और ऊँचाई का अनुपात 2 : 3 है और इसका आयतन 1,293.6 सेमी³ है। बेलन का वक्र पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "462.0 cm²",
+      "B": "384.4 cm²",
+      "C": "412.8 cm²",
+      "D": "440.0 cm²"
+    },
+    "answer": "A",
+    "explanation": "Let r = 2x, h = 3x. Volume = (22/7) × (2x)² × 3x = (264/7)x³ = 1293.6 => x³ = (1293.6 × 7)/264 = 34.3 => x = 3.5 cm. So r = 7 cm, h = 10.5 cm. CSA = 2πrh = 2 × (22/7) × 7 × 10.5 = 462.0 cm²."
+  },
+  {
+    "id": "APT_S02_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Linear Equations in Two Variables",
+    "difficulty": "Easy",
+    "question_en": "If 3x + 2y = 19 and 2x + 3y = 16, find the value of (x + y).",
+    "question_hi": "यदि 3x + 2y = 19 और 2x + 3y = 16 है, तो (x + y) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8"
+    },
+    "answer": "C",
+    "explanation": "Adding both equations: 5x + 5y = 35 => 5(x + y) = 35 => x + y = 7."
+  },
+  {
+    "id": "APT_S02_Q27",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Infinite Nested Square Roots",
+    "difficulty": "Hard",
+    "question_en": "Find the value of: √[42 + √(42 + √(42 + ... ∞))] ÷ √[20 - √(20 - √(20 - ... ∞))]",
+    "question_hi": "मान ज्ञात कीजिए: √[42 + √(42 + √(42 + ... ∞))] ÷ √[20 - √(20 - √(20 - ... ∞))]",
+    "image": null,
+    "options": {
+      "A": "7/5",
+      "B": "7/4",
+      "C": "3/2",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "42 = 7 × 6 (with '+' sign, larger factor = 7). 20 = 5 × 4 (with '-' sign, smaller factor = 4). Required value = 7 / 4."
+  },
+  {
+    "id": "APT_S02_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Bar Graph DI - Difference & Total",
+    "difficulty": "Easy",
+    "question_en": "Study the bar graph showing the number of books sold (in hundreds) by five stores P, Q, R, S, and T, and answer the question: What is the difference between the total number of books sold by Stores Q and S together and that by Stores P and T together?",
+    "question_hi": "पाँच दुकानों P, Q, R, S और T द्वारा बेची गई पुस्तकों की संख्या (सैकड़ों में) दर्शाने वाले दंड आरेख (बार ग्राफ) का अध्ययन करें और प्रश्न का उत्तर दें: दुकान Q और S द्वारा मिलाकर बेची गई पुस्तकों की कुल संख्या तथा दुकान P और T द्वारा मिलाकर बेची गई पुस्तकों की कुल संख्या के बीच कितना अंतर है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_02/APT_S02_Q28.svg",
+    "options": {
+      "A": "4,500",
+      "B": "5,000",
+      "C": "5,500",
+      "D": "6,000"
+    },
+    "answer": "C",
+    "explanation": "Books sold by Q + S = (70 + 80) × 100 = 15,000. Books sold by P + T = (45 + 50) × 100 = 9,500. Difference = 15,000 - 9,500 = 5,500.",
+    "imagePrompt": "Clean, high-resolution educational bar chart on a pure white background showing 'Number of Books Sold (in Hundreds) by Five Stores (P, Q, R, S, T)'. X-axis labeled 'Book Stores' with categories: Store P, Store Q, Store R, Store S, Store T. Y-axis labeled 'Books Sold (in Hundreds)' ranging from 0 to 100 with gridlines at intervals of 20. Vertical blue bars with exact data labels printed clearly on top of each bar: Store P = 45, Store Q = 70, Store R = 55, Store S = 80, Store T = 50. Minimalist, crisp flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S02_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Bar Graph DI - Percentage More/Less",
+    "difficulty": "Moderate",
+    "question_en": "Based on the bar graph showing books sold (in hundreds) by five stores (P=45, Q=70, R=55, S=80, T=50), the number of books sold by Store S is what percentage more than the number of books sold by Store T?",
+    "question_hi": "पाँच दुकानों (P=45, Q=70, R=55, S=80, T=50) द्वारा बेची गई पुस्तकों (सैकड़ों में) को दर्शाने वाले दंड आरेख के आधार पर, दुकान S द्वारा बेची गई पुस्तकों की संख्या दुकान T द्वारा बेची गई पुस्तकों की संख्या से कितने प्रतिशत अधिक है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_02/APT_S02_Q28.svg",
+    "options": {
+      "A": "30%",
+      "B": "45%",
+      "C": "50%",
+      "D": "60%"
+    },
+    "answer": "D",
+    "explanation": "Store S = 80 hundred, Store T = 50 hundred. Percentage more = [(80 - 50) / 50] × 100 = (30 / 50) × 100 = 60%.",
+    "imagePrompt": "Clean, high-resolution educational bar chart on a pure white background showing 'Number of Books Sold (in Hundreds) by Five Stores (P, Q, R, S, T)'. X-axis labeled 'Book Stores' with categories: Store P, Store Q, Store R, Store S, Store T. Y-axis labeled 'Books Sold (in Hundreds)' ranging from 0 to 100 with gridlines at intervals of 20. Vertical blue bars with exact data labels printed clearly on top of each bar: Store P = 45, Store Q = 70, Store R = 55, Store S = 80, Store T = 50. Minimalist, crisp flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S02_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Bar Graph DI - Average",
+    "difficulty": "Moderate",
+    "question_en": "Based on the bar graph showing books sold (in hundreds) by five stores (P=45, Q=70, R=55, S=80, T=50), what is the average number of books sold across all five stores?",
+    "question_hi": "पाँच दुकानों (P=45, Q=70, R=55, S=80, T=50) द्वारा बेची गई पुस्तकों (सैकड़ों में) को दर्शाने वाले दंड आरेख के आधार पर, सभी पाँच दुकानों में बेची गई पुस्तकों की औसत संख्या क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_02/APT_S02_Q28.svg",
+    "options": {
+      "A": "5,800",
+      "B": "6,000",
+      "C": "6,200",
+      "D": "6,500"
+    },
+    "answer": "B",
+    "explanation": "Total books sold = (45 + 70 + 55 + 80 + 50) × 100 = 300 × 100 = 30,000. Average = 30,000 / 5 = 6,000.",
+    "imagePrompt": "Clean, high-resolution educational bar chart on a pure white background showing 'Number of Books Sold (in Hundreds) by Five Stores (P, Q, R, S, T)'. X-axis labeled 'Book Stores' with categories: Store P, Store Q, Store R, Store S, Store T. Y-axis labeled 'Books Sold (in Hundreds)' ranging from 0 to 100 with gridlines at intervals of 20. Vertical blue bars with exact data labels printed clearly on top of each bar: Store P = 45, Store Q = 70, Store R = 55, Store S = 80, Store T = 50. Minimalist, crisp flat vector style suitable for competitive exam Data Interpretation."
+  }
+]

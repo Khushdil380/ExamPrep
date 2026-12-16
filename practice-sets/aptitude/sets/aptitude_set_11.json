@@ -1,0 +1,542 @@
+[
+  {
+    "id": "APT_S11_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Sum of Two Numbers, LCM & HCF Given -> Sum of Reciprocals",
+    "difficulty": "Easy",
+    "question_en": "The sum of two numbers is 45, and their HCF and LCM are 3 and 168 respectively. Find the sum of the reciprocals of the two numbers.",
+    "question_hi": "दो संख्याओं का योग 45 है, और उनका म.स. (HCF) और ल.स. (LCM) क्रमशः 3 और 168 है। दोनों संख्याओं के व्युत्क्रमों (reciprocals) का योग ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "5/56",
+      "B": "3/56",
+      "C": "5/168",
+      "D": "15/168"
+    },
+    "answer": "A",
+    "explanation": "1/a + 1/b = (a + b) / (a × b) = Sum / (HCF × LCM) = 45 / (3 × 168) = 15 / 168 = 5 / 56."
+  },
+  {
+    "id": "APT_S11_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Remainder When Successively Divided by Two Divisors",
+    "difficulty": "Moderate",
+    "question_en": "A number when successively divided by 5 and 7 leaves remainders 3 and 4 respectively. What will be the remainder when the same number is divided by 35?",
+    "question_hi": "एक संख्या को क्रमिक रूप से 5 और 7 से विभाजित करने पर क्रमशः 3 और 4 शेष बचता है। उसी संख्या को 35 से विभाजित करने पर शेषफल क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "19",
+      "B": "23",
+      "C": "27",
+      "D": "31"
+    },
+    "answer": "B",
+    "explanation": "Smallest such number N = (d1 × r2) + r1 = (5 × 4) + 3 = 23. When 23 is divided by 35, remainder = 23."
+  },
+  {
+    "id": "APT_S11_Q03",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Examination Aggregate & Subject-Wise Required Percentage",
+    "difficulty": "Moderate",
+    "question_en": "In an examination of 3 papers each of 100 marks, a candidate gets 62% in the first paper and 70% in the second paper. How much percentage must he score in the third paper to achieve an overall aggregate of 72%?",
+    "question_hi": "100-100 अंकों के 3 प्रश्नपत्रों की एक परीक्षा में, एक उम्मीदवार पहले प्रश्नपत्र में 62% और दूसरे प्रश्नपत्र में 70% अंक प्राप्त करता है। कुल मिलाकर 72% का औसत (aggregate) प्राप्त करने के लिए उसे तीसरे प्रश्नपत्र में कितने प्रतिशत अंक प्राप्त करने होंगे?",
+    "image": null,
+    "options": {
+      "A": "80%",
+      "B": "82%",
+      "C": "84%",
+      "D": "86%"
+    },
+    "answer": "C",
+    "explanation": "Total marks required = 72% of 300 = 216. Marks in first two papers = 62 + 70 = 132. Marks needed in 3rd paper = 216 - 132 = 84 (i.e., 84%)."
+  },
+  {
+    "id": "APT_S11_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage of Votes in Three-Candidate Election",
+    "difficulty": "Moderate",
+    "question_en": "In a college election contested by three candidates, the winning candidate got 54% of the total votes and the candidate who came third got 16% of the total votes. If the winner defeated the runner-up (second candidate) by 1,200 votes, find the total number of votes polled.",
+    "question_hi": "तीन उम्मीदवारों द्वारा लड़े गए एक कॉलेज चुनाव में, विजयी उम्मीदवार को कुल वोटों का 54% प्राप्त हुआ और तीसरे स्थान पर रहने वाले उम्मीदवार को कुल वोटों का 16% प्राप्त हुआ। यदि विजेता ने उपविजेता (दूसरे उम्मीदवार) को 1,200 वोटों से हराया, तो डाले गए कुल वोटों की संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "4,500",
+      "B": "5,000",
+      "C": "5,500",
+      "D": "6,000"
+    },
+    "answer": "B",
+    "explanation": "Runner-up % = 100% - (54% + 16%) = 30%. Margin between winner and runner-up = 54% - 30% = 24% of total votes = 1,200 => Total votes = (1200 / 24) × 100 = 5,000."
+  },
+  {
+    "id": "APT_S11_Q05",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Coins of Different Denominations in a Bag",
+    "difficulty": "Moderate",
+    "question_en": "A bag contains ₹1, 50-paise, and 25-paise coins in the ratio 5 : 6 : 8. If the total amount in the bag is ₹420, find the number of 50-paise coins.",
+    "question_hi": "एक थैले में ₹1, 50-पैसे और 25-पैसे के सिक्के 5 : 6 : 8 के अनुपात में हैं। यदि थैले में कुल राशि ₹420 है, तो 50-पैसे के सिक्कों की संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "210",
+      "B": "240",
+      "C": "252",
+      "D": "280"
+    },
+    "answer": "C",
+    "explanation": "Value ratio = (5 × 1) : (6 × 0.50) : (8 × 0.25) = 5 : 3 : 2 (Total = 10 units). 10 units = ₹420 => 1 unit = ₹42. Value of 50-paise coins = 3 × 42 = ₹126. Number of 50-paise coins = 126 × 2 = 252."
+  },
+  {
+    "id": "APT_S11_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Mean Proportional & Third Proportional Relation",
+    "difficulty": "Easy",
+    "question_en": "Find the ratio of the mean proportional between 9 and 16 to the third proportional to 6 and 12.",
+    "question_hi": "9 और 16 के मध्यानुपाती (mean proportional) का 6 और 12 के तृतीयानुपाती (third proportional) से अनुपात ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "1 : 2",
+      "B": "2 : 3",
+      "C": "3 : 4",
+      "D": "3 : 8"
+    },
+    "answer": "A",
+    "explanation": "Mean proportional = √(9 × 16) = 12. Third proportional = 12² / 6 = 144 / 6 = 24. Ratio = 12 : 24 = 1 : 2."
+  },
+  {
+    "id": "APT_S11_Q07",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Successive Discounts vs Single Discount Difference in Rupees",
+    "difficulty": "Easy",
+    "question_en": "Find the difference between a single discount of 30% and two successive discounts of 20% and 10% on a bill of ₹10,000.",
+    "question_hi": "₹10,000 के बिल पर 30% की एकल छूट और 20% तथा 10% की दो क्रमिक छूटों के बीच का अंतर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹100",
+      "B": "₹150",
+      "C": "₹200",
+      "D": "₹250"
+    },
+    "answer": "C",
+    "explanation": "Equivalent of 20% and 10% = 20 + 10 - (200/100) = 28%. Difference = 30% - 28% = 2% of 10,000 = ₹200."
+  },
+  {
+    "id": "APT_S11_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Selling Part of Consignment at Profit & Rest at Loss for Overall Target",
+    "difficulty": "Hard",
+    "question_en": "A fruit vendor purchased 80 kg of apples at ₹50 per kg. He sold 30 kg at a profit of 20%. At what price per kg should he sell the remaining apples to make an overall profit of 25% on the entire transaction?",
+    "question_hi": "एक फल विक्रेता ने ₹50 प्रति किग्रा की दर से 80 किग्रा सेब खरीदे। उसने 30 किग्रा सेब 20% के लाभ पर बेच दिए। पूरे सौदे पर कुल 25% का लाभ कमाने के लिए उसे शेष सेब किस कीमत पर प्रति किग्रा बेचने चाहिए?",
+    "image": null,
+    "options": {
+      "A": "₹62",
+      "B": "₹64",
+      "C": "₹65",
+      "D": "₹68"
+    },
+    "answer": "B",
+    "explanation": "Total CP = 80 × 50 = ₹4,000. Target Total SP (25% profit) = 4,000 × 1.25 = ₹5,000. SP of first 30 kg = 30 × (50 × 1.20) = 30 × 60 = ₹1,800. Remaining SP needed for 50 kg = 5,000 - 1,800 = ₹3,200. Rate per kg = 3,200 / 50 = ₹64/kg."
+  },
+  {
+    "id": "APT_S11_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "CP and SP Both Reduced by Same Amount (Profit % Changes)",
+    "difficulty": "Hard",
+    "question_en": "An article is sold at a profit of 20%. If both the cost price and the selling price are reduced by ₹200, the profit percentage becomes 25%. Find the original cost price of the article.",
+    "question_hi": "एक वस्तु को 20% के लाभ पर बेचा जाता है। यदि क्रय मूल्य और विक्रय मूल्य दोनों में ₹200 की कमी कर दी जाए, तो लाभ प्रतिशत 25% हो जाता है। वस्तु का मूल क्रय मूल्य ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹800",
+      "B": "₹900",
+      "C": "₹1,000",
+      "D": "₹1,200"
+    },
+    "answer": "C",
+    "explanation": "Initial CP : SP = 5 : 6 (diff = 1). New CP : SP = 4 : 5 (diff = 1). Since difference is already equal (1 unit), reduction in CP = 5 - 4 = 1 unit = ₹200. Original CP = 5 × 200 = ₹1,000."
+  },
+  {
+    "id": "APT_S11_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Sum Becomes N1 Times in T1 Years, How Many Years for N2 Times",
+    "difficulty": "Easy",
+    "question_en": "A sum of money doubles itself in 8 years at simple interest. In how many years will it become 4 times itself at the same rate of simple interest?",
+    "question_hi": "साधारण ब्याज पर एक धनराशि 8 वर्षों में स्वयं की दोगुनी हो जाती है। समान साधारण ब्याज दर पर यह कितने वर्षों में स्वयं की 4 गुना हो जाएगी?",
+    "image": null,
+    "options": {
+      "A": "16 years",
+      "B": "20 years",
+      "C": "24 years",
+      "D": "32 years"
+    },
+    "answer": "C",
+    "explanation": "T2 / T1 = (N2 - 1) / (N1 - 1) => T2 / 8 = (4 - 1) / (2 - 1) = 3 / 1 => T2 = 24 years."
+  },
+  {
+    "id": "APT_S11_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "8-Monthly Compounding of Interest",
+    "difficulty": "Moderate",
+    "question_en": "Find the compound interest on ₹15,625 at 12% per annum for 2 years, if the interest is compounded 8-monthly.",
+    "question_hi": "₹15,625 पर 12% वार्षिक दर से 2 वर्षों के लिए चक्रवृद्धि ब्याज ज्ञात कीजिए, यदि ब्याज 8-मासिक (8-monthly) संयोजित होता है।",
+    "image": null,
+    "options": {
+      "A": "₹3,952",
+      "B": "₹4,058",
+      "C": "₹4,152",
+      "D": "₹4,256"
+    },
+    "answer": "B",
+    "explanation": "8-monthly rate = 12% × (8/12) = 8%. Number of 8-month periods in 24 months = 3. Amount = 15,625 × (27/25)³ = 15,625 × (19,683 / 15,625) = ₹19,683. CI = 19,683 - 15,625 = ₹4,058."
+  },
+  {
+    "id": "APT_S11_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Mixing Three Varieties / Weighted Average Price",
+    "difficulty": "Moderate",
+    "question_en": "Three varieties of rice costing ₹40/kg, ₹50/kg, and ₹70/kg are mixed in the ratio 2 : 3 : 1 respectively. What is the cost price per kg of the resulting mixture?",
+    "question_hi": "₹40/किग्रा, ₹50/किग्रा और ₹70/किग्रा मूल्य वाले तीन प्रकार के चावल को क्रमशः 2 : 3 : 1 के अनुपात में मिलाया जाता है। परिणामी मिश्रण का प्रति किग्रा क्रय मूल्य क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹48",
+      "B": "₹50",
+      "C": "₹52",
+      "D": "₹55"
+    },
+    "answer": "B",
+    "explanation": "Average CP = [(40 × 2) + (50 × 3) + (70 × 1)] / (2 + 3 + 1) = (80 + 150 + 70) / 6 = 300 / 6 = ₹50/kg."
+  },
+  {
+    "id": "APT_S11_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average Age of Teacher Included in Class",
+    "difficulty": "Easy",
+    "question_en": "The average age of 29 students in a class is 15 years. When the class teacher's age is included, the average age increases by 1 year. What is the age of the class teacher?",
+    "question_hi": "एक कक्षा के 29 छात्रों की औसत आयु 15 वर्ष है। जब कक्षा शिक्षक की आयु को भी शामिल कर लिया जाता है, तो औसत आयु 1 वर्ष बढ़ जाती है। कक्षा शिक्षक की आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "42 years",
+      "B": "44 years",
+      "C": "45 years",
+      "D": "46 years"
+    },
+    "answer": "C",
+    "explanation": "Teacher's age = New average + (Old count × Increase in avg) = 16 + (29 × 1) = 45 years."
+  },
+  {
+    "id": "APT_S11_Q14",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average of Remaining Numbers After Excluding Extremes",
+    "difficulty": "Moderate",
+    "question_en": "The average of 9 observations is 42. If the average of the first 4 observations is 38 and the average of the last 4 observations is 45, find the 5th observation.",
+    "question_hi": "9 प्रेक्षणों (observations) का औसत 42 है। यदि पहले 4 प्रेक्षणों का औसत 38 है और अंतिम 4 प्रेक्षणों का औसत 45 है, तो 5वाँ प्रेक्षण ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "44",
+      "B": "46",
+      "C": "48",
+      "D": "50"
+    },
+    "answer": "B",
+    "explanation": "5th observation = (9 × 42) - [(4 × 38) + (4 × 45)] = 378 - (152 + 180) = 378 - 332 = 46."
+  },
+  {
+    "id": "APT_S11_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Two Groups Working Different Hours Per Day (M1 D1 H1 = M2 D2 H2)",
+    "difficulty": "Easy",
+    "question_en": "If 18 workers working 8 hours a day can build a wall in 15 days, how many workers working 6 hours a day will be required to build the same wall in 12 days?",
+    "question_hi": "यदि 18 श्रमिक प्रतिदिन 8 घंटे कार्य करके 15 दिनों में एक दीवार बना सकते हैं, तो प्रतिदिन 6 घंटे कार्य करके 12 दिनों में उसी दीवार को बनाने के लिए कितने श्रमिकों की आवश्यकता होगी?",
+    "image": null,
+    "options": {
+      "A": "24",
+      "B": "28",
+      "C": "30",
+      "D": "32"
+    },
+    "answer": "C",
+    "explanation": "M1 × D1 × H1 = M2 × D2 × H2 => 18 × 15 × 8 = M2 × 12 × 6 => M2 = (18 × 15 × 8) / 72 = 30 workers."
+  },
+  {
+    "id": "APT_S11_Q16",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Three Workers Starting Together, Leaving One by One",
+    "difficulty": "Moderate",
+    "question_en": "A, B, and C can do a piece of work in 10, 12, and 15 days respectively. They all start working together, but A leaves after 2 days and B leaves 3 days before the completion of the work. In how many days was the total work completed?",
+    "question_hi": "A, B और C किसी कार्य को क्रमशः 10, 12 और 15 दिनों में कर सकते हैं। वे सभी एक साथ काम करना शुरू करते हैं, लेकिन A 2 दिन बाद काम छोड़ देता है और B काम पूरा होने से 3 दिन पहले काम छोड़ देता है। कुल कार्य कितने दिनों में पूरा हुआ?",
+    "image": null,
+    "options": {
+      "A": "6 days",
+      "B": "7 days",
+      "C": "8 days",
+      "D": "9 days"
+    },
+    "answer": "B",
+    "explanation": "Total work = LCM(10, 12, 15) = 60 units. A = 6/day, B = 5/day, C = 4/day. Subtract A's 2 days work (12 units) and add B's last 3 days work (15 units): Net work for (B+C) = 60 - 12 + 15 = 63 units. Combined (B+C) = 5 + 4 = 9 units/day. Total days = 63 / 9 = 7 days."
+  },
+  {
+    "id": "APT_S11_Q17",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Two Filling Pipes + One Emptying Pipe Opened in Alternate Hours",
+    "difficulty": "Hard",
+    "question_en": "Pipe A can fill a tank in 4 hours, Pipe B can fill it in 6 hours, and Pipe C can empty the full tank in 3 hours. If they are opened one by one for 1 hour each in the sequence A, B, C starting with A, in how many hours will the tank be completely filled?",
+    "question_hi": "पाइप A एक टंकी को 4 घंटे में भर सकता है, पाइप B इसे 6 घंटे में भर सकता है, और पाइप C भरी हुई टंकी को 3 घंटे में खाली कर सकता है। यदि उन्हें A से शुरू करते हुए A, B, C के क्रम में प्रत्येक को 1-1 घंटे के लिए बारी-बारी से खोला जाए, तो टंकी कितने घंटे में पूरी तरह भर जाएगी?",
+    "image": null,
+    "options": {
+      "A": "20 hours",
+      "B": "21 hours",
+      "C": "23 hours",
+      "D": "24 hours"
+    },
+    "answer": "C",
+    "explanation": "Capacity = LCM(4, 6, 3) = 12 units. A = +3, B = +2, C = -4. In 1 cycle of 3 hours = 3 + 2 - 4 = +1 unit. Save last 5 units (A + B = 3 + 2 = 5) for the final 2 hours. First 7 units take 7 × 3 = 21 hours. In 22nd hour, A fills 3 units (total 10), and in 23rd hour B fills 2 units (total 12). Total time = 23 hours."
+  },
+  {
+    "id": "APT_S11_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Late & Early Arrival Time Difference Formula",
+    "difficulty": "Moderate",
+    "question_en": "If a student walks to school at 4 km/h, he reaches 15 minutes late. If he walks at 6 km/h, he reaches 10 minutes early. Find the distance between his house and school.",
+    "question_hi": "यदि एक छात्र 4 किमी/घंटा की चाल से स्कूल जाता है, तो वह 15 मिनट देरी से पहुँचता है। यदि वह 6 किमी/घंटा की चाल से जाता है, तो वह 10 मिनट पहले पहुँच जाता है। उसके घर और स्कूल के बीच की दूरी ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "4 km",
+      "B": "5 km",
+      "C": "6 km",
+      "D": "7.5 km"
+    },
+    "answer": "B",
+    "explanation": "Distance = [(S1 × S2) / (S2 - S1)] × ΔTime = [(4 × 6) / (6 - 4)] × [(15 + 10) / 60] = (24 / 2) × (25 / 60) = 12 × (5 / 12) = 5 km."
+  },
+  {
+    "id": "APT_S11_Q19",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Crossing a Standing Man vs Tunnel",
+    "difficulty": "Moderate",
+    "question_en": "A train running at 72 km/h crosses a tunnel in 35 seconds. If the length of the train is 250 meters, what is the length of the tunnel?",
+    "question_hi": "72 किमी/घंटा की गति से चल रही एक ट्रेन 35 सेकंड में एक सुरंग को पार करती है। यदि ट्रेन की लंबाई 250 मीटर है, तो सुरंग की लंबाई क्या है?",
+    "image": null,
+    "options": {
+      "A": "400 m",
+      "B": "450 m",
+      "C": "500 m",
+      "D": "550 m"
+    },
+    "answer": "B",
+    "explanation": "Speed = 72 × (5/18) = 20 m/s. Total distance covered = 20 × 35 = 700 m. Length of tunnel = 700 - 250 = 450 m."
+  },
+  {
+    "id": "APT_S11_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Pathway Inside a Rectangular Garden",
+    "difficulty": "Moderate",
+    "question_en": "A rectangular park is 45 m long and 30 m wide. A path 2.5 m wide is constructed inside the park along its boundary. Find the area of the path.",
+    "question_hi": "एक आयताकार पार्क 45 मीटर लंबा और 30 मीटर चौड़ा है। पार्क के अंदर इसकी सीमा के साथ 2.5 मीटर चौड़ा एक रास्ता बनाया गया है। रास्ते का क्षेत्रफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "325 m²",
+      "B": "350 m²",
+      "C": "375 m²",
+      "D": "400 m²"
+    },
+    "answer": "B",
+    "explanation": "Area of inside path = 2w(l + b - 2w) = 2 × 2.5 × (45 + 30 - 5) = 5 × 70 = 350 m²."
+  },
+  {
+    "id": "APT_S11_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Perimeter & Area of Semicircular Protractor",
+    "difficulty": "Moderate",
+    "question_en": "The perimeter of a semicircular protractor is 36 cm. Find its area. (Take π = 22/7)",
+    "question_hi": "एक अर्धवृत्ताकार चाँदे (semicircular protractor) का परिमाप 36 सेमी है। इसका क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "66 cm²",
+      "B": "77 cm²",
+      "C": "88 cm²",
+      "D": "154 cm²"
+    },
+    "answer": "B",
+    "explanation": "Perimeter of semicircle = r(π + 2) = r(22/7 + 2) = (36/7)r = 36 => r = 7 cm. Area = (1/2)πr² = (1/2) × (22/7) × 7 × 7 = 77 cm²."
+  },
+  {
+    "id": "APT_S11_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Total Surface Area of Solid Cylinder",
+    "difficulty": "Easy",
+    "question_en": "The radius of the base of a solid cylinder is 7 cm and its height is 13 cm. Find its total surface area. (Take π = 22/7)",
+    "question_hi": "एक ठोस बेलन के आधार की त्रिज्या 7 सेमी है और इसकी ऊँचाई 13 सेमी है। इसका कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "748 cm²",
+      "B": "836 cm²",
+      "C": "880 cm²",
+      "D": "924 cm²"
+    },
+    "answer": "C",
+    "explanation": "TSA of cylinder = 2πr(r + h) = 2 × (22/7) × 7 × (7 + 13) = 44 × 20 = 880 cm²."
+  },
+  {
+    "id": "APT_S11_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Volume of Sphere from Surface Area",
+    "difficulty": "Moderate",
+    "question_en": "If the surface area of a solid sphere is 616 cm², find its volume. (Take π = 22/7)",
+    "question_hi": "यदि एक ठोस गोले का पृष्ठीय क्षेत्रफल 616 सेमी² है, तो इसका आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "1,346.67 cm³",
+      "B": "1,437.33 cm³",
+      "C": "1,524.50 cm³",
+      "D": "1,612.00 cm³"
+    },
+    "answer": "B",
+    "explanation": "4πr² = 616 => 4 × (22/7) × r² = 616 => r² = 49 => r = 7 cm. Volume = (4/3)πr³ = (4/3) × (22/7) × 343 = 4312 / 3 = 1,437.33 cm³."
+  },
+  {
+    "id": "APT_S11_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding (x³ - 1/x³) from (x - 1/x)",
+    "difficulty": "Easy",
+    "question_en": "If x - 1/x = 4, find the value of x³ - 1/x³.",
+    "question_hi": "यदि x - 1/x = 4 है, तो x³ - 1/x³ का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "52",
+      "B": "64",
+      "C": "76",
+      "D": "80"
+    },
+    "answer": "C",
+    "explanation": "x³ - 1/x³ = (x - 1/x)³ + 3(x - 1/x) = 4³ + 3(4) = 64 + 12 = 76."
+  },
+  {
+    "id": "APT_S11_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Factorization of Quadratic Polynomial & Finding Missing Coefficient",
+    "difficulty": "Moderate",
+    "question_en": "If (x - 3) is a factor of the quadratic expression 2x² + kx - 15, find the value of k.",
+    "question_hi": "यदि (x - 3) द्विघात व्यंजक 2x² + kx - 15 का एक गुणनखंड है, तो k का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "-2",
+      "B": "-1",
+      "C": "1",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "Substitute x = 3: 2(3)² + k(3) - 15 = 0 => 18 + 3k - 15 = 0 => 3k + 3 = 0 => k = -1."
+  },
+  {
+    "id": "APT_S11_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Negative & Fractional Surd Powers",
+    "difficulty": "Moderate",
+    "question_en": "Evaluate: (0.00032)^(3/5) + (0.0081)^(3/4)",
+    "question_hi": "मान ज्ञात कीजिए: (0.00032)^(3/5) + (0.0081)^(3/4)",
+    "image": null,
+    "options": {
+      "A": "0.025",
+      "B": "0.035",
+      "C": "0.045",
+      "D": "0.055"
+    },
+    "answer": "B",
+    "explanation": "(0.2⁵)^(3/5) + (0.3⁴)^(3/4) = (0.2)³ + (0.3)³ = 0.008 + 0.027 = 0.035."
+  },
+  {
+    "id": "APT_S11_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Pass Percentage Across Schools",
+    "difficulty": "Moderate",
+    "question_en": "Study the table showing the number of students appeared and passed in a Board Exam from four schools (P, Q, R, S) and answer the question: Which school has the highest pass percentage?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>School</th><th>Appeared</th><th>Passed</th></tr><tr><td>P</td><td>400</td><td>320</td></tr><tr><td>Q</td><td>500</td><td>425</td></tr><tr><td>R</td><td>600</td><td>480</td></tr><tr><td>S</td><td>450</td><td>360</td></tr></table>",
+    "question_hi": "चार स्कूलों (P, Q, R, S) से बोर्ड परीक्षा में उपस्थित और उत्तीर्ण छात्रों की संख्या दर्शाने वाली तालिका का अध्ययन करें और प्रश्न का उत्तर दें: किस स्कूल का उत्तीर्ण प्रतिशत सबसे अधिक है?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>स्कूल</th><th>उपस्थित</th><th>उत्तीर्ण</th></tr><tr><td>P</td><td>400</td><td>320</td></tr><tr><td>Q</td><td>500</td><td>425</td></tr><tr><td>R</td><td>600</td><td>480</td></tr><tr><td>S</td><td>450</td><td>360</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "School P",
+      "B": "School Q",
+      "C": "School R",
+      "D": "School S"
+    },
+    "answer": "B",
+    "explanation": "Pass %: P = (320/400)×100 = 80%; Q = (425/500)×100 = 85%; R = (480/600)×100 = 80%; S = (360/450)×100 = 80%. Highest is School Q (85%)."
+  },
+  {
+    "id": "APT_S11_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Total Failed Students",
+    "difficulty": "Easy",
+    "question_en": "Based on the table below, what is the total number of students who failed across all four schools together?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>School</th><th>Appeared</th><th>Passed</th></tr><tr><td>P</td><td>400</td><td>320</td></tr><tr><td>Q</td><td>500</td><td>425</td></tr><tr><td>R</td><td>600</td><td>480</td></tr><tr><td>S</td><td>450</td><td>360</td></tr></table>",
+    "question_hi": "नीचे दी गई तालिका के आधार पर, सभी चार स्कूलों में मिलाकर अनुत्तीर्ण (failed) होने वाले छात्रों की कुल संख्या क्या है?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>स्कूल</th><th>उपस्थित</th><th>उत्तीर्ण</th></tr><tr><td>P</td><td>400</td><td>320</td></tr><tr><td>Q</td><td>500</td><td>425</td></tr><tr><td>R</td><td>600</td><td>480</td></tr><tr><td>S</td><td>450</td><td>360</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "345",
+      "B": "355",
+      "C": "365",
+      "D": "375"
+    },
+    "answer": "C",
+    "explanation": "Failed = Appeared - Passed: P = 80, Q = 75, R = 120, S = 90. Total failed = 80 + 75 + 120 + 90 = 365."
+  },
+  {
+    "id": "APT_S11_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Ratio of Passed to Failed in Specific Schools",
+    "difficulty": "Moderate",
+    "question_en": "Based on the table below, find the ratio of the number of passed students from School Q and S together to the number of failed students from School P and R together.<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>School</th><th>Appeared</th><th>Passed</th></tr><tr><td>P</td><td>400</td><td>320</td></tr><tr><td>Q</td><td>500</td><td>425</td></tr><tr><td>R</td><td>600</td><td>480</td></tr><tr><td>S</td><td>450</td><td>360</td></tr></table>",
+    "question_hi": "नीचे दी गई तालिका के आधार पर, स्कूल Q और S से मिलाकर उत्तीर्ण छात्रों की संख्या का स्कूल P और R से मिलाकर अनुत्तीर्ण छात्रों की संख्या से अनुपात ज्ञात कीजिए।<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>स्कूल</th><th>उपस्थित</th><th>उत्तीर्ण</th></tr><tr><td>P</td><td>400</td><td>320</td></tr><tr><td>Q</td><td>500</td><td>425</td></tr><tr><td>R</td><td>600</td><td>480</td></tr><tr><td>S</td><td>450</td><td>360</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "153 : 40",
+      "B": "157 : 40",
+      "C": "161 : 40",
+      "D": "165 : 40"
+    },
+    "answer": "B",
+    "explanation": "Passed (Q + S) = 425 + 360 = 785. Failed (P + R) = 80 + 120 = 200. Ratio = 785 : 200 = 157 : 40."
+  },
+  {
+    "id": "APT_S11_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Overall Pass Percentage",
+    "difficulty": "Moderate",
+    "question_en": "Based on the table below, what is the overall pass percentage of all four schools combined?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>School</th><th>Appeared</th><th>Passed</th></tr><tr><td>P</td><td>400</td><td>320</td></tr><tr><td>Q</td><td>500</td><td>425</td></tr><tr><td>R</td><td>600</td><td>480</td></tr><tr><td>S</td><td>450</td><td>360</td></tr></table>",
+    "question_hi": "नीचे दी गई तालिका के आधार पर, सभी चार स्कूलों को मिलाकर कुल उत्तीर्ण प्रतिशत क्या है?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>स्कूल</th><th>उपस्थित</th><th>उत्तीर्ण</th></tr><tr><td>P</td><td>400</td><td>320</td></tr><tr><td>Q</td><td>500</td><td>425</td></tr><tr><td>R</td><td>600</td><td>480</td></tr><tr><td>S</td><td>450</td><td>360</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "80.50%",
+      "B": "81.28%",
+      "C": "82.15%",
+      "D": "83.00%"
+    },
+    "answer": "B",
+    "explanation": "Total Appeared = 400 + 500 + 600 + 450 = 1,950. Total Passed = 320 + 425 + 480 + 360 = 1,585. Overall Pass % = (1585 / 1950) × 100 = 81.28%."
+  }
+]

@@ -1,0 +1,546 @@
+[
+  {
+    "id": "APT_S19_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Sum of First N Odd Natural Numbers & Square Pattern",
+    "difficulty": "Easy",
+    "question_en": "What is the sum of the first 25 odd natural numbers?",
+    "question_hi": "प्रथम 25 विषम प्राकृत संख्याओं (odd natural numbers) का योग क्या है?",
+    "image": null,
+    "options": {
+      "A": "525",
+      "B": "600",
+      "C": "625",
+      "D": "650"
+    },
+    "answer": "C",
+    "explanation": "Sum of first n odd natural numbers = n² = 25² = 625."
+  },
+  {
+    "id": "APT_S19_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Product of Two Numbers — HCF Given, Finding Number of Possible Pairs",
+    "difficulty": "Hard",
+    "question_en": "The product of two positive integers is 2,160 and their HCF is 12. How many such unordered pairs of numbers are possible?",
+    "question_hi": "दो धनात्मक पूर्णांकों का गुणनफल 2,160 है और उनका म.स. (HCF) 12 है। ऐसी संख्याओं के कितने अव्यवस्थित जोड़े (pairs) संभव हैं?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "Let numbers be 12a and 12b where HCF(a, b) = 1. (12a)(12b) = 2,160 => 144ab = 2,160 => ab = 15. Coprime factor pairs of 15 are (1, 15) and (3, 5). Thus, 2 pairs are possible."
+  },
+  {
+    "id": "APT_S19_Q03",
+    "subject": "Aptitude",
+    "topic": "Decimal",
+    "sub_topic": "Decimal Multiplication & Division Pattern Shift (Given a × b = c)",
+    "difficulty": "Easy",
+    "question_en": "If 268 × 74 = 19,832, what is the value of (1.9832 ÷ 0.0268)?",
+    "question_hi": "यदि 268 × 74 = 19,832 है, तो (1.9832 ÷ 0.0268) का मान क्या है?",
+    "image": null,
+    "options": {
+      "A": "0.74",
+      "B": "7.4",
+      "C": "74",
+      "D": "740"
+    },
+    "answer": "C",
+    "explanation": "1.9832 / 0.0268 = 19,832 / 268 = 74 (since both numerator and denominator have 4 decimal places)."
+  },
+  {
+    "id": "APT_S19_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage of Marks Scored vs Maximum Marks & Subject Weightage",
+    "difficulty": "Moderate",
+    "question_en": "In a competitive exam, Riya answered 75% of the first 80 questions correctly. What percentage of the remaining 40 questions must she answer correctly to achieve an overall score of 80% in the 120-question test?",
+    "question_hi": "एक प्रतियोगी परीक्षा में, रिया ने पहले 80 प्रश्नों में से 75% का सही उत्तर दिया। 120 प्रश्नों की परीक्षा में कुल 80% अंक प्राप्त करने के लिए उसे शेष 40 प्रश्नों में से कितने प्रतिशत का सही उत्तर देना होगा?",
+    "image": null,
+    "options": {
+      "A": "85%",
+      "B": "88%",
+      "C": "90%",
+      "D": "92%"
+    },
+    "answer": "C",
+    "explanation": "Total correct needed = 80% of 120 = 96. Correct in first 80 = 75% of 80 = 60. Needed in remaining 40 = 96 - 60 = 36. Required % = (36 / 40) × 100 = 90%."
+  },
+  {
+    "id": "APT_S19_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Successive Increase in Salary (Promotion + Annual Appraisal)",
+    "difficulty": "Easy",
+    "question_en": "An employee's salary was first increased by 15% upon promotion and then increased by 20% during the annual appraisal. What is the overall percentage increase in his salary?",
+    "question_hi": "एक कर्मचारी के वेतन में पदोन्नति पर पहले 15% की वृद्धि की गई और फिर वार्षिक मूल्यांकन के दौरान 20% की वृद्धि की गई। उसके वेतन में कुल कितने प्रतिशत की वृद्धि हुई है?",
+    "image": null,
+    "options": {
+      "A": "35%",
+      "B": "36%",
+      "C": "38%",
+      "D": "40%"
+    },
+    "answer": "C",
+    "explanation": "Overall % increase = 15 + 20 + (15 × 20)/100 = 35 + 3 = 38%."
+  },
+  {
+    "id": "APT_S19_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Ratio of Milk & Water When Contents of Two Equal Glasses Are Mixed",
+    "difficulty": "Moderate",
+    "question_en": "Two glasses of equal capacity are 1/3 and 1/4 full of milk respectively. They are then filled up completely with water and the contents of both glasses are poured into a large jug. What is the ratio of milk to water in the jug?",
+    "question_hi": "समान धारिता वाले दो गिलास क्रमशः 1/3 और 1/4 दूध से भरे हुए हैं। फिर उन्हें पानी से पूरी तरह भर दिया जाता है और दोनों गिलासों की सामग्री को एक बड़े जग में डाल दिया जाता है। जग में दूध और पानी का अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "7 : 12",
+      "B": "7 : 17",
+      "C": "5 : 19",
+      "D": "7 : 24"
+    },
+    "answer": "B",
+    "explanation": "Let each glass = 12 L. Glass 1: Milk = 4 L, Water = 8 L. Glass 2: Milk = 3 L, Water = 9 L. Total in jug: Milk = 4 + 3 = 7 L; Water = 8 + 9 = 17 L. Ratio = 7 : 17."
+  },
+  {
+    "id": "APT_S19_Q07",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Present Age of A is Fraction of B — Ratio After T Years",
+    "difficulty": "Moderate",
+    "question_en": "Present age of Neha is 3/5 of the present age of her elder sister Priya. After 6 years, Neha's age will be 2/3 of Priya's age at that time. What is Priya's present age?",
+    "question_hi": "नेहा की वर्तमान आयु उसकी बड़ी बहन प्रिया की वर्तमान आयु की 3/5 है। 6 वर्ष बाद, नेहा की आयु उस समय प्रिया की आयु की 2/3 होगी। प्रिया की वर्तमान आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "25 years",
+      "B": "30 years",
+      "C": "35 years",
+      "D": "40 years"
+    },
+    "answer": "B",
+    "explanation": "Present Neha : Priya = 3 : 5 (diff = 2 units). Future Neha : Priya = 2 : 3 = 4 : 6 (diff = 2 units). Increase = 1 unit = 6 years. Priya's present age = 5 × 6 = 30 years."
+  },
+  {
+    "id": "APT_S19_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Selling Price of N Articles Equals Cost Price of M Articles (Loss %)",
+    "difficulty": "Easy",
+    "question_en": "If the selling price of 20 notebooks is equal to the cost price of 16 notebooks, find the loss percentage.",
+    "question_hi": "यदि 20 नोटबुकों का विक्रय मूल्य 16 नोटबुकों के क्रय मूल्य के बराबर है, तो हानि प्रतिशत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "15%",
+      "B": "20%",
+      "C": "25%",
+      "D": "30%"
+    },
+    "answer": "B",
+    "explanation": "20 SP = 16 CP => SP / CP = 16 / 20 = 4 / 5. Loss % = [(5 - 4) / 5] × 100 = 20%."
+  },
+  {
+    "id": "APT_S19_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Marked Price & Successive Discounts + GST / Sales Tax on Discounted Price",
+    "difficulty": "Moderate",
+    "question_en": "A washing machine is marked at ₹20,000. A dealer offers a 10% discount on the marked price and then charges 10% GST on the discounted price. What is the final price paid by the customer?",
+    "question_hi": "एक वाशिंग मशीन का अंकित मूल्य ₹20,000 है। एक डीलर अंकित मूल्य पर 10% की छूट देता है और फिर रियायती मूल्य पर 10% जीएसटी (GST) लेता है। ग्राहक द्वारा भुगतान की गई अंतिम कीमत क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹19,600",
+      "B": "₹19,800",
+      "C": "₹20,000",
+      "D": "₹20,200"
+    },
+    "answer": "B",
+    "explanation": "Discounted price = 20,000 × 0.90 = ₹18,000. Final price with 10% GST = 18,000 × 1.10 = ₹19,800."
+  },
+  {
+    "id": "APT_S19_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Simple Interest on Sum at R1% for T1 Years + R2% for T2 Years + R3% for T3 Years",
+    "difficulty": "Moderate",
+    "question_en": "A man borrows ₹8,000 at simple interest at the rate of 6% per annum for the first 2 years, 8% per annum for the next 3 years, and 10% per annum for the period beyond 5 years. How much total interest will he have to pay at the end of 7 years?",
+    "question_hi": "एक व्यक्ति साधारण ब्याज पर ₹8,000 पहले 2 वर्षों के लिए 6% वार्षिक, अगले 3 वर्षों के लिए 8% वार्षिक, और 5 वर्ष से अधिक की अवधि के लिए 10% वार्षिक की दर से उधार लेता है। 7 वर्षों के अंत में उसे कुल कितना ब्याज देना होगा?",
+    "image": null,
+    "options": {
+      "A": "₹4,240",
+      "B": "₹4,480",
+      "C": "₹4,640",
+      "D": "₹4,800"
+    },
+    "answer": "B",
+    "explanation": "Total effective interest % = (6 × 2) + (8 × 3) + (10 × 2) = 12% + 24% + 20% = 56%. Total SI = 56% of 8,000 = ₹4,480."
+  },
+  {
+    "id": "APT_S19_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Sum Becomes A1 in 2 Years and A2 in 3 Years (Consecutive Years — Finding Rate %)",
+    "difficulty": "Easy",
+    "question_en": "A sum of money invested at compound interest amounts to ₹2,420 in 2 years and to ₹2,662 in 3 years. Find the rate of interest per annum.",
+    "question_hi": "चक्रवृद्धि ब्याज पर निवेश की गई एक धनराशि 2 वर्षों में ₹2,420 और 3 वर्षों में ₹2,662 हो जाती है। वार्षिक ब्याज दर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "8%",
+      "B": "10%",
+      "C": "11%",
+      "D": "12%"
+    },
+    "answer": "B",
+    "explanation": "1 year interest on ₹2,420 = 2,662 - 2,420 = ₹242. Rate = (242 / 2,420) × 100 = 10%."
+  },
+  {
+    "id": "APT_S19_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Mixture of Milk & Water — Ratio Reversed by Adding Water",
+    "difficulty": "Moderate",
+    "question_en": "A container holds 45 liters of a mixture of milk and water in the ratio 5 : 4. How much water must be added to the container so that the ratio of milk to water becomes 4 : 5?",
+    "question_hi": "एक बर्तन में 45 लीटर दूध और पानी का मिश्रण 5 : 4 के अनुपात में है। बर्तन में कितना पानी मिलाया जाना चाहिए ताकि दूध और पानी का अनुपात 4 : 5 हो जाए?",
+    "image": null,
+    "options": {
+      "A": "9 liters",
+      "B": "10.25 liters",
+      "C": "11.25 liters",
+      "D": "12.5 liters"
+    },
+    "answer": "C",
+    "explanation": "Initially (9 units = 45 L => 1 unit = 5 L): Milk = 25 L, Water = 20 L. Milk remains 25 L (= 4 parts in new ratio 4 : 5 => 1 part = 6.25 L). New Water = 5 × 6.25 = 31.25 L. Water added = 31.25 - 20 = 11.25 liters."
+  },
+  {
+    "id": "APT_S19_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average Speed / Average Cost / Average of Consecutive Multiples",
+    "difficulty": "Moderate",
+    "question_en": "The average of 5 consecutive numbers is n. If the next two consecutive numbers are also included, how much will the new average exceed the original average?",
+    "question_hi": "5 क्रमागत संख्याओं का औसत n है। यदि अगली दो क्रमागत संख्याओं को भी शामिल कर लिया जाए, तो नया औसत मूल औसत से कितना अधिक होगा?",
+    "image": null,
+    "options": {
+      "A": "0.5",
+      "B": "1.0",
+      "C": "1.5",
+      "D": "2.0"
+    },
+    "answer": "B",
+    "explanation": "Adding k next consecutive integers increases the average by k / 2 = 2 / 2 = 1.0."
+  },
+  {
+    "id": "APT_S19_Q14",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "A, B, C Working Together — A Leaves After 2 Days, B Leaves After 3 Days",
+    "difficulty": "Moderate",
+    "question_en": "A, B, and C can finish a piece of work in 12, 15, and 20 days respectively. All three started the work together, but both A and B left after 3 days from the start. In how many days did C finish the remaining work?",
+    "question_hi": "A, B और C किसी कार्य को क्रमशः 12, 15 और 20 दिनों में पूरा कर सकते हैं। तीनों ने एक साथ कार्य शुरू किया, लेकिन A और B दोनों ने शुरुआत से 3 दिन बाद कार्य छोड़ दिया। C ने शेष कार्य कितने दिनों में पूरा किया?",
+    "image": null,
+    "options": {
+      "A": "8 days",
+      "B": "9 days",
+      "C": "10 days",
+      "D": "11 days"
+    },
+    "answer": "B",
+    "explanation": "Total work = 60 units. A = 5, B = 4, C = 3 (Combined = 12/day). In first 3 days, all three complete 12 × 3 = 36 units. Remaining = 60 - 36 = 24 units, which C alone finishes in 24 / 3 = 8 days."
+  },
+  {
+    "id": "APT_S19_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Number of Men Required to Finish Remaining Work in Fewer Days",
+    "difficulty": "Moderate",
+    "question_en": "A certain number of men can complete a piece of work in 30 days. If there were 6 men more, the work could be finished in 10 days less. How many men were originally employed?",
+    "question_hi": "पुरुषों की एक निश्चित संख्या एक कार्य को 30 दिनों में पूरा कर सकती है। यदि 6 पुरुष अधिक होते, तो कार्य 10 दिन कम में पूरा हो सकता था। मूल रूप से कितने पुरुष कार्यरत थे?",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "15",
+      "D": "18"
+    },
+    "answer": "B",
+    "explanation": "M × 30 = (M + 6) × 20 => 30M = 20M + 120 => 10M = 120 => M = 12 men."
+  },
+  {
+    "id": "APT_S19_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Two Pipes Fill in X & Y Mins + Leak Empties — Finding Leak Alone Time",
+    "difficulty": "Hard",
+    "question_en": "Two pipes A and B can fill a cistern in 15 minutes and 20 minutes respectively. Both pipes are opened together, but due to a leak at the bottom, it takes 10 minutes to fill the cistern completely. How long will the leak alone take to empty the full cistern?",
+    "question_hi": "दो पाइप A और B एक टंकी को क्रमशः 15 मिनट और 20 मिनट में भर सकते हैं। दोनों पाइप एक साथ खोले जाते हैं, लेकिन तली में एक रिसाव के कारण टंकी को पूरी तरह भरने में 10 मिनट लगते हैं। अकेले रिसाव को भरी हुई टंकी को खाली करने में कितना समय लगेगा?",
+    "image": null,
+    "options": {
+      "A": "45 minutes",
+      "B": "50 minutes",
+      "C": "60 minutes",
+      "D": "75 minutes"
+    },
+    "answer": "C",
+    "explanation": "Capacity = 60 units. A = +4/min, B = +3/min (Combined = +7/min). Net filling rate with leak = 60 / 10 = +6/min. Leak emptying rate = 7 - 6 = 1 unit/min. Time for leak alone = 60 / 1 = 60 minutes."
+  },
+  {
+    "id": "APT_S19_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Distance Covered by Aeroplane vs Helicopter — Speed Ratio & Time",
+    "difficulty": "Easy",
+    "question_en": "An aeroplane covers a certain distance at a speed of 240 km/h in 5 hours. To cover the same distance in 1(2/3) hours (i.e., 5/3 hours), at what speed must it travel?",
+    "question_hi": "एक हवाई जहाज 240 किमी/घंटा की गति से 5 घंटे में एक निश्चित दूरी तय करता है। उसी दूरी को 1(2/3) घंटे (अर्थात् 5/3 घंटे) में तय करने के लिए उसे किस गति से यात्रा करनी होगी?",
+    "image": null,
+    "options": {
+      "A": "600 km/h",
+      "B": "680 km/h",
+      "C": "720 km/h",
+      "D": "750 km/h"
+    },
+    "answer": "C",
+    "explanation": "Distance = 240 × 5 = 1,200 km. Required speed = 1,200 / (5/3) = (1,200 × 3) / 5 = 720 km/h."
+  },
+  {
+    "id": "APT_S19_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Crossing a Standing Man vs Platform (Finding Speed in km/h)",
+    "difficulty": "Easy",
+    "question_en": "A train 180 meters long is running at a uniform speed. If it crosses a signal post in 9 seconds, what is the speed of the train in km/h?",
+    "question_hi": "180 मीटर लंबी एक ट्रेन एकसमान गति से चल रही है। यदि यह एक सिग्नल पोस्ट को 9 सेकंड में पार करती है, तो किमी/घंटा में ट्रेन की गति क्या है?",
+    "image": null,
+    "options": {
+      "A": "64 km/h",
+      "B": "68 km/h",
+      "C": "72 km/h",
+      "D": "75 km/h"
+    },
+    "answer": "C",
+    "explanation": "Speed = 180 / 9 = 20 m/s = 20 × (18/5) = 72 km/h."
+  },
+  {
+    "id": "APT_S19_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Swimmer Speed in Still Water & River Speed — Time Taken to Swim Upstream",
+    "difficulty": "Moderate",
+    "question_en": "A swimmer can swim downstream at 14 km/h and upstream at 8 km/h. How much time will he take to swim 33 km in still water?",
+    "question_hi": "एक तैराक धारा के अनुकूल 14 किमी/घंटा और धारा के प्रतिकूल 8 किमी/घंटा की गति से तैर सकता है। शांत जल में 33 किमी तैरने में उसे कितना समय लगेगा?",
+    "image": null,
+    "options": {
+      "A": "2.5 hours",
+      "B": "3.0 hours",
+      "C": "3.5 hours",
+      "D": "4.0 hours"
+    },
+    "answer": "B",
+    "explanation": "Speed in still water = (14 + 8) / 2 = 11 km/h. Time for 33 km = 33 / 11 = 3.0 hours."
+  },
+  {
+    "id": "APT_S19_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Triangle When Sides Are in Ratio (3 : 4 : 5) & Perimeter Given",
+    "difficulty": "Easy",
+    "question_en": "The sides of a triangle are in the ratio 3 : 4 : 5 and its perimeter is 48 cm. Find the area of the triangle.",
+    "question_hi": "एक त्रिभुज की भुजाएँ 3 : 4 : 5 के अनुपात में हैं और इसका परिमाप 48 सेमी है। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "84 cm²",
+      "B": "96 cm²",
+      "C": "108 cm²",
+      "D": "120 cm²"
+    },
+    "answer": "B",
+    "explanation": "3x + 4x + 5x = 12x = 48 => x = 4. Sides = 12, 16, 20 cm (Right-angled triangle). Area = (1/2) × 12 × 16 = 96 cm²."
+  },
+  {
+    "id": "APT_S19_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Square & Rectangle Having Equal Areas — Comparing Perimeters",
+    "difficulty": "Moderate",
+    "question_en": "The area of a square is equal to the area of a rectangle of length 16 cm and breadth 9 cm. What is the difference between the perimeter of the rectangle and the perimeter of the square?",
+    "question_hi": "एक वर्ग का क्षेत्रफल 16 सेमी लंबाई और 9 सेमी चौड़ाई वाले एक आयत के क्षेत्रफल के बराबर है। आयत के परिमाप और वर्ग के परिमाप के बीच क्या अंतर है?",
+    "image": null,
+    "options": {
+      "A": "0 cm",
+      "B": "2 cm",
+      "C": "4 cm",
+      "D": "6 cm"
+    },
+    "answer": "B",
+    "explanation": "Area = 16 × 9 = 144 cm² => Side of square = √144 = 12 cm. Perimeter of rectangle = 2(16 + 9) = 50 cm. Perimeter of square = 4 × 12 = 48 cm. Difference = 50 - 48 = 2 cm."
+  },
+  {
+    "id": "APT_S19_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Volume of Cone When Height & Radius Are Doubled / Halved",
+    "difficulty": "Moderate",
+    "question_en": "If the base radius of a right circular cone is doubled and its vertical height is halved, what will be the percentage increase in its volume?",
+    "question_hi": "यदि एक लम्ब वृत्तीय शंकु के आधार की त्रिज्या दोगुनी कर दी जाए और उसकी ऊर्ध्वाधर ऊँचाई आधी कर दी जाए, तो इसके आयतन में कितने प्रतिशत की वृद्धि होगी?",
+    "image": null,
+    "options": {
+      "A": "50%",
+      "B": "100%",
+      "C": "150%",
+      "D": "200%"
+    },
+    "answer": "B",
+    "explanation": "Volume ∝ r²h. New Volume / Old Volume = (2)² × (1/2) = 4 × 0.5 = 2 (i.e., doubled = 100% increase)."
+  },
+  {
+    "id": "APT_S19_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Surface Area of Cuboid Formed by Placing Two Cubes End to End",
+    "difficulty": "Moderate",
+    "question_en": "Two cubes each of volume 64 cm³ are joined end to end to form a cuboid. Find the total surface area of the resulting cuboid.",
+    "question_hi": "64 सेमी³ आयतन वाले दो घनों को सिरे से सिरा मिलाकर एक घनाभ बनाया गया है। परिणामी घनाभ का कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "128 cm²",
+      "B": "144 cm²",
+      "C": "160 cm²",
+      "D": "192 cm²"
+    },
+    "answer": "C",
+    "explanation": "Side of each cube a = ∛64 = 4 cm. Joining two cubes gives cuboid of dimensions 8 × 4 × 4 cm. TSA = 2(lb + bh + hl) = 2(32 + 16 + 32) = 2 × 80 = 160 cm²."
+  },
+  {
+    "id": "APT_S19_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding (a² + b² + c²) Given (a + b + c) and (ab + bc + ca)",
+    "difficulty": "Easy",
+    "question_en": "If a + b + c = 11 and ab + bc + ca = 38, find the value of (a² + b² + c²).",
+    "question_hi": "यदि a + b + c = 11 और ab + bc + ca = 38 है, तो (a² + b² + c²) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "41",
+      "B": "45",
+      "C": "49",
+      "D": "55"
+    },
+    "answer": "B",
+    "explanation": "a² + b² + c² = (a + b + c)² - 2(ab + bc + ca) = 11² - 2(38) = 121 - 76 = 45."
+  },
+  {
+    "id": "APT_S19_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "System of Two Linear Equations — Finding Condition for Infinite Solutions",
+    "difficulty": "Moderate",
+    "question_en": "For what value of k will the system of linear equations 3x + 4y = 12 and 6x + ky = 24 have infinitely many solutions?",
+    "question_hi": "k के किस मान के लिए रैखिक समीकरणों के निकाय 3x + 4y = 12 और 6x + ky = 24 के अनंत रूप से अनेक हल (infinitely many solutions) होंगे?",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "8",
+      "D": "12"
+    },
+    "answer": "C",
+    "explanation": "For infinitely many solutions: a1/a2 = b1/b2 = c1/c2 => 3/6 = 4/k = 12/24 => 1/2 = 4/k => k = 8."
+  },
+  {
+    "id": "APT_S19_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Exponential Equation (3^(x+y) = 81 and 81^(x-y) = 3)",
+    "difficulty": "Hard",
+    "question_en": "If 3^(x + y) = 81 and 81^(x - y) = 3, find the value of x.",
+    "question_hi": "यदि 3^(x + y) = 81 और 81^(x - y) = 3 है, तो x का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "15/8",
+      "B": "17/8",
+      "C": "19/8",
+      "D": "21/8"
+    },
+    "answer": "B",
+    "explanation": "3^(x + y) = 3⁴ => x + y = 4. 3^[4(x - y)] = 3¹ => x - y = 1/4. Adding both: 2x = 4 + 1/4 = 17/4 => x = 17/8."
+  },
+  {
+    "id": "APT_S19_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Profit % Line Graph DI - Calculating Income Given Expenditure",
+    "difficulty": "Moderate",
+    "question_en": "Study the line graph showing the percentage profit earned by a company from 2019 to 2024: [2019: 25%, 2020: 20%, 2021: 35%, 2022: 40%, 2023: 30%, 2024: 50%], where Profit % = [(Income - Expenditure) / Expenditure] × 100. If the expenditure of the company in 2022 was ₹40 lakhs, what was its income in 2022?",
+    "question_hi": "2019 से 2024 तक एक कंपनी द्वारा अर्जित लाभ प्रतिशत को दर्शाने वाले रेखा आरेख का अध्ययन करें: [2019: 25%, 2020: 20%, 2021: 35%, 2022: 40%, 2023: 30%, 2024: 50%], जहाँ लाभ % = [(आय - व्यय) / व्यय] × 100। यदि 2022 में कंपनी का व्यय ₹40 लाख था, तो 2022 में इसकी आय क्या थी?",
+    "image": "practice-sets/images/aptitude/aptitude_set_19/APT_S19_Q27.svg",
+    "options": {
+      "A": "₹52 lakhs",
+      "B": "₹54 lakhs",
+      "C": "₹56 lakhs",
+      "D": "₹60 lakhs"
+    },
+    "answer": "C",
+    "explanation": "In 2022, Profit % = 40%. Income = Expenditure × (1 + 40/100) = 40 × 1.40 = ₹56 lakhs.",
+    "imagePrompt": "Clean, high-resolution educational single-line graph on a pure white background titled 'Percentage Profit Earned by a Company Over Six Years (2019 to 2024)'. X-axis labeled 'Year' with points: 2019, 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Profit Percentage (%)' ranging from 0 to 60 with gridlines at intervals of 10. A bold Royal Blue solid line with circular data markers and exact percentage values printed clearly above each point: (2019, 25%), (2020, 20%), (2021, 35%), (2022, 40%), (2023, 30%), (2024, 50%). Footnote at bottom: 'Note: Profit % = [(Income - Expenditure) / Expenditure] × 100'. Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S19_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Profit % Line Graph DI - Calculating Expenditure Given Income",
+    "difficulty": "Moderate",
+    "question_en": "Based on the line graph (Profit %: [2019: 25%, 2020: 20%, 2021: 35%, 2022: 40%, 2023: 30%, 2024: 50%]), if the income of the company in 2024 was ₹90 lakhs, what was its expenditure in 2024?",
+    "question_hi": "रेखा आरेख के आधार पर (लाभ %: [2019: 25%, 2020: 20%, 2021: 35%, 2022: 40%, 2023: 30%, 2024: 50%]), यदि 2024 में कंपनी की आय ₹90 लाख थी, तो 2024 में इसका व्यय क्या था?",
+    "image": "practice-sets/images/aptitude/aptitude_set_19/APT_S19_Q27.svg",
+    "options": {
+      "A": "₹55 lakhs",
+      "B": "₹60 lakhs",
+      "C": "₹65 lakhs",
+      "D": "₹70 lakhs"
+    },
+    "answer": "B",
+    "explanation": "In 2024, Profit % = 50%. Income = 1.50 × Expenditure => Expenditure = 90 / 1.50 = ₹60 lakhs.",
+    "imagePrompt": "Clean, high-resolution educational single-line graph on a pure white background titled 'Percentage Profit Earned by a Company Over Six Years (2019 to 2024)'. X-axis labeled 'Year' with points: 2019, 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Profit Percentage (%)' ranging from 0 to 60 with gridlines at intervals of 10. A bold Royal Blue solid line with circular data markers and exact percentage values printed clearly above each point: (2019, 25%), (2020, 20%), (2021, 35%), (2022, 40%), (2023, 30%), (2024, 50%). Footnote at bottom: 'Note: Profit % = [(Income - Expenditure) / Expenditure] × 100'. Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S19_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Profit % Line Graph DI - Average Profit Percentage",
+    "difficulty": "Easy",
+    "question_en": "Based on the line graph (Profit % from 2019 to 2024: 25%, 20%, 35%, 40%, 30%, 50%), what is the average percentage profit earned by the company over the six-year period?",
+    "question_hi": "रेखा आरेख के आधार पर (2019 से 2024 तक लाभ %: 25%, 20%, 35%, 40%, 30%, 50%), छह वर्ष की अवधि में कंपनी द्वारा अर्जित औसत प्रतिशत लाभ क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_19/APT_S19_Q27.svg",
+    "options": {
+      "A": "31.50%",
+      "B": "33.33%",
+      "C": "35.00%",
+      "D": "36.67%"
+    },
+    "answer": "B",
+    "explanation": "Sum of profit percentages = 25 + 20 + 35 + 40 + 30 + 50 = 200%. Average = 200 / 6 = 33.33%.",
+    "imagePrompt": "Clean, high-resolution educational single-line graph on a pure white background titled 'Percentage Profit Earned by a Company Over Six Years (2019 to 2024)'. X-axis labeled 'Year' with points: 2019, 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Profit Percentage (%)' ranging from 0 to 60 with gridlines at intervals of 10. A bold Royal Blue solid line with circular data markers and exact percentage values printed clearly above each point: (2019, 25%), (2020, 20%), (2021, 35%), (2022, 40%), (2023, 30%), (2024, 50%). Footnote at bottom: 'Note: Profit % = [(Income - Expenditure) / Expenditure] × 100'. Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S19_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Profit % Line Graph DI - Ratio of Incomes When Expenditures Are Equal",
+    "difficulty": "Moderate",
+    "question_en": "Based on the line graph (Profit %: 2019 = 25%, 2023 = 30%), if the expenditures of the company in 2019 and 2023 were equal, what was the ratio of its income in 2019 to its income in 2023?",
+    "question_hi": "रेखा आरेख के आधार पर (लाभ %: 2019 = 25%, 2023 = 30%), यदि 2019 और 2023 में कंपनी के व्यय समान थे, तो 2019 में इसकी आय का 2023 में इसकी आय से अनुपात क्या था?",
+    "image": "practice-sets/images/aptitude/aptitude_set_19/APT_S19_Q27.svg",
+    "options": {
+      "A": "23 : 24",
+      "B": "25 : 26",
+      "C": "24 : 25",
+      "D": "5 : 6"
+    },
+    "answer": "B",
+    "explanation": "Let equal expenditure = 100. Income in 2019 = 125; Income in 2023 = 130. Ratio = 125 : 130 = 25 : 26.",
+    "imagePrompt": "Clean, high-resolution educational single-line graph on a pure white background titled 'Percentage Profit Earned by a Company Over Six Years (2019 to 2024)'. X-axis labeled 'Year' with points: 2019, 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Profit Percentage (%)' ranging from 0 to 60 with gridlines at intervals of 10. A bold Royal Blue solid line with circular data markers and exact percentage values printed clearly above each point: (2019, 25%), (2020, 20%), (2021, 35%), (2022, 40%), (2023, 30%), (2024, 50%). Footnote at bottom: 'Note: Profit % = [(Income - Expenditure) / Expenditure] × 100'. Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  }
+]

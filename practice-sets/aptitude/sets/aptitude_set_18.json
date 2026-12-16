@@ -1,0 +1,546 @@
+[
+  {
+    "id": "APT_S18_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Finding Divisor When Dividend, Quotient and Remainder Are Given",
+    "difficulty": "Easy",
+    "question_en": "On dividing 15,968 by a certain number, the quotient is 89 and the remainder is 37. Find the divisor.",
+    "question_hi": "15,968 को एक निश्चित संख्या से विभाजित करने पर भागफल 89 और शेषफल 37 प्राप्त होता है। भाजक (divisor) ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "173",
+      "B": "179",
+      "C": "183",
+      "D": "189"
+    },
+    "answer": "B",
+    "explanation": "Divisor = (Dividend - Remainder) / Quotient = (15,968 - 37) / 89 = 15,931 / 89 = 179."
+  },
+  {
+    "id": "APT_S18_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Smallest Number Leaving Different Remainders (Constant Difference d - r)",
+    "difficulty": "Moderate",
+    "question_en": "Find the smallest positive integer which when divided by 15, 20, 24, and 32 leaves remainders 11, 16, 20, and 28 respectively.",
+    "question_hi": "वह सबसे छोटा धनात्मक पूर्णांक ज्ञात कीजिए जिसे 15, 20, 24 और 32 से विभाजित करने पर क्रमशः 11, 16, 20 और 28 शेष बचता है।",
+    "image": null,
+    "options": {
+      "A": "476",
+      "B": "480",
+      "C": "484",
+      "D": "496"
+    },
+    "answer": "A",
+    "explanation": "Common difference: 15 - 11 = 4, 20 - 16 = 4, 24 - 20 = 4, 32 - 28 = 4. LCM(15, 20, 24, 32) = 480. Required number = 480 - 4 = 476."
+  },
+  {
+    "id": "APT_S18_Q03",
+    "subject": "Aptitude",
+    "topic": "Fraction",
+    "sub_topic": "Continued Ladder Fraction with Subtraction",
+    "difficulty": "Moderate",
+    "question_en": "Simplify: 2 - 1 / [2 - 1 / (2 - 1/2)]",
+    "question_hi": "सरल कीजिए: 2 - 1 / [2 - 1 / (2 - 1/2)]",
+    "image": null,
+    "options": {
+      "A": "3/4",
+      "B": "4/3",
+      "C": "5/4",
+      "D": "7/4"
+    },
+    "answer": "C",
+    "explanation": "Bottom: 2 - 1/2 = 3/2 => 1 / (3/2) = 2/3. Next: 2 - 2/3 = 4/3 => 1 / (4/3) = 3/4. Top: 2 - 3/4 = 5/4."
+  },
+  {
+    "id": "APT_S18_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage of Salary Spent on Rent, Food, Medical & Remaining Savings",
+    "difficulty": "Easy",
+    "question_en": "A teacher spends 30% of his monthly salary on house rent, 40% on household food and bills, and 12% on medical and transport. If he saves the remaining ₹9,900 per month, what is his gross monthly salary?",
+    "question_hi": "एक शिक्षक अपने मासिक वेतन का 30% घर के किराए पर, 40% घरेलू भोजन और बिलों पर, तथा 12% चिकित्सा और परिवहन पर खर्च करता है। यदि वह शेष ₹9,900 प्रति माह बचाता है, तो उसका सकल मासिक वेतन क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹50,000",
+      "B": "₹55,000",
+      "C": "₹60,000",
+      "D": "₹65,000"
+    },
+    "answer": "B",
+    "explanation": "Total spent = 30% + 40% + 12% = 82%. Savings = 100% - 82% = 18% of Salary = ₹9,900 => Salary = (9,900 / 18) × 100 = ₹55,000."
+  },
+  {
+    "id": "APT_S18_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Reduction in Consumption % When Price Increases by R%",
+    "difficulty": "Easy",
+    "question_en": "If the price of cooking oil increases by 25%, by what percentage must a household reduce its consumption of cooking oil so that the monthly expenditure remains unchanged?",
+    "question_hi": "यदि खाना पकाने के तेल की कीमत में 25% की वृद्धि होती है, तो एक परिवार को तेल की खपत में कितने प्रतिशत की कमी करनी चाहिए ताकि मासिक व्यय अपरिवर्तित रहे?",
+    "image": null,
+    "options": {
+      "A": "15%",
+      "B": "20%",
+      "C": "25%",
+      "D": "30%"
+    },
+    "answer": "B",
+    "explanation": "Reduction % = [R / (100 + R)] × 100 = (25 / 125) × 100 = 20%."
+  },
+  {
+    "id": "APT_S18_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Dividing Sum Among A, B, C Where A Gets Fraction of (B + C) & B Gets Fraction of (A + C)",
+    "difficulty": "Hard",
+    "question_en": "A sum of ₹7,200 is divided among A, B, and C such that A receives 1/3 as much as B and C together receive, and B receives 1/2 as much as A and C together receive. Find C's share.",
+    "question_hi": "₹7,200 की राशि को A, B और C के बीच इस प्रकार विभाजित किया जाता है कि A को B और C को मिलाकर प्राप्त राशि का 1/3 भाग मिलता है, और B को A और C को मिलाकर प्राप्त राशि का 1/2 भाग मिलता है। C का हिस्सा ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹2,400",
+      "B": "₹2,800",
+      "C": "₹3,000",
+      "D": "₹3,200"
+    },
+    "answer": "C",
+    "explanation": "A : (B+C) = 1 : 3 (Total = 4 parts) => A = (1/4) × 7,200 = ₹1,800. B : (A+C) = 1 : 2 (Total = 3 parts) => B = (1/3) × 7,200 = ₹2,400. C's share = 7,200 - (1,800 + 2,400) = ₹3,000."
+  },
+  {
+    "id": "APT_S18_Q07",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Ratio of Ages of A and B — Finding Age After N Years",
+    "difficulty": "Easy",
+    "question_en": "The present ages of Ravi and Sumit are in the ratio 4 : 7. If the difference between their present ages is 18 years, what will be Ravi's age after 5 years?",
+    "question_hi": "रवि और सुमित की वर्तमान आयु का अनुपात 4 : 7 है। यदि उनकी वर्तमान आयु के बीच का अंतर 18 वर्ष है, तो 5 वर्ष बाद रवि की आयु क्या होगी?",
+    "image": null,
+    "options": {
+      "A": "24 years",
+      "B": "27 years",
+      "C": "29 years",
+      "D": "32 years"
+    },
+    "answer": "C",
+    "explanation": "7 - 4 = 3 units = 18 years => 1 unit = 6 years. Ravi's present age = 4 × 6 = 24 years. After 5 years = 24 + 5 = 29 years."
+  },
+  {
+    "id": "APT_S18_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Profit Percentage When Discount % on Marked Price is Halved",
+    "difficulty": "Moderate",
+    "question_en": "A shopkeeper earns a profit of 8% after allowing a discount of 10% on the marked price. What will be his profit percentage if he allows a discount of only 5% on the marked price?",
+    "question_hi": "एक दुकानदार अंकित मूल्य पर 10% की छूट देने के बाद 8% का लाभ कमाता है। यदि वह अंकित मूल्य पर केवल 5% की छूट देता है, तो उसका लाभ प्रतिशत क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "12%",
+      "B": "13%",
+      "C": "14%",
+      "D": "15%"
+    },
+    "answer": "C",
+    "explanation": "Let CP = 100 => SP1 = 108. Since SP1 = 90% of MP, MP = 108 / 0.90 = 120. With 5% discount, SP2 = 120 × 0.95 = 114. New Profit % = 14%."
+  },
+  {
+    "id": "APT_S18_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Cost Price of 15 Articles Equals Selling Price of 12 Articles (Gain %)",
+    "difficulty": "Easy",
+    "question_en": "If the cost price of 15 pens is equal to the selling price of 12 pens, what is the gain percentage?",
+    "question_hi": "यदि 15 पेनों का क्रय मूल्य 12 पेनों के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+    "image": null,
+    "options": {
+      "A": "20%",
+      "B": "25%",
+      "C": "30%",
+      "D": "33.33%"
+    },
+    "answer": "B",
+    "explanation": "15 CP = 12 SP => SP / CP = 15 / 12 = 5 / 4. Gain % = [(5 - 4) / 4] × 100 = 25%."
+  },
+  {
+    "id": "APT_S18_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Simple Interest on Sum at R% for T Years Equals ₹X — Finding Amount",
+    "difficulty": "Easy",
+    "question_en": "At what rate percent per annum will a sum of ₹4,000 amount to ₹4,720 in 3 years at simple interest?",
+    "question_hi": "किस वार्षिक प्रतिशत दर से ₹4,000 की राशि साधारण ब्याज पर 3 वर्षों में ₹4,720 हो जाएगी?",
+    "image": null,
+    "options": {
+      "A": "5%",
+      "B": "6%",
+      "C": "7%",
+      "D": "8%"
+    },
+    "answer": "B",
+    "explanation": "SI = 4,720 - 4,000 = ₹720. Rate R = (720 × 100) / (4,000 × 3) = 720 / 120 = 6%."
+  },
+  {
+    "id": "APT_S18_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Finding Rate Percent When Principal & 2-Year Compound Amount Are Given",
+    "difficulty": "Moderate",
+    "question_en": "At what rate percent per annum will ₹6,400 amount to ₹7,056 in 2 years, compounded annually?",
+    "question_hi": "वार्षिक रूप से संयोजित होने पर किस वार्षिक प्रतिशत दर से ₹6,400 की राशि 2 वर्षों में ₹7,056 हो जाएगी?",
+    "image": null,
+    "options": {
+      "A": "4%",
+      "B": "5%",
+      "C": "6%",
+      "D": "8%"
+    },
+    "answer": "B",
+    "explanation": "(1 + R/100)² = 7,056 / 6,400 = 441 / 400 = (21 / 20)² => 1 + R/100 = 21/20 => R/100 = 1/20 => R = 5%."
+  },
+  {
+    "id": "APT_S18_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Mixing Two Liquids of Different Milk Percentages to Get Desired %",
+    "difficulty": "Moderate",
+    "question_en": "Vessel A contains 80% milk and Vessel B contains 50% milk. In what ratio should mixtures from Vessel A and Vessel B be mixed to obtain a mixture containing 68% milk?",
+    "question_hi": "बर्तन A में 80% दूध है और बर्तन B में 50% दूध है। 68% दूध वाला मिश्रण प्राप्त करने के लिए बर्तन A और बर्तन B के मिश्रणों को किस अनुपात में मिलाया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "2 : 3",
+      "B": "3 : 2",
+      "C": "4 : 3",
+      "D": "5 : 3"
+    },
+    "answer": "B",
+    "explanation": "By Alligation: Qty(A) : Qty(B) = (68 - 50) : (80 - 68) = 18 : 12 = 3 : 2."
+  },
+  {
+    "id": "APT_S18_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average Run Rate Needed in Remaining Overs of a Cricket Match",
+    "difficulty": "Moderate",
+    "question_en": "In a 20-over cricket match, the run rate was only 5.4 in the first 10 overs. What should be the required run rate in the remaining 10 overs to reach the target of 144 runs?",
+    "question_hi": "20-ओवर के एक क्रिकेट मैच में, पहले 10 ओवरों में रन रेट केवल 5.4 था। 144 रनों के लक्ष्य तक पहुँचने के लिए शेष 10 ओवरों में आवश्यक रन रेट क्या होना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "8.4",
+      "B": "8.8",
+      "C": "9.0",
+      "D": "9.4"
+    },
+    "answer": "C",
+    "explanation": "Runs scored in first 10 overs = 10 × 5.4 = 54. Remaining runs needed = 144 - 54 = 90 in 10 overs => Required run rate = 90 / 10 = 9.0."
+  },
+  {
+    "id": "APT_S18_Q14",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "A and B Together in X Days, A Alone in Y Days -> B Alone Time",
+    "difficulty": "Easy",
+    "question_en": "A and B together can dig a trench in 12 days, which A alone can dig in 30 days. In how many days can B alone dig it?",
+    "question_hi": "A और B मिलकर एक खाई 12 दिनों में खोद सकते हैं, जिसे A अकेले 30 दिनों में खोद सकता है। B अकेले इसे कितने दिनों में खोद सकता है?",
+    "image": null,
+    "options": {
+      "A": "18 days",
+      "B": "20 days",
+      "C": "22 days",
+      "D": "24 days"
+    },
+    "answer": "B",
+    "explanation": "Days for B alone = (30 × 12) / (30 - 12) = 360 / 18 = 20 days."
+  },
+  {
+    "id": "APT_S18_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Fraction of Work Done in N Days — Finding Total Days",
+    "difficulty": "Moderate",
+    "question_en": "A can complete 2/5 of a work in 8 days and B can complete 3/4 of the same work in 15 days. In how many days can both A and B working together complete the entire work?",
+    "question_hi": "A किसी कार्य का 2/5 भाग 8 दिनों में पूरा कर सकता है और B उसी कार्य का 3/4 भाग 15 दिनों में पूरा कर सकता है। A और B दोनों मिलकर पूरे कार्य को कितने दिनों में पूरा कर सकते हैं?",
+    "image": null,
+    "options": {
+      "A": "8 days",
+      "B": "10 days",
+      "C": "12 days",
+      "D": "15 days"
+    },
+    "answer": "B",
+    "explanation": "A completes full work in 8 × (5/2) = 20 days. B completes full work in 15 × (4/3) = 20 days. Together = (20 × 20) / (20 + 20) = 10 days."
+  },
+  {
+    "id": "APT_S18_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Part of Cistern Filled When Pipes Are Opened for Different Durations",
+    "difficulty": "Moderate",
+    "question_en": "Pipe A can fill a tank in 15 hours and Pipe B can fill it in 10 hours. Pipe A is opened at 7:00 AM and Pipe B is opened at 9:30 AM. At what time will the tank be completely filled?",
+    "question_hi": "पाइप A एक टंकी को 15 घंटे में भर सकता है और पाइप B इसे 10 घंटे में भर सकता है। पाइप A को सुबह 7:00 बजे खोला जाता है और पाइप B को सुबह 9:30 बजे खोला जाता है। टंकी किस समय पूरी तरह भर जाएगी?",
+    "image": null,
+    "options": {
+      "A": "1:30 PM",
+      "B": "2:00 PM",
+      "C": "2:30 PM",
+      "D": "3:00 PM"
+    },
+    "answer": "C",
+    "explanation": "Capacity = 60 units. A = 4/hr, B = 6/hr. From 7:00 AM to 9:30 AM (2.5 hrs), A fills 4 × 2.5 = 10 units. Remaining = 50 units filled by (A + B) at 10 units/hr => 5 hours after 9:30 AM = 2:30 PM."
+  },
+  {
+    "id": "APT_S18_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Ratio of Speeds of Two Vehicles — Finding Time Taken by Slower Vehicle",
+    "difficulty": "Easy",
+    "question_en": "The ratio between the speeds of two buses is 5 : 8. If the second bus runs 400 km in 5 hours, what is the speed of the first bus?",
+    "question_hi": "दो बसों की चालों का अनुपात 5 : 8 है। यदि दूसरी बस 5 घंटे में 400 किमी चलती है, तो पहली बस की चाल क्या है?",
+    "image": null,
+    "options": {
+      "A": "45 km/h",
+      "B": "50 km/h",
+      "C": "55 km/h",
+      "D": "60 km/h"
+    },
+    "answer": "B",
+    "explanation": "Speed of 2nd bus = 400 / 5 = 80 km/h (8 units = 80 => 1 unit = 10). Speed of 1st bus = 5 × 10 = 50 km/h."
+  },
+  {
+    "id": "APT_S18_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Crossing a Standing Pole & Another Train of Equal Length",
+    "difficulty": "Hard",
+    "question_en": "Two trains of equal length take 10 seconds and 15 seconds respectively to cross a telegraph post. If the length of each train is 120 meters, in what time (in seconds) will they cross each other travelling in opposite directions?",
+    "question_hi": "समान लंबाई की दो ट्रेनें एक टेलीग्राफ खंभे को पार करने में क्रमशः 10 सेकंड और 15 सेकंड का समय लेती हैं। यदि प्रत्येक ट्रेन की लंबाई 120 मीटर है, तो विपरीत दिशाओं में चलते हुए वे एक-दूसरे को कितने समय (सेकंड में) में पार करेंगी?",
+    "image": null,
+    "options": {
+      "A": "10 seconds",
+      "B": "12 seconds",
+      "C": "12.5 seconds",
+      "D": "15 seconds"
+    },
+    "answer": "B",
+    "explanation": "Speed1 = 120 / 10 = 12 m/s; Speed2 = 120 / 15 = 8 m/s. Total length = 120 + 120 = 240 m. Relative speed = 12 + 8 = 20 m/s. Time = 240 / 20 = 12 seconds."
+  },
+  {
+    "id": "APT_S18_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Boat Speed in Still Water & Stream Speed — Downstream vs Upstream Distance",
+    "difficulty": "Moderate",
+    "question_en": "A boat covers 32 km upstream and 36 km downstream in 7 hours. Also, it covers 40 km upstream and 48 km downstream in 9 hours. Find the speed of the boat in still water.",
+    "question_hi": "एक नाव धारा के प्रतिकूल 32 किमी और धारा के अनुकूल 36 किमी की दूरी 7 घंटे में तय करती है। साथ ही, यह धारा के प्रतिकूल 40 किमी और धारा के अनुकूल 48 किमी की दूरी 9 घंटे में तय करती है। शांत जल में नाव की चाल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "8 km/h",
+      "B": "9 km/h",
+      "C": "10 km/h",
+      "D": "12 km/h"
+    },
+    "answer": "C",
+    "explanation": "Test Upstream speed U = 8 km/h and Downstream speed D = 12 km/h: Eq 1: 32/8 + 36/12 = 4 + 3 = 7 hrs (Matches!). Eq 2: 40/8 + 48/12 = 5 + 4 = 9 hrs (Matches!). Boat speed in still water = (12 + 8) / 2 = 10 km/h."
+  },
+  {
+    "id": "APT_S18_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Right-Angled Triangle Inscribed in a Semicircle",
+    "difficulty": "Moderate",
+    "question_en": "What is the area of the largest triangle that can be inscribed in a semicircle of radius 7 cm?",
+    "question_hi": "7 सेमी त्रिज्या वाले एक अर्धवृत्त के अंदर अंकित किए जा सकने वाले सबसे बड़े त्रिभुज का क्षेत्रफल क्या है?",
+    "image": null,
+    "options": {
+      "A": "35 cm²",
+      "B": "42 cm²",
+      "C": "49 cm²",
+      "D": "77 cm²"
+    },
+    "answer": "C",
+    "explanation": "Largest triangle in a semicircle has base = diameter (2r = 14 cm) and maximum height = radius (r = 7 cm). Area = (1/2) × 2r × r = r² = 7² = 49 cm²."
+  },
+  {
+    "id": "APT_S18_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Perimeter of Rectangle Given Area & Ratio of Sides",
+    "difficulty": "Easy",
+    "question_en": "The length and breadth of a rectangular hall are in the ratio 4 : 3. If its area is 300 m², find the perimeter of the hall.",
+    "question_hi": "एक आयताकार हॉल की लंबाई और चौड़ाई 4 : 3 के अनुपात में हैं। यदि इसका क्षेत्रफल 300 वर्ग मीटर है, तो हॉल का परिमाप ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "60 m",
+      "B": "65 m",
+      "C": "70 m",
+      "D": "75 m"
+    },
+    "answer": "C",
+    "explanation": "4x × 3x = 12x² = 300 => x² = 25 => x = 5. Length = 20 m, Breadth = 15 m. Perimeter = 2(20 + 15) = 70 m."
+  },
+  {
+    "id": "APT_S18_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Ratio of Volumes of Two Spheres Given Ratio of Surface Areas",
+    "difficulty": "Moderate",
+    "question_en": "If the surface areas of two spheres are in the ratio 9 : 16, what is the ratio of their volumes?",
+    "question_hi": "यदि दो गोलों के पृष्ठीय क्षेत्रफल 9 : 16 के अनुपात में हैं, तो उनके आयतनों का अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "3 : 4",
+      "B": "9 : 16",
+      "C": "27 : 64",
+      "D": "81 : 256"
+    },
+    "answer": "C",
+    "explanation": "Area ratio = r1² : r2² = 9 : 16 => r1 : r2 = 3 : 4. Volume ratio = r1³ : r2³ = 3³ : 4³ = 27 : 64."
+  },
+  {
+    "id": "APT_S18_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Cost of Painting Curved Surface of Cylindrical Pillar",
+    "difficulty": "Moderate",
+    "question_en": "A cylindrical pillar is 50 cm in diameter and 3.5 m in height. Find the cost of painting the curved surface of the pillar at the rate of ₹20 per square meter. (Take π = 22/7)",
+    "question_hi": "एक बेलनाकार खंभे का व्यास 50 सेमी और ऊँचाई 3.5 मीटर है। ₹20 प्रति वर्ग मीटर की दर से खंभे के वक्र पृष्ठ को पेंट करने की लागत ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "₹90",
+      "B": "₹100",
+      "C": "₹110",
+      "D": "₹120"
+    },
+    "answer": "C",
+    "explanation": "Radius r = 25 cm = 0.25 m, height h = 3.5 m. CSA = 2πrh = 2 × (22/7) × 0.25 × 3.5 = 2 × 22 × 0.25 × 0.5 = 5.5 m². Cost = 5.5 × 20 = ₹110."
+  },
+  {
+    "id": "APT_S18_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding Value of Expression When (x + 1/x = 2) -> x^n + 1/x^m",
+    "difficulty": "Easy",
+    "question_en": "If x + 1/x = 2, what is the value of (x^99 + 1 / x^100)?",
+    "question_hi": "यदि x + 1/x = 2 है, तो (x^99 + 1 / x^100) का मान क्या है?",
+    "image": null,
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "199"
+    },
+    "answer": "C",
+    "explanation": "x + 1/x = 2 holds only when x = 1. Therefore, 1^99 + 1 / 1^100 = 1 + 1 = 2."
+  },
+  {
+    "id": "APT_S18_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding Value of Expression When (x + 1/x = -2) -> Odd vs Even Powers",
+    "difficulty": "Moderate",
+    "question_en": "If x + 1/x = -2, find the value of (x^17 + x^12 + x^5 + 1).",
+    "question_hi": "यदि x + 1/x = -2 है, तो (x^17 + x^12 + x^5 + 1) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "-2",
+      "B": "0",
+      "C": "1",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "x + 1/x = -2 implies x = -1. Substitute x = -1: (-1)^17 + (-1)^12 + (-1)^5 + 1 = -1 + 1 - 1 + 1 = 0."
+  },
+  {
+    "id": "APT_S18_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Surd Comparison & Rationalizing Difference",
+    "difficulty": "Hard",
+    "question_en": "Find the value of: 1 / (√9 - √8) - 1 / (√8 - √7) + 1 / (√7 - √6) - 1 / (√6 - √5) + 1 / (√5 - √4)",
+    "question_hi": "मान ज्ञात कीजिए: 1 / (√9 - √8) - 1 / (√8 - √7) + 1 / (√7 - √6) - 1 / (√6 - √5) + 1 / (√5 - √4)",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "5",
+      "D": "7"
+    },
+    "answer": "C",
+    "explanation": "Rationalizing each term: (√9 + √8) - (√8 + √7) + (√7 + √6) - (√6 + √5) + (√5 + √4) = √9 + √4 = 3 + 2 = 5."
+  },
+  {
+    "id": "APT_S18_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Degree-Based Pie Chart DI - Converting Degrees to Number of Students",
+    "difficulty": "Easy",
+    "question_en": "Study the degree-based pie chart showing the distribution of 3,600 students enrolled across five courses (B.Ed: 108°, D.El.Ed: 90°, B.Sc: 72°, B.A: 54°, B.Com: 36°). How many students are enrolled in B.Ed and B.Com together?",
+    "question_hi": "पाँच पाठ्यक्रमों में नामांकित 3,600 छात्रों के वितरण को दर्शाने वाले डिग्री-आधारित पाई चार्ट का अध्ययन करें (B.Ed: 108°, D.El.Ed: 90°, B.Sc: 72°, B.A: 54°, B.Com: 36°)। B.Ed और B.Com में मिलाकर कितने छात्र नामांकित हैं?",
+    "image": "practice-sets/images/aptitude/aptitude_set_18/APT_S18_Q27.svg",
+    "options": {
+      "A": "1,320",
+      "B": "1,440",
+      "C": "1,560",
+      "D": "1,620"
+    },
+    "answer": "B",
+    "explanation": "Total degrees = 360° = 3,600 students => 1° = 10 students. B.Ed + B.Com = 108° + 36° = 144° = 144 × 10 = 1,440 students.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Degree-Wise Distribution of Students Enrolled in Five Courses (Total Students = 3,600)'. Five distinct colored slices with clear outer labels showing course name and central angle in degrees: B.Ed = 108° (Royal Blue), D.El.Ed = 90° (Orange), B.Sc = 72° (Emerald Green), B.A = 54° (Purple), B.Com = 36° (Teal). Minimalist, crisp flat vector style with high-contrast black labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S18_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Degree-Based Pie Chart DI - Difference Between Two Courses",
+    "difficulty": "Moderate",
+    "question_en": "Based on the degree-based pie chart (Total = 3,600 students; B.Ed: 108°, D.El.Ed: 90°, B.Sc: 72°, B.A: 54°, B.Com: 36°), by how many does the number of students in D.El.Ed exceed the number of students in B.A?",
+    "question_hi": "डिग्री-आधारित पाई चार्ट के आधार पर (कुल = 3,600 छात्र; B.Ed: 108°, D.El.Ed: 90°, B.Sc: 72°, B.A: 54°, B.Com: 36°), D.El.Ed में छात्रों की संख्या B.A में छात्रों की संख्या से कितनी अधिक है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_18/APT_S18_Q27.svg",
+    "options": {
+      "A": "270",
+      "B": "320",
+      "C": "360",
+      "D": "450"
+    },
+    "answer": "C",
+    "explanation": "Difference in degrees = 90° - 54° = 36°. Since 1° = 10 students, difference = 36 × 10 = 360 students.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Degree-Wise Distribution of Students Enrolled in Five Courses (Total Students = 3,600)'. Five distinct colored slices with clear outer labels showing course name and central angle in degrees: B.Ed = 108° (Royal Blue), D.El.Ed = 90° (Orange), B.Sc = 72° (Emerald Green), B.A = 54° (Purple), B.Com = 36° (Teal). Minimalist, crisp flat vector style with high-contrast black labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S18_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Degree-Based Pie Chart DI - Percentage Share of B.Sc",
+    "difficulty": "Easy",
+    "question_en": "Based on the degree-based pie chart (B.Ed: 108°, D.El.Ed: 90°, B.Sc: 72°, B.A: 54°, B.Com: 36°), what percentage of the total students are enrolled in B.Sc?",
+    "question_hi": "डिग्री-आधारित पाई चार्ट के आधार पर (B.Ed: 108°, D.El.Ed: 90°, B.Sc: 72°, B.A: 54°, B.Com: 36°), कुल छात्रों का कितना प्रतिशत B.Sc में नामांकित है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_18/APT_S18_Q27.svg",
+    "options": {
+      "A": "15%",
+      "B": "18%",
+      "C": "20%",
+      "D": "25%"
+    },
+    "answer": "C",
+    "explanation": "B.Sc angle = 72°. Percentage = (72 / 360) × 100 = 20%.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Degree-Wise Distribution of Students Enrolled in Five Courses (Total Students = 3,600)'. Five distinct colored slices with clear outer labels showing course name and central angle in degrees: B.Ed = 108° (Royal Blue), D.El.Ed = 90° (Orange), B.Sc = 72° (Emerald Green), B.A = 54° (Purple), B.Com = 36° (Teal). Minimalist, crisp flat vector style with high-contrast black labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S18_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Degree-Based Pie Chart DI - Gender Split Inside B.Ed",
+    "difficulty": "Moderate",
+    "question_en": "Based on the degree-based pie chart (Total = 3,600 students; B.Ed: 108°), if the ratio of male to female students in the B.Ed course is 5 : 7, how many female students are enrolled in B.Ed?",
+    "question_hi": "डिग्री-आधारित पाई चार्ट के आधार पर (कुल = 3,600 छात्र; B.Ed: 108°), यदि B.Ed पाठ्यक्रम में पुरुष और महिला छात्रों का अनुपात 5 : 7 है, तो B.Ed में कितनी महिला छात्राएँ नामांकित हैं?",
+    "image": "practice-sets/images/aptitude/aptitude_set_18/APT_S18_Q27.svg",
+    "options": {
+      "A": "450",
+      "B": "540",
+      "C": "630",
+      "D": "720"
+    },
+    "answer": "C",
+    "explanation": "Total B.Ed students = 108 × 10 = 1,080. Female share = (7 / 12) × 1,080 = 7 × 90 = 630.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Degree-Wise Distribution of Students Enrolled in Five Courses (Total Students = 3,600)'. Five distinct colored slices with clear outer labels showing course name and central angle in degrees: B.Ed = 108° (Royal Blue), D.El.Ed = 90° (Orange), B.Sc = 72° (Emerald Green), B.A = 54° (Purple), B.Com = 36° (Teal). Minimalist, crisp flat vector style with high-contrast black labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  }
+]

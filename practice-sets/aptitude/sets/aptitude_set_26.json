@@ -1,0 +1,542 @@
+[
+  {
+    "id": "APT_S26_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Remainder When Product of Three Numbers is Divided by 13",
+    "difficulty": "Easy",
+    "question_en": "Find the remainder when the product (142 × 145 × 149) is divided by 13.",
+    "question_hi": "गुणनफल (142 × 145 × 149) को 13 से विभाजित करने पर शेषफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "6",
+      "D": "12"
+    },
+    "answer": "A",
+    "explanation": "142 = 13×10 + 12 (≡ -1 mod 13); 145 = 13×11 + 2 (≡ 2 mod 13); 149 = 13×11 + 6 (≡ 6 mod 13). Product ≡ (-1) × 2 × 6 = -12 ≡ 1 (mod 13). Remainder = 1."
+  },
+  {
+    "id": "APT_S26_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Smallest 4-Digit Number Leaving Remainder 3 When Divided by 8, 12, and 15",
+    "difficulty": "Moderate",
+    "question_en": "What is the smallest 4-digit number which when divided by 8, 12, and 15 leaves a remainder of 3 in each case?",
+    "question_hi": "4 अंकों की वह सबसे छोटी संख्या क्या है जिसे 8, 12 और 15 से विभाजित करने पर प्रत्येक स्थिति में 3 शेष बचता है?",
+    "image": null,
+    "options": {
+      "A": "1,080",
+      "B": "1,083",
+      "C": "1,200",
+      "D": "1,203"
+    },
+    "answer": "B",
+    "explanation": "LCM(8, 12, 15) = 120. Smallest 4-digit multiple of 120 = 120 × 9 = 1,080. Adding common remainder 3 gives 1,080 + 3 = 1,083."
+  },
+  {
+    "id": "APT_S26_Q03",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Number of Prime Factors in Exponential Product (6^10 × 7^17 × 11^27)",
+    "difficulty": "Moderate",
+    "question_en": "Find the total number of prime factors in the expression: 6^10 × 7^17 × 11^27",
+    "question_hi": "व्यंजक 6^10 × 7^17 × 11^27 में अभाज्य गुणनखंडों (prime factors) की कुल संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "54",
+      "B": "60",
+      "C": "64",
+      "D": "74"
+    },
+    "answer": "C",
+    "explanation": "6^10 × 7^17 × 11^27 = (2 × 3)^10 × 7^17 × 11^27 = 2^10 × 3^10 × 7^17 × 11^27. Total prime factors = 10 + 10 + 17 + 27 = 64."
+  },
+  {
+    "id": "APT_S26_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage of Salary Saved After Rent & Food Expenditure Increase",
+    "difficulty": "Hard",
+    "question_en": "A person's monthly income is ₹40,000 and his monthly expenditure is ₹30,000. Next year, his income increases by 15% and his expenditure increases by 10%. By what percentage do his savings increase?",
+    "question_hi": "एक व्यक्ति की मासिक आय ₹40,000 है और उसका मासिक व्यय ₹30,000 है। अगले वर्ष, उसकी आय में 15% की वृद्धि होती है और उसके व्यय में 10% की वृद्धि होती है। उसकी बचत में कितने प्रतिशत की वृद्धि होती है?",
+    "image": null,
+    "options": {
+      "A": "20%",
+      "B": "25%",
+      "C": "30%",
+      "D": "35%"
+    },
+    "answer": "C",
+    "explanation": "Initial savings = 40,000 - 30,000 = ₹10,000. Income increase = 15% of 40,000 = ₹6,000. Expenditure increase = 10% of 30,000 = ₹3,000. Savings increase = 6,000 - 3,000 = ₹3,000 => (3,000 / 10,000) × 100 = 30%."
+  },
+  {
+    "id": "APT_S26_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Two Numbers Are 20% and 50% More Than a Third Number (Ratio & Percentage)",
+    "difficulty": "Easy",
+    "question_en": "Two numbers are respectively 20% and 50% more than a third number. What percentage is the first number of the second number?",
+    "question_hi": "दो संख्याएँ एक तीसरी संख्या से क्रमशः 20% और 50% अधिक हैं। पहली संख्या दूसरी संख्या का कितना प्रतिशत है?",
+    "image": null,
+    "options": {
+      "A": "75%",
+      "B": "80%",
+      "C": "85%",
+      "D": "90%"
+    },
+    "answer": "B",
+    "explanation": "Let third number = 100 => First = 120, Second = 150. Required % = (120 / 150) × 100 = 80%."
+  },
+  {
+    "id": "APT_S26_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Ratio of Boys & Girls in School — New Admissions Changing Ratio",
+    "difficulty": "Moderate",
+    "question_en": "In a school of 720 students, the ratio of boys to girls is 7 : 5. How many more girls should be admitted to make the ratio of boys to girls 1 : 1?",
+    "question_hi": "720 छात्रों वाले एक स्कूल में लड़कों और लड़कियों का अनुपात 7 : 5 है। लड़कों और लड़कियों का अनुपात 1 : 1 करने के लिए कितनी और लड़कियों को प्रवेश दिया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "100",
+      "B": "120",
+      "C": "140",
+      "D": "150"
+    },
+    "answer": "B",
+    "explanation": "12 units = 720 => 1 unit = 60. Boys = 7 × 60 = 420; Girls = 5 × 60 = 300. Girls needed for 1 : 1 = 420 - 300 = 120."
+  },
+  {
+    "id": "APT_S26_Q07",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Sum of Ages of A and B — A's Age 5 Years Ago Equals B's Age 5 Years Hence",
+    "difficulty": "Easy",
+    "question_en": "The sum of the present ages of Deepak and Vikram is 54 years. If Deepak's age 5 years ago was equal to Vikram's age 5 years hence, what is Deepak's present age?",
+    "question_hi": "दीपक और विक्रम की वर्तमान आयु का योग 54 वर्ष है। यदि 5 वर्ष पहले दीपक की आयु 5 वर्ष बाद विक्रम की आयु के बराबर थी, तो दीपक की वर्तमान आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "30 years",
+      "B": "32 years",
+      "C": "34 years",
+      "D": "36 years"
+    },
+    "answer": "B",
+    "explanation": "D - 5 = V + 5 => D - V = 10. Also D + V = 54. Adding both: 2D = 64 => D = 32 years."
+  },
+  {
+    "id": "APT_S26_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Selling Price of Article — Loss % When Sold at ₹X Equals Profit % When Sold at ₹Y",
+    "difficulty": "Easy",
+    "question_en": "The percentage profit earned by selling an article for ₹1,920 is equal to the percentage loss incurred by selling the same article for ₹1,280. At what price should the article be sold to make a 25% profit?",
+    "question_hi": "एक वस्तु को ₹1,920 में बेचने पर अर्जित प्रतिशत लाभ, उसी वस्तु को ₹1,280 में बेचने पर हुई प्रतिशत हानि के बराबर है। 25% लाभ कमाने के लिए वस्तु को किस कीमत पर बेचा जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "₹1,800",
+      "B": "₹1,900",
+      "C": "₹2,000",
+      "D": "₹2,100"
+    },
+    "answer": "C",
+    "explanation": "When profit % = loss %, CP = (1,920 + 1,280) / 2 = ₹1,600. SP for 25% profit = 1,600 × 1.25 = ₹2,000."
+  },
+  {
+    "id": "APT_S26_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Marked Price & Two Successive Discounts — Finding First Discount % When Second is Known",
+    "difficulty": "Moderate",
+    "question_en": "A microwave oven marked at ₹10,000 is sold for ₹7,650 after two successive discounts. If the second discount was 15%, what was the first discount percentage?",
+    "question_hi": "₹10,000 अंकित मूल्य वाला एक माइक्रोवेव ओवन दो क्रमिक छूटों के बाद ₹7,650 में बेचा जाता है। यदि दूसरी छूट 15% थी, तो पहली छूट प्रतिशत क्या थी?",
+    "image": null,
+    "options": {
+      "A": "8%",
+      "B": "10%",
+      "C": "12%",
+      "D": "15%"
+    },
+    "answer": "B",
+    "explanation": "Price before 15% discount = 7,650 / 0.85 = ₹9,000. First discount = [(10,000 - 9,000) / 10,000] × 100 = 10%."
+  },
+  {
+    "id": "APT_S26_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Simple Interest on ₹P at R% — Amount Doubles in T1 Years, Triples in T2 Years",
+    "difficulty": "Easy",
+    "question_en": "A sum of money at simple interest doubles itself in 8 years. In how many years will it become 4 times itself at the same rate of interest?",
+    "question_hi": "साधारण ब्याज पर एक धनराशि 8 वर्षों में स्वयं की दोगुनी हो जाती है। समान ब्याज दर पर यह कितने वर्षों में स्वयं की 4 गुना हो जाएगी?",
+    "image": null,
+    "options": {
+      "A": "16 years",
+      "B": "20 years",
+      "C": "24 years",
+      "D": "32 years"
+    },
+    "answer": "C",
+    "explanation": "For 2x, SI = 1P takes 8 years. For 4x, SI = 3P takes 8 × 3 = 24 years."
+  },
+  {
+    "id": "APT_S26_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Compound Interest vs Simple Interest for 3 Years — Ratio of Diff to 2-Year Diff",
+    "difficulty": "Hard",
+    "question_en": "If the ratio of the difference between Compound Interest and Simple Interest for 3 years to the difference between Compound Interest and Simple Interest for 2 years on the same principal at the same rate is 19 : 6, find the annual rate of interest.",
+    "question_hi": "यदि समान मूलधन पर समान दर से 3 वर्षों के लिए चक्रवृद्धि ब्याज और साधारण ब्याज के अंतर का 2 वर्षों के लिए चक्रवृद्धि ब्याज और साधारण ब्याज के अंतर से अनुपात 19 : 6 है, तो वार्षिक ब्याज दर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "12.5%",
+      "B": "15%",
+      "C": "16.67%",
+      "D": "20%"
+    },
+    "answer": "C",
+    "explanation": "(CI - SI)_3yrs / (CI - SI)_2yrs = 3 + R/100 = 19 / 6 = 3 + 1/6 => R / 100 = 1 / 6 => R = 100 / 6 = 16.67%."
+  },
+  {
+    "id": "APT_S26_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Mixing Milk & Water — Ratio 7 : 5, Adding 9 Liters Water Makes Ratio 7 : 9",
+    "difficulty": "Moderate",
+    "question_en": "A mixture contains milk and water in the ratio 7 : 5. When 9 liters of water are added to it, the ratio of milk to water becomes 7 : 9. Find the quantity of milk in the initial mixture.",
+    "question_hi": "एक मिश्रण में दूध और पानी का अनुपात 7 : 5 है। जब इसमें 9 लीटर पानी मिलाया जाता है, तो दूध और पानी का अनुपात 7 : 9 हो जाता है। प्रारंभिक मिश्रण में दूध की मात्रा ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "14 liters",
+      "B": "15.75 liters",
+      "C": "17.5 liters",
+      "D": "21 liters"
+    },
+    "answer": "B",
+    "explanation": "Milk units remain 7 in both ratios. Water increases from 5 units to 9 units => 4 units = 9 liters => 1 unit = 2.25 liters. Quantity of milk = 7 × 2.25 = 15.75 liters."
+  },
+  {
+    "id": "APT_S26_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average Marks of 40 Students — 100 Misread as 10 & Vice Versa",
+    "difficulty": "Moderate",
+    "question_en": "The average weight of a class of 25 students is 48 kg. When the weight of the class teacher is included, the average weight increases by 1 kg. What is the weight of the class teacher?",
+    "question_hi": "25 छात्रों की एक कक्षा का औसत वजन 48 किग्रा है। जब कक्षा शिक्षक का वजन शामिल किया जाता है, तो औसत वजन 1 किग्रा बढ़ जाता है। कक्षा शिक्षक का वजन क्या है?",
+    "image": null,
+    "options": {
+      "A": "72 kg",
+      "B": "73 kg",
+      "C": "74 kg",
+      "D": "75 kg"
+    },
+    "answer": "C",
+    "explanation": "Teacher's weight = Old average + (New total count × Increase) = 48 + (26 × 1) = 74 kg."
+  },
+  {
+    "id": "APT_S26_Q14",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "A, B, C Working Together — A Leaves 2 Days Before Completion, B Leaves 3 Days Before",
+    "difficulty": "Hard",
+    "question_en": "A, B, and C can complete a piece of work in 10, 12, and 15 days respectively. They started the work together, but A left 2 days before the completion of the work and B left 3 days before the completion of the work. In how many days was the entire work completed?",
+    "question_hi": "A, B और C किसी कार्य को क्रमशः 10, 12 और 15 दिनों में पूरा कर सकते हैं। उन्होंने एक साथ कार्य शुरू किया, लेकिन A ने कार्य पूरा होने से 2 दिन पहले और B ने कार्य पूरा होने से 3 दिन पहले कार्य छोड़ दिया। पूरा कार्य कितने दिनों में पूरा हुआ?",
+    "image": null,
+    "options": {
+      "A": "5 days",
+      "B": "5.8 days",
+      "C": "6 days",
+      "D": "6.5 days"
+    },
+    "answer": "B",
+    "explanation": "Total work = 60 units. A = 6, B = 5, C = 4 (Combined = 15/day). Add hypothetical work for A's 2 missing days (12) and B's 3 missing days (15): Adjusted work = 60 + 12 + 15 = 87 units. Days = 87 / 15 = 5.8 days."
+  },
+  {
+    "id": "APT_S26_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "12 Men or 18 Women Can Complete a Work in 14 Days — 8 Men and 16 Women Time",
+    "difficulty": "Moderate",
+    "question_en": "If 12 men or 18 women can reap a field in 14 days, in how many days can 8 men and 16 women reap the same field?",
+    "question_hi": "यदि 12 पुरुष या 18 महिलाएँ एक खेत की कटाई 14 दिनों में कर सकते हैं, तो 8 पुरुष और 16 महिलाएँ उसी खेत की कटाई कितने दिनों में कर सकते हैं?",
+    "image": null,
+    "options": {
+      "A": "7 days",
+      "B": "8 days",
+      "C": "9 days",
+      "D": "10 days"
+    },
+    "answer": "C",
+    "explanation": "12M = 18W => 1M = 1.5W. Convert team to women: 8M + 16W = 8(1.5W) + 16W = 12W + 16W = 28W. Using M1 D1 = M2 D2: 18 × 14 = 28 × D2 => D2 = (18 × 14) / 28 = 9 days."
+  },
+  {
+    "id": "APT_S26_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Two Pipes Fill in 20 & 30 Mins — Opened Together, First Closed After T Mins",
+    "difficulty": "Moderate",
+    "question_en": "Two pipes A and B can fill a tank in 20 minutes and 30 minutes respectively. Both pipes are opened together, and after 8 minutes Pipe A is closed. How much total time does it take to fill the tank completely?",
+    "question_hi": "दो पाइप A और B एक टंकी को क्रमशः 20 मिनट और 30 मिनट में भर सकते हैं। दोनों पाइप एक साथ खोले जाते हैं, और 8 मिनट बाद पाइप A को बंद कर दिया जाता है। टंकी को पूरी तरह भरने में कुल कितना समय लगता है?",
+    "image": null,
+    "options": {
+      "A": "14 minutes",
+      "B": "16 minutes",
+      "C": "18 minutes",
+      "D": "20 minutes"
+    },
+    "answer": "C",
+    "explanation": "Capacity = 60 units. A = 3/min, B = 2/min. In 8 mins, (A + B) fill 5 × 8 = 40 units. Remaining = 20 units filled by B alone in 20 / 2 = 10 mins. Total time = 8 + 10 = 18 minutes."
+  },
+  {
+    "id": "APT_S26_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Cyclist & Motorcyclist Starting at Different Times — Overtaking Distance",
+    "difficulty": "Moderate",
+    "question_en": "A cyclist starts from a point at 8:00 AM at a speed of 15 km/h. Two hours later, a motorcyclist starts from the same point in the same direction at a speed of 25 km/h. At what distance from the starting point will the motorcyclist overtake the cyclist?",
+    "question_hi": "एक साइकिल चालक सुबह 8:00 बजे एक बिंदु से 15 किमी/घंटा की गति से चलना शुरू करता है। दो घंटे बाद, एक मोटरसाइकिल चालक उसी बिंदु से उसी दिशा में 25 किमी/घंटा की गति से चलना शुरू करता है। शुरुआती बिंदु से कितनी दूरी पर मोटरसाइकिल चालक साइकिल चालक को ओवरटेक करेगा?",
+    "image": null,
+    "options": {
+      "A": "60 km",
+      "B": "75 km",
+      "C": "80 km",
+      "D": "90 km"
+    },
+    "answer": "B",
+    "explanation": "Head start of cyclist in 2 hrs = 15 × 2 = 30 km. Relative speed = 25 - 15 = 10 km/h. Time to overtake = 30 / 10 = 3 hours. Distance = 25 × 3 = 75 km."
+  },
+  {
+    "id": "APT_S26_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Crossing a Bridge — Finding Train Speed When Both Lengths & Time Given",
+    "difficulty": "Easy",
+    "question_en": "A 150-meter-long train crosses a 250-meter-long bridge in 20 seconds. What is the speed of the train in km/h?",
+    "question_hi": "150 मीटर लंबी एक ट्रेन 250 मीटर लंबे पुल को 20 सेकंड में पार करती है। किमी/घंटा में ट्रेन की गति क्या है?",
+    "image": null,
+    "options": {
+      "A": "60 km/h",
+      "B": "68 km/h",
+      "C": "72 km/h",
+      "D": "80 km/h"
+    },
+    "answer": "C",
+    "explanation": "Total distance = 150 + 250 = 400 m. Speed = 400 / 20 = 20 m/s = 20 × (18/5) = 72 km/h."
+  },
+  {
+    "id": "APT_S26_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Round Trip Time Given — Finding Distance Between Two River Ports",
+    "difficulty": "Moderate",
+    "question_en": "The speed of a boat in still water is 9 km/h and the speed of the stream is 3 km/h. If the boat takes a total of 6 hours to go from Port A to Port B downstream and return to Port A upstream, what is the distance between Port A and Port B?",
+    "question_hi": "शांत जल में एक नाव की चाल 9 किमी/घंटा है और धारा की चाल 3 किमी/घंटा है। यदि नाव को बंदरगाह A से बंदरगाह B तक धारा के अनुकूल जाने और वापस बंदरगाह A तक धारा के प्रतिकूल आने में कुल 6 घंटे लगते हैं, तो बंदरगाह A और बंदरगाह B के बीच की दूरी क्या है?",
+    "image": null,
+    "options": {
+      "A": "18 km",
+      "B": "20 km",
+      "C": "24 km",
+      "D": "27 km"
+    },
+    "answer": "C",
+    "explanation": "Downstream D = 12 km/h, Upstream U = 6 km/h. Distance d = [T × (B² - S²)] / (2B) = [6 × (81 - 9)] / 18 = (6 × 72) / 18 = 24 km."
+  },
+  {
+    "id": "APT_S26_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Triangle Using Heron's Formula (Sides 13, 14, 15 cm)",
+    "difficulty": "Moderate",
+    "question_en": "Find the area of a triangle whose sides measure 13 cm, 14 cm, and 15 cm.",
+    "question_hi": "उस त्रिभुज का क्षेत्रफल ज्ञात कीजिए जिसकी भुजाओं की माप 13 सेमी, 14 सेमी और 15 सेमी है।",
+    "image": null,
+    "options": {
+      "A": "72 cm²",
+      "B": "84 cm²",
+      "C": "90 cm²",
+      "D": "96 cm²"
+    },
+    "answer": "B",
+    "explanation": "Semi-perimeter s = (13 + 14 + 15) / 2 = 21 cm. Area = √[21 × (21 - 13) × (21 - 14) × (21 - 15)] = √(21 × 8 × 7 × 6) = √7,056 = 84 cm²."
+  },
+  {
+    "id": "APT_S26_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Number of Revolutions of a Wheel to Cover a Given Distance",
+    "difficulty": "Moderate",
+    "question_en": "The diameter of a bicycle wheel is 70 cm. How many complete revolutions will the wheel make to travel a distance of 1.1 kilometers? (Take π = 22/7)",
+    "question_hi": "एक साइकिल के पहिये का व्यास 70 सेमी है। 1.1 किलोमीटर की दूरी तय करने के लिए पहिया कितने पूर्ण चक्कर लगाएगा? (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "400",
+      "B": "450",
+      "C": "500",
+      "D": "550"
+    },
+    "answer": "C",
+    "explanation": "Circumference = πd = (22/7) × 70 = 220 cm = 2.2 m. Distance = 1.1 km = 1,100 m. Revolutions = 1,100 / 2.2 = 500."
+  },
+  {
+    "id": "APT_S26_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Total Surface Area of Right Circular Cone Given Radius & Vertical Height",
+    "difficulty": "Moderate",
+    "question_en": "The base radius of a right circular cone is 6 cm and its vertical height is 8 cm. Find the total surface area of the cone. (Leave answer in terms of π)",
+    "question_hi": "एक लम्ब वृत्तीय शंकु के आधार की त्रिज्या 6 सेमी है और इसकी ऊर्ध्वाधर ऊँचाई 8 सेमी है। शंकु का कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (उत्तर π के पदों में दें)",
+    "image": null,
+    "options": {
+      "A": "84π cm²",
+      "B": "96π cm²",
+      "C": "108π cm²",
+      "D": "120π cm²"
+    },
+    "answer": "B",
+    "explanation": "Slant height l = √(6² + 8²) = 10 cm. TSA = πr(l + r) = π × 6 × (10 + 6) = 96π cm²."
+  },
+  {
+    "id": "APT_S26_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Volume of Cube When Total Surface Area is Given",
+    "difficulty": "Easy",
+    "question_en": "If the total surface area of a solid cube is 294 cm², find the volume of the cube.",
+    "question_hi": "यदि एक ठोस घन का कुल पृष्ठीय क्षेत्रफल 294 सेमी² है, तो घन का आयतन ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "216 cm³",
+      "B": "343 cm³",
+      "C": "512 cm³",
+      "D": "729 cm³"
+    },
+    "answer": "B",
+    "explanation": "6a² = 294 => a² = 49 => edge a = 7 cm. Volume = a³ = 7³ = 343 cm³."
+  },
+  {
+    "id": "APT_S26_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding (x² + 1/x²) When (x - 1/x) is Given",
+    "difficulty": "Easy",
+    "question_en": "If x - 1/x = 7, what is the value of (x² + 1/x²)?",
+    "question_hi": "यदि x - 1/x = 7 है, तो (x² + 1/x²) का मान क्या है?",
+    "image": null,
+    "options": {
+      "A": "47",
+      "B": "49",
+      "C": "51",
+      "D": "53"
+    },
+    "answer": "C",
+    "explanation": "x² + 1/x² = (x - 1/x)² + 2 = 7² + 2 = 49 + 2 = 51."
+  },
+  {
+    "id": "APT_S26_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding (x³ - 1/x³) When (x - 1/x) is Given",
+    "difficulty": "Moderate",
+    "question_en": "If x - 1/x = 4, find the value of (x³ - 1/x³).",
+    "question_hi": "यदि x - 1/x = 4 है, तो (x³ - 1/x³) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "52",
+      "B": "64",
+      "C": "76",
+      "D": "80"
+    },
+    "answer": "C",
+    "explanation": "x³ - 1/x³ = (x - 1/x)³ + 3(x - 1/x) = 4³ + 3(4) = 64 + 12 = 76."
+  },
+  {
+    "id": "APT_S26_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Infinite Continued Square Root (√(12 + √(12 + √(12 + ...))))",
+    "difficulty": "Moderate",
+    "question_en": "Find the value of: √[12 + √(12 + √(12 + ... ∞))]",
+    "question_hi": "मान ज्ञात कीजिए: √[12 + √(12 + √(12 + ... ∞))]",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "6",
+      "D": "12"
+    },
+    "answer": "B",
+    "explanation": "Factor 12 into two consecutive integers: 12 = 4 × 3. Since the sign is '+', the value is the larger factor = 4."
+  },
+  {
+    "id": "APT_S26_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Total Units Produced Across Five Factories",
+    "difficulty": "Easy",
+    "question_en": "Study the table showing monthly production (in units) of three types of electronic gadgets (Smartphones, Tablets, Laptops) across four factories (F1, F2, F3, F4) and answer the question: Which factory produced the highest total number of gadgets?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>Factory</th><th>Smartphones</th><th>Tablets</th><th>Laptops</th></tr><tr><td>F1</td><td>450</td><td>250</td><td>200</td></tr><tr><td>F2</td><td>500</td><td>300</td><td>250</td></tr><tr><td>F3</td><td>400</td><td>280</td><td>220</td></tr><tr><td>F4</td><td>550</td><td>220</td><td>230</td></tr></table>",
+    "question_hi": "चार कारखानों (F1, F2, F3, F4) में तीन प्रकार के इलेक्ट्रॉनिक गैजेट्स (स्मार्टफोन, टैबलेट, लैपटॉप) के मासिक उत्पादन (इकाइयों में) को दर्शाने वाली तालिका का अध्ययन करें और प्रश्न का उत्तर दें: किस कारखाने ने गैजेट्स की कुल संख्या सबसे अधिक उत्पादित की?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>कारखाना</th><th>स्मार्टफोन</th><th>टैबलेट</th><th>लैपटॉप</th></tr><tr><td>F1</td><td>450</td><td>250</td><td>200</td></tr><tr><td>F2</td><td>500</td><td>300</td><td>250</td></tr><tr><td>F3</td><td>400</td><td>280</td><td>220</td></tr><tr><td>F4</td><td>550</td><td>220</td><td>230</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "F1",
+      "B": "F2",
+      "C": "F3",
+      "D": "F4"
+    },
+    "answer": "B",
+    "explanation": "Totals: F1 = 900, F2 = 1,050, F3 = 900, F4 = 1,000. Highest is F2 (1,050 units)."
+  },
+  {
+    "id": "APT_S26_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Ratio of Total Smartphones to Total Laptops",
+    "difficulty": "Moderate",
+    "question_en": "Based on the production table below, what is the ratio of total Smartphones produced by all four factories to total Laptops produced by all four factories?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>Factory</th><th>Smartphones</th><th>Tablets</th><th>Laptops</th></tr><tr><td>F1</td><td>450</td><td>250</td><td>200</td></tr><tr><td>F2</td><td>500</td><td>300</td><td>250</td></tr><tr><td>F3</td><td>400</td><td>280</td><td>220</td></tr><tr><td>F4</td><td>550</td><td>220</td><td>230</td></tr></table>",
+    "question_hi": "नीचे दी गई उत्पादन तालिका के आधार पर, सभी चार कारखानों द्वारा उत्पादित कुल स्मार्टफोनों का कुल लैपटॉप से अनुपात क्या है?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>कारखाना</th><th>स्मार्टफोन</th><th>टैबलेट</th><th>लैपटॉप</th></tr><tr><td>F1</td><td>450</td><td>250</td><td>200</td></tr><tr><td>F2</td><td>500</td><td>300</td><td>250</td></tr><tr><td>F3</td><td>400</td><td>280</td><td>220</td></tr><tr><td>F4</td><td>550</td><td>220</td><td>230</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "19 : 9",
+      "B": "20 : 9",
+      "C": "19 : 10",
+      "D": "21 : 10"
+    },
+    "answer": "A",
+    "explanation": "Total Smartphones = 450 + 500 + 400 + 550 = 1,900. Total Laptops = 200 + 250 + 220 + 230 = 900. Ratio = 1,900 : 900 = 19 : 9."
+  },
+  {
+    "id": "APT_S26_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Percentage Share of Tablets in F3",
+    "difficulty": "Moderate",
+    "question_en": "Based on the production table below, Tablets produced by Factory F3 account for what approximate percentage of the total gadgets produced by Factory F3?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>Factory</th><th>Smartphones</th><th>Tablets</th><th>Laptops</th></tr><tr><td>F1</td><td>450</td><td>250</td><td>200</td></tr><tr><td>F2</td><td>500</td><td>300</td><td>250</td></tr><tr><td>F3</td><td>400</td><td>280</td><td>220</td></tr><tr><td>F4</td><td>550</td><td>220</td><td>230</td></tr></table>",
+    "question_hi": "नीचे दी गई उत्पादन तालिका के आधार पर, कारखाना F3 द्वारा उत्पादित टैबलेट, कारखाना F3 द्वारा उत्पादित कुल गैजेट्स का लगभग कितना प्रतिशत हैं?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>कारखाना</th><th>स्मार्टफोन</th><th>टैबलेट</th><th>लैपटॉप</th></tr><tr><td>F1</td><td>450</td><td>250</td><td>200</td></tr><tr><td>F2</td><td>500</td><td>300</td><td>250</td></tr><tr><td>F3</td><td>400</td><td>280</td><td>220</td></tr><tr><td>F4</td><td>550</td><td>220</td><td>230</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "28.89%",
+      "B": "30.00%",
+      "C": "31.11%",
+      "D": "32.50%"
+    },
+    "answer": "C",
+    "explanation": "Factory F3: Tablets = 280, Total = 400 + 280 + 220 = 900. Percentage = (280 / 900) × 100 = (28 / 9) × 10 = 31.11%."
+  },
+  {
+    "id": "APT_S26_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Tabular DI - Average Production of Tablets Across Factories",
+    "difficulty": "Easy",
+    "question_en": "Based on the production table below, what is the average number of Tablets produced per factory across all four factories?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>Factory</th><th>Smartphones</th><th>Tablets</th><th>Laptops</th></tr><tr><td>F1</td><td>450</td><td>250</td><td>200</td></tr><tr><td>F2</td><td>500</td><td>300</td><td>250</td></tr><tr><td>F3</td><td>400</td><td>280</td><td>220</td></tr><tr><td>F4</td><td>550</td><td>220</td><td>230</td></tr></table>",
+    "question_hi": "नीचे दी गई उत्पादन तालिका के आधार पर, सभी चार कारखानों में प्रति कारखाना उत्पादित टैबलेट की औसत संख्या क्या है?<br><br><table border='1' style='border-collapse:collapse;width:100%;text-align:center'><tr><th>कारखाना</th><th>स्मार्टफोन</th><th>टैबलेट</th><th>लैपटॉप</th></tr><tr><td>F1</td><td>450</td><td>250</td><td>200</td></tr><tr><td>F2</td><td>500</td><td>300</td><td>250</td></tr><tr><td>F3</td><td>400</td><td>280</td><td>220</td></tr><tr><td>F4</td><td>550</td><td>220</td><td>230</td></tr></table>",
+    "image": null,
+    "options": {
+      "A": "255.0",
+      "B": "260.0",
+      "C": "262.5",
+      "D": "265.0"
+    },
+    "answer": "C",
+    "explanation": "Total Tablets = 250 + 300 + 280 + 220 = 1,050. Average = 1,050 / 4 = 262.5."
+  }
+]

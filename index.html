@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/exam.css">
   <link rel="stylesheet" href="css/settings.css">
   <link rel="stylesheet" href="css/results.css">
+  <link rel="stylesheet" href="css/practice/practice.css">
 </head>
 <body>
 
@@ -138,6 +139,7 @@
   <header class="exam-header">
     <div class="header-left">
       <button class="icon-btn" onclick="App.openSettings()" title="Settings">⚙</button>
+      <button class="btn btn-outline practice-open-btn" onclick="DailyPractice.open()">▦ <span>Daily Practice</span></button>
     </div>
     <div class="header-center" id="examLabel">Loading…</div>
     <div class="header-right">
@@ -157,7 +159,8 @@
         <button id="btnMarkMobile" class="btn btn-ghost" onclick="Exam.toggleMark()">☆ Mark for review</button>
         <button id="btnClearMobile" class="btn btn-ghost" onclick="Exam.clearResponse()" hidden>Clear answer</button>
       </div>
-      <p class="question-text" id="qText"></p>
+      <div class="question-text" id="qText"></div>
+      <div id="questionVisual"></div>
       <div id="optionsList" class="options-list"></div>
       <div id="practiceFeedback" class="practice-feedback"></div>
       <div class="exam-nav">
@@ -201,6 +204,7 @@
   <header class="exam-header">
     <div class="header-left">
       <button class="icon-btn" onclick="App.openSettings()" title="Settings">⚙</button>
+      <button class="btn btn-outline practice-open-btn" onclick="DailyPractice.open()">▦ <span>Daily Practice</span></button>
     </div>
     <div class="header-center">Results</div>
     <div class="header-right">
@@ -242,6 +246,44 @@
   </div>
 </div>
 
+<!-- =====================================================
+     PAGE: DAILY PRACTICE SETS
+====================================================== -->
+<div id="page-daily-practice" class="page daily-practice-page">
+  <header class="exam-header practice-header">
+    <div class="header-left">
+      <button id="practice-back" class="btn btn-outline" type="button">← Back</button>
+    </div>
+    <div class="header-center">Daily Practice</div>
+    <div class="header-right">
+      <span id="practice-set-count" class="practice-set-count"></span>
+    </div>
+  </header>
+
+  <main class="practice-library">
+    <section class="practice-intro">
+      <div>
+        <p class="practice-eyebrow">SMALL SETS. DAILY PROGRESS.</p>
+        <h1>Choose a practice set</h1>
+        <p>Mixed questions, quick sessions, and instant explanations after each answer.</p>
+      </div>
+      <div class="practice-toolbar">
+        <div class="practice-language-toggle" aria-label="Question language">
+          <button type="button" data-practice-language="en" aria-pressed="true">English</button>
+          <button type="button" data-practice-language="hi" aria-pressed="false">हिन्दी</button>
+        </div>
+        <label class="practice-search">
+          <span aria-hidden="true">⌕</span>
+          <input id="practice-search" type="search" placeholder="Search subject, set, or topic" autocomplete="off">
+        </label>
+      </div>
+    </section>
+
+    <div id="practice-subject-filter" class="practice-subject-filter" aria-label="Filter by subject"></div>
+    <div id="practice-set-list" class="practice-set-list" aria-live="polite"></div>
+  </main>
+</div>
+
 <!-- Load order: storage → ui → data → exam → results → settings → app -->
 <script src="js/preloader.js"></script>
 <script src="js/storage.js"></script>
@@ -251,5 +293,7 @@
 <script src="js/results.js"></script>
 <script src="js/settings.js"></script>
 <script src="js/app.js"></script>
+<script src="js/practice/data.js"></script>
+<script src="js/practice/app.js"></script>
 </body>
 </html>

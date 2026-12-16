@@ -34,6 +34,36 @@ Existing topic ke questions badalne par wahi JSON file edit karein. Naya topic a
 
 Website shuru mein sirf ek random subject ke questions load karti hai; baaki subject indexes tab load hote hain jab aap Settings mein unhe select karte hain. Selected question files parallel load aur cache hote hain, isliye dobara use karne par phir se download nahi hote. Upload karne ka tareeqa badalne ki zaroorat nahi hai.
 
+## Daily Practice: mixed 30-question sets
+
+Mixed-topic practice sets normal `questions/<subject>/<chapter>/` library se alag rakhe jaate hain. 30 questions ki ek file is folder mein rakhein:
+
+`practice-sets/<subject-id>/sets/<set-name>.json`
+
+Aptitude ke 26 sets ab yahan hain:
+
+`practice-sets/aptitude/sets/aptitude_set_01.json`
+
+`data/sample-daily-practice-set.json` bilingual format dikhata hai: `question_en`, `question_hi`, A–D keys wala `options` object, `answer`, `topic`, `sub_topic`, aur `explanation`. Naya subject—jaise `general-awareness`, `hindi`, `english`, ya `reasoning`—add karne ke liye usi format ki JSON files us subject ke `sets` folder mein rakhein. UI subject ko folder se aur set ko JSON filename se identify karti hai. Har set ke andar question IDs unique rakhein.
+
+### Question images
+
+Har set ke images is separate, subject/set-wise folder mein rakhein:
+
+`practice-sets/images/<subject-id>/<set-name>/<question-id>.svg`
+
+Ya PNG/JPG file use karein. Question ke `image` field mein uska repository-relative path, jaise `practice-sets/images/reasoning/set_01/Q01.png`, rakhein. Visual ka original description `imagePrompt` mein rakh sakte hain. Image ki zaroorat na ho to `"image": null` rakhein.
+
+Aptitude sets ke `image` fields mein jo chart prompts diye gaye the, sync script unse 15 reusable, labeled SVG charts banati hai aur prompt ko `imagePrompt` mein preserve karti hai. Chart question ke saath image path attach hota hai. Future mein naye supported bar, grouped/stacked-bar, line, dual-line, aur pie chart prompts bhi isi tarah render honge. Reasoning jaise custom figure ko apne image tool se banakar upar wale folder mein rakhein aur `image` path manually set karein; script unsupported prompt ko chupchaap skip karne ke bajay error batati hai.
+
+Naye ya edit kiye sets ke baad catalog aur prompt-based chart images update karein:
+
+```cmd
+python scripts\sync_practice_sets.py
+```
+
+Script `practice-sets/index.json` banati hai aur customized subject/set names ko dobara chalane par preserve karti hai. Website mein **Daily Practice** kholkar English/Hindi chunein aur set start karein. Har answer ke baad answer aur explanation turant dikhte hain; set ke end par review/score milta hai.
+
 ## Mock tests
 
 Mock test ke liye **Settings → Sample JSON → Mock Test** template use karein. File yahan banayein:
@@ -49,7 +79,8 @@ CMD mein project folder kholkar script aur publish commands chalayein:
 ```cmd
 cd /d D:\StudyNotes\TestSeries
 python scripts\sync_question_indexes.py
-git add questions mock-tests && git commit -m "Update questions" && git push origin main
+python scripts\sync_practice_sets.py
+git add questions mock-tests practice-sets data/sample-daily-practice-set.json scripts/sync_question_indexes.py scripts/sync_practice_sets.py scripts/practice_charts.py scripts/test_sync_practice_sets.py js/practice css/practice index.html js/exam.js js/results.js js/ui.js QUESTION_UPLOAD_GUIDE.md && git commit -m "Add daily practice sets" && git push origin main
 ```
 
 Har question ka unique `id` rakhein. JSON mein `correctAnswer` option ID (`A`, `B`, `C`, `D`) se match hona chahiye. GitHub Actions deploy ke baad site update hogi: https://khushdil380.github.io/ExamPrep/

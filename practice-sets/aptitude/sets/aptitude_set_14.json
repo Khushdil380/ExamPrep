@@ -1,0 +1,546 @@
+[
+  {
+    "id": "APT_S14_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Remainder When (N^k) is Divided by (N - 1) or (N + 1)",
+    "difficulty": "Easy",
+    "question_en": "What will be the remainder when (17)^200 is divided by 18?",
+    "question_hi": "(17)^200 को 18 से विभाजित करने पर शेषफल क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "16",
+      "D": "17"
+    },
+    "answer": "A",
+    "explanation": "17 ≡ -1 (mod 18). Therefore, (17)^200 ≡ (-1)^200 = +1 (since 200 is an even power). Remainder = 1."
+  },
+  {
+    "id": "APT_S14_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Product of Two Numbers Given Ratio and HCF",
+    "difficulty": "Easy",
+    "question_en": "Two numbers are in the ratio 5 : 7 and their HCF is 13. Find the product of the two numbers.",
+    "question_hi": "दो संख्याएँ 5 : 7 के अनुपात में हैं और उनका म.स. (HCF) 13 है। दोनों संख्याओं का गुणनफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "5,460",
+      "B": "5,915",
+      "C": "6,125",
+      "D": "6,370"
+    },
+    "answer": "B",
+    "explanation": "Numbers = 5 × 13 = 65 and 7 × 13 = 91. Product = 65 × 91 = 5,915."
+  },
+  {
+    "id": "APT_S14_Q03",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Least Number Added to Make a Given Number Divisible by Divisor",
+    "difficulty": "Moderate",
+    "question_en": "What is the least whole number that must be added to 5,432 so that the resulting sum is completely divisible by 27?",
+    "question_hi": "5,432 में कौन सी सबसे छोटी पूर्ण संख्या जोड़ी जानी चाहिए ताकि प्राप्त योगफल 27 से पूर्णतः विभाज्य हो?",
+    "image": null,
+    "options": {
+      "A": "13",
+      "B": "19",
+      "C": "22",
+      "D": "25"
+    },
+    "answer": "C",
+    "explanation": "Divide 5,432 by 27: 5432 = 27 × 201 + 5 (remainder = 5). Least number to be added = 27 - 5 = 22."
+  },
+  {
+    "id": "APT_S14_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage Change in Volume of Cube / Cylinder When Dimensions Change",
+    "difficulty": "Moderate",
+    "question_en": "If the radius of a right circular cylinder is increased by 20% and its height is decreased by 10%, what is the percentage increase in its volume?",
+    "question_hi": "यदि एक लम्ब वृत्तीय बेलन की त्रिज्या में 20% की वृद्धि की जाती है और इसकी ऊँचाई में 10% की कमी की जाती है, तो इसके आयतन में कितने प्रतिशत की वृद्धि होगी?",
+    "image": null,
+    "options": {
+      "A": "25.4%",
+      "B": "28.0%",
+      "C": "29.6%",
+      "D": "32.0%"
+    },
+    "answer": "C",
+    "explanation": "Volume ∝ r²h. Factor = 1.20 × 1.20 × 0.90 = 1.44 × 0.90 = 1.296. Percentage increase = (1.296 - 1) × 100 = 29.6%."
+  },
+  {
+    "id": "APT_S14_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Income-Savings Change When Income & Expenditure Both Increase",
+    "difficulty": "Moderate",
+    "question_en": "A person saves 25% of his monthly income. If his income increases by 20% and his expenditure also increases by 20%, by what percentage do his savings increase?",
+    "question_hi": "एक व्यक्ति अपनी मासिक आय का 25% बचाता है। यदि उसकी आय में 20% की वृद्धि होती है और उसके व्यय में भी 20% की वृद्धि होती है, तो उसकी बचत में कितने प्रतिशत की वृद्धि होगी?",
+    "image": null,
+    "options": {
+      "A": "15%",
+      "B": "20%",
+      "C": "25%",
+      "D": "30%"
+    },
+    "answer": "B",
+    "explanation": "When both Income and Expenditure increase by the exact same percentage (20%), Savings automatically increase by the same 20% (Check: 100 = 75 + 25 -> 120 = 90 + 30; (5/25)×100 = 20%)."
+  },
+  {
+    "id": "APT_S14_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Adding / Subtracting Same Quantity to Change Ratio (Cross-Difference Equal)",
+    "difficulty": "Easy",
+    "question_en": "Two numbers are in the ratio 3 : 5. If 12 is added to both numbers, the ratio becomes 5 : 7. Find the sum of the two original numbers.",
+    "question_hi": "दो संख्याएँ 3 : 5 के अनुपात में हैं। यदि दोनों संख्याओं में 12 जोड़ दिया जाए, तो अनुपात 5 : 7 हो जाता है। दोनों मूल संख्याओं का योग ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "36",
+      "B": "42",
+      "C": "48",
+      "D": "56"
+    },
+    "answer": "C",
+    "explanation": "Increase in both terms = 5 - 3 = 2 units (and 7 - 5 = 2 units). 2 units = 12 => 1 unit = 6. Sum of original numbers = (3 + 5) × 6 = 48."
+  },
+  {
+    "id": "APT_S14_Q07",
+    "subject": "Aptitude",
+    "topic": "Variation",
+    "sub_topic": "Joint Variation (Direct & Inverse Combined: y ∝ x / z)",
+    "difficulty": "Hard",
+    "question_en": "A variable P varies directly as Q and inversely as the square of R. When Q = 18 and R = 3, the value of P is 10. Find the value of P when Q = 32 and R = 4.",
+    "question_hi": "एक चर P, Q के अनुक्रमानुपाती और R के वर्ग के व्युत्क्रमानुपाती है। जब Q = 18 और R = 3 है, तो P का मान 10 है। जब Q = 32 और R = 4 हो, तो P का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "10",
+      "C": "12",
+      "D": "15"
+    },
+    "answer": "B",
+    "explanation": "P = k × (Q / R²). 10 = k × (18 / 9) = 2k => k = 5. When Q = 32 and R = 4: P = 5 × (32 / 16) = 5 × 2 = 10."
+  },
+  {
+    "id": "APT_S14_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Selling Price Same, One at X% Profit & Other at X% Loss (Overall Loss %)",
+    "difficulty": "Easy",
+    "question_en": "A dealer sold two scooters for ₹48,000 each. On one he gained 25% and on the other he lost 25%. Find his overall profit or loss percentage in the entire transaction.",
+    "question_hi": "एक डीलर ने दो स्कूटर ₹48,000 प्रत्येक की दर से बेचे। एक पर उसे 25% का लाभ हुआ और दूसरे पर उसे 25% की हानि हुई। पूरे सौदे में उसका कुल लाभ या हानि प्रतिशत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "No profit, no loss",
+      "B": "6.25% profit",
+      "C": "6.25% loss",
+      "D": "12.5% loss"
+    },
+    "answer": "C",
+    "explanation": "When SP is equal and Profit% = Loss% = x%, there is always an overall loss of (x² / 100)% = (25² / 100)% = 6.25% loss."
+  },
+  {
+    "id": "APT_S14_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Finding Cost Price When Profit Increases by ₹X on Increasing SP",
+    "difficulty": "Moderate",
+    "question_en": "A trader sells an article at a loss of 8%. Had he sold it for ₹450 more, he would have earned a profit of 7%. What is the cost price of the article?",
+    "question_hi": "एक व्यापारी एक वस्तु को 8% की हानि पर बेचता है। यदि उसने इसे ₹450 अधिक में बेचा होता, तो उसे 7% का लाभ होता। वस्तु का क्रय मूल्य क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹2,500",
+      "B": "₹2,800",
+      "C": "₹3,000",
+      "D": "₹3,200"
+    },
+    "answer": "C",
+    "explanation": "Total shift from -8% to +7% = 15% of CP = ₹450 => CP = (450 / 15) × 100 = ₹3,000."
+  },
+  {
+    "id": "APT_S14_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Simple Interest Equal to m/n of Principal (Rate & Time Numerically Equal)",
+    "difficulty": "Moderate",
+    "question_en": "The simple interest on a sum of money is 9/16 of the principal, and the number of years is numerically equal to the rate percent per annum. Find the rate percent per annum.",
+    "question_hi": "एक धनराशि पर साधारण ब्याज मूलधन का 9/16 है, और वर्षों की संख्या संख्यात्मक रूप से वार्षिक ब्याज दर प्रतिशत के बराबर है। वार्षिक ब्याज दर प्रतिशत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "6.5%",
+      "B": "7.5%",
+      "C": "8.0%",
+      "D": "8.5%"
+    },
+    "answer": "B",
+    "explanation": "R = T = √[(9/16) × 100] = (3/4) × 10 = 7.5%."
+  },
+  {
+    "id": "APT_S14_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Difference Between CI and SI for 2 Years (Finding Principal)",
+    "difficulty": "Easy",
+    "question_en": "The difference between the compound interest and simple interest on a certain sum of money at 12% per annum for 2 years is ₹180. Find the principal sum.",
+    "question_hi": "एक निश्चित धनराशि पर 12% वार्षिक दर से 2 वर्षों के लिए चक्रवृद्धि ब्याज और साधारण ब्याज के बीच का अंतर ₹180 है। मूलधन ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹10,000",
+      "B": "₹12,000",
+      "C": "₹12,500",
+      "D": "₹15,000"
+    },
+    "answer": "C",
+    "explanation": "Diff for 2 years = P × (R / 100)² => 180 = P × (12/100)² = P × (9 / 625) => P = (180 × 625) / 9 = 20 × 625 = ₹12,500."
+  },
+  {
+    "id": "APT_S14_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Average Salary of Officers & Workers (Alligation Ratio)",
+    "difficulty": "Moderate",
+    "question_en": "The average monthly salary of all 110 employees in a factory is ₹15,000. The average salary of officers is ₹45,000 and that of non-officers is ₹12,000. Find the number of officers in the factory.",
+    "question_hi": "एक कारखाने में सभी 110 कर्मचारियों का औसत मासिक वेतन ₹15,000 है। अधिकारियों (officers) का औसत वेतन ₹45,000 है और गैर-अधिकारियों का औसत वेतन ₹12,000 है। कारखाने में अधिकारियों की संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "10",
+      "C": "12",
+      "D": "15"
+    },
+    "answer": "B",
+    "explanation": "By Alligation: Officers : Non-Officers = (15,000 - 12,000) : (45,000 - 15,000) = 3,000 : 30,000 = 1 : 10 (Total = 11 parts). Officers = (1 / 11) × 110 = 10."
+  },
+  {
+    "id": "APT_S14_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average of Prime Numbers Between Two Given Numbers",
+    "difficulty": "Easy",
+    "question_en": "What is the average of all prime numbers between 30 and 50?",
+    "question_hi": "30 और 50 के बीच की सभी अभाज्य संख्याओं (prime numbers) का औसत क्या है?",
+    "image": null,
+    "options": {
+      "A": "38.8",
+      "B": "39.8",
+      "C": "40.2",
+      "D": "41.4"
+    },
+    "answer": "B",
+    "explanation": "Prime numbers between 30 and 50 are: 31, 37, 41, 43, 47 (5 numbers). Sum = 31 + 37 + 41 + 43 + 47 = 199. Average = 199 / 5 = 39.8."
+  },
+  {
+    "id": "APT_S14_Q14",
+    "subject": "Aptitude",
+    "topic": "Partnership",
+    "sub_topic": "Three Partners Entering & Withdrawing Capital Mid-Year",
+    "difficulty": "Hard",
+    "question_en": "A, B, and C start a business with capitals of ₹20,000, ₹25,000, and ₹30,000 respectively. After 6 months, A invests ₹10,000 more while C withdraws ₹10,000. At the end of the year, the total profit is ₹45,000. Find A's share in the profit.",
+    "question_hi": "A, B और C क्रमशः ₹20,000, ₹25,000 और ₹30,000 की पूंजी के साथ एक व्यवसाय शुरू करते हैं। 6 महीने बाद, A ₹10,000 और निवेश करता है जबकि C ₹10,000 निकाल लेता है। वर्ष के अंत में, कुल लाभ ₹45,000 है। लाभ में A का हिस्सा ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹12,000",
+      "B": "₹14,000",
+      "C": "₹15,000",
+      "D": "₹16,000"
+    },
+    "answer": "C",
+    "explanation": "Equivalent monthly capitals (in thousands): A = (20×6) + (30×6) = 300; B = 25×12 = 300; C = (30×6) + (20×6) = 300. Ratio A : B : C = 300 : 300 : 300 = 1 : 1 : 1. A's share = 45,000 / 3 = ₹15,000."
+  },
+  {
+    "id": "APT_S14_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Men OR Women Condition to Men AND Women Condition",
+    "difficulty": "Moderate",
+    "question_en": "If 4 men or 6 women can complete a piece of work in 16 days, in how many days can 2 men and 9 women together complete the same work?",
+    "question_hi": "यदि 4 पुरुष या 6 महिलाएँ एक कार्य को 16 दिनों में पूरा कर सकते हैं, तो 2 पुरुष और 9 महिलाएँ मिलकर उसी कार्य को कितने दिनों में पूरा कर सकते हैं?",
+    "image": null,
+    "options": {
+      "A": "6 days",
+      "B": "8 days",
+      "C": "10 days",
+      "D": "12 days"
+    },
+    "answer": "B",
+    "explanation": "4M = 6W => 2M = 3W. Target team = 2M + 9W = 3W + 9W = 12W. Since 6W take 16 days, 12W take (6 × 16) / 12 = 8 days."
+  },
+  {
+    "id": "APT_S14_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Three Pipes Filling in X, Y, Z Hours (Time When Opened Together)",
+    "difficulty": "Easy",
+    "question_en": "Three taps A, B, and C can fill an overhead water tank in 12 hours, 15 hours, and 20 hours respectively. If all three taps are opened together, in how many hours will the tank be filled?",
+    "question_hi": "तीन नल A, B और C एक ओवरहेड पानी की टंकी को क्रमशः 12 घंटे, 15 घंटे और 20 घंटे में भर सकते हैं। यदि तीनों नल एक साथ खोल दिए जाएं, तो टंकी कितने घंटे में भर जाएगी?",
+    "image": null,
+    "options": {
+      "A": "4 hours",
+      "B": "5 hours",
+      "C": "6 hours",
+      "D": "7.5 hours"
+    },
+    "answer": "B",
+    "explanation": "Capacity = LCM(12, 15, 20) = 60 units. Rates: A = 5, B = 4, C = 3 (Total = 12 units/hr). Time = 60 / 12 = 5 hours."
+  },
+  {
+    "id": "APT_S14_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Walking at p/q of Usual Speed & Taking Extra Minutes",
+    "difficulty": "Moderate",
+    "question_en": "Walking at 4/5 of his usual speed, a person reaches his office 12 minutes late. What is his usual time taken to reach the office?",
+    "question_hi": "अपनी सामान्य चाल की 4/5 चाल से चलने पर, एक व्यक्ति अपने कार्यालय 12 मिनट देरी से पहुँचता है। कार्यालय पहुँचने में उसका सामान्य समय क्या है?",
+    "image": null,
+    "options": {
+      "A": "36 minutes",
+      "B": "48 minutes",
+      "C": "54 minutes",
+      "D": "60 minutes"
+    },
+    "answer": "B",
+    "explanation": "Speed ratio = 4 : 5 => Time ratio = 5 : 4. Difference = 1 unit = 12 minutes. Usual time = 4 × 12 = 48 minutes."
+  },
+  {
+    "id": "APT_S14_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Crossing a Jogger Moving in Same Direction",
+    "difficulty": "Moderate",
+    "question_en": "A train 150 meters long is running at a speed of 68 km/h. In what time will it pass a man who is running at 8 km/h in the same direction in which the train is going?",
+    "question_hi": "150 मीटर लंबी एक ट्रेन 68 किमी/घंटा की गति से चल रही है। यह उस व्यक्ति को कितने समय में पार करेगी जो ट्रेन की ही दिशा में 8 किमी/घंटा की गति से दौड़ रहा है?",
+    "image": null,
+    "options": {
+      "A": "7.5 seconds",
+      "B": "9 seconds",
+      "C": "10 seconds",
+      "D": "12 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed = (68 - 8) × (5/18) = 60 × (5/18) = 50/3 m/s. Time = 150 / (50/3) = 9 seconds."
+  },
+  {
+    "id": "APT_S14_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Ratio of Boat Speed to Stream Speed Given Upstream & Downstream Time",
+    "difficulty": "Moderate",
+    "question_en": "A boat takes twice as long to row a certain distance against the stream as to row the same distance with the stream. What is the ratio of the speed of the boat in still water to the speed of the stream?",
+    "question_hi": "एक नाव को धारा के प्रतिकूल एक निश्चित दूरी तय करने में धारा के अनुकूल समान दूरी तय करने की तुलना में दोगुना समय लगता है। शांत जल में नाव की चाल का धारा की चाल से अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "2 : 1",
+      "B": "3 : 1",
+      "C": "3 : 2",
+      "D": "4 : 1"
+    },
+    "answer": "B",
+    "explanation": "Time U : D = 2 : 1 => Speed D : U = 2 : 1. Boat : Stream = (D + U) : (D - U) = (2 + 1) : (2 - 1) = 3 : 1."
+  },
+  {
+    "id": "APT_S14_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Fencing a Rectangular Field (Perimeter Cost)",
+    "difficulty": "Easy",
+    "question_en": "The length of a rectangular plot is 15 meters more than its breadth. If the cost of fencing the plot at ₹25 per meter is ₹3,250, what is the length of the plot?",
+    "question_hi": "एक आयताकार भूखंड की लंबाई उसकी चौड़ाई से 15 मीटर अधिक है। यदि ₹25 प्रति मीटर की दर से भूखंड पर बाड़ लगाने की लागत ₹3,250 है, तो भूखंड की लंबाई क्या है?",
+    "image": null,
+    "options": {
+      "A": "35 m",
+      "B": "40 m",
+      "C": "45 m",
+      "D": "50 m"
+    },
+    "answer": "B",
+    "explanation": "Perimeter = 3,250 / 25 = 130 m => l + b = 65 m. Since l - b = 15 m, l = (65 + 15) / 2 = 40 m."
+  },
+  {
+    "id": "APT_S14_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Circle Circumscribed Around a Square",
+    "difficulty": "Hard",
+    "question_en": "A square of area 98 cm² is inscribed in a circle. Find the area of the circle. (Take π = 22/7)",
+    "question_hi": "98 सेमी² क्षेत्रफल वाला एक वर्ग एक वृत्त के अंदर अंकित है। वृत्त का क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "132 cm²",
+      "B": "154 cm²",
+      "C": "176 cm²",
+      "D": "196 cm²"
+    },
+    "answer": "B",
+    "explanation": "Side of square a = √98 = 7√2 cm. Diagonal of square = diameter of circle = a√2 = 7√2 × √2 = 14 cm => radius r = 7 cm. Area of circle = πr² = (22/7) × 7 × 7 = 154 cm²."
+  },
+  {
+    "id": "APT_S14_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Capacity of Hemispherical Bowl in Liters",
+    "difficulty": "Moderate",
+    "question_en": "A hemispherical bowl has an internal radius of 21 cm. How many liters of milk can it hold? (Take π = 22/7 and 1 liter = 1,000 cm³)",
+    "question_hi": "एक अर्धगोलाकार कटोरे की आंतरिक त्रिज्या 21 सेमी है। इसमें कितने लीटर दूध आ सकता है? (π = 22/7 और 1 लीटर = 1,000 सेमी³ लें)",
+    "image": null,
+    "options": {
+      "A": "17.424 liters",
+      "B": "18.564 liters",
+      "C": "19.404 liters",
+      "D": "20.124 liters"
+    },
+    "answer": "C",
+    "explanation": "Volume = (2/3)πr³ = (2/3) × (22/7) × 21 × 21 × 21 = 44 × 441 = 19,404 cm³ = 19.404 liters."
+  },
+  {
+    "id": "APT_S14_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Ratio of Curved Surface Areas of Two Cylinders",
+    "difficulty": "Moderate",
+    "question_en": "The radii of two right circular cylinders are in the ratio 2 : 3 and their heights are in the ratio 5 : 4. Find the ratio of their curved surface areas.",
+    "question_hi": "दो लम्ब वृत्तीय बेलनों की त्रिज्याएँ 2 : 3 के अनुपात में हैं और उनकी ऊँचाइयाँ 5 : 4 के अनुपात में हैं। उनके वक्र पृष्ठीय क्षेत्रफलों का अनुपात ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "5 : 6",
+      "B": "6 : 5",
+      "C": "3 : 5",
+      "D": "5 : 9"
+    },
+    "answer": "A",
+    "explanation": "CSA1 : CSA2 = (2π r1 h1) : (2π r2 h2) = (2 × 5) : (3 × 4) = 10 : 12 = 5 : 6."
+  },
+  {
+    "id": "APT_S14_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding Value of (x³ + y³) Given (x + y) and xy",
+    "difficulty": "Easy",
+    "question_en": "If x + y = 7 and xy = 10, find the value of (x³ + y³).",
+    "question_hi": "यदि x + y = 7 और xy = 10 है, तो (x³ + y³) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "113",
+      "B": "133",
+      "C": "153",
+      "D": "217"
+    },
+    "answer": "B",
+    "explanation": "x³ + y³ = (x + y)³ - 3xy(x + y) = 7³ - 3(10)(7) = 343 - 210 = 133."
+  },
+  {
+    "id": "APT_S14_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Quadratic Equation Formed When Sum and Product of Roots Are Given",
+    "difficulty": "Moderate",
+    "question_en": "Form a quadratic equation with integer coefficients whose roots are (3 + √5) and (3 - √5).",
+    "question_hi": "पूर्णांक गुणांकों वाला एक द्विघात समीकरण बनाइए जिसके मूल (3 + √5) और (3 - √5) हैं।",
+    "image": null,
+    "options": {
+      "A": "x² - 6x + 4 = 0",
+      "B": "x² + 6x + 4 = 0",
+      "C": "x² - 6x - 4 = 0",
+      "D": "x² - 3x + 5 = 0"
+    },
+    "answer": "A",
+    "explanation": "Sum of roots = (3 + √5) + (3 - √5) = 6. Product of roots = 3² - (√5)² = 9 - 5 = 4. Equation: x² - (Sum)x + Product = 0 => x² - 6x + 4 = 0."
+  },
+  {
+    "id": "APT_S14_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Infinite Continued Surd Multiplication (√(a√(a√a...)))",
+    "difficulty": "Moderate",
+    "question_en": "If x = √[7√(7√(7√7... ∞))], what is the value of x?",
+    "question_hi": "यदि x = √[7√(7√(7√7... ∞))] है, तो x का मान क्या है?",
+    "image": null,
+    "options": {
+      "A": "√7",
+      "B": "7",
+      "C": "49",
+      "D": "1"
+    },
+    "answer": "B",
+    "explanation": "Squaring both sides: x² = 7x => x(x - 7) = 0 => x = 7 (since x > 0)."
+  },
+  {
+    "id": "APT_S14_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Dual Line Graph DI - Highest Percentage Increase Year-over-Year",
+    "difficulty": "Moderate",
+    "question_en": "Study the dual-line graph showing the number of books sold (in hundreds) by two publishers P and Q from 2020 to 2024: Publisher P = [2020: 30, 2021: 45, 2022: 40, 2023: 65, 2024: 75]; Publisher Q = [2020: 40, 2021: 35, 2022: 55, 2023: 50, 2024: 80]. In which year did Publisher P record the highest percentage increase in book sales compared to the previous year?",
+    "question_hi": "2020 से 2024 तक दो प्रकाशकों P और Q द्वारा बेची गई पुस्तकों की संख्या (सैकड़ों में) दर्शाने वाले दोहरे रेखा आरेख का अध्ययन करें: प्रकाशक P = [2020: 30, 2021: 45, 2022: 40, 2023: 65, 2024: 75]; प्रकाशक Q = [2020: 40, 2021: 35, 2022: 55, 2023: 50, 2024: 80]। किस वर्ष प्रकाशक P ने पिछले वर्ष की तुलना में पुस्तकों की बिक्री में सबसे अधिक प्रतिशत वृद्धि दर्ज की?",
+    "image": "practice-sets/images/aptitude/aptitude_set_14/APT_S14_Q27.svg",
+    "options": {
+      "A": "2021",
+      "B": "2022",
+      "C": "2023",
+      "D": "2024"
+    },
+    "answer": "C",
+    "explanation": "For Publisher P: 2021 increase = (15/30)×100 = 50%; 2022 = decrease; 2023 increase = (25/40)×100 = 62.5%; 2024 increase = (10/65)×100 = 15.38%. Highest percentage increase was in 2023 (62.5%).",
+    "imagePrompt": "Clean, high-resolution educational dual-line graph on a pure white background titled 'Number of Books Sold (in Hundreds) by Two Publishers (P and Q) from 2020 to 2024'. X-axis labeled 'Year' with points: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Books Sold (in Hundreds)' ranging from 0 to 90 with gridlines at intervals of 15. Two distinct lines with legend at top: Solid Blue line with circular markers for Publisher P [(2020, 30), (2021, 45), (2022, 40), (2023, 65), (2024, 75)], and Dashed Red line with diamond markers for Publisher Q [(2020, 40), (2021, 35), (2022, 55), (2023, 50), (2024, 80)], with exact data labels printed clearly near each marker. Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S14_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Dual Line Graph DI - Difference Between Total Sales",
+    "difficulty": "Easy",
+    "question_en": "Based on the dual-line graph (Books sold in hundreds: P = [30, 45, 40, 65, 75]; Q = [40, 35, 55, 50, 80] from 2020 to 2024), what is the difference between the total number of books sold by Publisher Q and Publisher P over all five years?",
+    "question_hi": "दोहरे रेखा आरेख के आधार पर (2020 से 2024 तक बेची गई पुस्तकें सैकड़ों में: P = [30, 45, 40, 65, 75]; Q = [40, 35, 55, 50, 80]), सभी पाँच वर्षों में प्रकाशक Q और प्रकाशक P द्वारा बेची गई पुस्तकों की कुल संख्या के बीच क्या अंतर है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_14/APT_S14_Q27.svg",
+    "options": {
+      "A": "500",
+      "B": "1,000",
+      "C": "1,500",
+      "D": "2,000"
+    },
+    "answer": "A",
+    "explanation": "Total P = (30 + 45 + 40 + 65 + 75) × 100 = 25,500. Total Q = (40 + 35 + 55 + 50 + 80) × 100 = 26,000. Difference = 26,000 - 25,500 = 500.",
+    "imagePrompt": "Clean, high-resolution educational dual-line graph on a pure white background titled 'Number of Books Sold (in Hundreds) by Two Publishers (P and Q) from 2020 to 2024'. X-axis labeled 'Year' with points: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Books Sold (in Hundreds)' ranging from 0 to 90 with gridlines at intervals of 15. Two distinct lines with legend at top: Solid Blue line with circular markers for Publisher P [(2020, 30), (2021, 45), (2022, 40), (2023, 65), (2024, 75)], and Dashed Red line with diamond markers for Publisher Q [(2020, 40), (2021, 35), (2022, 55), (2023, 50), (2024, 80)], with exact data labels printed clearly near each marker. Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S14_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Dual Line Graph DI - Ratio of Sales in Specific Years",
+    "difficulty": "Moderate",
+    "question_en": "Based on the dual-line graph (P = [2020: 30, 2021: 45, 2022: 40, 2023: 65, 2024: 75]; Q = [2020: 40, 2021: 35, 2022: 55, 2023: 50, 2024: 80]), what is the ratio of total books sold by both publishers together in 2021 to that in 2024?",
+    "question_hi": "दोहरे रेखा आरेख के आधार पर (P = [2020: 30, 2021: 45, 2022: 40, 2023: 65, 2024: 75]; Q = [2020: 40, 2021: 35, 2022: 55, 2023: 50, 2024: 80]), 2021 में दोनों प्रकाशकों द्वारा मिलाकर बेची गई कुल पुस्तकों का 2024 में बेची गई कुल पुस्तकों से अनुपात क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_14/APT_S14_Q27.svg",
+    "options": {
+      "A": "16 : 31",
+      "B": "15 : 31",
+      "C": "16 : 29",
+      "D": "17 : 31"
+    },
+    "answer": "A",
+    "explanation": "2021 combined = 45 + 35 = 80 hundred. 2024 combined = 75 + 80 = 155 hundred. Ratio = 80 : 155 = 16 : 31.",
+    "imagePrompt": "Clean, high-resolution educational dual-line graph on a pure white background titled 'Number of Books Sold (in Hundreds) by Two Publishers (P and Q) from 2020 to 2024'. X-axis labeled 'Year' with points: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Books Sold (in Hundreds)' ranging from 0 to 90 with gridlines at intervals of 15. Two distinct lines with legend at top: Solid Blue line with circular markers for Publisher P [(2020, 30), (2021, 45), (2022, 40), (2023, 65), (2024, 75)], and Dashed Red line with diamond markers for Publisher Q [(2020, 40), (2021, 35), (2022, 55), (2023, 50), (2024, 80)], with exact data labels printed clearly near each marker. Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S14_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Dual Line Graph DI - Average Sales of Publisher Q",
+    "difficulty": "Easy",
+    "question_en": "Based on the dual-line graph (Publisher Q sales in hundreds: [2020: 40, 2021: 35, 2022: 55, 2023: 50, 2024: 80]), what is the average number of books sold per year by Publisher Q?",
+    "question_hi": "दोहरे रेखा आरेख के आधार पर (प्रकाशक Q की बिक्री सैकड़ों में: [2020: 40, 2021: 35, 2022: 55, 2023: 50, 2024: 80]), प्रकाशक Q द्वारा प्रति वर्ष बेची गई पुस्तकों की औसत संख्या क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_14/APT_S14_Q27.svg",
+    "options": {
+      "A": "5,000",
+      "B": "5,200",
+      "C": "5,400",
+      "D": "5,600"
+    },
+    "answer": "B",
+    "explanation": "Total Q = 260 hundred = 26,000. Average = 26,000 / 5 = 5,200.",
+    "imagePrompt": "Clean, high-resolution educational dual-line graph on a pure white background titled 'Number of Books Sold (in Hundreds) by Two Publishers (P and Q) from 2020 to 2024'. X-axis labeled 'Year' with points: 2020, 2021, 2022, 2023, 2024. Y-axis labeled 'Books Sold (in Hundreds)' ranging from 0 to 90 with gridlines at intervals of 15. Two distinct lines with legend at top: Solid Blue line with circular markers for Publisher P [(2020, 30), (2021, 45), (2022, 40), (2023, 65), (2024, 75)], and Dashed Red line with diamond markers for Publisher Q [(2020, 40), (2021, 35), (2022, 55), (2023, 50), (2024, 80)], with exact data labels printed clearly near each marker. Minimalist, flat vector style suitable for competitive exam Data Interpretation."
+  }
+]

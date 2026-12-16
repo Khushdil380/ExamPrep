@@ -1,0 +1,546 @@
+[
+  {
+    "id": "APT_S12_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Bells Tolling Together at Given Intervals (LCM + 1)",
+    "difficulty": "Easy",
+    "question_en": "Five bells begin to toll together and toll respectively at intervals of 6, 8, 10, 12, and 15 seconds. How many times will they toll together in 30 minutes (including the initial toll at the start)?",
+    "question_hi": "पाँच घंटियाँ एक साथ बजना शुरू होती हैं और क्रमशः 6, 8, 10, 12 और 15 सेकंड के अंतराल पर बजती हैं। 30 मिनट में वे कितनी बार एक साथ बजेंगी (शुरुआत में एक साथ बजने को शामिल करते हुए)?",
+    "image": null,
+    "options": {
+      "A": "15",
+      "B": "16",
+      "C": "18",
+      "D": "20"
+    },
+    "answer": "B",
+    "explanation": "LCM(6, 8, 10, 12, 15) = 120 seconds = 2 minutes. In 30 minutes, number of times they toll together = (30 / 2) + 1 = 15 + 1 = 16 times."
+  },
+  {
+    "id": "APT_S12_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Prime Factorization & Number of Prime Factors in Exponential Product",
+    "difficulty": "Moderate",
+    "question_en": "Find the total number of prime factors in the expression: (6)^10 × (7)^17 × (11)^27",
+    "question_hi": "व्यंजक (6)^10 × (7)^17 × (11)^27 में अभाज्य गुणनखंडों (prime factors) की कुल संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "54",
+      "B": "60",
+      "C": "64",
+      "D": "74"
+    },
+    "answer": "C",
+    "explanation": "(2 × 3)^10 × 7^17 × 11^27 = 2^10 × 3^10 × 7^17 × 11^27. Total prime factors = 10 + 10 + 17 + 27 = 64."
+  },
+  {
+    "id": "APT_S12_Q03",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Voter List — Percentage of Valid Votes When Some Voters Are Ineligible/Absent",
+    "difficulty": "Moderate",
+    "question_en": "In a municipal election, 10% of the voters on the voting list did not cast their votes and 60 votes were rejected as invalid. There were only two candidates. The winner was supported by 47% of all voters on the list and defeated his rival by 308 votes. Find the total number of voters on the voting list.",
+    "question_hi": "एक नगरपालिका चुनाव में, मतदाता सूची के 10% मतदाताओं ने अपना वोट नहीं डाला और 60 वोट अवैध घोषित कर दिए गए। केवल दो उम्मीदवार थे। विजेता को सूची के सभी मतदाताओं में से 47% का समर्थन प्राप्त हुआ और उसने अपने प्रतिद्वंद्वी को 308 वोटों से हराया। मतदाता सूची में मतदाताओं की कुल संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "6,000",
+      "B": "6,200",
+      "C": "6,500",
+      "D": "6,800"
+    },
+    "answer": "B",
+    "explanation": "Let total voters on list = 100x. Votes cast = 90x. Valid votes = 90x - 60. Winner = 47x => Loser = (90x - 60) - 47x = 43x - 60. Margin: 47x - (43x - 60) = 308 => 4x + 60 = 308 => 4x = 248 => x = 62. Total voters = 100 × 62 = 6,200."
+  },
+  {
+    "id": "APT_S12_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Venn Diagram — Pass Percentage in Both Subjects",
+    "difficulty": "Easy",
+    "question_en": "In a school examination, 65% of the students passed in Mathematics, 60% passed in English, and 40% passed in both subjects. If 90 students failed in both subjects, find the total number of students who appeared in the exam.",
+    "question_hi": "एक स्कूल परीक्षा में, 65% छात्र गणित में उत्तीर्ण हुए, 60% अंग्रेजी में उत्तीर्ण हुए, और 40% दोनों विषयों में उत्तीर्ण हुए। यदि 90 छात्र दोनों विषयों में अनुत्तीर्ण हुए, तो परीक्षा में उपस्थित होने वाले छात्रों की कुल संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "500",
+      "B": "550",
+      "C": "600",
+      "D": "650"
+    },
+    "answer": "C",
+    "explanation": "Passed in at least one subject = 65% + 60% - 40% = 85%. Failed in both = 100% - 85% = 15%. Given 15% of Total = 90 => Total = (90 / 15) × 100 = 600."
+  },
+  {
+    "id": "APT_S12_Q05",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Proportional Distribution After Deducting Fixed Amounts",
+    "difficulty": "Moderate",
+    "question_en": "A sum of ₹3,115 is divided among A, B, and C such that if ₹25, ₹28, and ₹52 be diminished from their shares respectively, the remainders shall be in the ratio 8 : 15 : 20. What is B's original share?",
+    "question_hi": "₹3,115 की राशि को A, B और C के बीच इस प्रकार विभाजित किया जाता है कि यदि उनके हिस्सों में से क्रमशः ₹25, ₹28 और ₹52 कम कर दिए जाएं, तो शेष राशि 8 : 15 : 20 के अनुपात में होगी। B का मूल हिस्सा क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹1,050",
+      "B": "₹1,078",
+      "C": "₹1,100",
+      "D": "₹1,128"
+    },
+    "answer": "B",
+    "explanation": "Total diminished = 25 + 28 + 52 = ₹105. Remaining sum = 3115 - 105 = ₹3,010. Total ratio units = 8 + 15 + 20 = 43. 1 unit = 3010 / 43 = ₹70. B's reduced share = 15 × 70 = ₹1,050. B's original share = 1050 + 28 = ₹1,078."
+  },
+  {
+    "id": "APT_S12_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Ratio of Land to Water on Earth vs Northern Hemisphere",
+    "difficulty": "Hard",
+    "question_en": "The ratio of land to water on the whole Earth is 1 : 2, and in the Northern Hemisphere, it is 2 : 3. What is the ratio of land to water in the Southern Hemisphere?",
+    "question_hi": "संपूर्ण पृथ्वी पर भूमि और जल का अनुपात 1 : 2 है, तथा उत्तरी गोलार्ध (Northern Hemisphere) में यह 2 : 3 है। दक्षिणी गोलार्ध (Southern Hemisphere) में भूमि और जल का अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "3 : 11",
+      "B": "4 : 11",
+      "C": "5 : 11",
+      "D": "4 : 9"
+    },
+    "answer": "B",
+    "explanation": "Let Total Earth area = 30 units (Land = 10, Water = 20). Northern Hemisphere = 15 units (Land = 6, Water = 9). Southern Hemisphere = 15 units => Land = 10 - 6 = 4, Water = 20 - 9 = 11. Ratio = 4 : 11."
+  },
+  {
+    "id": "APT_S12_Q07",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Discount Allowed on MP vs Profit Earned — Marked Price Calculation",
+    "difficulty": "Moderate",
+    "question_en": "A bookseller sells a textbook at a 12% discount on the printed price and gains 10%. If the cost price of the textbook is ₹400, what is its printed price?",
+    "question_hi": "एक पुस्तक विक्रेता मुद्रित मूल्य पर 12% की छूट पर एक पाठ्यपुस्तक बेचता है और 10% का लाभ कमाता है। यदि पाठ्यपुस्तक का क्रय मूल्य ₹400 है, तो इसका मुद्रित मूल्य क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹480",
+      "B": "₹500",
+      "C": "₹520",
+      "D": "₹550"
+    },
+    "answer": "B",
+    "explanation": "SP = 400 × 1.10 = ₹440. Since SP is 88% of MP, MP = 440 / 0.88 = ₹500."
+  },
+  {
+    "id": "APT_S12_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Buying Oranges at Rate A and Selling at Rate B",
+    "difficulty": "Easy",
+    "question_en": "A vendor bought lemons at the rate of 6 for ₹10 and sold them at the rate of 4 for ₹8. Find his gain percentage.",
+    "question_hi": "एक विक्रेता ने ₹10 में 6 की दर से नींबू खरीदे और ₹8 में 4 की दर से बेचे। उसका लाभ प्रतिशत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "15%",
+      "B": "20%",
+      "C": "25%",
+      "D": "30%"
+    },
+    "answer": "B",
+    "explanation": "Equalize quantity to LCM(6, 4) = 12 lemons: CP of 12 = ₹20; SP of 12 = ₹24. Gain % = [(24 - 20) / 20] × 100 = 20%."
+  },
+  {
+    "id": "APT_S12_Q09",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Equal Amounts Lent at Different Rates — Finding Time",
+    "difficulty": "Moderate",
+    "question_en": "A man lent ₹5,000 to B for 2 years and ₹3,000 to C for 4 years on simple interest at the same rate of interest and received ₹2,200 in all from both as interest. Find the rate of interest per annum.",
+    "question_hi": "एक व्यक्ति ने समान ब्याज दर पर साधारण ब्याज पर B को 2 वर्षों के लिए ₹5,000 और C को 4 वर्षों के लिए ₹3,000 उधार दिए और दोनों से ब्याज के रूप में कुल ₹2,200 प्राप्त किए। वार्षिक ब्याज दर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "8%",
+      "B": "9%",
+      "C": "10%",
+      "D": "12%"
+    },
+    "answer": "C",
+    "explanation": "[(5000 × R × 2) / 100] + [(3000 × R × 4) / 100] = 2200 => 100R + 120R = 2200 => 220R = 2200 => R = 10%."
+  },
+  {
+    "id": "APT_S12_Q10",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Compound Interest for 2nd Year Only (Not Total 2 Years)",
+    "difficulty": "Moderate",
+    "question_en": "Find the compound interest earned exclusively during the second year on a sum of ₹12,500 at 8% per annum compounded annually.",
+    "question_hi": "वार्षिक रूप से संयोजित 8% प्रति वर्ष की दर से ₹12,500 की राशि पर विशेष रूप से दूसरे वर्ष के दौरान अर्जित चक्रवृद्धि ब्याज ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹1,000",
+      "B": "₹1,040",
+      "C": "₹1,080",
+      "D": "₹1,120"
+    },
+    "answer": "C",
+    "explanation": "1st year interest = 8% of 12,500 = ₹1,000. 2nd year interest = 1st year interest + 8% of 1st year interest = 1,000 + 80 = ₹1,080."
+  },
+  {
+    "id": "APT_S12_Q11",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Adding Pure Milk to Change Milk-to-Water Ratio",
+    "difficulty": "Easy",
+    "question_en": "A 60-liter mixture contains milk and water in the ratio 2 : 1. How many liters of pure milk must be added to this mixture so that the new ratio of milk to water becomes 5 : 2?",
+    "question_hi": "60 लीटर मिश्रण में दूध और पानी का अनुपात 2 : 1 है। इस मिश्रण में कितने लीटर शुद्ध दूध मिलाया जाना चाहिए ताकि दूध और पानी का नया अनुपात 5 : 2 हो जाए?",
+    "image": null,
+    "options": {
+      "A": "8 liters",
+      "B": "10 liters",
+      "C": "12 liters",
+      "D": "15 liters"
+    },
+    "answer": "B",
+    "explanation": "Initially: Milk = 40 L, Water = 20 L. Water remains unchanged at 20 L (which corresponds to 2 parts in 5 : 2 => 1 part = 10 L). New Milk = 5 × 10 = 50 L. Milk added = 50 - 40 = 10 liters."
+  },
+  {
+    "id": "APT_S12_Q12",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Replacement of Two Persons in a Group (Average Age Change)",
+    "difficulty": "Moderate",
+    "question_en": "The average age of 8 men is increased by 2 years when two of them whose ages are 21 years and 23 years are replaced by two new men. Find the average age of the two new men.",
+    "question_hi": "8 पुरुषों की औसत आयु 2 वर्ष बढ़ जाती है जब उनमें से दो पुरुष जिनकी आयु 21 वर्ष और 23 वर्ष है, को दो नए पुरुषों द्वारा प्रतिस्थापित किया जाता है। दो नए पुरुषों की औसत आयु ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "28 years",
+      "B": "30 years",
+      "C": "32 years",
+      "D": "34 years"
+    },
+    "answer": "B",
+    "explanation": "Sum of two new men = (21 + 23) + (8 × 2) = 44 + 16 = 60 years. Average age of the two new men = 60 / 2 = 30 years."
+  },
+  {
+    "id": "APT_S12_Q13",
+    "subject": "Aptitude",
+    "topic": "Partnership",
+    "sub_topic": "Investment Ratio Given Profit Ratio & Time Period Ratio",
+    "difficulty": "Easy",
+    "question_en": "A and B entered into a partnership investing capitals in the ratio 4 : 5. If at the end of the year the profits were divided in the ratio 8 : 15, find the ratio of the time periods for which they invested their capitals.",
+    "question_hi": "A और B ने 4 : 5 के अनुपात में पूंजी निवेश करके एक साझेदारी की। यदि वर्ष के अंत में लाभ को 8 : 15 के अनुपात में विभाजित किया गया, तो उस समय अवधि का अनुपात ज्ञात कीजिए जिसके लिए उन्होंने अपनी पूंजी निवेश की थी।",
+    "image": null,
+    "options": {
+      "A": "2 : 3",
+      "B": "3 : 2",
+      "C": "3 : 4",
+      "D": "4 : 5"
+    },
+    "answer": "A",
+    "explanation": "Time ratio = (Profit_A / Capital_A) : (Profit_B / Capital_B) = (8 / 4) : (15 / 5) = 2 : 3."
+  },
+  {
+    "id": "APT_S12_Q14",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "A Works for X Days, B Finishes Rest -> Together Time",
+    "difficulty": "Moderate",
+    "question_en": "A can do a piece of work in 25 days. He works at it for 5 days and then B alone finishes the remaining work in 16 days. In how many days can A and B together complete the entire work?",
+    "question_hi": "A किसी कार्य को 25 दिनों में कर सकता है। वह इस पर 5 दिनों तक कार्य करता है और फिर B अकेले शेष कार्य को 16 दिनों में पूरा करता है। A और B मिलकर पूरे कार्य को कितने दिनों में पूरा कर सकते हैं?",
+    "image": null,
+    "options": {
+      "A": "10 days",
+      "B": "100/9 days",
+      "C": "12 days",
+      "D": "12.5 days"
+    },
+    "answer": "B",
+    "explanation": "A's 5 days work = 5/25 = 1/5. Remaining 4/5 work is done by B in 16 days => B finishes full work in 16 × (5/4) = 20 days. Together = (25 × 20) / (25 + 20) = 500 / 45 = 100/9 days."
+  },
+  {
+    "id": "APT_S12_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Men-Days-Work Ratio (Destroying vs Building / Fraction Work)",
+    "difficulty": "Moderate",
+    "question_en": "If 12 carpenters working 6 hours a day can make 460 chairs in 24 days, how many chairs will 18 carpenters make in 36 days, each working 8 hours a day?",
+    "question_hi": "यदि 12 बढ़ई प्रतिदिन 6 घंटे काम करके 24 दिनों में 460 कुर्सियाँ बना सकते हैं, तो 18 बढ़ई प्रतिदिन 8 घंटे काम करके 36 दिनों में कितनी कुर्सियाँ बनाएंगे?",
+    "image": null,
+    "options": {
+      "A": "1,260",
+      "B": "1,320",
+      "C": "1,380",
+      "D": "1,440"
+    },
+    "answer": "C",
+    "explanation": "(12 × 24 × 6) / 460 = (18 × 36 × 8) / W2 => W2 = 460 × (18/12) × (36/24) × (8/6) = 460 × (3/2) × (3/2) × (4/3) = 460 × 3 = 1,380 chairs."
+  },
+  {
+    "id": "APT_S12_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Finding Capacity of Tank When Inlet Rate (Liters/Min) & Leak Time Are Given",
+    "difficulty": "Hard",
+    "question_en": "A leak in the bottom of a tank can empty the full tank in 8 hours. An inlet pipe fills water at the rate of 6 liters per minute. When the tank is full, the inlet is opened and due to the leak, the tank is emptied in 12 hours. How many liters does the tank hold?",
+    "question_hi": "एक टंकी की तली में एक रिसाव भरी हुई टंकी को 8 घंटे में खाली कर सकता है। एक भरने वाला पाइप 6 लीटर प्रति मिनट की दर से पानी भरता है। जब टंकी भरी होती है, तो भरने वाला पाइप खोला जाता है और रिसाव के कारण टंकी 12 घंटे में खाली हो जाती है। टंकी की धारिता कितने लीटर है?",
+    "image": null,
+    "options": {
+      "A": "7,200 liters",
+      "B": "8,100 liters",
+      "C": "8,640 liters",
+      "D": "9,240 liters"
+    },
+    "answer": "C",
+    "explanation": "Net emptying rate = 1/12; Leak emptying rate = 1/8. Inlet filling rate = 1/8 - 1/12 = 1/24 tank/hour => Inlet fills full tank in 24 hours. Capacity = 24 hrs × 60 mins × 6 L/min = 8,640 liters."
+  },
+  {
+    "id": "APT_S12_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Average Speed for Three Equal Stretches",
+    "difficulty": "Moderate",
+    "question_en": "A car travels three equal distances at speeds of 20 km/h, 30 km/h, and 60 km/h respectively. Find the average speed of the car for the entire journey.",
+    "question_hi": "एक कार तीन समान दूरियों को क्रमशः 20 किमी/घंटा, 30 किमी/घंटा और 60 किमी/घंटा की गति से तय करती है। पूरी यात्रा के लिए कार की औसत गति ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "28 km/h",
+      "B": "30 km/h",
+      "C": "32 km/h",
+      "D": "36 km/h"
+    },
+    "answer": "B",
+    "explanation": "Let each equal distance = LCM(20, 30, 60) = 60 km. Total distance = 180 km. Total time = 60/20 + 60/30 + 60/60 = 3 + 2 + 1 = 6 hours. Average speed = 180 / 6 = 30 km/h."
+  },
+  {
+    "id": "APT_S12_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Crossing Platform & Man — Finding Length of Platform",
+    "difficulty": "Easy",
+    "question_en": "A train running at 54 km/h crosses a man standing on a platform in 12 seconds and crosses the platform completely in 30 seconds. What is the length of the platform?",
+    "question_hi": "54 किमी/घंटा की गति से चल रही एक ट्रेन प्लेटफॉर्म पर खड़े एक व्यक्ति को 12 सेकंड में पार करती है और प्लेटफॉर्म को पूरी तरह से 30 सेकंड में पार करती है। प्लेटफॉर्म की लंबाई क्या है?",
+    "image": null,
+    "options": {
+      "A": "240 m",
+      "B": "270 m",
+      "C": "300 m",
+      "D": "320 m"
+    },
+    "answer": "B",
+    "explanation": "Speed = 54 × (5/18) = 15 m/s. Extra time to cover platform length = 30 - 12 = 18 seconds. Platform length = 15 × 18 = 270 m."
+  },
+  {
+    "id": "APT_S12_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Finding Boat Speed in Still Water from Downstream & Upstream Speeds",
+    "difficulty": "Easy",
+    "question_en": "A boat travels 36 km downstream in 3 hours and 24 km upstream in 4 hours. What is the speed of the boat in still water?",
+    "question_hi": "एक नाव धारा के अनुकूल 36 किमी 3 घंटे में और धारा के प्रतिकूल 24 किमी 4 घंटे में तय करती है। शांत जल में नाव की चाल क्या है?",
+    "image": null,
+    "options": {
+      "A": "8 km/h",
+      "B": "9 km/h",
+      "C": "10 km/h",
+      "D": "11 km/h"
+    },
+    "answer": "B",
+    "explanation": "Downstream speed = 36 / 3 = 12 km/h. Upstream speed = 24 / 4 = 6 km/h. Speed in still water = (12 + 6) / 2 = 9 km/h."
+  },
+  {
+    "id": "APT_S12_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Four Triangles / Crossroads Inside a Rectangle",
+    "difficulty": "Moderate",
+    "question_en": "A rectangular lawn 60 m × 40 m has two roads each 5 m wide running in the middle of it, one parallel to length and the other parallel to breadth. Find the cost of gravelling the roads at ₹60 per square meter.",
+    "question_hi": "60 मीटर × 40 मीटर के एक आयताकार लॉन के बीच में प्रत्येक 5 मीटर चौड़ी दो सड़कें हैं, एक लंबाई के समानांतर और दूसरी चौड़ाई के समानांतर। ₹60 प्रति वर्ग मीटर की दर से सड़कों पर बजरी बिछाने की लागत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹27,000",
+      "B": "₹28,500",
+      "C": "₹30,000",
+      "D": "₹31,500"
+    },
+    "answer": "B",
+    "explanation": "Area of crossroads = w(l + b - w) = 5 × (60 + 40 - 5) = 5 × 95 = 475 m². Cost = 475 × 60 = ₹28,500."
+  },
+  {
+    "id": "APT_S12_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Circle Inscribed in a Square (Remaining Area)",
+    "difficulty": "Moderate",
+    "question_en": "Find the area of the largest circle that can be inscribed inside a square of side 14 cm. (Take π = 22/7)",
+    "question_hi": "14 सेमी भुजा वाले एक वर्ग के अंदर अंकित किए जा सकने वाले सबसे बड़े वृत्त का क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "132 cm²",
+      "B": "144 cm²",
+      "C": "154 cm²",
+      "D": "176 cm²"
+    },
+    "answer": "C",
+    "explanation": "Diameter of inscribed circle = side of square = 14 cm => radius r = 7 cm. Area = πr² = (22/7) × 7 × 7 = 154 cm²."
+  },
+  {
+    "id": "APT_S12_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Ratio of Volumes of Cylinder, Hemisphere and Cone on Same Base & Height",
+    "difficulty": "Moderate",
+    "question_en": "A cylinder, a hemisphere, and a cone stand on the same base and have the same height. What is the ratio of their volumes?",
+    "question_hi": "एक बेलन, एक अर्धगोला और एक शंकु एक ही आधार पर स्थित हैं और उनकी ऊँचाई समान है। उनके आयतनों का अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "3 : 2 : 1",
+      "B": "3 : 1 : 2",
+      "C": "2 : 3 : 1",
+      "D": "1 : 2 : 3"
+    },
+    "answer": "A",
+    "explanation": "Since hemisphere's height = radius r, h = r for all three. Volumes: πr³ : (2/3)πr³ : (1/3)πr³ = 1 : 2/3 : 1/3 = 3 : 2 : 1."
+  },
+  {
+    "id": "APT_S12_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Digging a Cylindrical Well & Spreading Earth on Rectangular Plot",
+    "difficulty": "Hard",
+    "question_en": "A circular well with an inner diameter of 14 m is dug to a depth of 10 m. The earth taken out of it has been evenly spread all around it to form a rectangular platform of dimensions 44 m × 35 m. Find the height of the platform formed. (Take π = 22/7)",
+    "question_hi": "14 मीटर आंतरिक व्यास वाला एक वृत्ताकार कुआँ 10 मीटर की गहराई तक खोदा जाता है। इससे निकाली गई मिट्टी को चारों ओर समान रूप से फैलाकर 44 मीटर × 35 मीटर विमाओं का एक आयताकार चबूतरा बनाया गया है। बने चबूतरे की ऊँचाई ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "0.8 m",
+      "B": "1.0 m",
+      "C": "1.2 m",
+      "D": "1.5 m"
+    },
+    "answer": "B",
+    "explanation": "Volume of earth dug out = πr²h = (22/7) × 7 × 7 × 10 = 1,540 m³. Area of platform = 44 × 35 = 1,540 m². Height = Volume / Area = 1540 / 1540 = 1.0 m."
+  },
+  {
+    "id": "APT_S12_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Rationalizing Denominator & Finding (x² + y²)",
+    "difficulty": "Moderate",
+    "question_en": "If x = (√3 + 1) / (√3 - 1) and y = (√3 - 1) / (√3 + 1), find the value of (x² + y²).",
+    "question_hi": "यदि x = (√3 + 1) / (√3 - 1) और y = (√3 - 1) / (√3 + 1) है, तो (x² + y²) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "12",
+      "B": "14",
+      "C": "16",
+      "D": "18"
+    },
+    "answer": "B",
+    "explanation": "x + y = [2(3 + 1)] / (3 - 1) = 8 / 2 = 4, and xy = 1. Therefore, x² + y² = (x + y)² - 2xy = 4² - 2(1) = 14."
+  },
+  {
+    "id": "APT_S12_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Divisibility of Polynomial (x^n - a^n) by (x - a)",
+    "difficulty": "Easy",
+    "question_en": "For what value of k is the polynomial (x³ - 2x² + kx - 6) completely divisible by (x - 3)?",
+    "question_hi": "k के किस मान के लिए बहुपद (x³ - 2x² + kx - 6), (x - 3) से पूर्णतः विभाज्य है?",
+    "image": null,
+    "options": {
+      "A": "-3",
+      "B": "-1",
+      "C": "1",
+      "D": "3"
+    },
+    "answer": "B",
+    "explanation": "Set x = 3: (3)³ - 2(3)² + k(3) - 6 = 0 => 27 - 18 + 3k - 6 = 0 => 3 + 3k = 0 => k = -1."
+  },
+  {
+    "id": "APT_S12_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Exponential Power Chain (a^x = b^y = c^z)",
+    "difficulty": "Moderate",
+    "question_en": "If 2^x = 3^y = 6^(-z), find the value of (1/x + 1/y + 1/z).",
+    "question_hi": "यदि 2^x = 3^y = 6^(-z) है, तो (1/x + 1/y + 1/z) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "3/2",
+      "D": "6"
+    },
+    "answer": "A",
+    "explanation": "Let 2^x = 3^y = 6^(-z) = k => 2 = k^(1/x), 3 = k^(1/y), 6 = k^(-1/z). Since 2 × 3 = 6 => k^(1/x + 1/y) = k^(-1/z) => 1/x + 1/y + 1/z = 0."
+  },
+  {
+    "id": "APT_S12_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Grouped Bar Graph DI - Percentage Exceeding Target",
+    "difficulty": "Moderate",
+    "question_en": "Study the grouped bar chart showing Target vs Actual production of laptops (in thousands) by five companies in 2024: Company A (Target: 60, Actual: 75), Company B (Target: 80, Actual: 72), Company C (Target: 50, Actual: 65), Company D (Target: 100, Actual: 90), Company E (Target: 70, Actual: 84). By what percentage did Company C's actual production exceed its target production?",
+    "question_hi": "2024 में पाँच कंपनियों द्वारा लैपटॉप के लक्ष्य बनाम वास्तविक उत्पादन (हजारों में) को दर्शाने वाले समूहीकृत दंड आरेख का अध्ययन करें: कंपनी A (लक्ष्य: 60, वास्तविक: 75), कंपनी B (लक्ष्य: 80, वास्तविक: 72), कंपनी C (लक्ष्य: 50, वास्तविक: 65), कंपनी D (लक्ष्य: 100, वास्तविक: 90), कंपनी E (लक्ष्य: 70, वास्तविक: 84)। कंपनी C का वास्तविक उत्पादन उसके लक्ष्य उत्पादन से कितने प्रतिशत अधिक था?",
+    "image": "practice-sets/images/aptitude/aptitude_set_12/APT_S12_Q27.svg",
+    "options": {
+      "A": "20%",
+      "B": "25%",
+      "C": "30%",
+      "D": "35%"
+    },
+    "answer": "C",
+    "explanation": "Company C: Target = 50, Actual = 65. Percentage exceeded = [(65 - 50) / 50] × 100 = (15 / 50) × 100 = 30%.",
+    "imagePrompt": "Clean, high-resolution educational grouped bar chart on a pure white background titled 'Target vs Actual Production of Laptops (in Thousands) by Five Companies (2024)'. X-axis labeled 'Companies' with groups: Company A, Company B, Company C, Company D, Company E. Y-axis labeled 'Production (in Thousands)' ranging from 0 to 120 with gridlines at intervals of 20. Two bars per company with legend at top: Teal bar for Target Production, Coral Orange bar for Actual Production. Exact data labels printed above each bar: Company A (Target: 60, Actual: 75), Company B (Target: 80, Actual: 72), Company C (Target: 50, Actual: 65), Company D (Target: 100, Actual: 90), Company E (Target: 70, Actual: 84). Minimalist, crisp flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S12_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Grouped Bar Graph DI - Ratio of Total Target to Total Actual",
+    "difficulty": "Moderate",
+    "question_en": "Based on the grouped bar chart (Targets: A-60, B-80, C-50, D-100, E-70; Actuals: A-75, B-72, C-65, D-90, E-84), what is the ratio of the combined Target production of all five companies to their combined Actual production?",
+    "question_hi": "समूहीकृत दंड आरेख के आधार पर (लक्ष्य: A-60, B-80, C-50, D-100, E-70; वास्तविक: A-75, B-72, C-65, D-90, E-84), सभी पाँच कंपनियों के संयुक्त लक्ष्य उत्पादन का उनके संयुक्त वास्तविक उत्पादन से अनुपात क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_12/APT_S12_Q27.svg",
+    "options": {
+      "A": "180 : 193",
+      "B": "180 : 197",
+      "C": "185 : 193",
+      "D": "190 : 193"
+    },
+    "answer": "A",
+    "explanation": "Total Target = 60 + 80 + 50 + 100 + 70 = 360. Total Actual = 75 + 72 + 65 + 90 + 84 = 386. Ratio = 360 : 386 = 180 : 193.",
+    "imagePrompt": "Clean, high-resolution educational grouped bar chart on a pure white background titled 'Target vs Actual Production of Laptops (in Thousands) by Five Companies (2024)'. X-axis labeled 'Companies' with groups: Company A, Company B, Company C, Company D, Company E. Y-axis labeled 'Production (in Thousands)' ranging from 0 to 120 with gridlines at intervals of 20. Two bars per company with legend at top: Teal bar for Target Production, Coral Orange bar for Actual Production. Exact data labels printed above each bar: Company A (Target: 60, Actual: 75), Company B (Target: 80, Actual: 72), Company C (Target: 50, Actual: 65), Company D (Target: 100, Actual: 90), Company E (Target: 70, Actual: 84). Minimalist, crisp flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S12_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Grouped Bar Graph DI - Average Actual Production",
+    "difficulty": "Easy",
+    "question_en": "Based on the grouped bar chart (Actuals in thousands: A-75, B-72, C-65, D-90, E-84), what is the average actual production of laptops per company?",
+    "question_hi": "समूहीकृत दंड आरेख के आधार पर (वास्तविक उत्पादन हजारों में: A-75, B-72, C-65, D-90, E-84), प्रति कंपनी लैपटॉप का औसत वास्तविक उत्पादन क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_12/APT_S12_Q27.svg",
+    "options": {
+      "A": "75,600",
+      "B": "76,400",
+      "C": "77,200",
+      "D": "78,000"
+    },
+    "answer": "C",
+    "explanation": "Total Actual = 386 thousand = 386,000. Average = 386,000 / 5 = 77,200.",
+    "imagePrompt": "Clean, high-resolution educational grouped bar chart on a pure white background titled 'Target vs Actual Production of Laptops (in Thousands) by Five Companies (2024)'. X-axis labeled 'Companies' with groups: Company A, Company B, Company C, Company D, Company E. Y-axis labeled 'Production (in Thousands)' ranging from 0 to 120 with gridlines at intervals of 20. Two bars per company with legend at top: Teal bar for Target Production, Coral Orange bar for Actual Production. Exact data labels printed above each bar: Company A (Target: 60, Actual: 75), Company B (Target: 80, Actual: 72), Company C (Target: 50, Actual: 65), Company D (Target: 100, Actual: 90), Company E (Target: 70, Actual: 84). Minimalist, crisp flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S12_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Grouped Bar Graph DI - Shortfall Comparison",
+    "difficulty": "Easy",
+    "question_en": "Based on the grouped bar chart (Targets: B-80, D-100; Actuals: B-72, D-90), what is the total shortfall (Target minus Actual) in production for Companies B and D combined?",
+    "question_hi": "समूहीकृत दंड आरेख के आधार पर (लक्ष्य: B-80, D-100; वास्तविक: B-72, D-90), कंपनी B और D के लिए मिलाकर उत्पादन में कुल कमी (लक्ष्य घटाव वास्तविक) क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_12/APT_S12_Q27.svg",
+    "options": {
+      "A": "15,000",
+      "B": "18,000",
+      "C": "20,000",
+      "D": "22,000"
+    },
+    "answer": "B",
+    "explanation": "Shortfall in B = 80 - 72 = 8 thousand. Shortfall in D = 100 - 90 = 10 thousand. Total shortfall = 18 thousand = 18,000.",
+    "imagePrompt": "Clean, high-resolution educational grouped bar chart on a pure white background titled 'Target vs Actual Production of Laptops (in Thousands) by Five Companies (2024)'. X-axis labeled 'Companies' with groups: Company A, Company B, Company C, Company D, Company E. Y-axis labeled 'Production (in Thousands)' ranging from 0 to 120 with gridlines at intervals of 20. Two bars per company with legend at top: Teal bar for Target Production, Coral Orange bar for Actual Production. Exact data labels printed above each bar: Company A (Target: 60, Actual: 75), Company B (Target: 80, Actual: 72), Company C (Target: 50, Actual: 65), Company D (Target: 100, Actual: 90), Company E (Target: 70, Actual: 84). Minimalist, crisp flat vector style suitable for competitive exam Data Interpretation."
+  }
+]

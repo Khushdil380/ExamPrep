@@ -15,7 +15,7 @@ const Results = (() => {
     const total    = questions.length;
     const attempted= correct + incorrect;
     const accuracy = attempted ? Math.round(correct / attempted * 100) : 0;
-    _d = { questions, responses, correct, incorrect, unanswered, total, attempted, accuracy, elapsed, label };
+    _d = { questions, responses, mode, correct, incorrect, unanswered, total, attempted, accuracy, elapsed, label };
 
     Storage.addHistory({ label, total, correct, incorrect, unanswered, accuracy, time: UI.formatTime(elapsed) });
 
@@ -63,13 +63,21 @@ const Results = (() => {
       }).join('');
       const expl = q.explanation
         ? `<div class="rq-explanation"><strong>Explanation</strong>${UI.esc(q.explanation)}</div>` : '';
+      const questionText = q._questionHtml
+        ? UI.sanitizeQuestionHtml(q._questionHtml)
+        : UI.esc(q.question);
+      const image = q.image
+        ? `<figure class="review-visual"><img src="${UI.esc(q.image)}" alt="Question chart or diagram" loading="lazy"></figure>`
+        : q._imagePrompt
+          ? `<details class="review-image-prompt"><summary>Image description</summary><p>${UI.esc(q._imagePrompt)}</p></details>`
+          : '';
       return `<div class="rq-card">
         <div class="rq-head"><strong>Q${qNum}</strong>${statusBadge}
           ${q._categoryName ? `<span class="badge badge-gray">${UI.esc(q._categoryName)}</span>` : ''}
           ${q.source ? `<span class="badge badge-gray">📌 ${UI.esc(q.source)}</span>` : ''}
         </div>
         <div class="rq-body">
-          <div class="rq-text">${UI.esc(q.question)}</div>
+          <div class="rq-text">${questionText}</div>${image}
           <div class="rq-options">${opts}</div>${expl}
         </div></div>`;
     }).join('');

@@ -1,0 +1,546 @@
+[
+  {
+    "id": "APT_S17_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Unit Digit of Difference / Sum of High Exponential Powers",
+    "difficulty": "Moderate",
+    "question_en": "Find the unit digit of the expression: (17)^1999 + (11)^1999 - (7)^1999",
+    "question_hi": "व्यंजक (17)^1999 + (11)^1999 - (7)^1999 का इकाई अंक (unit digit) ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "7",
+      "D": "9"
+    },
+    "answer": "A",
+    "explanation": "Unit digit of (17)^1999 is the same as (7)^1999, so (17)^1999 and -(7)^1999 have identical unit digits that cancel out! Remaining unit digit of (11)^1999 = 1."
+  },
+  {
+    "id": "APT_S17_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Least Number Subtracted to Make a Number Divisible by LCM",
+    "difficulty": "Easy",
+    "question_en": "What is the least positive integer that must be subtracted from 2,500 so that the resulting number is completely divisible by 12, 16, and 18?",
+    "question_hi": "2,500 में से कौन सा सबसे छोटा धनात्मक पूर्णांक घटाया जाना चाहिए ताकि प्राप्त संख्या 12, 16 और 18 से पूर्णतः विभाज्य हो?",
+    "image": null,
+    "options": {
+      "A": "36",
+      "B": "44",
+      "C": "52",
+      "D": "64"
+    },
+    "answer": "C",
+    "explanation": "LCM(12, 16, 18) = 144. Divide 2,500 by 144: 2,500 = 144 × 17 + 52 (remainder = 52). Thus, 52 must be subtracted."
+  },
+  {
+    "id": "APT_S17_Q03",
+    "subject": "Aptitude",
+    "topic": "Decimal",
+    "sub_topic": "Algebraic Identity (a² - b²) / (a - b) in Decimals",
+    "difficulty": "Easy",
+    "question_en": "Evaluate: [(3.45)² - (1.55)²] ÷ (3.45 - 1.55)",
+    "question_hi": "मान ज्ञात कीजिए: [(3.45)² - (1.55)²] ÷ (3.45 - 1.55)",
+    "image": null,
+    "options": {
+      "A": "1.90",
+      "B": "4.00",
+      "C": "5.00",
+      "D": "5.10"
+    },
+    "answer": "C",
+    "explanation": "Using (a² - b²) / (a - b) = a + b = 3.45 + 1.55 = 5.00."
+  },
+  {
+    "id": "APT_S17_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Student Score in Two Subjects — Required % in Third Subject",
+    "difficulty": "Moderate",
+    "question_en": "In an examination, a student scored 45% in Physics (out of 120) and 60% in Chemistry (out of 150). How many marks must he score in Mathematics (out of 130) to obtain an overall aggregate of 55%?",
+    "question_hi": "एक परीक्षा में, एक छात्र ने भौतिकी (120 में से) में 45% और रसायन विज्ञान (150 में से) में 60% अंक प्राप्त किए। कुल मिलाकर 55% अंक प्राप्त करने के लिए उसे गणित (130 में से) में कितने अंक प्राप्त करने होंगे?",
+    "image": null,
+    "options": {
+      "A": "72",
+      "B": "76",
+      "C": "80",
+      "D": "84"
+    },
+    "answer": "B",
+    "explanation": "Total max marks = 120 + 150 + 130 = 400. Target marks = 55% of 400 = 220. Physics = 45% of 120 = 54; Chemistry = 60% of 150 = 90. Maths needed = 220 - (54 + 90) = 220 - 144 = 76."
+  },
+  {
+    "id": "APT_S17_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Population Increase in 1st Year & Decrease in 2nd Year (Reverse Initial Population)",
+    "difficulty": "Moderate",
+    "question_en": "The population of a town increased by 10% in the first year and decreased by 20% in the second year. If the population at the end of the second year is 35,200, what was the population at the beginning of the first year?",
+    "question_hi": "एक कस्बे की जनसंख्या पहले वर्ष में 10% बढ़ी और दूसरे वर्ष में 20% घट गई। यदि दूसरे वर्ष के अंत में जनसंख्या 35,200 है, तो पहले वर्ष की शुरुआत में जनसंख्या क्या थी?",
+    "image": null,
+    "options": {
+      "A": "38,000",
+      "B": "40,000",
+      "C": "42,000",
+      "D": "44,000"
+    },
+    "answer": "B",
+    "explanation": "P × 1.10 × 0.80 = 35,200 => 0.88 P = 35,200 => P = 35,200 / 0.88 = 40,000."
+  },
+  {
+    "id": "APT_S17_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Ratio of Two Numbers — Subtracting Different Numbers to Get New Ratio",
+    "difficulty": "Hard",
+    "question_en": "Two numbers are in the ratio 5 : 7. If 9 is subtracted from the first number and 11 is subtracted from the second number, the new ratio becomes 2 : 3. What is the difference between the two original numbers?",
+    "question_hi": "दो संख्याएँ 5 : 7 के अनुपात में हैं। यदि पहली संख्या में से 9 घटाया जाए और दूसरी संख्या में से 11 घटाया जाए, तो नया अनुपात 2 : 3 हो जाता है। दोनों मूल संख्याओं के बीच का अंतर क्या है?",
+    "image": null,
+    "options": {
+      "A": "8",
+      "B": "10",
+      "C": "12",
+      "D": "14"
+    },
+    "answer": "B",
+    "explanation": "(5x - 9) / (7x - 11) = 2 / 3 => 15x - 27 = 14x - 22 => x = 5. Difference = 7x - 5x = 2x = 2 × 5 = 10."
+  },
+  {
+    "id": "APT_S17_Q07",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Ratio of Ages of Mother & Daughter — Mother's Age at Daughter's Birth",
+    "difficulty": "Easy",
+    "question_en": "The ratio of the present ages of a mother and her daughter is 7 : 2. After 8 years, the ratio of their ages will become 5 : 2. How old was the mother when the daughter was born?",
+    "question_hi": "एक माँ और उसकी बेटी की वर्तमान आयु का अनुपात 7 : 2 है। 8 वर्ष बाद, उनकी आयु का अनुपात 5 : 2 हो जाएगा। बेटी के जन्म के समय माँ की आयु कितनी थी?",
+    "image": null,
+    "options": {
+      "A": "24 years",
+      "B": "25 years",
+      "C": "28 years",
+      "D": "30 years"
+    },
+    "answer": "D",
+    "explanation": "Initial diff = 5 units; Future diff = 3 units. Equalize diff to 15: Present = 21 : 6, Future = 25 : 10. Increase = 4 units = 8 years => 1 unit = 2 years. Age difference (mother's age at daughter's birth) = 15 × 2 = 30 years."
+  },
+  {
+    "id": "APT_S17_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Selling Price Same — One Sold at Profit %, Overall No Profit No Loss",
+    "difficulty": "Moderate",
+    "question_en": "A trader sells two watches for ₹1,950 each. On one he gains 30% and on the whole transaction he neither gains nor loses. Find the cost price of the second watch.",
+    "question_hi": "एक व्यापारी दो घड़ियाँ ₹1,950 प्रत्येक की दर से बेचता है। एक पर उसे 30% का लाभ होता है और पूरे सौदे में उसे न तो लाभ होता है और न ही हानि। दूसरी घड़ी का क्रय मूल्य ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹2,250",
+      "B": "₹2,400",
+      "C": "₹2,500",
+      "D": "₹2,600"
+    },
+    "answer": "B",
+    "explanation": "Total SP = 1,950 × 2 = ₹3,900. Since no profit no loss, Total CP = ₹3,900. CP of 1st watch = 1,950 / 1.30 = ₹1,500. CP of 2nd watch = 3,900 - 1,500 = ₹2,400."
+  },
+  {
+    "id": "APT_S17_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Marked Price & Two Successive Discounts vs Single Equivalent Discount",
+    "difficulty": "Easy",
+    "question_en": "An item marked at ₹2,400 is sold at two successive discounts of 10% and 15%. What is the final selling price of the item?",
+    "question_hi": "₹2,400 अंकित मूल्य वाली एक वस्तु को 10% और 15% की दो क्रमिक छूटों पर बेचा जाता है। वस्तु का अंतिम विक्रय मूल्य क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹1,800",
+      "B": "₹1,836",
+      "C": "₹1,860",
+      "D": "₹1,920"
+    },
+    "answer": "B",
+    "explanation": "SP = 2,400 × 0.90 × 0.85 = 2,160 × 0.85 = ₹1,836."
+  },
+  {
+    "id": "APT_S17_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Principal Amounts to A1 in T1 Years and A2 in T2 Years (Finding Rate %)",
+    "difficulty": "Moderate",
+    "question_en": "A sum of money lent at simple interest amounts to ₹2,600 in 2 years and to ₹2,900 in 5 years. Find the rate of interest per annum.",
+    "question_hi": "साधारण ब्याज पर उधार दी गई एक धनराशि 2 वर्षों में ₹2,600 और 5 वर्षों में ₹2,900 हो जाती है। वार्षिक ब्याज दर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "4.00%",
+      "B": "4.17%",
+      "C": "5.00%",
+      "D": "6.25%"
+    },
+    "answer": "B",
+    "explanation": "3 years SI = 2,900 - 2,600 = ₹300 => 1 year SI = ₹100. Principal = 2,600 - (2 × 100) = ₹2,400. Rate = (100 / 2,400) × 100 = 25/6 = 4.17%."
+  },
+  {
+    "id": "APT_S17_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Sum Doubles in T Years at Compound Interest — Years to Become 8 Times",
+    "difficulty": "Easy",
+    "question_en": "A sum of money placed at compound interest doubles itself in 6 years. In how many years will it amount to 8 times itself at the same rate of interest?",
+    "question_hi": "चक्रवृद्धि ब्याज पर रखी गई एक धनराशि 6 वर्षों में स्वयं की दोगुनी हो जाती है। समान ब्याज दर पर यह कितने वर्षों में स्वयं की 8 गुना हो जाएगी?",
+    "image": null,
+    "options": {
+      "A": "12 years",
+      "B": "18 years",
+      "C": "24 years",
+      "D": "48 years"
+    },
+    "answer": "B",
+    "explanation": "8 = 2³. Since it multiplies by 2 every 6 years, to multiply by 2³ it takes 6 × 3 = 18 years."
+  },
+  {
+    "id": "APT_S17_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Mixing Two Solutions of Different Acid Concentrations",
+    "difficulty": "Moderate",
+    "question_en": "In what ratio must a 25% acid solution be mixed with a 55% acid solution to obtain a 35% acid solution?",
+    "question_hi": "35% अम्ल (acid) घोल प्राप्त करने के लिए 25% अम्ल घोल को 55% अम्ल घोल के साथ किस अनुपात में मिलाया जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "1 : 2",
+      "B": "2 : 1",
+      "C": "2 : 3",
+      "D": "3 : 2"
+    },
+    "answer": "B",
+    "explanation": "By Alligation: Qty(25%) : Qty(55%) = (55 - 35) : (35 - 25) = 20 : 10 = 2 : 1."
+  },
+  {
+    "id": "APT_S17_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average Weight of Boat Passengers Increases When One Leaves & Another Boards",
+    "difficulty": "Moderate",
+    "question_en": "The average weight of 10 oarsmen in a boat is increased by 1.8 kg when one of the crew, who weighs 53 kg, is replaced by a new man. Find the weight of the new man.",
+    "question_hi": "एक नाव में 10 नाविकों का औसत वजन 1.8 किग्रा बढ़ जाता है जब चालक दल के एक सदस्य, जिसका वजन 53 किग्रा है, को एक नए व्यक्ति द्वारा प्रतिस्थापित किया जाता है। नए व्यक्ति का वजन ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "68 kg",
+      "B": "70 kg",
+      "C": "71 kg",
+      "D": "73 kg"
+    },
+    "answer": "C",
+    "explanation": "New man's weight = Replaced weight + (Count × Increase) = 53 + (10 × 1.8) = 53 + 18 = 71 kg."
+  },
+  {
+    "id": "APT_S17_Q14",
+    "subject": "Aptitude",
+    "topic": "Partnership",
+    "sub_topic": "Three Partners — Capitals in Fraction Ratio (1/2 : 1/3 : 1/4)",
+    "difficulty": "Moderate",
+    "question_en": "A, B, and C enter into a partnership with capitals in the ratio 1/2 : 1/3 : 1/4. After 4 months, A withdraws half of his capital. If the total profit at the end of the year is ₹20,240, find B's share in the profit.",
+    "question_hi": "A, B और C, 1/2 : 1/3 : 1/4 के अनुपात में पूंजी के साथ एक साझेदारी करते हैं। 4 महीने बाद, A अपनी आधी पूंजी निकाल लेता है। यदि वर्ष के अंत में कुल लाभ ₹20,240 है, तो लाभ में B का हिस्सा ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹6,840",
+      "B": "₹7,260",
+      "C": "₹7,360",
+      "D": "₹7,680"
+    },
+    "answer": "C",
+    "explanation": "Initial ratio = 1/2 : 1/3 : 1/4 = 6 : 4 : 3. Monthly units: A = (6×4) + (3×8) = 48; B = 4×12 = 48; C = 3×12 = 36. Profit ratio = 48 : 48 : 36 = 4 : 4 : 3 (Total = 11). B's share = (4 / 11) × 20,240 = 4 × 1,840 = ₹7,360."
+  },
+  {
+    "id": "APT_S17_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Work Remaining After Pair Works Together & One Leaves",
+    "difficulty": "Moderate",
+    "question_en": "P can complete a work in 15 days and Q can complete the same work in 20 days. If they work together for 4 days, what fraction of the work is left?",
+    "question_hi": "P एक कार्य को 15 दिनों में पूरा कर सकता है और Q उसी कार्य को 20 दिनों में पूरा कर सकता है। यदि वे 4 दिनों तक एक साथ कार्य करते हैं, तो कार्य का कितना भाग शेष रह जाता है?",
+    "image": null,
+    "options": {
+      "A": "7/15",
+      "B": "8/15",
+      "C": "9/15",
+      "D": "11/15"
+    },
+    "answer": "B",
+    "explanation": "Total work = 60 units. P = 4/day, Q = 3/day. Work done in 4 days = 7 × 4 = 28 units. Left = 32 / 60 = 8 / 15."
+  },
+  {
+    "id": "APT_S17_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Two Pipes Fill in X & Y Mins, Outlet Empties in Z Mins — Net Fraction Filled in T Mins",
+    "difficulty": "Moderate",
+    "question_en": "Pipe A can fill a tank in 10 hours, Pipe B in 12 hours, and an outlet Pipe C can empty the full tank in 15 hours. If all three pipes are opened simultaneously, in how many hours will the empty tank be completely filled?",
+    "question_hi": "पाइप A एक टंकी को 10 घंटे में भर सकता है, पाइप B इसे 12 घंटे में भर सकता है, और एक निकासी पाइप C भरी हुई टंकी को 15 घंटे में खाली कर सकता है। यदि तीनों पाइप एक साथ खोल दिए जाएं, तो खाली टंकी कितने घंटे में पूरी तरह भर जाएगी?",
+    "image": null,
+    "options": {
+      "A": "7.5 hours",
+      "B": "8 hours",
+      "C": "8.57 hours",
+      "D": "9 hours"
+    },
+    "answer": "C",
+    "explanation": "Capacity = LCM(10, 12, 15) = 60 units. A = +6, B = +5, C = -4. Net rate = 6 + 5 - 4 = +7 units/hr. Time = 60 / 7 = 8.57 hours."
+  },
+  {
+    "id": "APT_S17_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Average Speed When Going at Speed X and Returning at Speed Y",
+    "difficulty": "Easy",
+    "question_en": "A motorist drives from City A to City B at an average speed of 40 km/h and returns along the same route at an average speed of 60 km/h. What is his average speed for the entire round trip?",
+    "question_hi": "एक मोटर चालक शहर A से शहर B तक 40 किमी/घंटा की औसत गति से जाता है और उसी मार्ग से 60 किमी/घंटा की औसत गति से वापस लौटता है। पूरी आने-जाने की यात्रा के लिए उसकी औसत गति क्या है?",
+    "image": null,
+    "options": {
+      "A": "45 km/h",
+      "B": "48 km/h",
+      "C": "50 km/h",
+      "D": "52 km/h"
+    },
+    "answer": "B",
+    "explanation": "Average speed = (2 × S1 × S2) / (S1 + S2) = (2 × 40 × 60) / (40 + 60) = 4,800 / 100 = 48 km/h."
+  },
+  {
+    "id": "APT_S17_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Two Trains Running in Same Direction — Faster Train Crosses Slower Train",
+    "difficulty": "Moderate",
+    "question_en": "Two trains 140 m and 160 m long run at speeds of 60 km/h and 42 km/h respectively in the same direction on parallel tracks. How much time will the faster train take to completely pass the slower train?",
+    "question_hi": "140 मीटर और 160 मीटर लंबी दो ट्रेनें समानांतर पटरियों पर एक ही दिशा में क्रमशः 60 किमी/घंटा और 42 किमी/घंटा की गति से चलती हैं। तेज ट्रेन धीमी ट्रेन को पूरी तरह पार करने में कितना समय लेगी?",
+    "image": null,
+    "options": {
+      "A": "45 seconds",
+      "B": "50 seconds",
+      "C": "60 seconds",
+      "D": "75 seconds"
+    },
+    "answer": "C",
+    "explanation": "Total length = 140 + 160 = 300 m. Relative speed = (60 - 42) × (5/18) = 18 × (5/18) = 5 m/s. Time = 300 / 5 = 60 seconds."
+  },
+  {
+    "id": "APT_S17_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Stream Speed Given, Downstream Time is Half of Upstream Time",
+    "difficulty": "Moderate",
+    "question_en": "If the speed of a stream is 4 km/h and a boat takes thrice as long to row upstream as to row downstream for the same distance, find the speed of the boat in still water.",
+    "question_hi": "यदि धारा की चाल 4 किमी/घंटा है और एक नाव को समान दूरी के लिए धारा के अनुकूल जाने की तुलना में धारा के प्रतिकूल जाने में तीन गुना समय लगता है, तो शांत जल में नाव की चाल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "6 km/h",
+      "B": "8 km/h",
+      "C": "10 km/h",
+      "D": "12 km/h"
+    },
+    "answer": "B",
+    "explanation": "Boat speed B = Stream speed S × [(n + 1) / (n - 1)] = 4 × [(3 + 1) / (3 - 1)] = 4 × 2 = 8 km/h."
+  },
+  {
+    "id": "APT_S17_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Right-Angled Triangle Given Hypotenuse & Perimeter",
+    "difficulty": "Hard",
+    "question_en": "The hypotenuse of a right-angled triangle is 13 cm and its perimeter is 30 cm. Find the area of the triangle.",
+    "question_hi": "एक समकोण त्रिभुज का कर्ण (hypotenuse) 13 सेमी है और इसका परिमाप 30 सेमी है। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "24 cm²",
+      "B": "30 cm²",
+      "C": "36 cm²",
+      "D": "39 cm²"
+    },
+    "answer": "B",
+    "explanation": "Standard Pythagorean triplet with hypotenuse 13 is (5, 12, 13), whose perimeter = 5 + 12 + 13 = 30 cm! Area = (1/2) × 5 × 12 = 30 cm²."
+  },
+  {
+    "id": "APT_S17_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Circumference & Area of Circle When Radius Increases by X cm",
+    "difficulty": "Moderate",
+    "question_en": "If the circumference of a circle exceeds its diameter by 30 cm, find the radius of the circle. (Take π = 22/7)",
+    "question_hi": "यदि एक वृत्त की परिधि उसके व्यास से 30 सेमी अधिक है, तो वृत्त की त्रिज्या ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "5 cm",
+      "B": "7 cm",
+      "C": "10.5 cm",
+      "D": "14 cm"
+    },
+    "answer": "B",
+    "explanation": "2πr - 2r = 30 => 2r(22/7 - 1) = 30 => 2r(15/7) = 30 => (30/7)r = 30 => r = 7 cm."
+  },
+  {
+    "id": "APT_S17_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Spherical Lead Ball Melted into Small Spherical Bullets",
+    "difficulty": "Moderate",
+    "question_en": "A solid lead sphere of radius 6 cm is melted and recast into small spherical bullets each of radius 1 cm. How many bullets can be made?",
+    "question_hi": "6 सेमी त्रिज्या वाले एक ठोस सीसे के गोले को पिघलाकर 1 सेमी त्रिज्या वाली छोटी गोलाकार गोलियाँ बनाई जाती हैं। कितनी गोलियाँ बनाई जा सकती हैं?",
+    "image": null,
+    "options": {
+      "A": "36",
+      "B": "108",
+      "C": "216",
+      "D": "256"
+    },
+    "answer": "C",
+    "explanation": "Number of bullets = (R / r)³ = (6 / 1)³ = 216."
+  },
+  {
+    "id": "APT_S17_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Curved Surface Area of Hemisphere from Diameter",
+    "difficulty": "Easy",
+    "question_en": "Find the curved surface area of a hemisphere whose diameter is 14 cm. (Take π = 22/7)",
+    "question_hi": "14 सेमी व्यास वाले एक अर्धगोले का वक्र पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "154 cm²",
+      "B": "308 cm²",
+      "C": "462 cm²",
+      "D": "616 cm²"
+    },
+    "answer": "B",
+    "explanation": "Radius r = 7 cm. CSA of hemisphere = 2πr² = 2 × (22/7) × 7 × 7 = 308 cm²."
+  },
+  {
+    "id": "APT_S17_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding (x² - 1/x²) Given (x + 1/x)",
+    "difficulty": "Moderate",
+    "question_en": "If x > 1 and x + 1/x = 5, find the value of (x² - 1/x²).",
+    "question_hi": "यदि x > 1 और x + 1/x = 5 है, तो (x² - 1/x²) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "5√21",
+      "B": "5√23",
+      "C": "21",
+      "D": "23"
+    },
+    "answer": "A",
+    "explanation": "x - 1/x = √(5² - 4) = √21. Thus, x² - 1/x² = (x + 1/x)(x - 1/x) = 5√21."
+  },
+  {
+    "id": "APT_S17_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Exponential Equation (2^(2x-1) = 1 / 8^(x-3))",
+    "difficulty": "Moderate",
+    "question_en": "If 2^(2x - 1) = 1 / 8^(x - 3), find the value of x.",
+    "question_hi": "यदि 2^(2x - 1) = 1 / 8^(x - 3) है, तो x का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "1 / 8^(x - 3) = 2^(-3x + 9). Equating exponents: 2x - 1 = -3x + 9 => 5x = 10 => x = 2."
+  },
+  {
+    "id": "APT_S17_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Value of (a + b + c) When a² + b² + c² and ab + bc + ca Are Given",
+    "difficulty": "Easy",
+    "question_en": "If a² + b² + c² = 92 and ab + bc + ca = 26 (where a, b, c > 0), find the value of (a + b + c).",
+    "question_hi": "यदि a² + b² + c² = 92 और ab + bc + ca = 26 (जहाँ a, b, c > 0) है, तो (a + b + c) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "11",
+      "C": "12",
+      "D": "14"
+    },
+    "answer": "C",
+    "explanation": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) = 92 + 2(26) = 92 + 52 = 144 => a + b + c = 12."
+  },
+  {
+    "id": "APT_S17_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Stacked Bar Graph DI - Ratio of Total Teachers",
+    "difficulty": "Easy",
+    "question_en": "Study the stacked bar chart showing the number of Male and Female teachers in five schools: School A (Male: 45, Female: 35), School B (Male: 50, Female: 40), School C (Male: 30, Female: 45), School D (Male: 60, Female: 50), School E (Male: 40, Female: 30). What is the ratio of the total number of teachers in School B to the total number of teachers in School D?",
+    "question_hi": "पाँच स्कूलों में पुरुष और महिला शिक्षकों की संख्या दर्शाने वाले स्टैक्ड बार चार्ट का अध्ययन करें: स्कूल A (पुरुष: 45, महिला: 35), स्कूल B (पुरुष: 50, महिला: 40), स्कूल C (पुरुष: 30, महिला: 45), स्कूल D (पुरुष: 60, महिला: 50), स्कूल E (पुरुष: 40, महिला: 30)। स्कूल B में शिक्षकों की कुल संख्या का स्कूल D में शिक्षकों की कुल संख्या से अनुपात क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_17/APT_S17_Q27.svg",
+    "options": {
+      "A": "7 : 9",
+      "B": "8 : 11",
+      "C": "9 : 11",
+      "D": "10 : 11"
+    },
+    "answer": "C",
+    "explanation": "School B total = 50 + 40 = 90. School D total = 60 + 50 = 110. Ratio = 90 : 110 = 9 : 11.",
+    "imagePrompt": "Clean, high-resolution educational stacked bar chart on a pure white background titled 'Number of Male and Female Teachers in Five Schools (A, B, C, D, E)'. X-axis labeled 'Schools' with bars: School A, School B, School C, School D, School E. Y-axis labeled 'Number of Teachers' ranging from 0 to 120 with gridlines at intervals of 20. Each bar is stacked into two segments with legend at top: Bottom segment in Royal Blue for Male Teachers, Top segment in Amber Yellow for Female Teachers, with exact segment values printed clearly inside each segment: School A (Male: 45, Female: 35), School B (Male: 50, Female: 40), School C (Male: 30, Female: 45), School D (Male: 60, Female: 50), School E (Male: 40, Female: 30). Minimalist, crisp flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S17_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Stacked Bar Graph DI - Percentage of Female Teachers in School C",
+    "difficulty": "Moderate",
+    "question_en": "Based on the stacked bar chart (School A: 45M/35F, School B: 50M/40F, School C: 30M/45F, School D: 60M/50F, School E: 40M/30F), female teachers in School C constitute what percentage of the total teachers in School C?",
+    "question_hi": "स्टैक्ड बार चार्ट के आधार पर (स्कूल A: 45M/35F, स्कूल B: 50M/40F, स्कूल C: 30M/45F, स्कूल D: 60M/50F, स्कूल E: 40M/30F), स्कूल C में महिला शिक्षक स्कूल C के कुल शिक्षकों का कितना प्रतिशत हैं?",
+    "image": "practice-sets/images/aptitude/aptitude_set_17/APT_S17_Q27.svg",
+    "options": {
+      "A": "50%",
+      "B": "55%",
+      "C": "60%",
+      "D": "65%"
+    },
+    "answer": "C",
+    "explanation": "School C: Female = 45, Total = 30 + 45 = 75. Percentage = (45 / 75) × 100 = 60%.",
+    "imagePrompt": "Clean, high-resolution educational stacked bar chart on a pure white background titled 'Number of Male and Female Teachers in Five Schools (A, B, C, D, E)'. X-axis labeled 'Schools' with bars: School A, School B, School C, School D, School E. Y-axis labeled 'Number of Teachers' ranging from 0 to 120 with gridlines at intervals of 20. Each bar is stacked into two segments with legend at top: Bottom segment in Royal Blue for Male Teachers, Top segment in Amber Yellow for Female Teachers, with exact segment values printed clearly inside each segment: School A (Male: 45, Female: 35), School B (Male: 50, Female: 40), School C (Male: 30, Female: 45), School D (Male: 60, Female: 50), School E (Male: 40, Female: 30). Minimalist, crisp flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S17_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Stacked Bar Graph DI - Difference Between Total Male and Female Teachers",
+    "difficulty": "Moderate",
+    "question_en": "Based on the stacked bar chart (School A: 45M/35F, School B: 50M/40F, School C: 30M/45F, School D: 60M/50F, School E: 40M/30F), what is the difference between the total number of male teachers and the total number of female teachers across all five schools?",
+    "question_hi": "स्टैक्ड बार चार्ट के आधार पर (स्कूल A: 45M/35F, स्कूल B: 50M/40F, स्कूल C: 30M/45F, स्कूल D: 60M/50F, स्कूल E: 40M/30F), सभी पाँच स्कूलों में मिलाकर पुरुष शिक्षकों की कुल संख्या और महिला शिक्षकों की कुल संख्या के बीच क्या अंतर है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_17/APT_S17_Q27.svg",
+    "options": {
+      "A": "20",
+      "B": "25",
+      "C": "30",
+      "D": "35"
+    },
+    "answer": "B",
+    "explanation": "Total Male = 45 + 50 + 30 + 60 + 40 = 225. Total Female = 35 + 40 + 45 + 50 + 30 = 200. Difference = 225 - 200 = 25.",
+    "imagePrompt": "Clean, high-resolution educational stacked bar chart on a pure white background titled 'Number of Male and Female Teachers in Five Schools (A, B, C, D, E)'. X-axis labeled 'Schools' with bars: School A, School B, School C, School D, School E. Y-axis labeled 'Number of Teachers' ranging from 0 to 120 with gridlines at intervals of 20. Each bar is stacked into two segments with legend at top: Bottom segment in Royal Blue for Male Teachers, Top segment in Amber Yellow for Female Teachers, with exact segment values printed clearly inside each segment: School A (Male: 45, Female: 35), School B (Male: 50, Female: 40), School C (Male: 30, Female: 45), School D (Male: 60, Female: 50), School E (Male: 40, Female: 30). Minimalist, crisp flat vector style suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S17_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Stacked Bar Graph DI - Average Number of Teachers per School",
+    "difficulty": "Easy",
+    "question_en": "Based on the stacked bar chart (School totals: A = 80, B = 90, C = 75, D = 110, E = 70), what is the average number of teachers per school?",
+    "question_hi": "स्टैक्ड बार चार्ट के आधार पर (स्कूल योग: A = 80, B = 90, C = 75, D = 110, E = 70), प्रति स्कूल शिक्षकों की औसत संख्या क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_17/APT_S17_Q27.svg",
+    "options": {
+      "A": "82",
+      "B": "85",
+      "C": "88",
+      "D": "90"
+    },
+    "answer": "B",
+    "explanation": "Total teachers = 80 + 90 + 75 + 110 + 70 = 425. Average = 425 / 5 = 85.",
+    "imagePrompt": "Clean, high-resolution educational stacked bar chart on a pure white background titled 'Number of Male and Female Teachers in Five Schools (A, B, C, D, E)'. X-axis labeled 'Schools' with bars: School A, School B, School C, School D, School E. Y-axis labeled 'Number of Teachers' ranging from 0 to 120 with gridlines at intervals of 20. Each bar is stacked into two segments with legend at top: Bottom segment in Royal Blue for Male Teachers, Top segment in Amber Yellow for Female Teachers, with exact segment values printed clearly inside each segment: School A (Male: 45, Female: 35), School B (Male: 50, Female: 40), School C (Male: 30, Female: 45), School D (Male: 60, Female: 50), School E (Male: 40, Female: 30). Minimalist, crisp flat vector style suitable for competitive exam Data Interpretation."
+  }
+]

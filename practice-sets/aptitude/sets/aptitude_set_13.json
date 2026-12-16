@@ -1,0 +1,546 @@
+[
+  {
+    "id": "APT_S13_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Greatest Number Dividing Three Numbers Leaving Same Remainder (HCF of Differences)",
+    "difficulty": "Moderate",
+    "question_en": "Find the greatest number that will divide 43, 91, and 183 so as to leave the same remainder in each case.",
+    "question_hi": "वह सबसे बड़ी संख्या ज्ञात कीजिए जो 43, 91 और 183 को विभाजित करने पर प्रत्येक स्थिति में समान शेषफल दे।",
+    "image": null,
+    "options": {
+      "A": "4",
+      "B": "7",
+      "C": "9",
+      "D": "13"
+    },
+    "answer": "A",
+    "explanation": "Required greatest number = HCF(|91 - 43|, |183 - 91|, |183 - 43|) = HCF(48, 92, 140) = 4."
+  },
+  {
+    "id": "APT_S13_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Sum of First N Terms of Arithmetic Progression (AP) / Multiples",
+    "difficulty": "Easy",
+    "question_en": "Find the sum of all two-digit numbers that are divisible by 5.",
+    "question_hi": "5 से विभाज्य सभी दो-अंकीय संख्याओं का योग ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "900",
+      "B": "945",
+      "C": "950",
+      "D": "990"
+    },
+    "answer": "B",
+    "explanation": "Series: 10, 15, 20, ..., 95. Number of terms n = [(95 - 10) / 5] + 1 = 18. Sum = (n / 2) × (First + Last) = (18 / 2) × (10 + 95) = 9 × 105 = 945."
+  },
+  {
+    "id": "APT_S13_Q03",
+    "subject": "Aptitude",
+    "topic": "Decimal",
+    "sub_topic": "Converting Terminating & Non-Terminating Repeating Decimals into Lowest Fraction",
+    "difficulty": "Easy",
+    "question_en": "Express the recurring decimal 0.454545... (i.e., 0.45̄) as a vulgar fraction in its simplest form.",
+    "question_hi": "आवर्ती दशमलव 0.454545... (अर्थात् 0.45̄) को इसके सरलतम रूप में एक साधारण भिन्न के रूप में व्यक्त कीजिए।",
+    "image": null,
+    "options": {
+      "A": "9/20",
+      "B": "5/11",
+      "C": "45/100",
+      "D": "5/9"
+    },
+    "answer": "B",
+    "explanation": "0.45̄ = 45 / 99 = 5 / 11."
+  },
+  {
+    "id": "APT_S13_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage Increase in Area of Rectangle When Length & Breadth Change",
+    "difficulty": "Easy",
+    "question_en": "If the length of a rectangle is increased by 25% and its breadth is decreased by 12%, what is the net percentage change in its area?",
+    "question_hi": "यदि एक आयत की लंबाई में 25% की वृद्धि की जाती है और इसकी चौड़ाई में 12% की कमी की जाती है, तो इसके क्षेत्रफल में शुद्ध प्रतिशत परिवर्तन क्या है?",
+    "image": null,
+    "options": {
+      "A": "10% increase",
+      "B": "12% increase",
+      "C": "13% increase",
+      "D": "15% increase"
+    },
+    "answer": "A",
+    "explanation": "Net % change = +25 - 12 + [(25 × -12) / 100] = 13 - 3 = +10% (10% increase)."
+  },
+  {
+    "id": "APT_S13_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Valid Votes with NOTA / Invalid Percentage & Majority",
+    "difficulty": "Moderate",
+    "question_en": "In an assembly election, 8% of the total votes cast were declared invalid. The winning candidate received 60% of the total valid votes and won by a margin of 5,520 votes. Find the total number of votes cast.",
+    "question_hi": "एक विधानसभा चुनाव में, डाले गए कुल वोटों में से 8% अवैध घोषित किए गए। विजयी उम्मीदवार को कुल वैध वोटों का 60% प्राप्त हुआ और वह 5,520 वोटों के अंतर से जीता। डाले गए कुल वोटों की संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "25,000",
+      "B": "28,000",
+      "C": "30,000",
+      "D": "32,500"
+    },
+    "answer": "C",
+    "explanation": "Winner = 60% of valid, Loser = 40% of valid => Margin = 20% of valid = 5,520 => Valid votes = 5,520 × 5 = 27,600. Since valid votes = 92% of total cast votes: 0.92 × Total = 27,600 => Total = 27,600 / 0.92 = 30,000."
+  },
+  {
+    "id": "APT_S13_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Combining Four Ratios (A:B, B:C, C:D) to Find A:D",
+    "difficulty": "Moderate",
+    "question_en": "If A : B = 2 : 3, B : C = 4 : 5, and C : D = 6 : 7, find the ratio A : D.",
+    "question_hi": "यदि A : B = 2 : 3, B : C = 4 : 5 और C : D = 6 : 7 है, तो अनुपात A : D ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "12 : 35",
+      "B": "16 : 35",
+      "C": "18 : 35",
+      "D": "24 : 35"
+    },
+    "answer": "B",
+    "explanation": "A / D = (A / B) × (B / C) × (C / D) = (2 / 3) × (4 / 5) × (6 / 7) = 48 / 105 = 16 / 35."
+  },
+  {
+    "id": "APT_S13_Q07",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Ratio of Husband & Wife Ages at Marriage vs Present",
+    "difficulty": "Moderate",
+    "question_en": "At the time of marriage, a man was 6 years older than his wife, and 12 years after their marriage, his age was 6/5 times the age of his wife. What was the wife's age at the time of marriage?",
+    "question_hi": "विवाह के समय एक पुरुष अपनी पत्नी से 6 वर्ष बड़ा था, और विवाह के 12 वर्ष बाद उसकी आयु उसकी पत्नी की आयु की 6/5 गुना थी। विवाह के समय पत्नी की आयु क्या थी?",
+    "image": null,
+    "options": {
+      "A": "18 years",
+      "B": "20 years",
+      "C": "22 years",
+      "D": "24 years"
+    },
+    "answer": "A",
+    "explanation": "Age difference = 6 years (always constant). 12 years after marriage, ratio Husband : Wife = 6 : 5 (difference = 1 unit = 6 years). So 12 years after marriage, wife's age = 5 × 6 = 30 years. At marriage, wife's age = 30 - 12 = 18 years."
+  },
+  {
+    "id": "APT_S13_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "False Weight Used by Seller Only (Selling at Cost Price)",
+    "difficulty": "Easy",
+    "question_en": "A dishonest grocer professes to sell pulses at cost price, but uses a false weight of 800 grams instead of 1 kilogram. Find his actual gain percentage.",
+    "question_hi": "एक बेईमान किराना व्यापारी दालों को क्रय मूल्य पर बेचने का दावा करता है, लेकिन 1 किलोग्राम के स्थान पर 800 ग्राम के गलत बाट का उपयोग करता है। उसका वास्तविक लाभ प्रतिशत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "20%",
+      "B": "22.5%",
+      "C": "25%",
+      "D": "30%"
+    },
+    "answer": "C",
+    "explanation": "Gain % = [Error / (True Weight - Error)] × 100 = (200 / 800) × 100 = 25%."
+  },
+  {
+    "id": "APT_S13_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Loss Incurred Equals Cost Price of N Articles",
+    "difficulty": "Moderate",
+    "question_en": "On selling 25 chairs, a furniture dealer suffers a loss equal to the cost price of 5 chairs. If the total selling price of 25 chairs is ₹18,000, find the cost price of one chair.",
+    "question_hi": "25 कुर्सियाँ बेचने पर एक फर्नीचर डीलर को 5 कुर्सियों के क्रय मूल्य के बराबर हानि होती है। यदि 25 कुर्सियों का कुल विक्रय मूल्य ₹18,000 है, तो एक कुर्सी का क्रय मूल्य ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹850",
+      "B": "₹900",
+      "C": "₹950",
+      "D": "₹1,000"
+    },
+    "answer": "B",
+    "explanation": "CP of 25 - SP of 25 = CP of 5 => SP of 25 = CP of 20. Given SP of 25 = ₹18,000 => CP of 20 chairs = ₹18,000 => CP of 1 chair = 18,000 / 20 = ₹900."
+  },
+  {
+    "id": "APT_S13_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Equal Simple Interest Received from Three Parts at Different Rates & Times",
+    "difficulty": "Hard",
+    "question_en": "A sum of ₹13,000 is divided into three parts such that the simple interests on them for 2, 3, and 4 years respectively at 5% per annum are equal. Find the largest part.",
+    "question_hi": "₹13,000 की राशि को तीन भागों में इस प्रकार विभाजित किया जाता है कि उन पर 5% वार्षिक दर से क्रमशः 2, 3 और 4 वर्षों के साधारण ब्याज समान हों। सबसे बड़ा भाग ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹5,000",
+      "B": "₹5,500",
+      "C": "₹6,000",
+      "D": "₹6,500"
+    },
+    "answer": "C",
+    "explanation": "Since rate is equal, P1 × 2 = P2 × 3 = P3 × 4 => P1 : P2 : P3 = 1/2 : 1/3 : 1/4 = 6 : 4 : 3 (Total = 13 parts). Largest part = (6 / 13) × 13,000 = ₹6,000."
+  },
+  {
+    "id": "APT_S13_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Difference Between Half-Yearly and Annual Compounding for 1 Year",
+    "difficulty": "Moderate",
+    "question_en": "Find the difference between the compound interest on ₹20,000 for 1 year at 10% per annum when compounded half-yearly and when compounded annually.",
+    "question_hi": "₹20,000 पर 1 वर्ष के लिए 10% वार्षिक दर से अर्ध-वार्षिक रूप से संयोजित होने पर और वार्षिक रूप से संयोजित होने पर चक्रवृद्धि ब्याज के बीच का अंतर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹40",
+      "B": "₹50",
+      "C": "₹60",
+      "D": "₹100"
+    },
+    "answer": "B",
+    "explanation": "Annual CI = 10% of 20,000 = ₹2,000. Half-yearly effective rate = 5 + 5 + (25/100) = 10.25%. Difference = 0.25% of 20,000 = ₹50."
+  },
+  {
+    "id": "APT_S13_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Removing Part of Mixture and Replacing with Water (Finding Ratio)",
+    "difficulty": "Moderate",
+    "question_en": "A jar contains a mixture of two liquids A and B in the ratio 4 : 1. When 10 liters of the mixture is taken out and 10 liters of liquid B is poured into the jar, this ratio becomes 2 : 3. How many liters of liquid A was contained in the jar initially?",
+    "question_hi": "एक जार में दो द्रवों A और B का मिश्रण 4 : 1 के अनुपात में है। जब 10 लीटर मिश्रण निकाल लिया जाता है और जार में 10 लीटर द्रव B डाल दिया जाता है, तो यह अनुपात 2 : 3 हो जाता है। प्रारंभ में जार में कितने लीटर द्रव A था?",
+    "image": null,
+    "options": {
+      "A": "12 liters",
+      "B": "16 liters",
+      "C": "20 liters",
+      "D": "24 liters"
+    },
+    "answer": "B",
+    "explanation": "After removing 10 L, ratio remains 4 : 1. New ratio is 2 : 3 = 4 : 6 (equalizing A = 4 parts). Increase in B = 6 - 1 = 5 parts = 10 L => 1 part = 2 L. Total after replacement = 4 + 6 = 10 parts = 20 L (same as initial total). Initial A = (4 / 5) × 20 = 16 liters."
+  },
+  {
+    "id": "APT_S13_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average of Consecutive Even/Odd Numbers",
+    "difficulty": "Easy",
+    "question_en": "The average of 7 consecutive odd numbers is 39. What is the difference between the largest and the smallest of these numbers?",
+    "question_hi": "7 क्रमागत विषम संख्याओं का औसत 39 है। इनमें से सबसे बड़ी और सबसे छोटी संख्या के बीच का अंतर क्या है?",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "14",
+      "D": "16"
+    },
+    "answer": "B",
+    "explanation": "For n consecutive odd (or even) numbers, difference between largest and smallest = 2(n - 1) = 2 × (7 - 1) = 12 (Numbers are 33 to 45)."
+  },
+  {
+    "id": "APT_S13_Q14",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Wages Distribution Based on Work Done (Including C Who Joined Later)",
+    "difficulty": "Moderate",
+    "question_en": "A and B undertook to do a piece of work for ₹4,500. A alone could do it in 8 days and B alone in 12 days. With the assistance of C, they finished the work in 4 days. How much money should C receive for his share of work?",
+    "question_hi": "A और B ने ₹4,500 में एक कार्य करने का ठेका लिया। A अकेले इसे 8 दिनों में और B अकेले इसे 12 दिनों में कर सकता था। C की सहायता से, उन्होंने 4 दिनों में कार्य पूरा कर लिया। C को अपने हिस्से के कार्य के लिए कितना धन मिलना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "₹750",
+      "B": "₹900",
+      "C": "₹1,125",
+      "D": "₹1,500"
+    },
+    "answer": "A",
+    "explanation": "Total work = 24 units. A = 3/day, B = 2/day, (A+B+C) = 24/4 = 6/day => C = 6 - (3 + 2) = 1 unit/day. Ratio of work done in 4 days = 3 : 2 : 1 (Total 6). C's share = (1 / 6) × 4,500 = ₹750."
+  },
+  {
+    "id": "APT_S13_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Efficiency Ratio & Combined Days",
+    "difficulty": "Easy",
+    "question_en": "Tapas works twice as fast as Mihir. If both of them together can complete a task in 12 days, in how many days can Tapas alone complete the task?",
+    "question_hi": "तपस, मिहिर से दोगुनी तेजी से काम करता है। यदि वे दोनों मिलकर एक कार्य को 12 दिनों में पूरा कर सकते हैं, तो तपस अकेले उस कार्य को कितने दिनों में पूरा कर सकता है?",
+    "image": null,
+    "options": {
+      "A": "15 days",
+      "B": "18 days",
+      "C": "20 days",
+      "D": "24 days"
+    },
+    "answer": "B",
+    "explanation": "Efficiency Tapas : Mihir = 2 : 1 (Total = 3 units/day). Total work = 3 × 12 = 36 units. Days for Tapas alone = 36 / 2 = 18 days."
+  },
+  {
+    "id": "APT_S13_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Two Pipes Fill in X & Y Mins, Both Opened, When Should First Pipe Be Closed?",
+    "difficulty": "Moderate",
+    "question_en": "Two pipes A and B can fill a cistern in 24 minutes and 32 minutes respectively. If both the pipes are opened together, after how many minutes should pipe B be closed so that the cistern is full in 18 minutes?",
+    "question_hi": "दो पाइप A और B एक टंकी को क्रमशः 24 मिनट और 32 मिनट में भर सकते हैं। यदि दोनों पाइप एक साथ खोले जाते हैं, तो कितने मिनट बाद पाइप B को बंद कर देना चाहिए ताकि टंकी 18 मिनट में भर जाए?",
+    "image": null,
+    "options": {
+      "A": "6 minutes",
+      "B": "8 minutes",
+      "C": "10 minutes",
+      "D": "12 minutes"
+    },
+    "answer": "B",
+    "explanation": "Capacity = LCM(24, 32) = 96 units. A = 4/min, B = 3/min. Pipe A runs for full 18 minutes => fills 18 × 4 = 72 units. Remaining 96 - 72 = 24 units must be filled by Pipe B in 24 / 3 = 8 minutes."
+  },
+  {
+    "id": "APT_S13_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Relative Speed — Two Trains Crossing Each Other Completely (Opposite Direction)",
+    "difficulty": "Moderate",
+    "question_en": "Two trains of lengths 160 m and 140 m are running in opposite directions on parallel tracks at speeds of 58 km/h and 50 km/h respectively. How much time will they take to cross each other completely?",
+    "question_hi": "160 मीटर और 140 मीटर लंबाई की दो ट्रेनें समानांतर पटरियों पर विपरीत दिशाओं में क्रमशः 58 किमी/घंटा और 50 किमी/घंटा की गति से चल रही हैं। वे एक-दूसरे को पूरी तरह से पार करने में कितना समय लेंगी?",
+    "image": null,
+    "options": {
+      "A": "8 seconds",
+      "B": "10 seconds",
+      "C": "12 seconds",
+      "D": "15 seconds"
+    },
+    "answer": "B",
+    "explanation": "Total length = 160 + 140 = 300 m. Relative speed = (58 + 50) × (5/18) = 108 × (5/18) = 30 m/s. Time = 300 / 30 = 10 seconds."
+  },
+  {
+    "id": "APT_S13_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Post-Meeting Arrival Times Formula (√(T2 / T1))",
+    "difficulty": "Hard",
+    "question_en": "Two cyclists A and B start simultaneously from cities X and Y towards each other. After crossing each other on the way, A takes 4 hours to reach Y and B takes 9 hours to reach X. If the speed of A is 18 km/h, find the speed of B.",
+    "question_hi": "दो साइकिल चालक A और B शहर X और Y से एक-दूसरे की ओर एक साथ चलना शुरू करते हैं। रास्ते में एक-दूसरे को पार करने के बाद, A को Y तक पहुँचने में 4 घंटे लगते हैं और B को X तक पहुँचने में 9 घंटे लगते हैं। यदि A की चाल 18 किमी/घंटा है, तो B की चाल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "10 km/h",
+      "B": "12 km/h",
+      "C": "14 km/h",
+      "D": "15 km/h"
+    },
+    "answer": "B",
+    "explanation": "Speed_A / Speed_B = √(T_B / T_A) => 18 / Speed_B = √(9 / 4) = 3 / 2 => Speed_B = (18 × 2) / 3 = 12 km/h."
+  },
+  {
+    "id": "APT_S13_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Total Round Trip Time Given Boat Speed, Stream Speed & Distance",
+    "difficulty": "Easy",
+    "question_en": "A motorboat whose speed in still water is 15 km/h goes 36 km downstream and comes back to the starting point in a total time of 5 hours. Find the speed of the stream.",
+    "question_hi": "एक मोटरबोट जिसकी शांत जल में चाल 15 किमी/घंटा है, धारा के अनुकूल 36 किमी जाती है और कुल 5 घंटे में प्रारंभिक बिंदु पर वापस आती है। धारा की चाल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "2 km/h",
+      "B": "3 km/h",
+      "C": "4 km/h",
+      "D": "5 km/h"
+    },
+    "answer": "B",
+    "explanation": "36 / (15 + S) + 36 / (15 - S) = 5. Testing S = 3: 36/18 + 36/12 = 2 + 3 = 5 hours (Matches!)."
+  },
+  {
+    "id": "APT_S13_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Rhombus from Side & One Diagonal",
+    "difficulty": "Moderate",
+    "question_en": "Each side of a rhombus is 13 cm and the length of one of its diagonals is 24 cm. Find the area of the rhombus.",
+    "question_hi": "एक समचतुर्भुज (Rhombus) की प्रत्येक भुजा 13 सेमी है और इसके एक विकर्ण की लंबाई 24 सेमी है। समचतुर्भुज का क्षेत्रफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "110 cm²",
+      "B": "120 cm²",
+      "C": "130 cm²",
+      "D": "156 cm²"
+    },
+    "answer": "B",
+    "explanation": "Diagonals bisect at 90°. Half-diagonal d1/2 = 12 cm, side = 13 cm => other half-diagonal d2/2 = √(13² - 12²) = 5 cm => d2 = 10 cm. Area = (1/2) × 24 × 10 = 120 cm²."
+  },
+  {
+    "id": "APT_S13_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Ratio of Areas of Equilateral Triangle & Square with Equal Perimeters",
+    "difficulty": "Moderate",
+    "question_en": "An equilateral triangle and a square have equal perimeters. What is the ratio of the area of the equilateral triangle to the area of the square?",
+    "question_hi": "एक समबाहु त्रिभुज और एक वर्ग के परिमाप बराबर हैं। समबाहु त्रिभुज के क्षेत्रफल का वर्ग के क्षेत्रफल से अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "4√3 : 9",
+      "B": "3√3 : 4",
+      "C": "2√3 : 3",
+      "D": "√3 : 4"
+    },
+    "answer": "A",
+    "explanation": "Let equal perimeter = 12. Side of triangle = 4 => Area = (√3/4) × 16 = 4√3. Side of square = 3 => Area = 3² = 9. Ratio = 4√3 : 9."
+  },
+  {
+    "id": "APT_S13_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Cylindrical Bucket Emptied into Conical Heap on Ground",
+    "difficulty": "Hard",
+    "question_en": "A cylindrical bucket 32 cm high and with radius of base 18 cm is filled with sand. This bucket is emptied on the ground and a conical heap of sand is formed. If the height of the conical heap is 24 cm, find the radius of the heap.",
+    "question_hi": "32 सेमी ऊँची और 18 सेमी आधार त्रिज्या वाली एक बेलनाकार बाल्टी रेत से भरी हुई है। इस बाल्टी को जमीन पर खाली किया जाता है और रेत का एक शंक्वाकार ढेर बनता है। यदि शंक्वाकार ढेर की ऊँचाई 24 सेमी है, तो ढेर की त्रिज्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "24 cm",
+      "B": "30 cm",
+      "C": "36 cm",
+      "D": "42 cm"
+    },
+    "answer": "C",
+    "explanation": "Volume of cone = Volume of cylinder => (1/3)πR²(24) = π(18)²(32) => 8R² = 324 × 32 => R² = 324 × 4 => R = 18 × 2 = 36 cm."
+  },
+  {
+    "id": "APT_S13_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Surface Area of Cube from Volume",
+    "difficulty": "Easy",
+    "question_en": "The volume of a solid cube is 512 cm³. Find its total surface area.",
+    "question_hi": "एक ठोस घन का आयतन 512 सेमी³ है। इसका कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "256 cm²",
+      "B": "324 cm²",
+      "C": "384 cm²",
+      "D": "448 cm²"
+    },
+    "answer": "C",
+    "explanation": "Side a = ∛512 = 8 cm. TSA = 6a² = 6 × 64 = 384 cm²."
+  },
+  {
+    "id": "APT_S13_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "System of Two Linear Equations (Finding x and y Value)",
+    "difficulty": "Moderate",
+    "question_en": "If 17x + 13y = 77 and 13x + 17y = 73, find the value of (x² - y²).",
+    "question_hi": "यदि 17x + 13y = 77 और 13x + 17y = 73 है, तो (x² - y²) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "Adding both equations: 30(x + y) = 150 => x + y = 5. Subtracting second from first: 4(x - y) = 4 => x - y = 1. Thus, x² - y² = (x + y)(x - y) = 5 × 1 = 5."
+  },
+  {
+    "id": "APT_S13_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Comparing Indices with Large Powers (HCF of Exponents)",
+    "difficulty": "Moderate",
+    "question_en": "Which among the following numbers is the greatest: 2^60, 3^48, 4^36, 5^24?",
+    "question_hi": "निम्नलिखित संख्याओं में से कौन सी सबसे बड़ी है: 2^60, 3^48, 4^36, 5^24?",
+    "image": null,
+    "options": {
+      "A": "2^60",
+      "B": "3^48",
+      "C": "4^36",
+      "D": "5^24"
+    },
+    "answer": "B",
+    "explanation": "HCF of exponents (60, 48, 36, 24) = 12. Rewrite as: (2⁵)^12 = 32^12; (3⁴)^12 = 81^12; (4³)^12 = 64^12; (5²)^12 = 25^12. Clearly, 81^12 (i.e., 3^48) is the greatest."
+  },
+  {
+    "id": "APT_S13_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Surds Multiplication & Division",
+    "difficulty": "Easy",
+    "question_en": "Simplify: (√72 + √50 - √18) ÷ √2",
+    "question_hi": "सरल कीजिए: (√72 + √50 - √18) ÷ √2",
+    "image": null,
+    "options": {
+      "A": "6",
+      "B": "8",
+      "C": "10",
+      "D": "14"
+    },
+    "answer": "B",
+    "explanation": "(6√2 + 5√2 - 3√2) ÷ √2 = 8√2 ÷ √2 = 8."
+  },
+  {
+    "id": "APT_S13_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Pie Chart DI - Expenditure Amount in Rupees",
+    "difficulty": "Easy",
+    "question_en": "Study the pie chart showing the percentage breakup of a monthly household income of ₹60,000 (Food & Groceries: 25%, House Rent: 20%, Children Education: 18%, Savings: 15%, Transport & Fuel: 12%, Miscellaneous: 10%). How much money is spent monthly on Children Education and Transport & Fuel together?",
+    "question_hi": "₹60,000 की मासिक घरेलू आय के प्रतिशत विभाजन को दर्शाने वाले पाई चार्ट का अध्ययन करें (भोजन और किराना: 25%, घर का किराया: 20%, बच्चों की शिक्षा: 18%, बचत: 15%, परिवहन और ईंधन: 12%, विविध: 10%)। बच्चों की शिक्षा और परिवहन एवं ईंधन पर मिलाकर मासिक कितना धन खर्च किया जाता है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_13/APT_S13_Q27.svg",
+    "options": {
+      "A": "₹16,800",
+      "B": "₹18,000",
+      "C": "₹19,200",
+      "D": "₹21,000"
+    },
+    "answer": "B",
+    "explanation": "Children Education + Transport = 18% + 12% = 30%. Amount = 30% of 60,000 = ₹18,000.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Percentage Breakup of Monthly Household Expenditure (Total Monthly Income = ₹60,000)'. Six distinct colored slices with clear outer labels showing category name and percentage: Food & Groceries = 25% (Blue), House Rent = 20% (Orange), Children Education = 18% (Green), Savings = 15% (Purple), Transport & Fuel = 12% (Teal), Miscellaneous = 10% (Coral Red). Minimalist, crisp flat vector style with high-contrast black labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S13_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Pie Chart DI - Ratio of Two Categories",
+    "difficulty": "Easy",
+    "question_en": "Based on the pie chart (Food: 25%, House Rent: 20%, Children Education: 18%, Savings: 15%, Transport: 12%, Miscellaneous: 10%), what is the ratio of expenditure on Food & Groceries to Savings?",
+    "question_hi": "पाई चार्ट के आधार पर (भोजन: 25%, घर का किराया: 20%, बच्चों की शिक्षा: 18%, बचत: 15%, परिवहन: 12%, विविध: 10%), भोजन और किराने पर व्यय का बचत से अनुपात क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_13/APT_S13_Q27.svg",
+    "options": {
+      "A": "3 : 2",
+      "B": "4 : 3",
+      "C": "5 : 3",
+      "D": "5 : 4"
+    },
+    "answer": "C",
+    "explanation": "Food : Savings = 25% : 15% = 5 : 3.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Percentage Breakup of Monthly Household Expenditure (Total Monthly Income = ₹60,000)'. Six distinct colored slices with clear outer labels showing category name and percentage: Food & Groceries = 25% (Blue), House Rent = 20% (Orange), Children Education = 18% (Green), Savings = 15% (Purple), Transport & Fuel = 12% (Teal), Miscellaneous = 10% (Coral Red). Minimalist, crisp flat vector style with high-contrast black labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S13_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Pie Chart DI - Percentage More Comparison",
+    "difficulty": "Moderate",
+    "question_en": "Based on the pie chart (Food: 25%, House Rent: 20%, Children Education: 18%, Savings: 15%, Transport: 12%, Miscellaneous: 10%), the expenditure on House Rent is what percentage more than the expenditure on Miscellaneous?",
+    "question_hi": "पाई चार्ट के आधार पर (भोजन: 25%, घर का किराया: 20%, बच्चों की शिक्षा: 18%, बचत: 15%, परिवहन: 12%, विविध: 10%), घर के किराए पर व्यय विविध (Miscellaneous) पर व्यय से कितने प्रतिशत अधिक है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_13/APT_S13_Q27.svg",
+    "options": {
+      "A": "50%",
+      "B": "75%",
+      "C": "100%",
+      "D": "120%"
+    },
+    "answer": "C",
+    "explanation": "House Rent = 20%, Miscellaneous = 10%. Percentage more = [(20 - 10) / 10] × 100 = 100%.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Percentage Breakup of Monthly Household Expenditure (Total Monthly Income = ₹60,000)'. Six distinct colored slices with clear outer labels showing category name and percentage: Food & Groceries = 25% (Blue), House Rent = 20% (Orange), Children Education = 18% (Green), Savings = 15% (Purple), Transport & Fuel = 12% (Teal), Miscellaneous = 10% (Coral Red). Minimalist, crisp flat vector style with high-contrast black labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S13_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Pie Chart DI - Annual Savings Calculation",
+    "difficulty": "Moderate",
+    "question_en": "Based on the pie chart (Total Monthly Income = ₹60,000; Savings = 15%), if the family's monthly savings increase by 20% next year, what will be their total annual savings in the next year?",
+    "question_hi": "पाई चार्ट के आधार पर (कुल मासिक आय = ₹60,000; बचत = 15%), यदि अगले वर्ष परिवार की मासिक बचत में 20% की वृद्धि होती है, तो अगले वर्ष उनकी कुल वार्षिक बचत क्या होगी?",
+    "image": "practice-sets/images/aptitude/aptitude_set_13/APT_S13_Q27.svg",
+    "options": {
+      "A": "₹1,08,000",
+      "B": "₹1,20,000",
+      "C": "₹1,29,600",
+      "D": "₹1,35,000"
+    },
+    "answer": "C",
+    "explanation": "Current monthly savings = 15% of 60,000 = ₹9,000. Next year monthly savings = 9,000 × 1.20 = ₹10,800. Annual savings = 10,800 × 12 = ₹1,29,600.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Percentage Breakup of Monthly Household Expenditure (Total Monthly Income = ₹60,000)'. Six distinct colored slices with clear outer labels showing category name and percentage: Food & Groceries = 25% (Blue), House Rent = 20% (Orange), Children Education = 18% (Green), Savings = 15% (Purple), Transport & Fuel = 12% (Teal), Miscellaneous = 10% (Coral Red). Minimalist, crisp flat vector style with high-contrast black labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  }
+]

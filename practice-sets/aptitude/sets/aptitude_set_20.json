@@ -1,0 +1,542 @@
+[
+  {
+    "id": "APT_S20_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Sum of First N Even Natural Numbers vs First N Natural Numbers",
+    "difficulty": "Easy",
+    "question_en": "Find the difference between the sum of the first 30 even natural numbers and the sum of the first 30 natural numbers.",
+    "question_hi": "प्रथम 30 सम प्राकृत संख्याओं (even natural numbers) के योग और प्रथम 30 प्राकृत संख्याओं के योग के बीच का अंतर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "435",
+      "B": "450",
+      "C": "465",
+      "D": "495"
+    },
+    "answer": "C",
+    "explanation": "Sum of first n even natural numbers = n(n + 1). Sum of first n natural numbers = n(n + 1)/2. Difference = n(n + 1)/2 = (30 × 31) / 2 = 465."
+  },
+  {
+    "id": "APT_S20_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Number of Zeroes at the End of a Product of Multiples of 5 & 2",
+    "difficulty": "Moderate",
+    "question_en": "Find the number of trailing zeroes in the product: 5 × 10 × 15 × 20 × 25 × 30 × 35 × 40 × 45 × 50",
+    "question_hi": "गुणनफल 5 × 10 × 15 × 20 × 25 × 30 × 35 × 40 × 45 × 50 के अंत में शून्यों (trailing zeroes) की संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "8",
+      "D": "10"
+    },
+    "answer": "C",
+    "explanation": "Factor out 5^10: 5^10 × (1 × 2 × 3 × ... × 10) = 5^10 × 10!. Since 5s are abundant (12 of them), count powers of 2 in 10!: [10/2] + [10/4] + [10/8] = 5 + 2 + 1 = 8. Thus, there are 8 trailing zeroes."
+  },
+  {
+    "id": "APT_S20_Q03",
+    "subject": "Aptitude",
+    "topic": "Decimal",
+    "sub_topic": "Simplification of Repeating Decimal Multiplication (0.3̄ × 0.6̄ + 0.2̄)",
+    "difficulty": "Moderate",
+    "question_en": "Evaluate: (0.3̄ × 0.6̄) + 0.2̄",
+    "question_hi": "मान ज्ञात कीजिए: (0.3̄ × 0.6̄) + 0.2̄",
+    "image": null,
+    "options": {
+      "A": "3/9",
+      "B": "4/9",
+      "C": "5/9",
+      "D": "7/9"
+    },
+    "answer": "B",
+    "explanation": "0.3̄ = 3/9 = 1/3; 0.6̄ = 6/9 = 2/3; 0.2̄ = 2/9. Expression = (1/3 × 2/3) + 2/9 = 2/9 + 2/9 = 4/9."
+  },
+  {
+    "id": "APT_S20_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Percentage Increase in Tax Rate vs Reduction in Consumption (Net Revenue Change)",
+    "difficulty": "Moderate",
+    "question_en": "When the tax on a commodity is diminished by 15%, its consumption increases by 20%. Find the percentage increase or decrease in the revenue derived from it.",
+    "question_hi": "जब किसी वस्तु पर कर (tax) में 15% की कमी की जाती है, तो उसकी खपत में 20% की वृद्धि हो जाती है। इससे प्राप्त राजस्व (revenue) में प्रतिशत वृद्धि या कमी ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "2% increase",
+      "B": "2% decrease",
+      "C": "5% increase",
+      "D": "5% decrease"
+    },
+    "answer": "A",
+    "explanation": "Net % change = -15 + 20 + [(-15 × 20) / 100] = +5 - 3 = +2% (2% increase)."
+  },
+  {
+    "id": "APT_S20_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Depreciation of Machine Value Over 3 Years (Reverse Original Cost)",
+    "difficulty": "Moderate",
+    "question_en": "The value of a printing machine depreciates at the rate of 10% every year. If its present value is ₹1,45,800, what was its purchase price 3 years ago?",
+    "question_hi": "एक प्रिंटिंग मशीन का मूल्य प्रति वर्ष 10% की दर से घटता है। यदि इसका वर्तमान मूल्य ₹1,45,800 है, तो 3 वर्ष पहले इसका क्रय मूल्य क्या था?",
+    "image": null,
+    "options": {
+      "A": "₹1,80,000",
+      "B": "₹1,90,000",
+      "C": "₹2,00,000",
+      "D": "₹2,10,000"
+    },
+    "answer": "C",
+    "explanation": "P × (9/10)³ = 1,45,800 => P × (729 / 1,000) = 1,45,800 => P = (1,45,800 / 729) × 1,000 = 200 × 1,000 = ₹2,00,000."
+  },
+  {
+    "id": "APT_S20_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Ratio of Incomes & Expenditures When Savings of Both Are Given Separately",
+    "difficulty": "Hard",
+    "question_en": "The ratio of monthly incomes of A and B is 5 : 4 and the ratio of their monthly expenditures is 7 : 5. If A saves ₹4,000 per month and B saves ₹5,000 per month, find the monthly income of A.",
+    "question_hi": "A और B की मासिक आय का अनुपात 5 : 4 है और उनके मासिक व्यय का अनुपात 7 : 5 है। यदि A प्रति माह ₹4,000 बचाता है और B प्रति माह ₹5,000 बचाता है, तो A की मासिक आय ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹15,000",
+      "B": "₹20,000",
+      "C": "₹25,000",
+      "D": "₹30,000"
+    },
+    "answer": "C",
+    "explanation": "By cross-multiplication: |5×5 - 4×7| = |25 - 28| = 3 units. Cross-diff of savings = |(7 × 5,000) - (5 × 4,000)| = 35,000 - 20,000 = ₹15,000 => 3 units = 15,000 => 1 unit = ₹5,000. A's monthly income = 5 × 5,000 = ₹25,000."
+  },
+  {
+    "id": "APT_S20_Q07",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Age of Younger Brother When Average of 3 Siblings & Ratio Are Given",
+    "difficulty": "Easy",
+    "question_en": "The average age of three siblings is 18 years. If their ages are in the ratio 2 : 3 : 4, what is the age of the youngest sibling?",
+    "question_hi": "तीन भाई-बहनों की औसत आयु 18 वर्ष है। यदि उनकी आयु 2 : 3 : 4 के अनुपात में है, तो सबसे छोटे भाई-बहन की आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "10 years",
+      "B": "12 years",
+      "C": "14 years",
+      "D": "16 years"
+    },
+    "answer": "B",
+    "explanation": "Total age = 18 × 3 = 54 years. Total ratio units = 2 + 3 + 4 = 9. Youngest = (2 / 9) × 54 = 12 years."
+  },
+  {
+    "id": "APT_S20_Q08",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Marked Price Fixed 40% Above CP — Two Successive Discounts Offered",
+    "difficulty": "Moderate",
+    "question_en": "A garment retailer marks his shirts 40% above the cost price and allows two successive discounts of 15% and 10% on the marked price. What is his net profit percentage?",
+    "question_hi": "एक कपड़ा विक्रेता अपनी शर्टों पर क्रय मूल्य से 40% अधिक मूल्य अंकित करता है और अंकित मूल्य पर 15% और 10% की दो क्रमिक छूट देता है। उसका शुद्ध लाभ प्रतिशत क्या है?",
+    "image": null,
+    "options": {
+      "A": "6.5%",
+      "B": "7.1%",
+      "C": "8.4%",
+      "D": "9.0%"
+    },
+    "answer": "B",
+    "explanation": "Let CP = 100 => MP = 140. SP = 140 × 0.85 × 0.90 = 119 × 0.90 = 107.1. Net profit % = 107.1 - 100 = 7.1%."
+  },
+  {
+    "id": "APT_S20_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Profit Earned on Selling at SP1 Equals Twice the Loss on Selling at SP2",
+    "difficulty": "Moderate",
+    "question_en": "The profit earned by selling a wrist watch for ₹2,400 is twice the loss incurred when the same wrist watch is sold for ₹1,500. At what price should it be sold to make a 25% profit?",
+    "question_hi": "एक कलाई घड़ी को ₹2,400 में बेचने पर अर्जित लाभ, उसी कलाई घड़ी को ₹1,500 में बेचने पर हुई हानि का दोगुना है। 25% लाभ कमाने के लिए इसे किस कीमत पर बेचा जाना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "₹2,150",
+      "B": "₹2,200",
+      "C": "₹2,250",
+      "D": "₹2,300"
+    },
+    "answer": "C",
+    "explanation": "2,400 - CP = 2(CP - 1,500) => 2,400 - CP = 2CP - 3,000 => 3CP = 5,400 => CP = ₹1,800. SP for 25% profit = 1,800 × 1.25 = ₹2,250."
+  },
+  {
+    "id": "APT_S20_Q10",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Simple Interest on Sum Equals Principal in T Years — Finding Rate %",
+    "difficulty": "Easy",
+    "question_en": "At what rate percent per annum will the simple interest on a sum of money be equal to the principal itself in 12.5 years?",
+    "question_hi": "किस वार्षिक प्रतिशत दर से किसी धनराशि पर साधारण ब्याज 12.5 वर्षों में स्वयं मूलधन के बराबर हो जाएगा?",
+    "image": null,
+    "options": {
+      "A": "6%",
+      "B": "7.5%",
+      "C": "8%",
+      "D": "10%"
+    },
+    "answer": "C",
+    "explanation": "SI = P => P = (P × R × 12.5) / 100 => R = 100 / 12.5 = 8%."
+  },
+  {
+    "id": "APT_S20_Q11",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Compound Interest vs Simple Interest — Finding Rate When Both Are Given for 2 Years",
+    "difficulty": "Moderate",
+    "question_en": "The simple interest on a certain sum for 2 years is ₹800 and the compound interest on the same sum at the same rate for 2 years is ₹840. Find the rate of interest per annum.",
+    "question_hi": "एक निश्चित धनराशि पर 2 वर्षों के लिए साधारण ब्याज ₹800 है और समान राशि पर समान दर से 2 वर्षों के लिए चक्रवृद्धि ब्याज ₹840 है। वार्षिक ब्याज दर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "8%",
+      "B": "10%",
+      "C": "12%",
+      "D": "15%"
+    },
+    "answer": "B",
+    "explanation": "1st year SI = 800 / 2 = ₹400. Extra CI in 2nd year = 840 - 800 = ₹40 (which is interest on 1st year's ₹400). Rate = (40 / 400) × 100 = 10%."
+  },
+  {
+    "id": "APT_S20_Q12",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Two Vessels of Equal Capacity with Different Acid-Water Ratios Mixed",
+    "difficulty": "Moderate",
+    "question_en": "Two equal containers are filled with mixtures of acid and water in the ratios 3 : 2 and 4 : 1 respectively. If the contents of both containers are emptied into a single large vessel, what will be the ratio of acid to water in the new mixture?",
+    "question_hi": "दो समान बर्तनों में अम्ल और पानी के मिश्रण क्रमशः 3 : 2 और 4 : 1 के अनुपात में भरे हुए हैं। यदि दोनों बर्तनों की सामग्री को एक बड़े बर्तन में खाली कर दिया जाए, तो नए मिश्रण में अम्ल और पानी का अनुपात क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "5 : 3",
+      "B": "7 : 3",
+      "C": "8 : 3",
+      "D": "9 : 4"
+    },
+    "answer": "B",
+    "explanation": "Both ratios already sum to 5 units (3+2 = 5 and 4+1 = 5). Add directly: Acid = 3 + 4 = 7; Water = 2 + 1 = 3. Ratio = 7 : 3."
+  },
+  {
+    "id": "APT_S20_Q13",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average of N Numbers — Misreading Two Numbers Instead of One",
+    "difficulty": "Moderate",
+    "question_en": "The average of 20 numbers was calculated as 65. Later, it was discovered that two numbers were misread as 42 and 38 instead of their actual values 62 and 58 respectively. Find the correct average.",
+    "question_hi": "20 संख्याओं का औसत 65 परिकलित किया गया था। बाद में, यह पाया गया कि दो संख्याओं को उनके वास्तविक मान क्रमशः 62 और 58 के स्थान पर गलती से 42 और 38 पढ़ लिया गया था। सही औसत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "66",
+      "B": "67",
+      "C": "68",
+      "D": "69"
+    },
+    "answer": "B",
+    "explanation": "Net error = (62 + 58) - (42 + 38) = 120 - 80 = +40. Average adjustment = +40 / 20 = +2. Correct average = 65 + 2 = 67."
+  },
+  {
+    "id": "APT_S20_Q14",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "A Is 40% More Efficient Than B — Difference in Days Given",
+    "difficulty": "Moderate",
+    "question_en": "A is 40% more efficient than B. If A takes 12 days less than B to complete a certain task alone, in how many days can B alone complete the task?",
+    "question_hi": "A, B से 40% अधिक कुशल है। यदि A अकेले एक निश्चित कार्य को पूरा करने में B से 12 दिन कम लेता है, तो B अकेले उस कार्य को कितने दिनों में पूरा कर सकता है?",
+    "image": null,
+    "options": {
+      "A": "30 days",
+      "B": "36 days",
+      "C": "42 days",
+      "D": "48 days"
+    },
+    "answer": "C",
+    "explanation": "Efficiency A : B = 140 : 100 = 7 : 5 => Time ratio A : B = 5 : 7. Difference = 2 units = 12 days => 1 unit = 6 days. B's time = 7 × 6 = 42 days."
+  },
+  {
+    "id": "APT_S20_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Three Workers Working in Pairs — Finding Individual Time of C Alone",
+    "difficulty": "Hard",
+    "question_en": "A and B can do a piece of work in 10 days; B and C can do it in 15 days; and C and A can do it in 12 days. In how many days can C alone complete the entire work?",
+    "question_hi": "A और B किसी कार्य को 10 दिनों में कर सकते हैं; B और C इसे 15 दिनों में कर सकते हैं; और C और A इसे 12 दिनों में कर सकते हैं। C अकेले पूरे कार्य को कितने दिनों में पूरा कर सकता है?",
+    "image": null,
+    "options": {
+      "A": "30 days",
+      "B": "40 days",
+      "C": "45 days",
+      "D": "60 days"
+    },
+    "answer": "B",
+    "explanation": "Total work = LCM(10, 15, 12) = 60 units. (A+B) = 6, (B+C) = 4, (C+A) = 5 => 2(A+B+C) = 15 => (A+B+C) = 7.5 units/day. C's efficiency = 7.5 - 6 = 1.5 units/day. Days for C alone = 60 / 1.5 = 40 days."
+  },
+  {
+    "id": "APT_S20_Q16",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Pipe A Fills in X Hours, Pipe B Empties in Y Hours — Tank Half Full Initially",
+    "difficulty": "Easy",
+    "question_en": "An inlet pipe can fill an empty tank in 8 hours while an outlet pipe can empty the full tank in 12 hours. If the tank is already half-full and both pipes are opened together, in how many hours will the tank be completely filled?",
+    "question_hi": "एक भरने वाला पाइप एक खाली टंकी को 8 घंटे में भर सकता है जबकि एक निकासी पाइप भरी हुई टंकी को 12 घंटे में खाली कर सकता है। यदि टंकी पहले से आधी भरी हुई है और दोनों पाइप एक साथ खोल दिए जाएं, तो टंकी कितने घंटे में पूरी तरह भर जाएगी?",
+    "image": null,
+    "options": {
+      "A": "10 hours",
+      "B": "12 hours",
+      "C": "16 hours",
+      "D": "24 hours"
+    },
+    "answer": "B",
+    "explanation": "Capacity = 24 units. Inlet = +3/hr, Outlet = -2/hr => Net filling rate = +1 unit/hr. Remaining half capacity = 12 units. Time = 12 / 1 = 12 hours."
+  },
+  {
+    "id": "APT_S20_Q17",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Relative Speed — Two Friends Starting from Same Point in Opposite Directions",
+    "difficulty": "Easy",
+    "question_en": "Two friends Aman and Rohit start walking from the same point in opposite directions at speeds of 4.5 km/h and 5.5 km/h respectively. After how many hours will they be 35 km apart?",
+    "question_hi": "दो मित्र अमन और रोहित एक ही बिंदु से विपरीत दिशाओं में क्रमशः 4.5 किमी/घंटा और 5.5 किमी/घंटा की गति से चलना शुरू करते हैं। कितने घंटे बाद वे एक-दूसरे से 35 किमी दूर होंगे?",
+    "image": null,
+    "options": {
+      "A": "3 hours",
+      "B": "3.5 hours",
+      "C": "4 hours",
+      "D": "4.5 hours"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 4.5 + 5.5 = 10 km/h. Time = 35 / 10 = 3.5 hours."
+  },
+  {
+    "id": "APT_S20_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Crossing Platform — Finding Speed When Both Lengths Are Equal",
+    "difficulty": "Moderate",
+    "question_en": "A train running at a speed of 90 km/h crosses a platform of length equal to its own length in 24 seconds. What is the length of the train?",
+    "question_hi": "90 किमी/घंटा की गति से चल रही एक ट्रेन अपनी ही लंबाई के बराबर लंबाई वाले प्लेटफॉर्म को 24 सेकंड में पार करती है। ट्रेन की लंबाई क्या है?",
+    "image": null,
+    "options": {
+      "A": "250 m",
+      "B": "300 m",
+      "C": "350 m",
+      "D": "400 m"
+    },
+    "answer": "B",
+    "explanation": "Speed = 90 × (5/18) = 25 m/s. Total distance = 2L = 25 × 24 = 600 m => Length of train L = 300 m."
+  },
+  {
+    "id": "APT_S20_Q19",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Speed of Stream Given — Downstream Distance vs Upstream Distance in Same Time",
+    "difficulty": "Moderate",
+    "question_en": "A boat can travel 30 km downstream in the same time that it takes to travel 18 km upstream. If the speed of the stream is 3 km/h, find the speed of the boat in still water.",
+    "question_hi": "एक नाव धारा के अनुकूल 30 किमी की दूरी उतने ही समय में तय कर सकती है जितना समय वह धारा के प्रतिकूल 18 किमी की दूरी तय करने में लेती है। यदि धारा की चाल 3 किमी/घंटा है, तो शांत जल में नाव की चाल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "10 km/h",
+      "B": "12 km/h",
+      "C": "14 km/h",
+      "D": "15 km/h"
+    },
+    "answer": "B",
+    "explanation": "30 / (B + 3) = 18 / (B - 3) => 5(B - 3) = 3(B + 3) => 5B - 15 = 3B + 9 => 2B = 24 => B = 12 km/h."
+  },
+  {
+    "id": "APT_S20_Q20",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Parallelogram Given Base & Corresponding Altitude",
+    "difficulty": "Easy",
+    "question_en": "The base of a parallelogram is twice its corresponding height. If the area of the parallelogram is 288 cm², find the base of the parallelogram.",
+    "question_hi": "एक समांतर चतुर्भुज (Parallelogram) का आधार इसकी संगत ऊँचाई का दोगुना है। यदि समांतर चतुर्भुज का क्षेत्रफल 288 सेमी² है, तो समांतर चतुर्भुज का आधार ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "12 cm",
+      "B": "18 cm",
+      "C": "24 cm",
+      "D": "36 cm"
+    },
+    "answer": "C",
+    "explanation": "Let height = h => base = 2h. Area = 2h × h = 2h² = 288 => h² = 144 => h = 12 cm. Base = 2 × 12 = 24 cm."
+  },
+  {
+    "id": "APT_S20_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Four Circles of Equal Radius Touching Each Other (Enclosed Area)",
+    "difficulty": "Hard",
+    "question_en": "Four equal circular coins of radius 7 cm each are placed on a table such that each coin touches two other coins. Find the area of the empty space enclosed between the four coins. (Take π = 22/7)",
+    "question_hi": "7 सेमी त्रिज्या वाले चार समान वृत्ताकार सिक्कों को एक मेज पर इस प्रकार रखा गया है कि प्रत्येक सिक्का दो अन्य सिक्कों को स्पर्श करता है। चारों सिक्कों के बीच घिरे खाली स्थान का क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "28 cm²",
+      "B": "35 cm²",
+      "C": "42 cm²",
+      "D": "49 cm²"
+    },
+    "answer": "C",
+    "explanation": "Joining centers forms a square of side 2r = 14 cm (Area = 196 cm²). Four quarter-circles inside equal 1 full circle of radius 7 cm (Area = (22/7) × 49 = 154 cm²). Enclosed empty area = 196 - 154 = 42 cm²."
+  },
+  {
+    "id": "APT_S20_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Volume of Right Circular Cone Given Slant Height & Base Radius",
+    "difficulty": "Moderate",
+    "question_en": "The slant height of a right circular cone is 25 cm and its base radius is 7 cm. Find the volume of the cone. (Take π = 22/7)",
+    "question_hi": "एक लम्ब वृत्तीय शंकु की तिर्यक ऊँचाई (slant height) 25 सेमी है और इसके आधार की त्रिज्या 7 सेमी है। शंकु का आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "1,144 cm³",
+      "B": "1,232 cm³",
+      "C": "1,320 cm³",
+      "D": "1,540 cm³"
+    },
+    "answer": "B",
+    "explanation": "Height h = √(25² - 7²) = 24 cm. Volume = (1/3)πr²h = (1/3) × (22/7) × 7 × 7 × 24 = 22 × 7 × 8 = 1,232 cm³."
+  },
+  {
+    "id": "APT_S20_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Surface Area of Sphere Equal to Curved Surface Area of Cylinder",
+    "difficulty": "Moderate",
+    "question_en": "A solid sphere of radius 6 cm has the same surface area as the curved surface area of a right circular cylinder of height 8 cm. Find the base radius of the cylinder.",
+    "question_hi": "6 सेमी त्रिज्या वाले एक ठोस गोले का पृष्ठीय क्षेत्रफल 8 सेमी ऊँचाई वाले एक लम्ब वृत्तीय बेलन के वक्र पृष्ठीय क्षेत्रफल के बराबर है। बेलन के आधार की त्रिज्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "6 cm",
+      "B": "8 cm",
+      "C": "9 cm",
+      "D": "12 cm"
+    },
+    "answer": "C",
+    "explanation": "4π(6)² = 2πR(8) => 4 × 36 = 16R => 144 = 16R => R = 9 cm."
+  },
+  {
+    "id": "APT_S20_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Finding (x³ + y³ + z³) When x + y + z = 0",
+    "difficulty": "Easy",
+    "question_en": "If x = 12, y = -7, and z = -5, find the value of (x³ + y³ + z³).",
+    "question_hi": "यदि x = 12, y = -7 और z = -5 है, तो (x³ + y³ + z³) का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "1,080",
+      "B": "1,260",
+      "C": "1,440",
+      "D": "1,620"
+    },
+    "answer": "B",
+    "explanation": "Since x + y + z = 12 - 7 - 5 = 0, x³ + y³ + z³ = 3xyz = 3 × 12 × (-7) × (-5) = 36 × 35 = 1,260."
+  },
+  {
+    "id": "APT_S20_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Algebraic Rational Expression ((a+b)² - (a-b)²) / ab",
+    "difficulty": "Easy",
+    "question_en": "Evaluate: [(4.7 + 2.3)² - (4.7 - 2.3)²] ÷ (4.7 × 2.3)",
+    "question_hi": "मान ज्ञात कीजिए: [(4.7 + 2.3)² - (4.7 - 2.3)²] ÷ (4.7 × 2.3)",
+    "image": null,
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "7",
+      "D": "9.4"
+    },
+    "answer": "B",
+    "explanation": "Using the identity [(a + b)² - (a - b)²] / (ab) = 4ab / ab = 4."
+  },
+  {
+    "id": "APT_S20_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Nature of Roots of Quadratic Equation — Real & Distinct Condition (D > 0)",
+    "difficulty": "Moderate",
+    "question_en": "Find the discriminant of the quadratic equation 3x² - 8x + 4 = 0, and determine the nature of its roots.",
+    "question_hi": "द्विघात समीकरण 3x² - 8x + 4 = 0 का विविक्तकर (discriminant) ज्ञात कीजिए, और इसके मूलों की प्रकृति निर्धारित कीजिए।",
+    "image": null,
+    "options": {
+      "A": "16; Real and distinct",
+      "B": "0; Real and equal",
+      "C": "-16; Imaginary",
+      "D": "112; Real and distinct"
+    },
+    "answer": "A",
+    "explanation": "Discriminant D = b² - 4ac = (-8)² - 4(3)(4) = 64 - 48 = 16 > 0. Since D > 0, roots are real and distinct."
+  },
+  {
+    "id": "APT_S20_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - E-Commerce Orders Across Three Cities & Delivery Status",
+    "difficulty": "Moderate",
+    "question_en": "Read the caselet carefully and answer the question: During a festive sale, an e-commerce company received 2,500 orders from three cities: Delhi, Mumbai, and Bengaluru. 40% of the total orders came from Delhi, while Bengaluru accounted for 28% of the total orders. In Delhi, 85% of the orders were delivered on time; in Mumbai, 90% of the orders were delivered on time; and in Bengaluru, 75% of the orders were delivered on time. How many total orders were NOT delivered on time across all three cities?",
+    "question_hi": "निम्नलिखित केसलेट को ध्यानपूर्वक पढ़ें और प्रश्न का उत्तर दें: एक त्योहारी सेल के दौरान, एक ई-कॉमर्स कंपनी को तीन शहरों: दिल्ली, मुंबई और बेंगलुरु से 2,500 ऑर्डर प्राप्त हुए। कुल ऑर्डरों में से 40% दिल्ली से आए, जबकि बेंगलुरु का हिस्सा कुल ऑर्डरों का 28% था। दिल्ली में 85% ऑर्डर समय पर डिलीवर किए गए; मुंबई में 90% ऑर्डर समय पर डिलीवर किए गए; और बेंगलुरु में 75% ऑर्डर समय पर डिलीवर किए गए। सभी तीन शहरों में मिलाकर कुल कितने ऑर्डर समय पर डिलीवर नहीं हुए?",
+    "image": null,
+    "options": {
+      "A": "365",
+      "B": "385",
+      "C": "405",
+      "D": "425"
+    },
+    "answer": "C",
+    "explanation": "Delhi = 40% of 2,500 = 1,000 (Delayed 15% = 150). Bengaluru = 28% of 2,500 = 700 (Delayed 25% = 175). Mumbai = 32% of 2,500 = 800 (Delayed 10% = 80). Total delayed = 150 + 175 + 80 = 405."
+  },
+  {
+    "id": "APT_S20_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Ratio of On-Time Orders Between Cities",
+    "difficulty": "Easy",
+    "question_en": "Based on the e-commerce data (Delhi = 1,000 orders [85% on-time], Mumbai = 800 orders [90% on-time], Bengaluru = 700 orders [75% on-time]), what is the ratio of on-time orders in Delhi to on-time orders in Mumbai?",
+    "question_hi": "ई-कॉमर्स डेटा के आधार पर (दिल्ली = 1,000 ऑर्डर [85% समय पर], मुंबई = 800 ऑर्डर [90% समय पर], बेंगलुरु = 700 ऑर्डर [75% समय पर]), दिल्ली में समय पर डिलीवर हुए ऑर्डरों का मुंबई में समय पर डिलीवर हुए ऑर्डरों से अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "17 : 15",
+      "B": "17 : 16",
+      "C": "85 : 72",
+      "D": "5 : 4"
+    },
+    "answer": "C",
+    "explanation": "Delhi on-time = 85% of 1,000 = 850. Mumbai on-time = 90% of 800 = 720. Ratio = 850 : 720 = 85 : 72."
+  },
+  {
+    "id": "APT_S20_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Overall On-Time Delivery Percentage",
+    "difficulty": "Moderate",
+    "question_en": "Based on the e-commerce data (2,500 total orders, out of which 405 were delayed), what is the overall percentage of orders delivered on time across all three cities?",
+    "question_hi": "ई-कॉमर्स डेटा के आधार पर (कुल 2,500 ऑर्डर, जिनमें से 405 में देरी हुई), सभी तीन शहरों में मिलाकर समय पर डिलीवर किए गए ऑर्डरों का कुल प्रतिशत क्या है?",
+    "image": null,
+    "options": {
+      "A": "82.4%",
+      "B": "83.2%",
+      "C": "83.8%",
+      "D": "84.5%"
+    },
+    "answer": "C",
+    "explanation": "On-time orders = 2,500 - 405 = 2,095. Overall on-time % = (2,095 / 2,500) × 100 = 83.8%."
+  },
+  {
+    "id": "APT_S20_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Percentage Comparison Between Delayed Orders",
+    "difficulty": "Moderate",
+    "question_en": "Based on the e-commerce data (Delayed orders: Delhi = 150, Mumbai = 80, Bengaluru = 175), the number of delayed orders in Bengaluru is what percentage of the total orders from Mumbai?",
+    "question_hi": "ई-कॉमर्स डेटा के आधार पर (विलंबित ऑर्डर: दिल्ली = 150, मुंबई = 80, बेंगलुरु = 175), बेंगलुरु में विलंबित ऑर्डरों की संख्या मुंबई से कुल ऑर्डरों की संख्या का कितना प्रतिशत है?",
+    "image": null,
+    "options": {
+      "A": "20.25%",
+      "B": "21.875%",
+      "C": "22.50%",
+      "D": "25.00%"
+    },
+    "answer": "B",
+    "explanation": "Bengaluru delayed = 175. Mumbai total orders = 800. Percentage = (175 / 800) × 100 = 21.875%."
+  }
+]

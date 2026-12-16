@@ -32,6 +32,43 @@ const UI = (() => {
     return d.innerHTML;
   }
 
+  function sanitizeQuestionHtml(markup) {
+    const allowed = new Set([
+      'BR', 'EM', 'P', 'STRONG', 'SUB', 'SUP',
+      'TABLE', 'THEAD', 'TBODY', 'TR', 'TH', 'TD',
+    ]);
+    const blocked = new Set(['SCRIPT', 'STYLE', 'IFRAME', 'OBJECT', 'SVG', 'MATH']);
+    const documentFragment = new DOMParser().parseFromString(String(markup), 'text/html');
+    const output = document.createElement('div');
+
+    function copyNode(node, parent) {
+      if (node.nodeType === Node.TEXT_NODE) {
+        parent.appendChild(document.createTextNode(node.nodeValue));
+        return;
+      }
+      if (node.nodeType !== Node.ELEMENT_NODE || blocked.has(node.tagName)) return;
+      if (!allowed.has(node.tagName)) {
+        node.childNodes.forEach(child => copyNode(child, parent));
+        return;
+      }
+
+      const clean = document.createElement(node.tagName.toLowerCase());
+      if (node.tagName === 'TH' || node.tagName === 'TD') {
+        for (const attribute of ['colspan', 'rowspan']) {
+          const value = Number(node.getAttribute(attribute));
+          if (Number.isSafeInteger(value) && value > 0 && value <= 20) {
+            clean.setAttribute(attribute, String(value));
+          }
+        }
+      }
+      node.childNodes.forEach(child => copyNode(child, clean));
+      parent.appendChild(clean);
+    }
+
+    documentFragment.body.childNodes.forEach(node => copyNode(node, output));
+    return output.innerHTML;
+  }
+
   function shuffle(arr) {
     const a = [...arr];
     for (let i = a.length - 1; i > 0; i--) {
@@ -47,5 +84,5 @@ const UI = (() => {
     return m ? `${m}m ${s}s` : `${s}s`;
   }
 
-  return { showPage, toast, confirm, esc, shuffle, formatTime };
+  return { showPage, toast, confirm, esc, sanitizeQuestionHtml, shuffle, formatTime };
 })();

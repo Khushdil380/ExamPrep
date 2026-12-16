@@ -1,0 +1,545 @@
+[
+  {
+    "id": "APT_S03_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Divisibility Rule (72 / 88)",
+    "difficulty": "Moderate",
+    "question_en": "If the 7-digit number 54x29y6 is completely divisible by 72, what is the maximum possible value of (2x + 3y)?",
+    "question_hi": "यदि 7-अंकों की संख्या 54x29y6, 72 से पूर्णतः विभाज्य है, तो (2x + 3y) का अधिकतम संभव मान क्या है?",
+    "image": null,
+    "options": {
+      "A": "23",
+      "B": "25",
+      "C": "27",
+      "D": "31"
+    },
+    "answer": "C",
+    "explanation": "72 = 8 × 9. For divisibility by 8, last 3 digits 9y6 must be divisible by 8 => y = 3 or 7. For max value, take y = 7. For divisibility by 9, sum = 5+4+x+2+9+7+6 = 33+x => x = 3. Max (2x + 3y) = 2(3) + 3(7) = 27."
+  },
+  {
+    "id": "APT_S03_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Greatest Number Leaving Same Remainder (HCF)",
+    "difficulty": "Moderate",
+    "question_en": "Find the greatest number that will divide 148, 246, and 623 leaving remainders 4, 6, and 11 respectively.",
+    "question_hi": "वह सबसे बड़ी संख्या ज्ञात कीजिए जो 148, 246 और 623 को विभाजित करने पर क्रमशः 4, 6 और 11 शेषफल देगी।",
+    "image": null,
+    "options": {
+      "A": "12",
+      "B": "16",
+      "C": "18",
+      "D": "24"
+    },
+    "answer": "A",
+    "explanation": "Subtract remainders: 148 - 4 = 144; 246 - 6 = 240; 623 - 11 = 612. Required number = HCF(144, 240, 612) = 12."
+  },
+  {
+    "id": "APT_S03_Q03",
+    "subject": "Aptitude",
+    "topic": "Decimal",
+    "sub_topic": "Decimal Square Root & Simplification",
+    "difficulty": "Easy",
+    "question_en": "Evaluate: √(0.0169) + √(0.0004) - √(0.0225)",
+    "question_hi": "मान ज्ञात कीजिए: √(0.0169) + √(0.0004) - √(0.0225)",
+    "image": null,
+    "options": {
+      "A": "0.00",
+      "B": "0.02",
+      "C": "0.10",
+      "D": "0.15"
+    },
+    "answer": "A",
+    "explanation": "√0.0169 = 0.13, √0.0004 = 0.02, √0.0225 = 0.15. Expression = 0.13 + 0.02 - 0.15 = 0.00."
+  },
+  {
+    "id": "APT_S03_Q04",
+    "subject": "Aptitude",
+    "topic": "Fraction",
+    "sub_topic": "Comparison of Fractions",
+    "difficulty": "Easy",
+    "question_en": "Which of the following fractions is the largest among 5/7, 7/9, 11/13, and 13/17?",
+    "question_hi": "निम्नलिखित भिन्नों में से 5/7, 7/9, 11/13 और 13/17 में सबसे बड़ी भिन्न कौन सी है?",
+    "image": null,
+    "options": {
+      "A": "5/7",
+      "B": "7/9",
+      "C": "11/13",
+      "D": "13/17"
+    },
+    "answer": "C",
+    "explanation": "5/7 ≈ 0.714, 7/9 ≈ 0.778, 11/13 ≈ 0.846, 13/17 ≈ 0.765. Clearly, 11/13 is the largest."
+  },
+  {
+    "id": "APT_S03_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Income, Expenditure & Savings Change",
+    "difficulty": "Hard",
+    "question_en": "A man spends 75% of his income. If his income increases by 20% and his expenditure increases by 10%, by what percentage do his savings increase?",
+    "question_hi": "एक व्यक्ति अपनी आय का 75% खर्च करता है। यदि उसकी आय में 20% की वृद्धि होती है और उसके व्यय में 10% की वृद्धि होती है, तो उसकी बचत में कितने प्रतिशत की वृद्धि होती है?",
+    "image": null,
+    "options": {
+      "A": "30%",
+      "B": "40%",
+      "C": "45%",
+      "D": "50%"
+    },
+    "answer": "D",
+    "explanation": "Let Income = 100, Expenditure = 75, Savings = 25. New Income = 120, New Expenditure = 75 × 1.10 = 82.5. New Savings = 120 - 82.5 = 37.5. Increase in savings = [(37.5 - 25)/25] × 100 = (12.5/25) × 100 = 50%."
+  },
+  {
+    "id": "APT_S03_Q06",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Successive Percentage Change on Area",
+    "difficulty": "Easy",
+    "question_en": "If the length of a rectangle is increased by 20% and its breadth is decreased by 15%, what is the net percentage change in its area?",
+    "question_hi": "यदि एक आयत की लंबाई में 20% की वृद्धि की जाती है और इसकी चौड़ाई में 15% की कमी की जाती है, तो इसके क्षेत्रफल में शुद्ध प्रतिशत परिवर्तन क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "2% decrease",
+      "B": "2% increase",
+      "C": "5% increase",
+      "D": "5% decrease"
+    },
+    "answer": "B",
+    "explanation": "Net % change = +20 - 15 + [(20 × -15)/100] = 5 - 3 = +2% (2% increase)."
+  },
+  {
+    "id": "APT_S03_Q07",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Distribution of Money (aA = bB = cC)",
+    "difficulty": "Moderate",
+    "question_en": "A sum of ₹3,900 is divided among P, Q, and R such that 2 times P's share = 3 times Q's share = 4 times R's share. What is Q's share?",
+    "question_hi": "₹3,900 की एक राशि P, Q और R के बीच इस प्रकार विभाजित की जाती है कि P के हिस्से का 2 गुना = Q के हिस्से का 3 गुना = R के हिस्से का 4 गुना है। Q का हिस्सा क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹1,000",
+      "B": "₹1,200",
+      "C": "₹1,500",
+      "D": "₹1,800"
+    },
+    "answer": "B",
+    "explanation": "2P = 3Q = 4R = 12k => P : Q : R = 6 : 4 : 3. Total parts = 6 + 4 + 3 = 13. Q's share = (4/13) × 3900 = ₹1,200."
+  },
+  {
+    "id": "APT_S03_Q08",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Adding a Constant to Ratio Terms",
+    "difficulty": "Moderate",
+    "question_en": "Two numbers are in the ratio 3 : 5. If 9 is subtracted from each number, the new numbers are in the ratio 12 : 23. Find the smaller number.",
+    "question_hi": "दो संख्याएँ 3 : 5 के अनुपात में हैं। यदि प्रत्येक संख्या में से 9 घटाया जाए, तो नई संख्याएँ 12 : 23 के अनुपात में हो जाती हैं। छोटी संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "27",
+      "B": "33",
+      "C": "36",
+      "D": "45"
+    },
+    "answer": "B",
+    "explanation": "(3x - 9)/(5x - 9) = 12/23 => 69x - 207 = 60x - 108 => 9x = 99 => x = 11. Smaller number = 3 × 11 = 33."
+  },
+  {
+    "id": "APT_S03_Q09",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Average Age of Family at Birth of Child",
+    "difficulty": "Moderate",
+    "question_en": "The average age of a husband, wife, and their child 3 years ago was 27 years, and that of the wife and the child 5 years ago was 20 years. What is the present age of the husband?",
+    "question_hi": "3 वर्ष पहले एक पति, पत्नी और उनके बच्चे की औसत आयु 27 वर्ष थी, और 5 वर्ष पहले पत्नी और बच्चे की औसत आयु 20 वर्ष थी। पति की वर्तमान आयु क्या है?",
+    "image": null,
+    "options": {
+      "A": "36 years",
+      "B": "38 years",
+      "C": "40 years",
+      "D": "42 years"
+    },
+    "answer": "C",
+    "explanation": "Sum of present ages of (H + W + C) = (27 × 3) + (3 × 3) = 81 + 9 = 90 years. Sum of present ages of (W + C) = (20 × 2) + (5 × 2) = 40 + 10 = 50 years. Husband's present age = 90 - 50 = 40 years."
+  },
+  {
+    "id": "APT_S03_Q10",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "CP-MP Relation Formula",
+    "difficulty": "Moderate",
+    "question_en": "A trader allows a discount of 15% on the marked price of an article and still gains 19%. By what percentage above the cost price did he mark his goods?",
+    "question_hi": "एक व्यापारी एक वस्तु के अंकित मूल्य पर 15% की छूट देता है और फिर भी 19% का लाभ कमाता है। उसने अपने माल पर क्रय मूल्य से कितने प्रतिशत अधिक मूल्य अंकित किया था?",
+    "image": null,
+    "options": {
+      "A": "30%",
+      "B": "34%",
+      "C": "35%",
+      "D": "40%"
+    },
+    "answer": "D",
+    "explanation": "CP / MP = (100 - Discount%) / (100 + Profit%) = (100 - 15) / (100 + 19) = 85 / 119 = 5 / 7. Markup % = [(7 - 5)/5] × 100 = 40%."
+  },
+  {
+    "id": "APT_S03_Q11",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Change in SP & Profit Percentage",
+    "difficulty": "Moderate",
+    "question_en": "A person sold an article at a loss of 8%. Had he sold it for ₹540 more, he would have gained 10%. What should be the selling price to earn a profit of 15%?",
+    "question_hi": "एक व्यक्ति ने एक वस्तु को 8% की हानि पर बेचा। यदि उसने इसे ₹540 अधिक में बेचा होता, तो उसे 10% का लाभ होता। 15% का लाभ अर्जित करने के लिए विक्रय मूल्य क्या होना चाहिए?",
+    "image": null,
+    "options": {
+      "A": "₹3,300",
+      "B": "₹3,450",
+      "C": "₹3,600",
+      "D": "₹3,750"
+    },
+    "answer": "B",
+    "explanation": "Difference in % = 10% - (-8%) = 18% of CP = ₹540 => 1% of CP = ₹30 => CP = ₹3,000. SP for 15% profit = 3000 × 1.15 = ₹3,450."
+  },
+  {
+    "id": "APT_S03_Q12",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Equal Simple Interest from Two Parts",
+    "difficulty": "Moderate",
+    "question_en": "A sum of ₹15,500 is divided into two parts such that the simple interest on the first part at 5% per annum for 4 years is equal to the simple interest on the second part at 6% per annum for 5 years. Find the larger part.",
+    "question_hi": "₹15,500 की राशि को दो भागों में इस प्रकार विभाजित किया जाता है कि पहले भाग पर 5% वार्षिक दर से 4 वर्षों का साधारण ब्याज, दूसरे भाग पर 6% वार्षिक दर से 5 वर्षों के साधारण ब्याज के बराबर है। बड़ा भाग ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹8,500",
+      "B": "₹9,000",
+      "C": "₹9,300",
+      "D": "₹9,500"
+    },
+    "answer": "C",
+    "explanation": "P1 × 5 × 4 = P2 × 6 × 5 => 20 P1 = 30 P2 => P1 : P2 = 3 : 2. Larger part = (3/5) × 15500 = ₹9,300."
+  },
+  {
+    "id": "APT_S03_Q13",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Sum Multiplies in T Years at CI",
+    "difficulty": "Easy",
+    "question_en": "A sum of money placed at compound interest doubles itself in 5 years. In how many years will it amount to 8 times itself at the same rate of interest?",
+    "question_hi": "चक्रवृद्धि ब्याज पर रखी गई एक धनराशि 5 वर्षों में स्वयं की दोगुनी हो जाती है। समान ब्याज दर पर यह कितने वर्षों में स्वयं की 8 गुना हो जाएगी?",
+    "image": null,
+    "options": {
+      "A": "10 years",
+      "B": "15 years",
+      "C": "20 years",
+      "D": "25 years"
+    },
+    "answer": "B",
+    "explanation": "In CI, multiplication follows powers: 2^1 in 5 years => 2^3 (8 times) in 3 × 5 = 15 years."
+  },
+  {
+    "id": "APT_S03_Q14",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Alligation on Average / Profit",
+    "difficulty": "Moderate",
+    "question_en": "A trader has 100 kg of rice, part of which he sells at 8% profit and the rest at 18% profit. He gains 14% on the whole. What is the quantity sold at 18% profit?",
+    "question_hi": "एक व्यापारी के पास 100 किग्रा चावल है, जिसका एक भाग वह 8% लाभ पर और शेष भाग 18% लाभ पर बेचता है। पूरे सौदे पर उसे 14% का लाभ होता है। 18% लाभ पर बेची गई मात्रा कितनी है?",
+    "image": null,
+    "options": {
+      "A": "40 kg",
+      "B": "50 kg",
+      "C": "60 kg",
+      "D": "70 kg"
+    },
+    "answer": "C",
+    "explanation": "By Alligation: Ratio of quantities at 8% and 18% = (18 - 14) : (14 - 8) = 4 : 6 = 2 : 3. Quantity at 18% = (3/5) × 100 = 60 kg."
+  },
+  {
+    "id": "APT_S03_Q15",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Consecutive Even / Odd Numbers",
+    "difficulty": "Easy",
+    "question_en": "The average of 7 consecutive odd numbers is 37. What is the difference between the largest and the smallest of these numbers?",
+    "question_hi": "7 क्रमागत विषम संख्याओं का औसत 37 है। इन संख्याओं में सबसे बड़ी और सबसे छोटी संख्या के बीच का अंतर क्या है?",
+    "image": null,
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "14",
+      "D": "16"
+    },
+    "answer": "B",
+    "explanation": "For any 7 consecutive odd numbers (with common difference 2), Largest - Smallest = (n - 1) × d = (7 - 1) × 2 = 12."
+  },
+  {
+    "id": "APT_S03_Q16",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Batting Average Increase",
+    "difficulty": "Moderate",
+    "question_en": "A batsman scores 87 runs in his 17th innings and thus increases his average by 3 runs. What is his average after the 17th innings?",
+    "question_hi": "एक बल्लेबाज अपनी 17वीं पारी में 87 रन बनाता है और इस प्रकार उसका औसत 3 रन बढ़ जाता है। 17वीं पारी के बाद उसका औसत क्या है?",
+    "image": null,
+    "options": {
+      "A": "36",
+      "B": "39",
+      "C": "42",
+      "D": "45"
+    },
+    "answer": "B",
+    "explanation": "Let average after 16 innings be x. Then 16x + 87 = 17(x + 3) => 16x + 87 = 17x + 51 => x = 36. Average after 17th innings = 36 + 3 = 39."
+  },
+  {
+    "id": "APT_S03_Q17",
+    "subject": "Aptitude",
+    "topic": "Partnership",
+    "sub_topic": "Active Partner Salary + Remaining Profit Split",
+    "difficulty": "Hard",
+    "question_en": "A and B invest ₹30,000 and ₹45,000 respectively in a business. A is an active partner and receives 20% of the total profit for managing the business, while the remaining profit is divided in the ratio of their investments. If the total profit at the end of the year is ₹25,000, what is A's total share?",
+    "question_hi": "A और B एक व्यवसाय में क्रमशः ₹30,000 और ₹45,000 का निवेश करते हैं। A एक सक्रिय भागीदार है और व्यवसाय के प्रबंधन के लिए कुल लाभ का 20% प्राप्त करता है, जबकि शेष लाभ उनके निवेश के अनुपात में विभाजित किया जाता है। यदि वर्ष के अंत में कुल लाभ ₹25,000 है, तो A का कुल हिस्सा क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹12,000",
+      "B": "₹13,000",
+      "C": "₹14,000",
+      "D": "₹15,000"
+    },
+    "answer": "B",
+    "explanation": "A's management share = 20% of 25,000 = ₹5,000. Remaining profit = ₹20,000. Investment ratio A : B = 30,000 : 45,000 = 2 : 3. A's share from remaining = (2/5) × 20,000 = ₹8,000. Total for A = 5,000 + 8,000 = ₹13,000."
+  },
+  {
+    "id": "APT_S03_Q18",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Wages Distribution Based on Work Done",
+    "difficulty": "Moderate",
+    "question_en": "A can do a piece of work in 10 days and B in 15 days. With the help of C, they finished the work in 5 days. If they are paid ₹3,600 for the whole work, what is C's share?",
+    "question_hi": "A एक कार्य को 10 दिनों में और B 15 दिनों में कर सकता है। C की सहायता से, उन्होंने 5 दिनों में कार्य पूरा कर लिया। यदि उन्हें पूरे कार्य के लिए ₹3,600 का भुगतान किया जाता है, तो C का हिस्सा क्या है?",
+    "image": null,
+    "options": {
+      "A": "₹500",
+      "B": "₹600",
+      "C": "₹750",
+      "D": "₹900"
+    },
+    "answer": "B",
+    "explanation": "Total work = LCM(10, 15, 5) = 30 units. A = 3 units/day, B = 2 units/day, (A+B+C) = 6 units/day => C = 6 - (3+2) = 1 unit/day. C's share = (1/6) × 3600 = ₹600."
+  },
+  {
+    "id": "APT_S03_Q19",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Men and Women Combined Efficiency",
+    "difficulty": "Moderate",
+    "question_en": "4 men or 6 women can complete a piece of work in 20 days. In how many days will 2 men and 9 women together complete the same work?",
+    "question_hi": "4 पुरुष या 6 महिलाएं किसी कार्य को 20 दिनों में पूरा कर सकते हैं। 2 पुरुष और 9 महिलाएं मिलकर उसी कार्य को कितने दिनों में पूरा करेंगे?",
+    "image": null,
+    "options": {
+      "A": "8 days",
+      "B": "10 days",
+      "C": "12 days",
+      "D": "15 days"
+    },
+    "answer": "B",
+    "explanation": "4 Men = 6 Women => 2 Men = 3 Women. So (2 Men + 9 Women) = (3 + 9) = 12 Women. Since 6 Women take 20 days, 12 Women will take (6 × 20)/12 = 10 days."
+  },
+  {
+    "id": "APT_S03_Q20",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Pipe Closed Before Tank Fills",
+    "difficulty": "Moderate",
+    "question_en": "Two pipes A and B can fill a cistern in 24 minutes and 32 minutes respectively. Both pipes are opened together, but after how many minutes should pipe B be turned off so that the cistern is completely filled in 18 minutes?",
+    "question_hi": "दो पाइप A और B एक टंकी को क्रमशः 24 मिनट और 32 मिनट में भर सकते हैं। दोनों पाइप एक साथ खोले जाते हैं, लेकिन कितने मिनट बाद पाइप B को बंद कर देना चाहिए ताकि टंकी 18 मिनट में पूरी भर जाए?",
+    "image": null,
+    "options": {
+      "A": "6 minutes",
+      "B": "8 minutes",
+      "C": "9 minutes",
+      "D": "10 minutes"
+    },
+    "answer": "B",
+    "explanation": "Capacity = LCM(24, 32) = 96 units. A = 4 units/min, B = 3 units/min. A runs for full 18 mins => fills 18 × 4 = 72 units. Remaining = 96 - 72 = 24 units filled by B in 24 / 3 = 8 minutes."
+  },
+  {
+    "id": "APT_S03_Q21",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Two Trains Moving in Opposite Directions",
+    "difficulty": "Moderate",
+    "question_en": "Two trains of lengths 140 m and 160 m are running towards each other on parallel tracks at speeds of 50 km/h and 58 km/h respectively. How much time will they take to cross each other completely?",
+    "question_hi": "140 मीटर और 160 मीटर लंबाई की दो ट्रेनें समानांतर पटरियों पर क्रमशः 50 किमी/घंटा और 58 किमी/घंटा की गति से एक-दूसरे की ओर आ रही हैं। वे एक-दूसरे को पूरी तरह पार करने में कितना समय लेंगी?",
+    "image": null,
+    "options": {
+      "A": "8 seconds",
+      "B": "10 seconds",
+      "C": "12 seconds",
+      "D": "15 seconds"
+    },
+    "answer": "B",
+    "explanation": "Total distance = 140 + 160 = 300 m. Relative speed = (50 + 58) × (5/18) = 108 × (5/18) = 30 m/s. Time = 300 / 30 = 10 seconds."
+  },
+  {
+    "id": "APT_S03_Q22",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Stoppage Time Per Hour",
+    "difficulty": "Easy",
+    "question_en": "Excluding stoppages, the speed of a bus is 54 km/h, and including stoppages, it is 45 km/h. For how many minutes does the bus stop per hour?",
+    "question_hi": "ठहरावों को छोड़कर एक बस की चाल 54 किमी/घंटा है, और ठहरावों सहित यह 45 किमी/घंटा है। बस प्रति घंटे कितने मिनट रुकती है?",
+    "image": null,
+    "options": {
+      "A": "8 minutes",
+      "B": "9 minutes",
+      "C": "10 minutes",
+      "D": "12 minutes"
+    },
+    "answer": "C",
+    "explanation": "Stoppage time per hour = [(54 - 45) / 54] × 60 = (9 / 54) × 60 = (1/6) × 60 = 10 minutes."
+  },
+  {
+    "id": "APT_S03_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Rhombus from Diagonals",
+    "difficulty": "Easy",
+    "question_en": "The lengths of the diagonals of a rhombus are 16 cm and 12 cm. Find its perimeter.",
+    "question_hi": "एक समचतुर्भुज (Rhombus) के विकर्णों की लंबाई 16 सेमी और 12 सेमी है। इसका परिमाप ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "36 cm",
+      "B": "40 cm",
+      "C": "44 cm",
+      "D": "48 cm"
+    },
+    "answer": "B",
+    "explanation": "Diagonals bisect each other at 90°. Half-diagonals = 8 cm and 6 cm. Side = √(8² + 6²) = √100 = 10 cm. Perimeter = 4 × 10 = 40 cm."
+  },
+  {
+    "id": "APT_S03_Q24",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Diagonal & Surface Area of Cube",
+    "difficulty": "Moderate",
+    "question_en": "If the longest diagonal of a cube is 9√3 cm, find its total surface area.",
+    "question_hi": "यदि एक घन (Cube) का सबसे लंबा विकर्ण 9√3 सेमी है, तो इसका कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "324 cm²",
+      "B": "432 cm²",
+      "C": "486 cm²",
+      "D": "512 cm²"
+    },
+    "answer": "C",
+    "explanation": "Diagonal of cube = a√3 = 9√3 => side a = 9 cm. Total Surface Area = 6a² = 6 × 81 = 486 cm²."
+  },
+  {
+    "id": "APT_S03_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Algebraic Identity (a³ + b³ + c³ - 3abc)",
+    "difficulty": "Hard",
+    "question_en": "If a = 25, b = 26, and c = 27, find the value of a³ + b³ + c³ - 3abc.",
+    "question_hi": "यदि a = 25, b = 26 और c = 27 है, तो a³ + b³ + c³ - 3abc का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "224",
+      "B": "234",
+      "C": "244",
+      "D": "254"
+    },
+    "answer": "B",
+    "explanation": "When a, b, c are in AP with common difference d = 1, a³ + b³ + c³ - 3abc = 9 × middle term × d² = 9 × 26 × 1² = 234."
+  },
+  {
+    "id": "APT_S03_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Comparing Surds",
+    "difficulty": "Moderate",
+    "question_en": "Which of the following surds is the greatest: √2, ∛3, ∜5, or ⁶√12?",
+    "question_hi": "निम्नलिखित करणियों में से सबसे बड़ी कौन सी है: √2, ∛3, ∜5, या ⁶√12?",
+    "image": null,
+    "options": {
+      "A": "√2",
+      "B": "∛3",
+      "C": "∜5",
+      "D": "⁶√12"
+    },
+    "answer": "D",
+    "explanation": "LCM of orders (2, 3, 4, 6) = 12. Rewriting with power 1/12: (2^6)^(1/12) = 64^(1/12); (3^4)^(1/12) = 81^(1/12); (5^3)^(1/12) = 125^(1/12); (12^2)^(1/12) = 144^(1/12). Clearly, ⁶√12 is the greatest."
+  },
+  {
+    "id": "APT_S03_Q27",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Rationalizing the Denominator",
+    "difficulty": "Moderate",
+    "question_en": "Simplify: [1 / (√5 + √4)] + [1 / (√6 + √5)] + [1 / (√7 + √6)] + [1 / (√8 + √7)] + [1 / (√9 + √8)]",
+    "question_hi": "सरल कीजिए: [1 / (√5 + √4)] + [1 / (√6 + √5)] + [1 / (√7 + √6)] + [1 / (√8 + √7)] + [1 / (√9 + √8)]",
+    "image": null,
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "5"
+    },
+    "answer": "A",
+    "explanation": "Rationalizing each term: (√5 - √4) + (√6 - √5) + (√7 - √6) + (√8 - √7) + (√9 - √8) = √9 - √4 = 3 - 2 = 1."
+  },
+  {
+    "id": "APT_S03_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Pie Chart DI - Central Angle",
+    "difficulty": "Moderate",
+    "question_en": "Study the pie chart showing the monthly expenditure distribution of a family (Rent 25%, Food 30%, Education 20%, Transport 10%, Savings 15%) and answer the question: What is the central angle (in degrees) corresponding to the expenditure on Education and Transport together?",
+    "question_hi": "एक परिवार के मासिक व्यय वितरण (किराया 25%, भोजन 30%, शिक्षा 20%, परिवहन 10%, बचत 15%) को दर्शाने वाले पाई चार्ट का अध्ययन करें और प्रश्न का उत्तर दें: शिक्षा और परिवहन पर मिलाकर होने वाले व्यय के संगत केंद्रीय कोण (डिग्री में) क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_03/APT_S03_Q28.svg",
+    "options": {
+      "A": "90°",
+      "B": "100°",
+      "C": "108°",
+      "D": "120°"
+    },
+    "answer": "C",
+    "explanation": "Education + Transport = 20% + 10% = 30%. Central angle = 30% of 360° = 0.30 × 360° = 108°.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Monthly Expenditure Distribution of a Family (Total Monthly Income = ₹60,000)'. Five distinct colored slices with clear outer labels showing category and percentage: Rent = 25% (Blue), Food = 30% (Green), Education = 20% (Orange), Transport = 10% (Purple), Savings = 15% (Teal). Crisp flat vector style with high-contrast black text labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S03_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Pie Chart DI - Absolute Value Difference",
+    "difficulty": "Easy",
+    "question_en": "Based on the pie chart where total monthly income is ₹60,000 (Rent 25%, Food 30%, Education 20%, Transport 10%, Savings 15%), how much more money is spent on Food than on Rent?",
+    "question_hi": "पाई चार्ट के आधार पर जहाँ कुल मासिक आय ₹60,000 है (किराया 25%, भोजन 30%, शिक्षा 20%, परिवहन 10%, बचत 15%), किराए की तुलना में भोजन पर कितना अधिक धन खर्च किया जाता है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_03/APT_S03_Q28.svg",
+    "options": {
+      "A": "₹2,500",
+      "B": "₹3,000",
+      "C": "₹3,500",
+      "D": "₹4,000"
+    },
+    "answer": "B",
+    "explanation": "Difference in % = 30% - 25% = 5%. Amount = 5% of 60,000 = ₹3,000.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Monthly Expenditure Distribution of a Family (Total Monthly Income = ₹60,000)'. Five distinct colored slices with clear outer labels showing category and percentage: Rent = 25% (Blue), Food = 30% (Green), Education = 20% (Orange), Transport = 10% (Purple), Savings = 15% (Teal). Crisp flat vector style with high-contrast black text labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  },
+  {
+    "id": "APT_S03_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Pie Chart DI - Ratio of Combined Categories",
+    "difficulty": "Moderate",
+    "question_en": "Based on the pie chart (Rent 25%, Food 30%, Education 20%, Transport 10%, Savings 15%), what is the ratio of the combined expenditure on Food and Savings to the combined expenditure on Rent and Education?",
+    "question_hi": "पाई चार्ट (किराया 25%, भोजन 30%, शिक्षा 20%, परिवहन 10%, बचत 15%) के आधार पर, भोजन और बचत पर संयुक्त व्यय का किराया और शिक्षा पर संयुक्त व्यय से अनुपात क्या है?",
+    "image": "practice-sets/images/aptitude/aptitude_set_03/APT_S03_Q28.svg",
+    "options": {
+      "A": "7 : 9",
+      "B": "8 : 9",
+      "C": "9 : 10",
+      "D": "1 : 1"
+    },
+    "answer": "D",
+    "explanation": "(Food + Savings) = 30% + 15% = 45%. (Rent + Education) = 25% + 20% = 45%. Ratio = 45% : 45% = 1 : 1.",
+    "imagePrompt": "Clean, high-resolution educational pie chart on a pure white background titled 'Monthly Expenditure Distribution of a Family (Total Monthly Income = ₹60,000)'. Five distinct colored slices with clear outer labels showing category and percentage: Rent = 25% (Blue), Food = 30% (Green), Education = 20% (Orange), Transport = 10% (Purple), Savings = 15% (Teal). Crisp flat vector style with high-contrast black text labels, no 3D distortion, suitable for competitive exam Data Interpretation."
+  }
+]

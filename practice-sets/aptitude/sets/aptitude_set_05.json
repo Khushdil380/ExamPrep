@@ -1,0 +1,542 @@
+[
+  {
+    "id": "APT_S05_Q01",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Number of Trailing Zeros in Factorial",
+    "difficulty": "Moderate",
+    "question_en": "Find the number of trailing zeros at the end of the product: 1 × 2 × 3 × ... × 125 (i.e., 125!)",
+    "question_hi": "गुणनफल 1 × 2 × 3 × ... × 125 (अर्थात् 125!) के अंत में शून्यों (trailing zeros) की संख्या ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "28",
+      "B": "30",
+      "C": "31",
+      "D": "32"
+    },
+    "answer": "C",
+    "explanation": "Number of trailing zeros = [125/5] + [125/25] + [125/125] = 25 + 5 + 1 = 31."
+  },
+  {
+    "id": "APT_S05_Q02",
+    "subject": "Aptitude",
+    "topic": "Simplification, Number, LCM HCF",
+    "sub_topic": "Smallest 4-Digit Number Divisible by Given Numbers",
+    "difficulty": "Moderate",
+    "question_en": "What is the smallest 4-digit number which when divided by 12, 15, and 20 leaves a remainder of 7 in each case?",
+    "question_hi": "4 अंकों की वह सबसे छोटी संख्या कौन सी है जिसे 12, 15 और 20 से विभाजित करने पर प्रत्येक स्थिति में 7 शेष बचता है?",
+    "image": null,
+    "options": {
+      "A": "1020",
+      "B": "1027",
+      "C": "1087",
+      "D": "1147"
+    },
+    "answer": "B",
+    "explanation": "LCM(12, 15, 20) = 60. Smallest 4-digit multiple of 60 = 1020 (since 60 × 17 = 1020). Adding remainder 7 gives 1020 + 7 = 1027."
+  },
+  {
+    "id": "APT_S05_Q03",
+    "subject": "Aptitude",
+    "topic": "Fraction",
+    "sub_topic": "Sum of Telescoping Fraction Series",
+    "difficulty": "Moderate",
+    "question_en": "Find the value of: 1/(1×2) + 1/(2×3) + 1/(3×4) + ... + 1/(19×20)",
+    "question_hi": "मान ज्ञात कीजिए: 1/(1×2) + 1/(2×3) + 1/(3×4) + ... + 1/(19×20)",
+    "image": null,
+    "options": {
+      "A": "18/19",
+      "B": "19/20",
+      "C": "20/21",
+      "D": "1"
+    },
+    "answer": "B",
+    "explanation": "(1 - 1/2) + (1/2 - 1/3) + ... + (1/19 - 1/20) = 1 - 1/20 = 19/20."
+  },
+  {
+    "id": "APT_S05_Q04",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Fresh Fruit vs Dry Fruit Pulp Conservation",
+    "difficulty": "Hard",
+    "question_en": "Fresh grapes contain 80% water while dry grapes contain 10% water. If the weight of dry grapes is 250 kg, what was its total weight when it was fresh?",
+    "question_hi": "ताजे अंगूरों में 80% पानी होता है जबकि सूखे अंगूरों में 10% पानी होता है। यदि सूखे अंगूरों का वजन 250 किग्रा है, तो ताजे होने पर इसका कुल वजन क्या था?",
+    "image": null,
+    "options": {
+      "A": "1,000 kg",
+      "B": "1,125 kg",
+      "C": "1,250 kg",
+      "D": "1,500 kg"
+    },
+    "answer": "B",
+    "explanation": "Pulp remains constant: 20% of Fresh weight = 90% of Dry weight => 0.20 × Fresh = 0.90 × 250 => 0.20 × Fresh = 225 => Fresh weight = 225 / 0.20 = 1,125 kg."
+  },
+  {
+    "id": "APT_S05_Q05",
+    "subject": "Aptitude",
+    "topic": "Percentage",
+    "sub_topic": "Price Reduction & Extra Quantity Purchased",
+    "difficulty": "Moderate",
+    "question_en": "A reduction of 20% in the price of wheat enables a person to buy 5 kg more wheat for ₹600. Find the original price of wheat per kg.",
+    "question_hi": "गेहूँ की कीमत में 20% की कमी होने से एक व्यक्ति ₹600 में 5 किग्रा अधिक गेहूँ खरीद पाता है। गेहूँ का प्रारंभिक मूल्य प्रति किग्रा ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹24/kg",
+      "B": "₹25/kg",
+      "C": "₹30/kg",
+      "D": "₹32/kg"
+    },
+    "answer": "C",
+    "explanation": "20% of ₹600 = ₹120 buys 5 kg => Reduced price = 120 / 5 = ₹24/kg. Since ₹24 is 80% of original price, Original price = 24 / 0.80 = ₹30/kg."
+  },
+  {
+    "id": "APT_S05_Q06",
+    "subject": "Aptitude",
+    "topic": "Ratio and Proportion",
+    "sub_topic": "Ratio of Salaries and Increments",
+    "difficulty": "Moderate",
+    "question_en": "The salaries of A, B, and C are in the ratio 2 : 3 : 5. If increments of 15%, 10%, and 20% are allowed respectively in their salaries, what will be the new ratio of their salaries?",
+    "question_hi": "A, B और C के वेतन 2 : 3 : 5 के अनुपात में हैं। यदि उनके वेतनों में क्रमशः 15%, 10% और 20% की वृद्धि की जाती है, तो उनके वेतनों का नया अनुपात क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "23 : 33 : 60",
+      "B": "23 : 30 : 60",
+      "C": "20 : 33 : 65",
+      "D": "23 : 33 : 55"
+    },
+    "answer": "A",
+    "explanation": "New ratio = (2 × 115) : (3 × 110) : (5 × 120) = 230 : 330 : 600 = 23 : 33 : 60."
+  },
+  {
+    "id": "APT_S05_Q07",
+    "subject": "Aptitude",
+    "topic": "Variation",
+    "sub_topic": "Breakage of Diamond / Stone Value Proportional to Square of Weight",
+    "difficulty": "Hard",
+    "question_en": "The value of a diamond varies directly as the square of its weight. A diamond of weight 10 grams worth ₹10,000 breaks into two pieces whose weights are in the ratio 2 : 3. Find the total loss in value due to breakage.",
+    "question_hi": "एक हीरे का मूल्य उसके वजन के वर्ग के अनुक्रमानुपाती होता है। ₹10,000 मूल्य का 10 ग्राम वजन वाला एक हीरा दो टुकड़ों में टूट जाता है जिनके वजन का अनुपात 2 : 3 है। टूटने के कारण मूल्य में हुई कुल हानि ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹4,200",
+      "B": "₹4,600",
+      "C": "₹4,800",
+      "D": "₹5,200"
+    },
+    "answer": "C",
+    "explanation": "Value = k × W². 10,000 = k × 10² => k = 100. Pieces weigh 4g and 6g. New value = 100(4² + 6²) = 100(16 + 36) = ₹5,200. Loss = 10,000 - 5,200 = ₹4,800."
+  },
+  {
+    "id": "APT_S05_Q08",
+    "subject": "Aptitude",
+    "topic": "Problem on Ages",
+    "sub_topic": "Product of Ages & Ratio",
+    "difficulty": "Easy",
+    "question_en": "The ratio of the present ages of two brothers is 3 : 4, and the product of their ages is 192. What will be the ratio of their ages after 4 years?",
+    "question_hi": "दो भाइयों की वर्तमान आयु का अनुपात 3 : 4 है, और उनकी आयु का गुणनफल 192 है। 4 वर्ष बाद उनकी आयु का अनुपात क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "4 : 5",
+      "B": "5 : 6",
+      "C": "7 : 9",
+      "D": "13 : 16"
+    },
+    "answer": "A",
+    "explanation": "Let ages be 3x and 4x. 3x × 4x = 192 => 12x² = 192 => x² = 16 => x = 4. Present ages = 12 and 16. After 4 years = 16 : 20 = 4 : 5."
+  },
+  {
+    "id": "APT_S05_Q09",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Buy X Get Y Free Effective Discount",
+    "difficulty": "Easy",
+    "question_en": "A clothing store offers a festive scheme: 'Buy 5 shirts and get 3 shirts free'. What is the effective percentage discount offered by the store?",
+    "question_hi": "एक कपड़ों की दुकान एक त्योहारी योजना प्रदान करती है: '5 शर्ट खरीदें और 3 शर्ट मुफ्त पाएं'। दुकान द्वारा दी जाने वाली प्रभावी छूट प्रतिशत क्या है?",
+    "image": null,
+    "options": {
+      "A": "33.33%",
+      "B": "37.5%",
+      "C": "40%",
+      "D": "60%"
+    },
+    "answer": "B",
+    "explanation": "Free items = 3, Total items received = 5 + 3 = 8. Discount % = (3 / 8) × 100 = 37.5%."
+  },
+  {
+    "id": "APT_S05_Q10",
+    "subject": "Aptitude",
+    "topic": "Profit/Loss/Discount",
+    "sub_topic": "Chain Selling (A to B to C)",
+    "difficulty": "Moderate",
+    "question_en": "A sells a bicycle to B at a profit of 20%, and B sells it to C at a profit of 25%. If C pays ₹2,250 for the bicycle, what was the cost price for A?",
+    "question_hi": "A एक साइकिल B को 20% के लाभ पर बेचता है, और B इसे C को 25% के लाभ पर बेचता है। यदि C साइकिल के लिए ₹2,250 का भुगतान करता है, तो A के लिए क्रय मूल्य क्या था?",
+    "image": null,
+    "options": {
+      "A": "₹1,400",
+      "B": "₹1,450",
+      "C": "₹1,500",
+      "D": "₹1,600"
+    },
+    "answer": "C",
+    "explanation": "CP_A × (120/100) × (125/100) = 2250 => CP_A × (6/5) × (5/4) = 2250 => CP_A × (3/2) = 2250 => CP_A = ₹1,500."
+  },
+  {
+    "id": "APT_S05_Q11",
+    "subject": "Aptitude",
+    "topic": "Simple Interest",
+    "sub_topic": "Amount in T1 Years and T2 Years (Finding Principal & Rate)",
+    "difficulty": "Moderate",
+    "question_en": "A sum of money lent at simple interest amounts to ₹2,400 in 2 years and to ₹2,700 in 3.5 years. Find the rate of interest per annum.",
+    "question_hi": "साधारण ब्याज पर उधार दी गई एक धनराशि 2 वर्षों में ₹2,400 और 3.5 वर्षों में ₹2,700 हो जाती है। वार्षिक ब्याज दर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "8%",
+      "B": "9%",
+      "C": "10%",
+      "D": "12%"
+    },
+    "answer": "C",
+    "explanation": "SI for 1.5 years = 2700 - 2400 = ₹300 => SI for 1 year = ₹200. SI for 2 years = ₹400. Principal = 2400 - 400 = ₹2,000. Rate = (200 / 2000) × 100 = 10%."
+  },
+  {
+    "id": "APT_S05_Q12",
+    "subject": "Aptitude",
+    "topic": "Compound Interest",
+    "sub_topic": "Equal Annual Installments (2 Years)",
+    "difficulty": "Hard",
+    "question_en": "A sum of ₹4,200 is borrowed at 10% per annum compound interest and is to be paid back in two equal annual installments. Find the value of each installment.",
+    "question_hi": "₹4,200 की राशि 10% वार्षिक चक्रवृद्धि ब्याज पर उधार ली जाती है और इसे दो समान वार्षिक किस्तों में चुकाया जाना है। प्रत्येक किस्त का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "₹2,310",
+      "B": "₹2,420",
+      "C": "₹2,500",
+      "D": "₹2,640"
+    },
+    "answer": "B",
+    "explanation": "10% = 1/10. Year 1 ratio P:I = 10:11 (multiply by 11 => 110:121). Year 2 ratio P:I = 100:121. Total P = 110 + 100 = 210 units = ₹4,200 => 1 unit = ₹20. Each installment = 121 × 20 = ₹2,420."
+  },
+  {
+    "id": "APT_S05_Q13",
+    "subject": "Aptitude",
+    "topic": "Mixture and Alligation",
+    "sub_topic": "Mixing Two Alloys with Given Component Ratios",
+    "difficulty": "Moderate",
+    "question_en": "Alloy A contains copper and zinc in the ratio 5 : 2, and Alloy B contains copper and zinc in the ratio 3 : 4. If equal quantities of Alloy A and Alloy B are melted together to form a new alloy C, what will be the ratio of copper to zinc in Alloy C?",
+    "question_hi": "मिश्रधातु A में ताँबा और जस्ता 5 : 2 के अनुपात में है, और मिश्रधातु B में ताँबा और जस्ता 3 : 4 के अनुपात में है। यदि एक नई मिश्रधातु C बनाने के लिए मिश्रधातु A और B की समान मात्रा को एक साथ पिघलाया जाता है, तो मिश्रधातु C में ताँबे और जस्ते का अनुपात क्या होगा?",
+    "image": null,
+    "options": {
+      "A": "3 : 4",
+      "B": "4 : 3",
+      "C": "5 : 3",
+      "D": "8 : 6"
+    },
+    "answer": "B",
+    "explanation": "Total parts in A = 5 + 2 = 7; Total parts in B = 3 + 4 = 7. Since quantities are already equal (7 units each), Copper : Zinc in C = (5 + 3) : (2 + 4) = 8 : 6 = 4 : 3."
+  },
+  {
+    "id": "APT_S05_Q14",
+    "subject": "Aptitude",
+    "topic": "Average",
+    "sub_topic": "Average of First N Multiples / Natural Squares",
+    "difficulty": "Easy",
+    "question_en": "Find the average of the first 15 multiples of 7.",
+    "question_hi": "7 के प्रथम 15 गुणजों (multiples) का औसत ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "49",
+      "B": "52.5",
+      "C": "56",
+      "D": "59.5"
+    },
+    "answer": "C",
+    "explanation": "Multiples form an AP: 7, 14, ..., 105. Average = (First + Last) / 2 = (7 + 105) / 2 = 112 / 2 = 56."
+  },
+  {
+    "id": "APT_S05_Q15",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Work Remaining / Fraction of Work Left",
+    "difficulty": "Easy",
+    "question_en": "A can complete a job in 16 days and B can complete the same job in 24 days. If they work together for 6 days, what fraction of the job is left incomplete?",
+    "question_hi": "A एक कार्य को 16 दिनों में पूरा कर सकता है और B उसी कार्य को 24 दिनों में पूरा कर सकता है। यदि वे 6 दिनों तक एक साथ कार्य करते हैं, तो कार्य का कितना भाग अधूरा रह जाएगा?",
+    "image": null,
+    "options": {
+      "A": "1/4",
+      "B": "3/8",
+      "C": "5/8",
+      "D": "7/12"
+    },
+    "answer": "B",
+    "explanation": "Total work = LCM(16, 24) = 48 units. A = 3/day, B = 2/day. In 6 days = (3 + 2) × 6 = 30 units done. Remaining = 18 units. Fraction left = 18 / 48 = 3/8."
+  },
+  {
+    "id": "APT_S05_Q16",
+    "subject": "Aptitude",
+    "topic": "Time and Work",
+    "sub_topic": "Contractor Food / Camp Provision Shift",
+    "difficulty": "Moderate",
+    "question_en": "A garrison of 400 soldiers had food provisions for 31 days. After 28 days, 280 soldiers left the camp. For how many days will the remaining food last for the rest of the soldiers?",
+    "question_hi": "400 सैनिकों की एक छावनी के पास 31 दिनों के लिए खाद्य सामग्री थी। 28 दिनों के बाद, 280 सैनिक शिविर छोड़कर चले गए। शेष सैनिकों के लिए बचा हुआ भोजन कितने दिनों तक चलेगा?",
+    "image": null,
+    "options": {
+      "A": "8 days",
+      "B": "10 days",
+      "C": "12 days",
+      "D": "15 days"
+    },
+    "answer": "B",
+    "explanation": "Remaining food = 400 × (31 - 28) = 400 × 3 soldier-days. Remaining soldiers = 400 - 280 = 120. Days = (400 × 3) / 120 = 10 days."
+  },
+  {
+    "id": "APT_S05_Q17",
+    "subject": "Aptitude",
+    "topic": "Pipes and Cistern",
+    "sub_topic": "Three Pipes Filling with Varying Efficiency",
+    "difficulty": "Moderate",
+    "question_en": "Three pipes A, B, and C can fill a tank in 6 hours. After working at it together for 2 hours, C is closed and A and B can fill the remaining part in 7 hours. The number of hours taken by C alone to fill the tank is:",
+    "question_hi": "तीन पाइप A, B और C एक टंकी को 6 घंटे में भर सकते हैं। 2 घंटे तक एक साथ काम करने के बाद, C को बंद कर दिया जाता है और A और B शेष भाग को 7 घंटे में भर सकते हैं। अकेले C द्वारा टंकी को भरने में लिए गए घंटों की संख्या है:",
+    "image": null,
+    "options": {
+      "A": "10 hours",
+      "B": "12 hours",
+      "C": "14 hours",
+      "D": "16 hours"
+    },
+    "answer": "C",
+    "explanation": "In 2 hours, (A+B+C) fill 2/6 = 1/3 of tank. Remaining 2/3 is filled by (A+B) in 7 hrs => (A+B) full tank time = 7 × (3/2) = 10.5 hrs. C's rate = 1/6 - 1/10.5 = 1/6 - 2/21 = (7 - 4)/42 = 3/42 = 1/14 => 14 hours."
+  },
+  {
+    "id": "APT_S05_Q18",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Journey Divided into Two Parts at Different Speeds",
+    "difficulty": "Moderate",
+    "question_en": "A person covers a total distance of 300 km in 6 hours, partly by train at 60 km/h and the rest by bus at 40 km/h. Find the distance covered by train.",
+    "question_hi": "एक व्यक्ति 300 किमी की कुल दूरी 6 घंटे में तय करता है, आंशिक रूप से ट्रेन द्वारा 60 किमी/घंटा की चाल से और शेष बस द्वारा 40 किमी/घंटा की चाल से। ट्रेन द्वारा तय की गई दूरी ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "120 km",
+      "B": "150 km",
+      "C": "180 km",
+      "D": "200 km"
+    },
+    "answer": "C",
+    "explanation": "Average speed = 300/6 = 50 km/h. By Alligation on speeds: Time_Train : Time_Bus = (50 - 40) : (60 - 50) = 10 : 10 = 1 : 1. So Train time = 3 hours. Distance by train = 60 × 3 = 180 km."
+  },
+  {
+    "id": "APT_S05_Q19",
+    "subject": "Aptitude",
+    "topic": "Time Speed Distance",
+    "sub_topic": "Train Crossing Pole vs Platform (Finding Length & Speed)",
+    "difficulty": "Moderate",
+    "question_en": "A train crosses a telegraph post in 8 seconds and a 264-meter-long bridge in 20 seconds. What is the length of the train?",
+    "question_hi": "एक ट्रेन एक टेलीग्राफ पोस्ट को 8 सेकंड में और 264 मीटर लंबे पुल को 20 सेकंड में पार करती है। ट्रेन की लंबाई क्या है?",
+    "image": null,
+    "options": {
+      "A": "164 m",
+      "B": "176 m",
+      "C": "184 m",
+      "D": "192 m"
+    },
+    "answer": "B",
+    "explanation": "Extra time to cover 264 m bridge = 20 - 8 = 12 seconds. Speed of train = 264 / 12 = 22 m/s. Length of train = 22 × 8 = 176 m."
+  },
+  {
+    "id": "APT_S05_Q20",
+    "subject": "Aptitude",
+    "topic": "Boats and Stream",
+    "sub_topic": "Finding Stream Speed from Upstream & Downstream Time",
+    "difficulty": "Easy",
+    "question_en": "The speed of a boat in still water is 12 km/h. It takes 3 hours to go 27 km upstream. What is the speed of the stream?",
+    "question_hi": "शांत जल में एक नाव की चाल 12 किमी/घंटा है। इसे धारा के प्रतिकूल 27 किमी जाने में 3 घंटे लगते हैं। धारा की चाल क्या है?",
+    "image": null,
+    "options": {
+      "A": "2 km/h",
+      "B": "3 km/h",
+      "C": "4 km/h",
+      "D": "5 km/h"
+    },
+    "answer": "B",
+    "explanation": "Upstream speed = 27 / 3 = 9 km/h. Stream speed = Still water speed - Upstream speed = 12 - 9 = 3 km/h."
+  },
+  {
+    "id": "APT_S05_Q21",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Sector of a Circle",
+    "difficulty": "Moderate",
+    "question_en": "Find the area of a sector of a circle with radius 14 cm if the central angle of the sector is 45°. (Take π = 22/7)",
+    "question_hi": "14 सेमी त्रिज्या वाले एक वृत्त के त्रिज्यखंड (Sector) का क्षेत्रफल ज्ञात कीजिए यदि त्रिज्यखंड का केंद्रीय कोण 45° है। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "66 cm²",
+      "B": "77 cm²",
+      "C": "88 cm²",
+      "D": "154 cm²"
+    },
+    "answer": "B",
+    "explanation": "Area of sector = (θ / 360°) × πr² = (45 / 360) × (22/7) × 14 × 14 = (1/8) × 616 = 77 cm²."
+  },
+  {
+    "id": "APT_S05_Q22",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "2D - Area of Trapezium",
+    "difficulty": "Easy",
+    "question_en": "The parallel sides of a trapezium are 24 cm and 16 cm, and the distance between them is 15 cm. Find the area of the trapezium.",
+    "question_hi": "एक समलंब चतुर्भुज (Trapezium) की समानांतर भुजाएँ 24 सेमी और 16 सेमी हैं, और उनके बीच की दूरी 15 सेमी है। समलंब चतुर्भुज का क्षेत्रफल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "250 cm²",
+      "B": "280 cm²",
+      "C": "300 cm²",
+      "D": "320 cm²"
+    },
+    "answer": "C",
+    "explanation": "Area = (1/2) × (sum of parallel sides) × height = (1/2) × (24 + 16) × 15 = 20 × 15 = 300 cm²."
+  },
+  {
+    "id": "APT_S05_Q23",
+    "subject": "Aptitude",
+    "topic": "Mensuration 2D and 3D",
+    "sub_topic": "3D - Slant Height & CSA of Right Circular Cone",
+    "difficulty": "Moderate",
+    "question_en": "The radius of the base of a right circular cone is 7 cm and its height is 24 cm. Find its curved surface area. (Take π = 22/7)",
+    "question_hi": "एक लम्ब वृत्तीय शंकु (Cone) के आधार की त्रिज्या 7 सेमी है और इसकी ऊँचाई 24 सेमी है। इसका वक्र पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+    "image": null,
+    "options": {
+      "A": "528 cm²",
+      "B": "550 cm²",
+      "C": "572 cm²",
+      "D": "616 cm²"
+    },
+    "answer": "B",
+    "explanation": "Slant height l = √(r² + h²) = √(7² + 24²) = √625 = 25 cm. CSA = πrl = (22/7) × 7 × 25 = 550 cm²."
+  },
+  {
+    "id": "APT_S05_Q24",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Algebraic Identity (x - 1/x to x² + 1/x² and x⁴ + 1/x⁴)",
+    "difficulty": "Moderate",
+    "question_en": "If x - 1/x = 3, find the value of x⁴ + 1/x⁴.",
+    "question_hi": "यदि x - 1/x = 3 है, तो x⁴ + 1/x⁴ का मान ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "115",
+      "B": "119",
+      "C": "121",
+      "D": "123"
+    },
+    "answer": "B",
+    "explanation": "x² + 1/x² = 3² + 2 = 11. Then x⁴ + 1/x⁴ = 11² - 2 = 121 - 2 = 119."
+  },
+  {
+    "id": "APT_S05_Q25",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Simplification of Surds (√(a + 2√b))",
+    "difficulty": "Moderate",
+    "question_en": "Find the positive square root of (14 + 6√5).",
+    "question_hi": "(14 + 6√5) का धनात्मक वर्गमूल ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "2 + √5",
+      "B": "3 + √5",
+      "C": "3 + 2√5",
+      "D": "4 + √5"
+    },
+    "answer": "B",
+    "explanation": "14 + 6√5 = 14 + 2√45 = 9 + 5 + 2√(9×5) = (3 + √5)². Thus, square root = 3 + √5."
+  },
+  {
+    "id": "APT_S05_Q26",
+    "subject": "Aptitude",
+    "topic": "Algebra Surds and Indices",
+    "sub_topic": "Laws of Surds & Fractional Exponents",
+    "difficulty": "Easy",
+    "question_en": "Evaluate: (64)^(-2/3) × (1/4)^(-2)",
+    "question_hi": "मान ज्ञात कीजिए: (64)^(-2/3) × (1/4)^(-2)",
+    "image": null,
+    "options": {
+      "A": "1/4",
+      "B": "1",
+      "C": "4",
+      "D": "16"
+    },
+    "answer": "B",
+    "explanation": "(4³)^(-2/3) × 4² = 4^(-2) × 4² = 4^0 = 1."
+  },
+  {
+    "id": "APT_S05_Q27",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Percentage & Distribution",
+    "difficulty": "Moderate",
+    "question_en": "Read the caselet carefully and answer the question: In a school of 800 students, 45% are girls and the rest are boys. 20% of the boys play Cricket, 35% of the boys play Football, and the remaining boys play Basketball. Among the girls, 25% play Badminton, 40% play Basketball, and the rest play Table Tennis. How many total students in the school play Basketball?",
+    "question_hi": "निम्नलिखित केसलेट को ध्यानपूर्वक पढ़ें और प्रश्न का उत्तर दें: 800 छात्रों के एक स्कूल में, 45% लड़कियाँ हैं और शेष लड़के हैं। 20% लड़के क्रिकेट खेलते हैं, 35% लड़के फुटबॉल खेलते हैं, और शेष लड़के बास्केटबॉल खेलते हैं। लड़कियों में, 25% बैडमिंटन खेलती हैं, 40% बास्केटबॉल खेलती हैं, और शेष टेबल टेनिस खेलती हैं। स्कूल में कुल कितने छात्र बास्केटबॉल खेलते हैं?",
+    "image": null,
+    "options": {
+      "A": "318",
+      "B": "324",
+      "C": "342",
+      "D": "356"
+    },
+    "answer": "C",
+    "explanation": "Girls = 45% of 800 = 360; Boys = 800 - 360 = 440. Boys playing Basketball = (100 - 20 - 35)% = 45% of 440 = 198. Girls playing Basketball = 40% of 360 = 144. Total Basketball players = 198 + 144 = 342."
+  },
+  {
+    "id": "APT_S05_Q28",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Ratio",
+    "difficulty": "Moderate",
+    "question_en": "Based on the same school data (800 students: 440 boys [20% Cricket, 35% Football, 45% Basketball] and 360 girls [25% Badminton, 40% Basketball, 35% Table Tennis]), what is the ratio of boys playing Cricket to girls playing Badminton?",
+    "question_hi": "उसी स्कूल के डेटा के आधार पर (800 छात्र: 440 लड़के [20% क्रिकेट, 35% फुटबॉल, 45% बास्केटबॉल] और 360 लड़कियाँ [25% बैडमिंटन, 40% बास्केटबॉल, 35% टेबल टेनिस]), क्रिकेट खेलने वाले लड़कों का बैडमिंटन खेलने वाली लड़कियों से अनुपात क्या है?",
+    "image": null,
+    "options": {
+      "A": "44 : 45",
+      "B": "11 : 12",
+      "C": "8 : 9",
+      "D": "22 : 25"
+    },
+    "answer": "A",
+    "explanation": "Boys playing Cricket = 20% of 440 = 88. Girls playing Badminton = 25% of 360 = 90. Ratio = 88 : 90 = 44 : 45."
+  },
+  {
+    "id": "APT_S05_Q29",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Percentage Comparison",
+    "difficulty": "Moderate",
+    "question_en": "Based on the same school data (800 students: 440 boys [20% Cricket, 35% Football, 45% Basketball] and 360 girls [25% Badminton, 40% Basketball, 35% Table Tennis]), the number of girls playing Table Tennis is what percentage of the number of boys playing Football?",
+    "question_hi": "उसी स्कूल के डेटा के आधार पर (800 छात्र: 440 लड़के [20% क्रिकेट, 35% फुटबॉल, 45% बास्केटबॉल] और 360 लड़कियाँ [25% बैडमिंटन, 40% बास्केटबॉल, 35% टेबल टेनिस]), टेबल टेनिस खेलने वाली लड़कियों की संख्या फुटबॉल खेलने वाले लड़कों की संख्या का कितना प्रतिशत है?",
+    "image": null,
+    "options": {
+      "A": "75%",
+      "B": "80%",
+      "C": "81.82%",
+      "D": "85%"
+    },
+    "answer": "C",
+    "explanation": "Girls playing Table Tennis = 35% of 360 = 126. Boys playing Football = 35% of 440 = 154. Percentage = (126 / 154) × 100 = (9 / 11) × 100 = 81.82%."
+  },
+  {
+    "id": "APT_S05_Q30",
+    "subject": "Aptitude",
+    "topic": "Data interpretation",
+    "sub_topic": "Caselet DI - Difference",
+    "difficulty": "Easy",
+    "question_en": "Based on the same school data (800 students: 440 boys [20% Cricket, 35% Football, 45% Basketball] and 360 girls [25% Badminton, 40% Basketball, 35% Table Tennis]), find the difference between the number of boys playing Basketball and the number of girls playing Table Tennis.",
+    "question_hi": "उसी स्कूल के डेटा के आधार पर (800 छात्र: 440 लड़के [20% क्रिकेट, 35% फुटबॉल, 45% बास्केटबॉल] और 360 लड़कियाँ [25% बैडमिंटन, 40% बास्केटबॉल, 35% टेबल टेनिस]), बास्केटबॉल खेलने वाले लड़कों की संख्या और टेबल टेनिस खेलने वाली लड़कियों की संख्या के बीच अंतर ज्ञात कीजिए।",
+    "image": null,
+    "options": {
+      "A": "68",
+      "B": "72",
+      "C": "76",
+      "D": "80"
+    },
+    "answer": "B",
+    "explanation": "Boys playing Basketball = 198. Girls playing Table Tennis = 126. Difference = 198 - 126 = 72."
+  }
+]
