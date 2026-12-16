@@ -11,7 +11,6 @@
   <link rel="stylesheet" href="css/exam.css">
   <link rel="stylesheet" href="css/settings.css">
   <link rel="stylesheet" href="css/results.css">
-  <link rel="stylesheet" href="css/notes/notes.css">
 </head>
 <body>
 
@@ -139,7 +138,6 @@
   <header class="exam-header">
     <div class="header-left">
       <button class="icon-btn" onclick="App.openSettings()" title="Settings">⚙</button>
-      <button class="btn btn-outline notes-open-btn" onclick="NotesApp.open()" title="Open study notes">📚 <span>Read Notes</span></button>
     </div>
     <div class="header-center" id="examLabel">Loading…</div>
     <div class="header-right">
@@ -203,7 +201,6 @@
   <header class="exam-header">
     <div class="header-left">
       <button class="icon-btn" onclick="App.openSettings()" title="Settings">⚙</button>
-      <button class="btn btn-outline notes-open-btn" onclick="NotesApp.open()" title="Open study notes">📚 <span>Read Notes</span></button>
     </div>
     <div class="header-center">Results</div>
     <div class="header-right">
@@ -245,65 +242,6 @@
   </div>
 </div>
 
-<!-- =====================================================
-     PAGE: READ NOTES
-====================================================== -->
-<div id="page-notes" class="page notes-page">
-  <header class="exam-header notes-header">
-    <div class="header-left">
-      <button class="btn btn-outline" onclick="NotesApp.close()">← Back</button>
-    </div>
-    <div class="header-center">📚 Read Notes</div>
-    <div class="header-right">
-      <span id="notes-count" class="notes-count"></span>
-    </div>
-  </header>
-
-  <main class="notes-library">
-    <section class="notes-intro">
-      <div>
-        <p class="notes-eyebrow">YOUR STUDY LIBRARY</p>
-        <h1>Find your next chapter</h1>
-        <p>Keep PDFs organized by subject and chapter, then read one page at a time.</p>
-      </div>
-      <label class="notes-search">
-        <span aria-hidden="true">⌕</span>
-        <input id="notes-search" type="search" placeholder="Search subjects, chapters, notes" autocomplete="off">
-      </label>
-    </section>
-
-    <div id="notes-subject-filter" class="notes-subject-filter" aria-label="Filter notes by subject"></div>
-    <div id="notes-library-content" class="notes-library-content" aria-live="polite"></div>
-  </main>
-
-  <section id="notes-reader" class="notes-reader" aria-label="PDF reader" hidden>
-    <header class="reader-header">
-      <button id="reader-back" class="btn btn-outline" type="button">← Library</button>
-      <div class="reader-heading">
-        <strong id="reader-title"></strong>
-        <span id="reader-location"></span>
-      </div>
-      <a id="reader-download" class="btn btn-outline" download>↓ Download</a>
-    </header>
-
-    <div id="reader-status" class="reader-status" role="status" aria-live="polite"></div>
-    <div id="reader-book" class="reader-book" aria-label="PDF page">
-      <div class="book-gutter" aria-hidden="true"></div>
-      <canvas class="book-page" aria-label="PDF page"></canvas>
-      <canvas class="book-page" aria-label="PDF page"></canvas>
-    </div>
-
-    <footer class="reader-controls">
-      <button id="reader-prev" class="reader-nav-btn" type="button" aria-label="Previous page">← <span>Previous</span></button>
-      <div class="reader-page-control">
-        <span id="reader-page-label" class="reader-page-label">Page — of —</span>
-        <input id="reader-page-slider" type="range" min="1" max="1" value="1" aria-label="Go to page">
-      </div>
-      <button id="reader-next" class="reader-nav-btn" type="button" aria-label="Next page"><span>Next</span> →</button>
-    </footer>
-  </section>
-</div>
-
 <!-- Load order: storage → ui → data → exam → results → settings → app -->
 <script src="js/preloader.js"></script>
 <script src="js/storage.js"></script>
@@ -313,6 +251,5 @@
 <script src="js/results.js"></script>
 <script src="js/settings.js"></script>
 <script src="js/app.js"></script>
-<script type="module" src="js/notes/app.js"></script>
 </body>
 </html>

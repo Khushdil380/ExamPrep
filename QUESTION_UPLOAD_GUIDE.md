@@ -42,26 +42,6 @@ Mock test ke liye **Settings → Sample JSON → Mock Test** template use karein
 
 Naye mock test ya exam ko `mock-tests/index.json` mein manually register karna hota hai. Practice index script mock-test index ko nahi badalti.
 
-## Read Notes PDFs
-
-Read Notes mein PDF add karne ke liye project ke `notes` folder mein subject aur chapter ke naam se folders banayein. PDF ko chapter folder ke andar seedha rakhein:
-
-`notes/<subject-id>/<chapter-id>/<note-name>.pdf`
-
-Example:
-
-`notes/dsa/arrays-fundamental/arrays-quick-revision.pdf`
-
-Folder aur PDF filename ko simple English letters, numbers, hyphens, ya underscores mein rakhein. Phir catalog banayein:
-
-```cmd
-python scripts\sync_notes_index.py
-```
-
-Generated `notes/index.json` mein `subjectName`, `chapterName`, aur `title` badal kar website par dikhne wale naam customize kar sakte hain. Dobara script chalane par ye custom names preserve rahenge. PDFs ko deploy karne ke baad **📚 Read Notes** kholein, subject/chapter chunein, phir page buttons, slider, ya keyboard ke ←/→ arrows se padhein. Reader ek waqt par zaroori PDF page fetch/render karta hai, page progress isi browser mein save hoti hai, aur PDF tabhi download hoti hai jab aap **Download** chunein.
-
-Yeh GitHub Pages par static library hai: project mein add kiye PDFs deployed website par publicly accessible/downloadable honge. Sirf wahi material commit karein jise publish karne ka aapko adhikar ho. PDF.js reader library pehli baar PDF kholte waqt CDN se load hoti hai, isliye PDF reader ko internet connection chahiye.
-
 ## Changes live karna
 
 CMD mein project folder kholkar script aur publish commands chalayein:
@@ -69,8 +49,7 @@ CMD mein project folder kholkar script aur publish commands chalayein:
 ```cmd
 cd /d D:\StudyNotes\TestSeries
 python scripts\sync_question_indexes.py
-python scripts\sync_notes_index.py
-git add questions mock-tests notes scripts/sync_notes_index.py scripts/test_sync_notes_index.py index.html css/notes js/notes QUESTION_UPLOAD_GUIDE.md && git commit -m "Update study content" && git push origin main
+git add questions mock-tests && git commit -m "Update questions" && git push origin main
 ```
 
 Har question ka unique `id` rakhein. JSON mein `correctAnswer` option ID (`A`, `B`, `C`, `D`) se match hona chahiye. GitHub Actions deploy ke baad site update hogi: https://khushdil380.github.io/ExamPrep/
