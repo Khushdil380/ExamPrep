@@ -1,0 +1,782 @@
+[
+  {
+    "id": "lab-stats-and-current-affairs-001",
+    "question": "In an agricultural soil and water testing laboratory, what is the standard soil-to-distilled-water suspension ratio used to measure Soil pH and Electrical Conductivity (EC) with a digital pH Meter and EC Meter, and at what reference temperature is EC standardized?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 : 2.5 soil-to-water ratio (e.g., 10 g soil : 25 mL distilled water) for routine Indian soil testing (or 1 : 2 ratio), with EC standardized at 25°C and expressed in dS/m (deciSiemens per meter)"
+      },
+      {
+        "id": "B",
+        "text": "100 : 1 soil-to-acid ratio, with EC standardized at 100°C and expressed in kilometers"
+      },
+      {
+        "id": "C",
+        "text": "1 : 100 soil-to-kerosene ratio, with EC measured in kilograms"
+      },
+      {
+        "id": "D",
+        "text": "1 : 1 soil-to-mercury ratio, with pH measured in decibels"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A glass-electrode pH meter (calibrated using standard buffer solutions of pH 4.0, 7.0, and 9.2) and conductivity cell EC meter (standardized at 25°C; 1 dS/m = 1 mmho/cm) use a 1:2.5 (or 1:2) soil-water suspension.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-002",
+    "question": "What is the fundamental physical principle behind a 'UV-Visible Spectrophotometer' (and Flame Photometer / Atomic Absorption Spectrophotometer) used by Technical Assistants to estimate available Phosphorus, Potassium, and Micronutrients in soil/plant digests?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Beer-Lambert Law: Absorbance (A) of monochromatic light passing through a colored solution is directly proportional to the concentration (c) of the absorbing analyte and the optical path length (l) [A = ε · c · l]"
+      },
+      {
+        "id": "B",
+        "text": "Archimedes' Buoyancy Principle: Upward force equals the weight of displaced water"
+      },
+      {
+        "id": "C",
+        "text": "Newton's Third Law: Every action has an equal and opposite reaction"
+      },
+      {
+        "id": "D",
+        "text": "Ohm's Law: Voltage equals current multiplied by resistance"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Spectrophotometers use Beer-Lambert Law (e.g., Olsen's/Bray's available P measured as blue phosphomolybdate complex at 660/880 nm), Flame Photometers measure emission intensity of K/Na/Ca, and AAS measures micronutrients (Zn, Fe, Cu, Mn).",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-003",
+    "question": "What are the standard operating parameters of a laboratory 'Autoclave' used to sterilize plant tissue culture media, microbiological agar, and glassware?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moist heat (saturated steam under pressure) at 121°C temperature and 15 psi (pounds per square inch / ~1.05 kg/cm²) pressure for 15–20 minutes—which destroys even heat-resistant bacterial endospores"
+      },
+      {
+        "id": "B",
+        "text": "Dry hot air at 50°C and 0 psi pressure for 2 minutes"
+      },
+      {
+        "id": "C",
+        "text": "Sub-zero freezing at −20°C for 24 hours"
+      },
+      {
+        "id": "D",
+        "text": "Ultraviolet radiation at room temperature for 10 seconds"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Autoclaving (121°C at 15 psi for 15–20 min) achieves complete wet-heat sterilization, whereas a Hot Air Oven uses dry heat (160–180°C for 1–2 hours) for dry glassware/metal forceps.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-004",
+    "question": "How does a 'Laminar Air Flow (LAF) Cabinet' maintain an aseptic (contamination-free) work zone during plant tissue culture sub-culturing and microbial inoculation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It draws room air through a pre-filter and forces it through a HEPA (High-Efficiency Particulate Air) filter that traps ≥99.97% of airborne particles ≥0.3 µm (spores/bacteria), creating a smooth, unidirectional (laminar) stream of sterile air across the work bench (supplemented by a germicidal UV-C lamp switched ON 15–20 minutes BEFORE work and strictly turned OFF during human work)"
+      },
+      {
+        "id": "B",
+        "text": "It fills the cabinet with toxic chlorine gas while the technician is working inside"
+      },
+      {
+        "id": "C",
+        "text": "It heats the metal workbench to 300°C during inoculation"
+      },
+      {
+        "id": "D",
+        "text": "It creates a total vacuum with zero air inside the room"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "HEPA filtration (0.3 µm pore rating) + laminar positive-pressure airflow prevents airborne fungal/bacterial contamination; note that Class-II Biosafety Cabinets (BSC) are used instead of horizontal LAF when handling hazardous human/animal pathogens.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-005",
+    "question": "In a laboratory 'Centrifuge' (used to separate soil clay fractions, blood serum, DNA/RNA pellets, or milk fat), why is it strictly mandatory to place tubes of equal mass diametrically opposite each other in the rotor, and how is 'RCF (Relative Centrifugal Force / g-force)' related to 'RPM'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dynamic rotor balance prevents severe mechanical vibration, rotor shaft damage, and tube breakage at high speeds; RCF (×g) = 1.118 × 10⁻⁵ × r × (RPM)², where r is rotor radius in cm (showing RCF increases with the SQUARE of RPM)"
+      },
+      {
+        "id": "B",
+        "text": "Balancing tubes changes the chemical pH of the liquid; RCF equals RPM divided by 100"
+      },
+      {
+        "id": "C",
+        "text": "Only one single tube should ever be spun at 20,000 RPM without any counterbalance"
+      },
+      {
+        "id": "D",
+        "text": "Centrifuges separate molecules strictly by their electrical voltage"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Always balance opposite tubes by weight (not just visual volume) and report protocols in RCF (×g) rather than RPM alone because rotor radii vary across centrifuges.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-006",
+    "question": "Match the following classical 'Laboratory Analytical Methods' routinely performed by ICAR Technical Assistants with what they estimate:\n1. Kjeldahl Method (Digestion with conc. H₂SO₄ + Distillation + Titration) – Total Nitrogen (%) in soil, plant tissue, feed, and grain (Crude Protein % = N% × 6.25)\n2. Walkley and Black Wet Oxidation Method (K₂Cr₂O₇ + conc. H₂SO₄) – Soil Organic Carbon (SOC %)\n3. Olsen's Method (0.5 M NaHCO₃ at pH 8.5) vs. Bray & Kurtz No. 1 Method – Available Phosphorus in Neutral/Alkaline soils (Olsen) vs. Acidic soils (Bray)\n4. Hydrometer (Bouyoucos) / International Pipette Method (based on Stokes' Law) – Soil Mechanical Analysis / Soil Texture (% Sand, Silt, and Clay)\nHow many of the above pairs are correctly matched?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only two"
+      },
+      {
+        "id": "B",
+        "text": "Only three"
+      },
+      {
+        "id": "C",
+        "text": "All four"
+      },
+      {
+        "id": "D",
+        "text": "Only one"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "All four standard laboratory soil/plant analysis protocols (Kjeldahl N, Walkley-Black OC, Olsen/Bray P, and Bouyoucos Hydrometer texture) are exact exam staples for ICAR T-3/T-4.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-007",
+    "question": "In 'Field Plot Techniques', what are the three basic principles of 'Experimental Design' formulated by Sir R. A. Fisher (Father of Modern Statistics & Experimental Design) to ensure valid, unbiased statistical inference?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1. Replication (repeating each treatment across multiple experimental units to estimate experimental error and improve precision), 2. Randomization (assigning treatments to plots purely by chance to eliminate systematic bias), and 3. Local Control (blocking/grouping homogeneous plots together to reduce heterogeneous field soil error)"
+      },
+      {
+        "id": "B",
+        "text": "1. Ploughing, 2. Irrigating, and 3. Harvesting"
+      },
+      {
+        "id": "C",
+        "text": "1. Guessing, 2. Averaging, and 3. Rounding off"
+      },
+      {
+        "id": "D",
+        "text": "1. Monocropping, 2. Burning, and 3. Fallowing"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Replication estimates experimental error, Randomization validates the error estimate by removing bias, and Local Control (blocking) reduces experimental error—note that CRD uses ONLY Replication and Randomization (no Local Control).",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-008",
+    "question": "Compare the three basic 'Experimental Designs'—CRD (Completely Randomized Design), RBD (Randomized Block Design), and LSD (Latin Square Design)—in terms of 'Soil Fertility Gradient' and 'Error Degrees of Freedom (df)' for 't' treatments and 'r' replications:",
+    "options": [
+      {
+        "id": "A",
+        "text": "CRD: Used when experimental material is completely homogeneous (e.g., laboratory/pot/greenhouse experiments; 0-way blocking; Error df = t(r−1)); RBD: Most widely used field design when fertility varies in ONE direction (blocks laid perpendicular to fertility gradient; 1-way blocking; Error df = (t−1)(r−1)); LSD: Used when fertility varies in TWO perpendicular directions simultaneously (rows & columns = treatments, r = t; 2-way blocking; Error df = (t−1)(t−2))"
+      },
+      {
+        "id": "B",
+        "text": "CRD is used for 2-way fertility gradients, whereas LSD is used only in indoor incubators"
+      },
+      {
+        "id": "C",
+        "text": "In RBD, blocks are laid parallel to the fertility gradient so every block has different soil"
+      },
+      {
+        "id": "D",
+        "text": "LSD can have 20 treatments and only 2 replications"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In RBD, blocks MUST be formed PERPENDICULAR to the direction of the fertility gradient so that plots within each block are as uniform as possible, while variation between blocks is removed from experimental error.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-009",
+    "question": "In Agricultural Field Experiments, when is a 'Split-Plot Design' preferred over a simple Randomized Block Design (RBD)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When two factors are studied simultaneously where one factor ('Main-Plot Factor', e.g., tillage depth, irrigation levels, or sowing dates) requires larger plot sizes for practical machinery/water operation, while the second factor ('Sub-Plot Factor', e.g., crop varieties or nitrogen doses) requires higher statistical precision (tested with smaller error variance)"
+      },
+      {
+        "id": "B",
+        "text": "When the farmer splits the harvested grain 50:50 with the landlord"
+      },
+      {
+        "id": "C",
+        "text": "When there is only one single treatment with zero replications"
+      },
+      {
+        "id": "D",
+        "text": "When soil fertility is 100% uniform inside a glass beaker"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Split-plot design sacrifices precision on the main-plot factor to achieve higher precision on the sub-plot factor and the Main × Sub interaction.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-010",
+    "question": "Why are 'Border Rows' (Guard Rows) excluded from harvesting when recording net plot yield in agronomic field experiments?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To eliminate 'Border Effect / Competition Effect'—because plants on the outer edges of a plot experience atypical sunlight, airflow, moisture, and lateral fertilizer/root encroachment from adjacent pathways or neighboring treatments, which would otherwise inflate or bias true per-hectare yield estimates"
+      },
+      {
+        "id": "B",
+        "text": "Because border rows are legally owned by neighboring farmers"
+      },
+      {
+        "id": "C",
+        "text": "Because border plants never produce any grains"
+      },
+      {
+        "id": "D",
+        "text": "To save time by harvesting only 2 plants per hectare"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Discarding border rows and harvesting only the central 'Net Plot' prevents artificial upward bias from edge sunlight and lateral nutrient movement.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-011",
+    "question": "In Basic Agricultural Statistics, what is 'Coefficient of Variation (CV %)', how is it calculated, and what does a high CV% indicate in a field experiment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CV (%) = (Standard Deviation / Mean) × 100; it is a unit-free relative measure of dispersion—in field trials, a lower CV% (<10–12%) indicates high experimental precision and uniform field management, whereas a very high CV% (>20–25%) signals excessive unexplained experimental error"
+      },
+      {
+        "id": "B",
+        "text": "CV (%) = (Mean / Variance) × 100; high CV% means zero experimental error"
+      },
+      {
+        "id": "C",
+        "text": "CV (%) = Mean + Range; measured in kilograms per hectare"
+      },
+      {
+        "id": "D",
+        "text": "CV (%) is always equal to 100% in every experiment"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because CV is dimensionless (unitless), it allows valid comparison of variability across traits with completely different units (e.g., comparing variability in plant height [cm] vs. grain yield [q/ha]).",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-012",
+    "question": "Which measure of 'Central Tendency' is most appropriate for calculating: (1) Average crop yield per plot, (2) Average annual rate of agricultural growth (%) over 10 years, and (3) Average speed of a tractor ploughing equal distances at two different speeds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(1) Arithmetic Mean (AM) for crop yield; (2) Geometric Mean (GM) for percentage growth rates/ratios; and (3) Harmonic Mean (HM) for speeds/rates over equal distances (and always AM ≥ GM ≥ HM for positive unequal numbers)"
+      },
+      {
+        "id": "B",
+        "text": "Mode for all three cases"
+      },
+      {
+        "id": "C",
+        "text": "Range for all three cases"
+      },
+      {
+        "id": "D",
+        "text": "Harmonic Mean for crop yield and Arithmetic Mean for speeds"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "AM ≥ GM ≥ HM is a classic statistical relationship; GM is used for compound growth rates/index numbers, and HM is used for rates/speeds/prices per unit.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-013",
+    "question": "How do 'Pearson's Correlation Coefficient (r)' and 'Simple Linear Regression Coefficient (b)' differ in agricultural data analysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Correlation (r) measures the strength and direction of a symmetric linear association between two variables (unitless, bounded strictly between −1 and +1, symmetric: r_xy = r_yx), whereas Regression (b) measures the asymmetric cause-and-effect rate of change in dependent variable Y per unit change in independent variable X (carries units of Y/X, not symmetric: b_yx ≠ b_xy, and r = ±√(b_yx × b_xy))"
+      },
+      {
+        "id": "B",
+        "text": "Correlation ranges from −100 to +100, whereas Regression ranges from 0 to 1"
+      },
+      {
+        "id": "C",
+        "text": "Both are identical in every mathematical property"
+      },
+      {
+        "id": "D",
+        "text": "Correlation proves 100% causation between two unrelated variables"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Correlation is symmetric and bounded (−1 ≤ r ≤ +1), while Regression predicts Y from X (Y = a + bX) and carries units; crucially, r is the geometric mean of the two regression coefficients.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-014",
+    "question": "In Statistical Hypothesis Testing (ANOVA / t-test / F-test), what are 'Type I Error (α)' and 'Type II Error (β)', and what does 'Critical Difference (CD / LSD)' signify when comparing treatment means in an experiment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Type I Error (α): Rejecting a true Null Hypothesis (false positive—controlled at significance level α = 0.05 or 0.01); Type II Error (β): Failing to reject a false Null Hypothesis (false negative); Critical Difference (CD): The minimum difference between two treatment means required for them to be declared statistically significantly different at a chosen level of significance"
+      },
+      {
+        "id": "B",
+        "text": "Type I Error is forgetting to water plants, and Type II Error is losing a lab notebook"
+      },
+      {
+        "id": "C",
+        "text": "CD is the diameter of a compact disc inserted into a computer"
+      },
+      {
+        "id": "D",
+        "text": "A treatment difference smaller than CD is always highly significant"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In agricultural ANOVA tables, if |Mean_A − Mean_B| > CD (at 5% or 1%), the two treatments differ significantly; if the F-test is non-significant (NS), CD is not computed.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-015",
+    "question": "For a standard 'Normal Distribution' (bell-shaped symmetric curve where Mean = Median = Mode and Skewness = 0, Kurtosis = 3), approximately what percentage of observations fall within Mean ± 1 SD, Mean ± 2 SD, and Mean ± 3 SD?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mean ± 1 SD: ~68.27%; Mean ± 2 SD: ~95.45%; Mean ± 3 SD: ~99.73%"
+      },
+      {
+        "id": "B",
+        "text": "Mean ± 1 SD: 10%; Mean ± 2 SD: 20%; Mean ± 3 SD: 30%"
+      },
+      {
+        "id": "C",
+        "text": "Mean ± 1 SD: 99%; Mean ± 2 SD: 50%; Mean ± 3 SD: 10%"
+      },
+      {
+        "id": "D",
+        "text": "Normal distribution has no standard deviation"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Empirical Rule (68.27% – 95.45% – 99.73%) underpins confidence intervals and Z/t-test critical thresholds in biological and agricultural statistics.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-016",
+    "question": "Which statistical test—developed by Karl Pearson—is used in Genetics and Plant Breeding to test 'Goodness of Fit' between observed F₂ phenotypic segregation ratios (e.g., 9:3:3:1 or 3:1) and expected Mendelian ratios?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chi-Square Test (χ² = Σ [(O − E)² / E])"
+      },
+      {
+        "id": "B",
+        "text": "Student's t-test (developed by W. S. Gosset for small samples n < 30)"
+      },
+      {
+        "id": "C",
+        "text": "Snedecor's F-test (ratio of two variances used in ANOVA)"
+      },
+      {
+        "id": "D",
+        "text": "Durbin-Watson Test"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Karl Pearson's Chi-Square (χ²) test evaluates goodness-of-fit for categorical frequency counts and independence of attributes in contingency tables.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-017",
+    "question": "According to the Cabinet Committee on Economic Affairs (CCEA) MSP notifications for the 2026–27 Marketing Seasons, what are the Minimum Support Prices (MSP) fixed for 'Paddy (Common)' (Kharif Marketing Season 2026–27) and 'Wheat' (Rabi Marketing Season 2026–27)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paddy (Common) KMS 2026–27: ₹2,369 per quintal (Grade 'A': ₹2,389/quintal); Wheat RMS 2026–27: ₹2,585 per quintal"
+      },
+      {
+        "id": "B",
+        "text": "Paddy (Common): ₹1,450 per quintal; Wheat: ₹1,625 per quintal"
+      },
+      {
+        "id": "C",
+        "text": "Paddy (Common): ₹3,500 per quintal; Wheat: ₹4,200 per quintal"
+      },
+      {
+        "id": "D",
+        "text": "Paddy (Common): ₹1,940 per quintal; Wheat: ₹2,015 per quintal"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For KMS 2026–27, Paddy (Common) MSP was raised to ₹2,369/quintal (Grade A: ₹2,389/quintal), and for RMS 2026–27, Wheat MSP was fixed at ₹2,585/quintal (up ₹160 from ₹2,425/quintal in RMS 2025–26)—both ensuring at least 50% margin over Cost A₂ + FL.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice (2026 Current Affairs)"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-018",
+    "question": "In the 2026–27 MSP announcements by the Government of India, which crops saw notable increases in MSP—specifically for 'Tur / Arhar' (KMS 2026–27) and 'Rapeseed & Mustard' / 'Lentil (Masur)' (RMS 2026–27) to boost domestic pulses and oilseeds self-reliance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tur / Arhar (KMS 2026–27): ₹8,000 per quintal; Rapeseed & Mustard (RMS 2026–27): ₹6,200 per quintal; Lentil / Masur (RMS 2026–27): ₹7,000 per quintal; Gram / Chana (RMS 2026–27): ₹5,875 per quintal"
+      },
+      {
+        "id": "B",
+        "text": "Tur / Arhar: ₹4,500 per quintal; Mustard: ₹3,200 per quintal"
+      },
+      {
+        "id": "C",
+        "text": "Tur / Arhar: ₹12,000 per quintal; Mustard: ₹10,500 per quintal"
+      },
+      {
+        "id": "D",
+        "text": "Tur / Arhar: ₹5,800 per quintal; Mustard: ₹4,650 per quintal"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Substantial MSP hikes for pulses (Tur ₹8,000/q, Masur ₹7,000/q, Chana ₹5,875/q) and oilseeds (Mustard ₹6,200/q, Safflower ₹6,540/q) incentivize crop diversification away from water-intensive cereals.",
+    "difficulty": "hard",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice (2026 Current Affairs)"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-019",
+    "question": "According to the Ministry of Agriculture & Farmers Welfare's Advance Estimates for the 2025–26 agricultural year (released in 2026), India achieved a record total foodgrain production of approximately how many million tonnes (MT), driven by record Rice and Wheat harvests?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Over 357 Million Tonnes (~357.73 MT, including record Rice ~152+ MT and Wheat ~118–120 MT)"
+      },
+      {
+        "id": "B",
+        "text": "185 Million Tonnes"
+      },
+      {
+        "id": "C",
+        "text": "520 Million Tonnes"
+      },
+      {
+        "id": "D",
+        "text": "95 Million Tonnes"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "India's total foodgrain output crossed 357 million tonnes in 2025–26 (up from ~332 MT in 2023–24), reflecting resilient monsoon performance, expanded irrigation, and high-yielding climate-resilient varieties.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice (2026 Current Affairs)"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-020",
+    "question": "In the 'Union Budget 2026–27' (presented on 1 February 2026 by Finance Minister Nirmala Sitharaman), which major announcements were introduced for Indian Agriculture, Horticulture, Fisheries, and AI-enabled Extension?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Launch of 'Bharat-VISTAAR' (an AI-enabled multilingual advisory platform integrating AgriStack and ICAR package-of-practices), dedicated high-value crop promotion missions for Coconut, Cashew, Cocoa, Sandalwood, and Walnuts/Nuts, integrated development of 500 reservoirs & Amrit Sarovars for fisheries, and ₹1.62+ lakh crore allocation for Agriculture & Allied Sectors"
+      },
+      {
+        "id": "B",
+        "text": "Complete abolition of MSP, PM-KISAN, and Kisan Credit Card schemes"
+      },
+      {
+        "id": "C",
+        "text": "Imposition of a 40% income tax on small and marginal farmers"
+      },
+      {
+        "id": "D",
+        "text": "Closure of all Krishi Vigyan Kendras across India"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Union Budget 2026–27 emphasized AI-driven personalized farm advisory ('Bharat-VISTAAR'), coastal/hill high-value plantation rejuvenation (coconut, cashew, cocoa, nuts), reservoir fisheries, and rural women entrepreneurship ('SHE-Marts').",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice (2026 Current Affairs)"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-021",
+    "question": "In the 'Padma Awards 2026' (announced on Republic Day 2026), which notable agricultural innovators, natural farming pioneers, and scientists were honored for their contributions to Indian Agriculture and Animal Husbandry?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Padma Shri awardees in Agriculture/Allied fields included Dr. Gopal Ji Trivedi (veteran agricultural scientist & former VC of RAU Pusa, Bihar, for sustainable farming & Makhana/maize research), Raghupat Singh (posthumous, UP, for conserving ~100 heirloom vegetable varieties), Shrirang Devaba Lad (Maharashtra, for high-density cotton farming), K. Ramasamy (Tamil Nadu, agricultural scientist), Jogesh Deuri (Assam, Eri sericulture), and Taga Ram Bheel (Rajasthan, traditional desert farming/folk)"
+      },
+      {
+        "id": "B",
+        "text": "No awards were given in the field of Agriculture or Science in 2026"
+      },
+      {
+        "id": "C",
+        "text": "Padma Vibhushan was awarded exclusively to foreign tractor CEOs"
+      },
+      {
+        "id": "D",
+        "text": "Only Bollywood film directors received Padma Shri for rice breeding"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Padma Shri 2026 recognized grassroots seed conservators, cotton/sericulture innovators, and veteran agricultural scientists like Dr. Gopal Ji Trivedi (Bihar) and Dr. K. Ramasamy (Tamil Nadu).",
+    "difficulty": "hard",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice (2026 Current Affairs)"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-022",
+    "question": "In an agricultural laboratory, what is the critical difference between 'Accuracy' and 'Precision' when weighing soil/chemical samples on an Analytical Balance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Accuracy is how close a measured value is to the TRUE / actual standard value (absence of systematic bias), whereas Precision is how close repeated measurements of the same sample are to EACH OTHER (reproducibility / low random error)"
+      },
+      {
+        "id": "B",
+        "text": "Accuracy and Precision mean the exact same thing in statistics"
+      },
+      {
+        "id": "C",
+        "text": "Precision means getting a completely different number every time you weigh the same sample"
+      },
+      {
+        "id": "D",
+        "text": "Accuracy applies only to thermometers, whereas Precision applies only to rulers"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A miscalibrated balance can be highly precise (giving 5.12 g, 5.12 g, 5.13 g repeatedly) yet inaccurate if the true mass is 5.00 g—hence routine calibration with standard reference weights/buffers is mandatory for Technical Assistants.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-023",
+    "question": "In 'Solution Preparation' in a chemistry/soil lab, how do 'Molarity (M)' and 'Normality (N)' differ when preparing standard reagents (such as H₂SO₄ or NaOH)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Molarity (M) = Moles of solute per liter of solution; Normality (N) = Gram equivalent weights of solute per liter of solution, where N = M × n-factor (e.g., for dibasic H₂SO₄, n-factor = 2, so 1 M H₂SO₄ = 2 N H₂SO₄; for monobasic NaOH/HCl, 1 M = 1 N)"
+      },
+      {
+        "id": "B",
+        "text": "Molarity is measured per kilogram of dry soil, whereas Normality is measured in liters of air"
+      },
+      {
+        "id": "C",
+        "text": "For H₂SO₄, 1 N equals 10 M"
+      },
+      {
+        "id": "D",
+        "text": "Normality applies only to solid powders and never to liquids"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "N = M × n-factor (acidity/basicity/valency) and dilution formula N₁V₁ = N₂V₂ (or M₁V₁ = M₂V₂) are daily calculations for laboratory Technical Assistants.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-024",
+    "question": "What does the 'Coefficient of Determination (R²)' represent in a linear or multiple regression model predicting crop yield from rainfall and fertilizer doses?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The proportion (or percentage) of total variance in the dependent variable (crop yield) that is explained by the independent variable(s) in the regression model (bounded between 0 and 1; e.g., R² = 0.85 means 85% of yield variation is explained by the model)"
+      },
+      {
+        "id": "B",
+        "text": "The average weight of 1,000 seeds in grams"
+      },
+      {
+        "id": "C",
+        "text": "A number that ranges from −10 to +10"
+      },
+      {
+        "id": "D",
+        "text": "The number of replications in an RBD experiment"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "R² (square of correlation coefficient r in simple linear regression) measures goodness-of-fit of a regression model (0 ≤ R² ≤ 1).",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-025",
+    "question": "Which UN observance—adopted by the United Nations General Assembly on India's proposal (following the International Year of Millets 2023)—is being celebrated globally in '2026' to highlight pastoralists, dryland grazing ecosystems, and livestock keepers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "International Year of Rangelands and Pastoralists (IYRP 2026)—alongside UN recognition of Women Farmers"
+      },
+      {
+        "id": "B",
+        "text": "International Year of Space Tourism"
+      },
+      {
+        "id": "C",
+        "text": "International Year of Deep-Sea Mining"
+      },
+      {
+        "id": "D",
+        "text": "International Year of Synthetic Plastics"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The UN designated 2026 as the International Year of Rangelands and Pastoralists (IYRP 2026) and also focused global attention on Women Farmers, spotlighting dryland livestock and grassland conservation.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice (2026 Current Affairs)"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-026",
+    "question": "In 'Plant Tissue Culture & Microbiology', how is a heat-labile (heat-sensitive) growth regulator or vitamin solution (such as Gibberellic Acid GA₃, Zeatin, or antibiotics that degrade at 121°C in an autoclave) sterilized before adding it to cooled autoclaved medium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Filter Sterilization using a sterile membrane syringe filter with 0.22 µm (micrometer) pore size inside a Laminar Air Flow cabinet"
+      },
+      {
+        "id": "B",
+        "text": "Boiling it over an open Bunsen burner flame for 30 minutes"
+      },
+      {
+        "id": "C",
+        "text": "Autoclaving it twice at 150°C"
+      },
+      {
+        "id": "D",
+        "text": "Adding concentrated hydrochloric acid"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "0.22 µm membrane filtration physically removes bacteria and fungal spores without applying destructive heat to thermolabile hormones/vitamins.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-027",
+    "question": "What is 'Digital Agriculture Mission' (approved by the Union Cabinet with an outlay of ₹2,817 crore) which reached major nationwide milestones in 2025–2026?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A flagship mission building India's Digital Public Infrastructure for Agriculture—comprising AgriStack (Farmer Registry with Kisan IDs, Geo-referenced Village Maps, and Digital Crop Survey), Krishi Decision Support System (Krishi-DSS integrating satellite/weather/soil data), and Soil Profile Mapping at 1:10,000 scale"
+      },
+      {
+        "id": "B",
+        "text": "A mission to replace all real farms with virtual reality video games"
+      },
+      {
+        "id": "C",
+        "text": "A program to distribute free laptops to urban cinema halls"
+      },
+      {
+        "id": "D",
+        "text": "A scheme to shut down all physical agricultural mandis"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Digital Agriculture Mission integrates AgriStack and Krishi-DSS to enable data-driven crop planning, automated crop insurance, and targeted credit delivery.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice (2026 Current Affairs)"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-028",
+    "question": "In 'Sampling Techniques' used in agricultural surveys (such as NSSO / IASRI crop yield estimation surveys), how does 'Stratified Random Sampling' improve precision over 'Simple Random Sampling (SRS)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The heterogeneous population is first divided into non-overlapping, internally homogeneous subgroups called 'Strata' (e.g., irrigated vs. rainfed farms, or small vs. large landholdings), and independent random samples are drawn from each stratum—reducing overall sampling variance and ensuring representation of every subgroup"
+      },
+      {
+        "id": "B",
+        "text": "Samples are picked purely based on convenience from farms located right next to the highway"
+      },
+      {
+        "id": "C",
+        "text": "Only the richest farmer in the district is surveyed"
+      },
+      {
+        "id": "D",
+        "text": "Every unit in the population is selected without sampling"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Stratified sampling maximizes homogeneity WITHIN strata and heterogeneity BETWEEN strata, increasing statistical precision for a fixed sample size.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-029",
+    "question": "Which two fundamental 'Laboratory Safety Rules' must a Technical Assistant ALWAYS follow when diluting concentrated Sulfuric Acid (H₂SO₄) for Kjeldahl digestion or Walkley-Black soil carbon estimation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ALWAYS add Concentrated Acid slowly into Water along the glass wall with gentle stirring and cooling ('Acid into Water'—never Water into Concentrated Acid, which causes violent exothermic boiling and acid splash) while wearing PPE inside a working Fume Hood"
+      },
+      {
+        "id": "B",
+        "text": "Pour water rapidly into a bottle of concentrated sulfuric acid on an open wooden desk without gloves"
+      },
+      {
+        "id": "C",
+        "text": "Pipette concentrated sulfuric acid by mouth suction"
+      },
+      {
+        "id": "D",
+        "text": "Mix concentrated acid with bleach in a closed bottle"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dissolving concentrated H₂SO₄ in water is strongly exothermic; adding acid slowly to larger-volume water dissipates heat safely (remember 'AA' — Always Add Acid to water), and fume hoods exhaust toxic SO₃/acid vapors.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "lab-stats-and-current-affairs-030",
+    "question": "What is 'Fair and Remunerative Price (FRP)' of Sugarcane fixed by the Central Government for the Sugar Season 2025–26 / 2026–27 (linked to a basic sugar recovery rate of 10.25%)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "₹355 per quintal (at 10.25% basic recovery rate, with a premium of ₹3.46/quintal for every 0.1% increase in recovery above 10.25%, and a guaranteed floor price even if recovery drops below 9.5%)"
+      },
+      {
+        "id": "B",
+        "text": "₹150 per quintal"
+      },
+      {
+        "id": "C",
+        "text": "₹850 per quintal"
+      },
+      {
+        "id": "D",
+        "text": "₹210 per quintal"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Sugarcane FRP was raised to ₹355/quintal (up from ₹340/quintal in 2024–25) at a 10.25% basic recovery rate, legally binding sugar mills to pay cane growers within 14 days of delivery.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice (2026 Current Affairs)"
+  }
+]

@@ -1,0 +1,782 @@
+[
+  {
+    "id": "remote-sensing-and-ict-001",
+    "question": "In Agricultural Remote Sensing, what is the standard formula for calculating 'NDVI' (Normalized Difference Vegetation Index), and what value range indicates healthy, dense green vegetation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NDVI = (NIR − Red) / (NIR + Red); values range from −1 to +1, where dense, healthy green vegetation exhibits high positive values (+0.6 to +0.9)"
+      },
+      {
+        "id": "B",
+        "text": "NDVI = (Red − Blue) / (Red + Blue); values range from 0 to 100, where healthy crops show 0"
+      },
+      {
+        "id": "C",
+        "text": "NDVI = (Thermal + Microwave) × 2; healthy crops show −1.0"
+      },
+      {
+        "id": "D",
+        "text": "NDVI = (Green − NIR) / (Green + NIR); dense forests show −0.8"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Healthy green leaves strongly absorb Red light (for chlorophyll photosynthesis) and strongly reflect Near-Infrared (NIR) radiation (due to spongy mesophyll cell structure), yielding high positive NDVI values (+0.6 to +0.9), whereas water bodies give negative values and bare soil gives near-zero values (+0.1 to +0.2).",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-002",
+    "question": "Why does a healthy green crop leaf exhibit a distinct 'Spectral Signature' with low reflectance in the Blue (~450 nm) and Red (~670 nm) bands, a slight reflectance peak in the Green (~550 nm) band, and very high reflectance (40–60%) in the Near-Infrared (NIR, 700–1,300 nm) plateau?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chlorophyll pigments absorb Blue and Red light for photosynthesis (reflecting Green, hence leaves look green to human eyes), whereas internal spongy mesophyll cell walls scatter and reflect NIR light to prevent leaf overheating; Short-Wave Infrared (SWIR, 1,300–2,500 nm) reflectance is governed primarily by leaf water content"
+      },
+      {
+        "id": "B",
+        "text": "Leaves reflect NIR because they are coated with aluminum foil"
+      },
+      {
+        "id": "C",
+        "text": "Chlorophyll reflects 100% of Red light and absorbs 100% of NIR light"
+      },
+      {
+        "id": "D",
+        "text": "Water inside leaves absorbs all Green light and reflects all Red light"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Understanding the three spectral regions of vegetation—Visible (pigment-controlled), NIR (cell-structure-controlled), and SWIR (leaf-water-controlled)—allows remote sensing satellites to detect crop nutrient stress, disease, and drought stress weeks before symptoms become visible to the naked eye.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-003",
+    "question": "How do 'Passive Remote Sensing' sensors differ from 'Active Remote Sensing' sensors in agricultural Earth Observation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passive sensors (e.g., optical/multispectral cameras on Sentinel-2, Landsat, Resourcesat) detect natural reflected sunlight or emitted thermal radiation and cannot see through clouds/at night, whereas Active sensors (e.g., Synthetic Aperture Radar / SAR on RISAT/EOS-04 and LiDAR) emit their own microwave/laser pulses and measure backscattered return signals, enabling all-weather, day-and-night imaging even through monsoon cloud cover"
+      },
+      {
+        "id": "B",
+        "text": "Passive sensors are mounted on tractors, whereas Active sensors are buried 10 meters underground"
+      },
+      {
+        "id": "C",
+        "text": "Passive sensors work only at night, whereas Active sensors work only during solar eclipses"
+      },
+      {
+        "id": "D",
+        "text": "Optical cameras penetrate thick monsoon clouds better than C-band Microwave Radar"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Microwave SAR (Synthetic Aperture Radar, e.g., ISRO's RISAT / EOS-04) penetrates clouds and rain, making it indispensable in India for monitoring Kharif rice acreage and flood inundation during the cloudy southwest monsoon.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-004",
+    "question": "In Remote Sensing sensor specifications, match the four types of 'Resolution' with their exact definitions:\n1. Spatial Resolution – The smallest ground area represented by a single pixel (e.g., 10 m × 10 m in Sentinel-2 vs. 30 m in Landsat vs. <5 cm in Drone imagery)\n2. Spectral Resolution – The number and narrowness of discrete electromagnetic wavelength bands recorded by the sensor (e.g., Multispectral has 4–15 broad bands, whereas Hyperspectral has 100–200+ contiguous narrow bands)\n3. Temporal Resolution – The revisit time taken by a satellite to image the exact same ground location again (e.g., 5 days for Sentinel-2 constellation)\n4. Radiometric Resolution – The sensitivity of a sensor to detect subtle differences in signal brightness/energy intensity, expressed in bits (e.g., 8-bit = 256 gray levels; 12-bit = 4,096 levels)\nHow many of the above pairs are correctly matched?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only two"
+      },
+      {
+        "id": "B",
+        "text": "Only three"
+      },
+      {
+        "id": "C",
+        "text": "All four"
+      },
+      {
+        "id": "D",
+        "text": "Only one"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "All four fundamental remote sensing resolution parameters are accurately defined and are classic exam favorites for both CS/IT and Agri technical posts.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-005",
+    "question": "In a 'Geographic Information System (GIS)', how do the two primary spatial data models—'Vector Data' and 'Raster Data'—represent agricultural and environmental features?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vector data represents discrete features with sharp boundaries using geometric Points (e.g., borewells, soil sample locations), Lines (canals, roads, rivers), and Polygons (farm field boundaries, district borders), whereas Raster data represents continuous surfaces (satellite imagery, elevation DEM, rainfall maps, NDVI maps) as a regular grid/matrix of pixels (cells)"
+      },
+      {
+        "id": "B",
+        "text": "Vector data stores audio MP3 songs, whereas Raster data stores text documents"
+      },
+      {
+        "id": "C",
+        "text": "Vector data uses pixels, whereas Raster data uses points, lines, and polygons"
+      },
+      {
+        "id": "D",
+        "text": "Both models are exclusively paper maps without any coordinate reference system"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "GIS integrates spatial geometry (Vector/Raster) with relational attribute tables (database) to perform spatial overlay, buffering, suitability zoning, and watershed modeling.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-006",
+    "question": "What is India's indigenous regional satellite navigation system developed by ISRO (comparable to the US GPS, Russian GLONASS, and European Galileo), and how does 'DGPS / RTK-GNSS' improve positioning accuracy for precision farming machinery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NavIC (Navigation with Indian Constellation / IRNSS); Standard standalone GPS has ~3–10 meter error, whereas Differential GPS (DGPS) and Real-Time Kinematic (RTK) GNSS use a fixed ground reference station to achieve centimeter-level (±1–2 cm) accuracy for auto-steer tractors and precision planters"
+      },
+      {
+        "id": "B",
+        "text": "BHUVAN; standard GPS has 500 km error and cannot locate farms"
+      },
+      {
+        "id": "C",
+        "text": "Chandrayaan; RTK-GNSS uses underwater sonar cables"
+      },
+      {
+        "id": "D",
+        "text": "Gaganyaan; GPS works only inside enclosed concrete warehouses"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "NavIC provides accurate position, velocity, and timing over India and 1,500 km beyond its borders; RTK-GNSS delivers sub-inch (~2 cm) accuracy needed for controlled-traffic farming and precision seed/fertilizer placement.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-007",
+    "question": "What is 'Precision Agriculture' (Site-Specific Crop Management / SSCM), and what is its core operational philosophy compared to conventional uniform field management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Applying the 'Right Input, at the Right Rate, in the Right Place, at the Right Time, and in the Right Manner' (5Rs) by dividing a heterogeneous field into homogeneous 'Management Zones' using GPS, GIS, soil/yield sensors, and Variable Rate Technology (VRT), rather than treating the entire field as a single uniform average"
+      },
+      {
+        "id": "B",
+        "text": "Applying double the maximum recommended dose of urea uniformly across every inch of the farm"
+      },
+      {
+        "id": "C",
+        "text": "Abandoning all modern sensors and farming strictly by guesswork"
+      },
+      {
+        "id": "D",
+        "text": "Growing crops inside sterile glass test tubes only"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Precision farming accounts for within-field spatial and temporal variability in soil fertility, moisture, and pest pressure—boosting input use efficiency, cutting chemical runoff, and maximizing profit.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-008",
+    "question": "How does 'Variable Rate Technology (VRT)' operate in Precision Farming, and what are its two implementation modes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "VRT dynamically adjusts the application rate of seeds, fertilizers, pesticides, or irrigation water on-the-go across different parts of a field via: (1) 'Map-Based VRT' (using pre-generated GIS prescription maps + GPS receiver) or (2) 'Sensor-Based VRT' (using real-time optical crop-canopy sensors like GreenSeeker/Crop Circle mounted on the tractor to adjust nitrogen rate instantaneously)"
+      },
+      {
+        "id": "B",
+        "text": "VRT locks the tractor throttle at a constant speed of 2 km/hr"
+      },
+      {
+        "id": "C",
+        "text": "VRT randomly varies pesticide doses based on wind direction"
+      },
+      {
+        "id": "D",
+        "text": "VRT works only for manual hand-broadcasting of seeds"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Map-based VRT relies on prior soil sampling/yield maps + GNSS, whereas Sensor-based VRT (e.g., N-Sensor / GreenSeeker measuring real-time NDVI) operates without needing prior GIS maps.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-009",
+    "question": "What are the major advantages of using 'Kisan Drones' (Unmanned Aerial Vehicles / UAVs) for pesticide and nano-fertilizer (like Nano Urea) spraying compared to manual knapsack spraying?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ultra-low water volume (~8–10 L/acre vs. 200 L/acre manually—saving >90% water), rapid coverage (1 acre sprayed in ~7–10 minutes), uniform fine droplet deposition via downward rotor wash (penetrating tall crops like sugarcane/maize/orchards without trampling), and elimination of direct toxic chemical exposure to human sprayers"
+      },
+      {
+        "id": "B",
+        "text": "Drones require 5,000 liters of water per acre and take 3 days to spray 1 hectare"
+      },
+      {
+        "id": "C",
+        "text": "Drones plough the soil 30 cm deep while flying"
+      },
+      {
+        "id": "D",
+        "text": "Drones eliminate the need for any active ingredient in pesticides"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Under the 'Namo Drone Didi' scheme and SMAM drone guidelines, agricultural drones (typically 10-liter payload hexacopters/quadcopters regulated under Drone Rules 2021 by DGCA) transform spraying speed, water economy, and operator safety.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-010",
+    "question": "Which national mission/program of the Ministry of Agriculture & Farmers Welfare—executed in technical collaboration with ISRO (Space Applications Centre, Ahmedabad) and ICAR—uses satellite remote sensing, agrometeorology, and crop simulation models to provide pre-harvest crop acreage and yield forecasts for major crops across India?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FASAL (Forecasting Agricultural Output using Space, Agro-meteorology and Land-based Observations) implemented by MNCFC (Mahalanobis National Crop Forecast Centre, New Delhi)"
+      },
+      {
+        "id": "B",
+        "text": "Operation Flood"
+      },
+      {
+        "id": "C",
+        "text": "Rashtriya Gokul Mission"
+      },
+      {
+        "id": "D",
+        "text": "Pradhan Mantri Matsya Sampada Yojana"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "MNCFC (Mahalanobis National Crop Forecast Centre, New Delhi) runs FASAL (crop acreage/production forecasting), CHAMAN (Coordinated Horticulture Assessment and Management using Geoinformatics), and NADAMS (National Agricultural Drought Assessment and Monitoring System).",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-011",
+    "question": "What is 'e-NAM' (National Agriculture Market), launched by the Government of India on 14 April 2016 and implemented by SFAC (Small Farmers' Agribusiness Consortium)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A pan-India electronic trading portal that networks existing physical APMC (Agricultural Produce Market Committee) mandis to create a unified national market for agricultural commodities—enabling transparent online competitive bidding, quality assaying, and direct e-payment to farmers' bank accounts"
+      },
+      {
+        "id": "B",
+        "text": "An online video game for agricultural engineering students"
+      },
+      {
+        "id": "C",
+        "text": "A satellite that tracks monsoon clouds over the Indian Ocean"
+      },
+      {
+        "id": "D",
+        "text": "A government portal for booking railway tickets"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "e-NAM promotes 'One Nation, One Market' by connecting 1,389+ APMC mandis across states/UTs, reducing middlemen exploitation and ensuring better price discovery.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-012",
+    "question": "What is the toll-free nationwide helpline number of the 'Kisan Call Center (KCC)' scheme (launched on 21 January 2004 by the Ministry of Agriculture), where Farm Tele Advisors (FTAs) answer farmers' queries in 22 local Indian languages from 6:00 AM to 10:00 PM all 7 days a week?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1800-180-1551"
+      },
+      {
+        "id": "B",
+        "text": "1800-111-1000"
+      },
+      {
+        "id": "C",
+        "text": "108"
+      },
+      {
+        "id": "D",
+        "text": "1962"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "1800-180-1551 (or short code 1551) connects farmers across India to agricultural graduates/experts (Level-I FTAs) and escalates complex queries to state agricultural university/ICAR specialists (Level-II).",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-013",
+    "question": "How do the 'mKisan Portal', 'Meghdoot App', and 'Damini App' assist Indian farmers via mobile ICT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "mKisan sends targeted SMS/voice advisories from scientists/extension officers directly to registered farmers; Meghdoot (jointly developed by IMD, IITM & ICAR) provides block-level crop-specific agromet advisories and 5-day weather forecasts; Damini (developed by IITM Pune) sends real-time GPS-based lightning alerts within a 20–40 km radius"
+      },
+      {
+        "id": "B",
+        "text": "mKisan sells tractors online; Meghdoot measures milk fat; Damini controls drip irrigation valves"
+      },
+      {
+        "id": "C",
+        "text": "All three are desktop antivirus programs for university labs"
+      },
+      {
+        "id": "D",
+        "text": "Meghdoot predicts stock market prices, while Damini tracks fishing boats"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "These three mobile ICT tools bridge the 'last-mile' information gap for weather-smart and climate-resilient farming.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-014",
+    "question": "What is 'AgriStack' (Digital Public Infrastructure for Agriculture) being rolled out under the Digital Agriculture Mission by the Government of India?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A federated, consent-based digital public infrastructure integrating three foundational registries—(1) Farmers' Registry (assigning a unique Aadhaar-linked 'Kisan Pehchaan Patra / Farmer ID'), (2) Geo-Referenced Village Map Registry, and (3) Crop Sown Registry (via Digital Crop Survey)—to enable seamless delivery of MSP procurement, PMFBY insurance, KCC credit, and targeted advisories"
+      },
+      {
+        "id": "B",
+        "text": "A physical warehouse system for stacking wheat bags in Punjab"
+      },
+      {
+        "id": "C",
+        "text": "A social media network exclusively for agricultural scientists"
+      },
+      {
+        "id": "D",
+        "text": "A tractor spare-parts manufacturing factory"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "AgriStack acts as the 'Aadhaar/UPI equivalent for Indian Agriculture', creating a unified, verifiable digital identity of farmers, their geo-tagged plots, and seasonal sown crops.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-015",
+    "question": "Which pioneering private-sector rural ICT initiative—launched by ITC Limited in June 2000—installed internet-connected computers with VSAT links in villages ('Sanchalaks') to empower Indian farmers with real-time mandi prices, weather forecasts, scientific farming practices, and direct farm-gate procurement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "e-Choupal"
+      },
+      {
+        "id": "B",
+        "text": "BHUVAN"
+      },
+      {
+        "id": "C",
+        "text": "AGMARKNET"
+      },
+      {
+        "id": "D",
+        "text": "Kisan Suvidha"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ITC's e-Choupal (alongside MSSRF's Village Knowledge Centres and Warana Wired Village project) is a landmark case study in agricultural ICT extension.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-016",
+    "question": "What is 'BHUVAN' developed by ISRO (National Remote Sensing Centre / NRSC, Hyderabad)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "India's national web-based Geo-Portal providing free high-resolution Indian Earth Observation satellite imagery, 2D/3D terrain visualization, and thematic agricultural/watershed/crop-area/soil-health GIS datasets"
+      },
+      {
+        "id": "B",
+        "text": "An autonomous robotic harvester for sugarcane"
+      },
+      {
+        "id": "C",
+        "text": "A mobile app for ordering restaurant food in villages"
+      },
+      {
+        "id": "D",
+        "text": "A soil pH testing kit"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ISRO's Bhuvan portal powers geo-tagging of agricultural assets (under RKVY, PMKSY watersheds, and PMFBY crop loss assessment).",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-017",
+    "question": "What is 'AGMARKNET' (Agricultural Marketing Information Network) portal managed by the Directorate of Marketing & Inspection (DMI), Ministry of Agriculture & Farmers Welfare?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A nationwide ICT portal collecting and disseminating daily wholesale market arrivals and modal/minimum/maximum commodity prices from over 3,000 regulated agricultural markets across India in multiple languages"
+      },
+      {
+        "id": "B",
+        "text": "A satellite network for military radar"
+      },
+      {
+        "id": "C",
+        "text": "A portal for booking veterinary doctors"
+      },
+      {
+        "id": "D",
+        "text": "An online library of fiction novels"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "AGMARKNET eliminates price information asymmetry between farmers and traders by publishing real-time daily mandi arrivals and price trends across commodities.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-018",
+    "question": "In Remote Sensing & Precision Irrigation, how is 'Thermal Infrared (TIR) Remote Sensing' used to calculate the 'Crop Water Stress Index (CWSI)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Well-watered crops transpire freely, cooling their leaf canopy below ambient air temperature; when soil moisture drops, stomata close, transpiration stops, and canopy radiometric surface temperature rises sharply—allowing thermal sensors to pinpoint drought stress before leaves wilt"
+      },
+      {
+        "id": "B",
+        "text": "Thermal sensors measure the exact concentration of urea inside roots"
+      },
+      {
+        "id": "C",
+        "text": "Water-stressed crops become 15°C colder than surrounding dry soil"
+      },
+      {
+        "id": "D",
+        "text": "Thermal sensors detect underground gold deposits"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Transpirational cooling makes healthy irrigated canopies cooler than air temperature, whereas stomatal closure under water stress raises canopy temperature—measured remotely via thermal infrared bands.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-019",
+    "question": "Which sensor technology—used extensively in 'On-the-Go Soil Mapping' and 'Smart Irrigation Controllers'—measures soil moisture by determining the soil's bulk 'Dielectric Permittivity' (since liquid water has a dielectric constant ε ≈ 80 compared to dry soil minerals ε ≈ 3–5 and air ε ≈ 1)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TDR (Time Domain Reflectometry) and Capacitance (FDR) Soil Moisture Sensors"
+      },
+      {
+        "id": "B",
+        "text": "Anemometer"
+      },
+      {
+        "id": "C",
+        "text": "Barometer"
+      },
+      {
+        "id": "D",
+        "text": "Lactometer"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "TDR and Capacitance sensors provide instantaneous, continuous volumetric soil water content readings for IoT-based automated drip irrigation systems.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-020",
+    "question": "What is 'Yield Monitoring and Yield Mapping' in Precision Agriculture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equipping a Combine Harvester with a mass-flow/impact grain flow sensor, moisture sensor, and GNSS receiver to continuously record spatial grain yield every second across the field, generating a color-coded GIS Yield Map that reveals high- and low-yielding zones"
+      },
+      {
+        "id": "B",
+        "text": "Weighing total harvested bags on a truck scale at the mandi gate"
+      },
+      {
+        "id": "C",
+        "text": "Counting grains manually in a 1 m² quadrat"
+      },
+      {
+        "id": "D",
+        "text": "Estimating crop yield by looking at cloud shapes"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Yield mapping is often the starting point of the precision farming cycle, diagnosing spatial yield variability caused by soil compaction, salinity, drainage, or nutrient deficiencies.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-021",
+    "question": "How do 'Geostationary Satellites' (e.g., INSAT-3D / INSAT-3DR at ~36,000 km altitude above the equator) differ from 'Sun-Synchronous Polar-Orbiting Satellites' (e.g., Resourcesat-2A, Sentinel-2, Landsat-9 at ~600–850 km altitude) in agricultural applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Geostationary satellites remain fixed relative to one point on Earth providing continuous high-frequency imaging (every 15–30 minutes) ideal for real-time weather/cyclone/monsoon monitoring, whereas Sun-Synchronous Polar satellites orbit pole-to-pole at lower altitude crossing each latitude at the same local solar time (constant sun angle) to capture high-spatial-resolution crop/soil maps"
+      },
+      {
+        "id": "B",
+        "text": "Geostationary satellites orbit at 5 km altitude, whereas Polar satellites are parked on the Moon"
+      },
+      {
+        "id": "C",
+        "text": "Geostationary satellites map individual 1-meter farm plots, whereas Polar satellites track weather every 5 minutes"
+      },
+      {
+        "id": "D",
+        "text": "Both orbit at identical altitudes and speeds"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "INSAT geostationary satellites serve agrometeorology (continuous weather), while low-Earth sun-synchronous satellites (Resourcesat/Sentinel/Landsat) serve high-resolution crop discrimination and NDVI mapping.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-022",
+    "question": "What is 'Supervised Classification' versus 'Unsupervised Classification' when generating a Crop-Type Land Use / Land Cover (LULC) map from multispectral satellite imagery in GIS/Remote Sensing software?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In Supervised Classification, the analyst provides known 'Ground-Truth Training Samples' (e.g., verified GPS polygons of Wheat, Mustard, Sugarcane) to train the algorithm (e.g., Maximum Likelihood, Random Forest, SVM) to classify pixels; in Unsupervised Classification, clustering algorithms (e.g., K-Means, ISODATA) automatically group pixels into spectral clusters without prior training data, which the analyst labels afterward"
+      },
+      {
+        "id": "B",
+        "text": "Supervised classification requires a supervisor standing in the field with a whistle, whereas Unsupervised runs without electricity"
+      },
+      {
+        "id": "C",
+        "text": "Supervised classification works only on black-and-white photos"
+      },
+      {
+        "id": "D",
+        "text": "Both methods require manual hand-painting of every pixel"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A classic intersection of Computer Science (Machine Learning clustering vs. supervised classification) and Remote Sensing—ground-truth training signatures drive supervised classification, whereas K-Means/ISODATA drive unsupervised clustering.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-023",
+    "question": "Which specialized vegetation index—an improvement over standard NDVI—is specifically designed to minimize atmospheric aerosol noise and soil-background brightness distortion in sparse or early-stage crop canopies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "EVI (Enhanced Vegetation Index) and SAVI (Soil-Adjusted Vegetation Index)"
+      },
+      {
+        "id": "B",
+        "text": "BOD (Biochemical Oxygen Demand)"
+      },
+      {
+        "id": "C",
+        "text": "FCR (Feed Conversion Ratio)"
+      },
+      {
+        "id": "D",
+        "text": "LER (Land Equivalent Ratio)"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "SAVI introduces a soil-brightness correction factor (L), and EVI incorporates the Blue band + canopy background adjustment to prevent saturation over dense tropical canopies and reduce soil noise in sparse crops.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-024",
+    "question": "What is 'Digital Elevation Model (DEM)' in GIS, and how is it applied in agricultural watershed and irrigation planning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 3D raster grid where every pixel stores ground elevation height above sea level—used in GIS to automatically derive slope, aspect, drainage networks, watershed boundaries, runoff accumulation, and optimal canal/contour bund alignment"
+      },
+      {
+        "id": "B",
+        "text": "A digital photograph of a combine harvester"
+      },
+      {
+        "id": "C",
+        "text": "A spreadsheet listing daily mandi vegetable prices"
+      },
+      {
+        "id": "D",
+        "text": "A sensor that measures milk protein content"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "DEMs (such as ISRO's CartoDEM or NASA's SRTM) are fundamental raster inputs for hydrological modeling, soil erosion prediction, and watershed delineation.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-025",
+    "question": "Under the 'Pradhan Mantri Fasal Bima Yojana (PMFBY)', how are Remote Sensing, Smart Sampling, and Yield Estimation technologies ('YES-TECH' and 'WINDS') utilized?",
+    "options": [
+      {
+        "id": "A",
+        "text": "YES-TECH (Yield Estimation System based on Technology) integrates satellite imagery, biophysical crop models, and AI/ML to estimate gram-panchayat-level crop yields (reducing reliance on slow manual Crop Cutting Experiments), while WINDS (Weather Information Network Data Systems) establishes automated block-level weather stations and rain gauges for accurate weather-indexed claim settlement"
+      },
+      {
+        "id": "B",
+        "text": "YES-TECH manufactures synthetic fertilizers in space"
+      },
+      {
+        "id": "C",
+        "text": "WINDS uses giant windmills to blow away hailstorms"
+      },
+      {
+        "id": "D",
+        "text": "Both are banking software used to calculate urban home loan interest"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "YES-TECH and WINDS modernize crop insurance under PMFBY, ensuring rapid, objective, and transparent claim payouts to farmers.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-026",
+    "question": "What is 'Controlled Traffic Farming (CTF)' enabled by RTK-GNSS auto-guidance in precision agriculture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Restricting all heavy tractor and harvester wheels permanently to the exact same narrow, permanent traffic lanes year after year using centimeter-accurate RTK-GPS, keeping >80–85% of the field soil completely uncompacted with superior root growth, water infiltration, and lower tillage fuel demand"
+      },
+      {
+        "id": "B",
+        "text": "Installing red and green traffic lights at every village road intersection"
+      },
+      {
+        "id": "C",
+        "text": "Driving tractors randomly in circles across wet paddy fields"
+      },
+      {
+        "id": "D",
+        "text": "Banning all farm vehicles during harvest season"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "CTF isolates soil compaction to permanent wheel tracks, preserving soil structure and earthworm/microbial porosity across the permanent cropping beds.",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-027",
+    "question": "Which government mobile app—launched by the Ministry of Agriculture & Farmers Welfare—serves as a single-window 'One-Stop App' providing farmers instant access to Weather forecasts, Dealers (seeds/fertilizers/pesticides/machinery), Market Prices, Plant Protection advisories, Agro-advisories, and Soil Health Card details?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kisan Suvidha"
+      },
+      {
+        "id": "B",
+        "text": "BHIM UPI"
+      },
+      {
+        "id": "C",
+        "text": "DigiLocker"
+      },
+      {
+        "id": "D",
+        "text": "UMANG Rail"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Kisan Suvidha (alongside Pusa Krishi developed by ICAR-IARI) consolidates critical farming services on a simple smartphone interface.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-028",
+    "question": "What is 'Edge / IoT-based Smart Greenhouse Automation' in precision protected cultivation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deploying networked wireless sensors (temperature, RH, VPD, CO₂, PAR light, soil EC/pH) connected to microcontrollers/cloud platforms that automatically actuate fogging nozzles, shade screens, exhaust fans, CO₂ injectors, and fertigation valves in closed-loop feedback"
+      },
+      {
+        "id": "B",
+        "text": "Painting greenhouse glass walls black so sensors cannot read light"
+      },
+      {
+        "id": "C",
+        "text": "Hiring 50 workers to manually open and close windows every 2 minutes"
+      },
+      {
+        "id": "D",
+        "text": "Storing computer servers inside grain silos"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "IoT closed-loop control optimizes Vapor Pressure Deficit (VPD), root-zone EC/pH, and fertigation scheduling with minimal human error.",
+    "difficulty": "easy",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-029",
+    "question": "What does 'LIDAR' (Light Detection and Ranging) measure when mounted on agricultural drones or aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It emits rapid pulsed laser beams and measures return time-of-flight to generate ultra-high-resolution 3D point clouds of crop canopy height, biomass volume, orchard tree architecture, and micro-topographic ground elevation"
+      },
+      {
+        "id": "B",
+        "text": "It measures soil nitrogen percentage by chemical titration"
+      },
+      {
+        "id": "C",
+        "text": "It records underground seismic earthquakes"
+      },
+      {
+        "id": "D",
+        "text": "It measures wind speed using spinning cups"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "LiDAR provides exact 3D structural metrics (tree canopy volume for variable-rate orchard spraying, crop height, and micro-relief drainage mapping).",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  },
+  {
+    "id": "remote-sensing-and-ict-030",
+    "question": "Which digital initiative—developed by ICAR-IASRI (Indian Agricultural Statistics Research Institute, New Delhi)—serves as India's centralized national agricultural education, research, and knowledge management portal integrating Agricultural Universities, Krishi Vigyan Kendras (KVKs), and e-courses?",
+    "options": [
+      {
+        "id": "A",
+        "text": "KRISHI Portal (Knowledge based Resources Information Systems Hub for Innovations in agriculture) & e-Krishi Shiksha"
+      },
+      {
+        "id": "B",
+        "text": "IRCTC Portal"
+      },
+      {
+        "id": "C",
+        "text": "SWAYAM Railway"
+      },
+      {
+        "id": "D",
+        "text": "GeM Defence"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ICAR-IASRI (New Delhi) spearheads agricultural bioinformatics, statistical computing, KRISHI data repository, and digital e-learning platforms across the National Agricultural Research and Education System (NARES).",
+    "difficulty": "medium",
+    "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
+  }
+]
