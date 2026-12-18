@@ -1,39 +1,67 @@
 {
   "chapters": [
     {
-      "chapterId": "vocabulary",
-      "chapterName": "Vocabulary",
+      "chapterId": "synonyms",
+      "chapterName": "Synonyms",
       "order": 1,
       "categories": [
         {
           "categoryId": "synonyms",
           "categoryName": "Synonyms",
-          "file": "questions/english-vocab/vocabulary/synonyms.json",
+          "file": "questions/english-vocab/synonyms/synonyms.json",
           "order": 1
-        },
+        }
+      ]
+    },
+    {
+      "chapterId": "antonyms",
+      "chapterName": "Antonyms",
+      "order": 2,
+      "categories": [
         {
           "categoryId": "antonyms",
           "categoryName": "Antonyms",
-          "file": "questions/english-vocab/vocabulary/antonyms.json",
-          "order": 2
-        },
+          "file": "questions/english-vocab/antonyms/antonyms.json",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "chapterId": "idioms",
+      "chapterName": "Idioms",
+      "order": 3,
+      "categories": [
         {
           "categoryId": "idioms",
           "categoryName": "Idioms",
-          "file": "questions/english-vocab/vocabulary/idioms.json",
-          "order": 3
-        },
+          "file": "questions/english-vocab/idioms/idioms.json",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "chapterId": "one-word-substitution",
+      "chapterName": "One Word Substitution",
+      "order": 4,
+      "categories": [
         {
           "categoryId": "one-word-substitution",
           "categoryName": "One Word Substitution",
-          "file": "questions/english-vocab/vocabulary/one-word-substitution.json",
-          "order": 4
-        },
+          "file": "questions/english-vocab/one-word-substitution/one-word-substitution.json",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "chapterId": "spelling",
+      "chapterName": "Spelling",
+      "order": 5,
+      "categories": [
         {
           "categoryId": "spelling",
           "categoryName": "Spelling",
-          "file": "questions/english-vocab/vocabulary/spelling.json",
-          "order": 5
+          "file": "questions/english-vocab/spelling/spelling.json",
+          "order": 1
         }
       ]
     }
