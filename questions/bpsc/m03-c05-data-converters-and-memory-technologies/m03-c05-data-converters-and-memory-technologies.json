@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "M03_C05_Q01",
+    "question": "Which internal logic block forms the core of a Successive Approximation Register (SAR) ADC to perform a binary search across voltage levels?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A bank of 2^n parallel operational-amplifier comparators"
+      },
+      {
+        "id": "B",
+        "text": "An analog integrator and a dual-slope ramp capacitor"
+      },
+      {
+        "id": "C",
+        "text": "A Digital-to-Analog Converter (DAC) and a voltage comparator"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Successive Approximation ADC uses a DAC and comparator inside a feedback loop to test bits from MSB to LSB via binary search.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q02",
+    "question": "How many clock cycles are required by an n-bit Successive Approximation ADC to complete one analog-to-digital conversion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n clock cycles (one per bit)"
+      },
+      {
+        "id": "B",
+        "text": "2^n clock cycles"
+      },
+      {
+        "id": "C",
+        "text": "1 clock cycle regardless of resolution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An n-bit SAR ADC tests one bit per clock pulse from MSB to LSB, requiring exactly n clock cycles per conversion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q03",
+    "question": "What is the resolution (step size) of an 8-bit Analog-to-Digital Converter operating with a full-scale reference voltage V_ref = 5.10 V?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 mV"
+      },
+      {
+        "id": "B",
+        "text": "20 mV"
+      },
+      {
+        "id": "C",
+        "text": "40 mV"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Resolution = V_ref / (2^n - 1) = 5.10 V / (2^8 - 1) = 5.10 / 255 = 0.02 V = 20 mV.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q04",
+    "question": "Which ADC architecture is the fastest among all analog-to-digital converters because it converts an analog voltage in a single clock cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dual-Slope Integrating ADC"
+      },
+      {
+        "id": "B",
+        "text": "Flash (Parallel Comparator) ADC"
+      },
+      {
+        "id": "C",
+        "text": "Successive Approximation ADC"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Flash ADC uses 2^n - 1 comparators simultaneously to produce the digital output in a single step, making it the fastest ADC.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q05",
+    "question": "According to the Nyquist-Shannon Sampling Theorem, what is the minimum sampling frequency (f_s) needed to reconstruct a band-limited analog signal of maximum frequency f_max?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exactly equal to the maximum signal frequency (f_s = f_max)"
+      },
+      {
+        "id": "B",
+        "text": "Equal to half the maximum signal frequency (f_s = 0.5 * f_max)"
+      },
+      {
+        "id": "C",
+        "text": "At least twice the maximum signal frequency (f_s >= 2 * f_max)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "To prevent aliasing, the Nyquist sampling rate must be at least 2 * f_max.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q06",
+    "question": "What is the primary role of a 'Sample-and-Hold (S/H)' circuit placed ahead of a Successive Approximation ADC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Keeps the analog input voltage constant during the n-cycle conversion"
+      },
+      {
+        "id": "B",
+        "text": "Amplifies low-level digital outputs into high-voltage AC signals"
+      },
+      {
+        "id": "C",
+        "text": "Removes quantization error completely from finite-bit conversions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because an SAR ADC takes n clock cycles to test bits sequentially, a Sample-and-Hold circuit freezes the analog voltage so it does not drift mid-conversion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q07",
+    "question": "Which ADC type offers the highest noise immunity and accuracy (widely used in digital multimeters) at the expense of slower conversion speed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flash Parallel ADC"
+      },
+      {
+        "id": "B",
+        "text": "Dual-Slope Integrating ADC"
+      },
+      {
+        "id": "C",
+        "text": "Successive Approximation ADC"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Dual-Slope ADCs integrate the input signal over a fixed period, averaging out high-frequency power-line noise.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q08",
+    "question": "What is 'Quantization Error' in an Analog-to-Digital Converter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Timing jitter caused by unstable crystal oscillator frequencies"
+      },
+      {
+        "id": "B",
+        "text": "Unavoidable rounding difference between continuous analog input and nearest discrete step"
+      },
+      {
+        "id": "C",
+        "text": "Short-circuit current generated when all input pins are grounded"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Quantization error arises from mapping a continuous range of analog voltages onto a finite set of 2^n discrete digital levels (bounded by ±0.5 LSB).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q09",
+    "question": "In an 8-bit Successive Approximation ADC, which bit is tested first during the initial clock pulse?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Middle Parity Bit (D_4)"
+      },
+      {
+        "id": "B",
+        "text": "Least Significant Bit (LSB / D_0)"
+      },
+      {
+        "id": "C",
+        "text": "Most Significant Bit (MSB / D_7)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The SAR sets the MSB (D_7 = 1, representing V_ref/2) first and compares it against V_in before moving down toward the LSB.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q10",
+    "question": "What is the major hardware advantage of an 'R/2R Ladder DAC' over a 'Binary-Weighted Resistor DAC'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It requires only two resistor values (R and 2R) regardless of bit resolution"
+      },
+      {
+        "id": "B",
+        "text": "It eliminates the need for an operational amplifier or reference voltage"
+      },
+      {
+        "id": "C",
+        "text": "It operates without any electronic switches or digital input lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An R/2R ladder network uses only two resistor values (R and 2R) for any number of bits, avoiding the wide precision resistor ratios (R, 2R, 4R, ..., 2^(n-1)R) required in binary-weighted DACs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q11",
+    "question": "In an n-bit R/2R Ladder DAC, what is the equivalent Thevenin resistance looking back into the ladder network from the output node (with digital inputs grounded)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equal to n * R"
+      },
+      {
+        "id": "B",
+        "text": "Equal to 2R"
+      },
+      {
+        "id": "C",
+        "text": "Equal to R"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By repeated series-parallel reduction of R and 2R branches, the equivalent resistance looking into any stage of an R/2R ladder is always R.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q12",
+    "question": "For a 4-bit DAC with a full-scale output voltage of 15 V, what is the analog output voltage corresponding to the digital input 1010?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 V"
+      },
+      {
+        "id": "B",
+        "text": "10 V"
+      },
+      {
+        "id": "C",
+        "text": "5 V"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Step size = 15 V / (2^4 - 1) = 15 / 15 = 1 V per step. Binary 1010 equals decimal 10, so V_out = 10 * 1 V = 10 V.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q13",
+    "question": "How many total resistors are required to construct an n-bit R/2R Ladder network (excluding the op-amp feedback resistor)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^n resistors"
+      },
+      {
+        "id": "B",
+        "text": "2n resistors"
+      },
+      {
+        "id": "C",
+        "text": "n resistors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each bit stage of an R/2R ladder uses one series resistor (R) and one shunt resistor (2R), requiring 2n resistors (plus one terminating 2R resistor in voltage-mode ladders).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q14",
+    "question": "What is the percentage resolution of a 10-bit Digital-to-Analog Converter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Approximately 0.195% (1 / 511)"
+      },
+      {
+        "id": "B",
+        "text": "Approximately 0.392% (1 / 255)"
+      },
+      {
+        "id": "C",
+        "text": "Approximately 0.098% (1 / 1023)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Percentage resolution = [1 / (2^n - 1)] * 100% = (1 / 1023) * 100% ≈ 0.0977%.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q15",
+    "question": "What does 'Monotonicity' mean as a performance specification of a Digital-to-Analog Converter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The analog output remains strictly constant for all binary inputs"
+      },
+      {
+        "id": "B",
+        "text": "The analog output never decreases as the binary input code increases"
+      },
+      {
+        "id": "C",
+        "text": "The DAC consumes zero static power across all temperature ranges"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A DAC is monotonic if every incremental +1 step in the binary input produces either an increase or zero change—never a drop—in the analog output voltage.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q16",
+    "question": "In a 4-bit Binary-Weighted Resistor DAC, if the MSB resistor has value R, what resistor value is required for the LSB branch?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8R"
+      },
+      {
+        "id": "B",
+        "text": "16R"
+      },
+      {
+        "id": "C",
+        "text": "4R"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For an n-bit binary-weighted DAC, resistor values scale as R, 2R, 4R, ..., 2^(n-1)R; for n = 4, the LSB resistor is 2^3 R = 8R.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q17",
+    "question": "What does 'Settling Time' of a DAC measure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maximum shelf life of the semiconductor wafer before packaging"
+      },
+      {
+        "id": "B",
+        "text": "Time required for analog output to stabilize within ±0.5 LSB after a code change"
+      },
+      {
+        "id": "C",
+        "text": "Time required for the ADC comparator to reset between two samples"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Settling time is the interval from a digital input transition until the DAC's analog output enters and remains within a specified error band (typically ±1/2 LSB) of its final value.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q18",
+    "question": "How many address lines and data lines are present in a semiconductor memory chip organized as 16K x 8?",
+    "options": [
+      {
+        "id": "A",
+        "text": "14 address lines and 8 data lines"
+      },
+      {
+        "id": "B",
+        "text": "12 address lines and 16 data lines"
+      },
+      {
+        "id": "C",
+        "text": "16 address lines and 8 data lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "16K = 16 * 1024 = 2^4 * 2^10 = 2^14 locations (requiring 14 address lines), and each location stores 8 bits (requiring 8 data lines).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q19",
+    "question": "How many 2K x 8 RAM chips are required to construct a 16K x 16 memory system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 chips"
+      },
+      {
+        "id": "B",
+        "text": "4 chips"
+      },
+      {
+        "id": "C",
+        "text": "16 chips"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Address expansion factor = 16K / 2K = 8 rows; word-width expansion factor = 16 / 8 = 2 columns. Total chips = 8 * 2 = 16 chips.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q20",
+    "question": "What is the fundamental storage element inside a Static RAM (SRAM) cell versus a Dynamic RAM (DRAM) cell?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capacitor in SRAM; magnetic core in DRAM"
+      },
+      {
+        "id": "B",
+        "text": "Flip-flop (6 transistors) in SRAM; tiny capacitor and 1 transistor in DRAM"
+      },
+      {
+        "id": "C",
+        "text": "Fusible nichrome link in SRAM; optical laser pit in DRAM"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "SRAM stores each bit in a bistable cross-coupled flip-flop (typically 6T), whereas DRAM stores each bit as electrical charge on a microscopic capacitor (1T-1C).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q21",
+    "question": "Why does Dynamic RAM (DRAM) require periodic 'Refresh' cycles every few milliseconds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reading a ROM location permanently erases its stored bit"
+      },
+      {
+        "id": "B",
+        "text": "SRAM flip-flops lose their state whenever the clock stops"
+      },
+      {
+        "id": "C",
+        "text": "Charge stored on the cell capacitor gradually leaks away over time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Because DRAM capacitors slowly discharge through leakage currents, a refresh controller must periodically read and rewrite each row to preserve data.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q22",
+    "question": "Which statement accurately compares Static RAM (SRAM) and Dynamic RAM (DRAM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SRAM is faster and needs no refreshing, whereas DRAM has higher density and lower cost per bit"
+      },
+      {
+        "id": "B",
+        "text": "Both SRAM and DRAM are non-volatile memories that retain data without power"
+      },
+      {
+        "id": "C",
+        "text": "DRAM is faster and needs no refreshing, whereas SRAM has higher density and lower cost per bit"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "SRAM offers faster access times and needs no refresh (ideal for CPU cache), whereas DRAM packs far more bits per chip at lower cost (ideal for main memory).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q23",
+    "question": "Why is a Read-Only Memory (ROM) functionally equivalent to a combinational logic circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ROM requires periodic clock pulses to refresh its stored truth table"
+      },
+      {
+        "id": "B",
+        "text": "ROM cells contain edge-triggered J-K flip-flops with asynchronous preset pins"
+      },
+      {
+        "id": "C",
+        "text": "Each n-bit address input maps fixedly to a stored m-bit output word without state feedback"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A 2^n x m ROM consists of an n-to-2^n address decoder followed by programmable OR gates, directly implementing m combinational Boolean functions of n variables.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q24",
+    "question": "What is the primary purpose of the 'Chip Select (CS)' and 'Output Enable (OE)' control pins on a memory IC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supply +5 V DC power and ground reference to internal decoders"
+      },
+      {
+        "id": "B",
+        "text": "Activate the specific memory chip and control tri-state data bus drivers"
+      },
+      {
+        "id": "C",
+        "text": "Generate periodic refresh pulses for dynamic capacitor cells"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Chip Select (CS) enables the target memory chip during address decoding, while Output Enable (OE) connects the chip's data buffers onto the shared data bus during a read operation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q25",
+    "question": "Which memory technology is 'Non-Volatile' (retains stored contents even when electrical power is switched off)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mask ROM"
+      },
+      {
+        "id": "B",
+        "text": "EPROM and EEPROM"
+      },
+      {
+        "id": "C",
+        "text": "Flash Memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Mask ROM, EPROM/EEPROM, and Flash memory—are non-volatile, whereas SRAM and DRAM are volatile.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q26",
+    "question": "In DRAM chips, how are address pins reduced by half compared to SRAM chips of the same capacity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By storing 4 bits inside every single analog voltage level"
+      },
+      {
+        "id": "B",
+        "text": "By eliminating the need for column decoders inside the memory array"
+      },
+      {
+        "id": "C",
+        "text": "By multiplexing row and column addresses onto the same pins using RAS and CAS strobes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "DRAM chips multiplex the row address and column address sequentially over the same physical pins using Row Address Strobe (RAS) and Column Address Strobe (CAS) signals.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q27",
+    "question": "What happens during a 'Destructive Readout' in a DRAM cell?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reading permanently blows the internal polysilicon fuse of the cell"
+      },
+      {
+        "id": "B",
+        "text": "Reading inverts all stored bits from logic 1 to logic 0"
+      },
+      {
+        "id": "C",
+        "text": "Reading discharges the cell capacitor, requiring immediate automatic rewrite"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Sensing the tiny charge on a DRAM capacitor drains it, so the sense amplifier immediately rewrites (restores) the data back into the cell after reading.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q28",
+    "question": "What is the key characteristic of a 'PROM (Programmable Read-Only Memory)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It can be programmed only once by the user by blowing internal fusible links"
+      },
+      {
+        "id": "B",
+        "text": "It can be erased repeatedly using ultraviolet light through a quartz window"
+      },
+      {
+        "id": "C",
+        "text": "It can be erased and rewritten byte-by-byte using electrical pulses"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A PROM (One-Time Programmable ROM) is manufactured with all fuses intact and can be permanently programmed once using a PROM programmer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q29",
+    "question": "How are the stored contents of an 'EPROM (Erasable Programmable ROM)' erased before reprogramming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By applying an electrical erase pulse to individual byte addresses"
+      },
+      {
+        "id": "B",
+        "text": "By exposing the chip's quartz window to strong Ultraviolet (UV) light"
+      },
+      {
+        "id": "C",
+        "text": "By heating the silicon package above its melting threshold"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An EPROM chip features a transparent quartz window; exposing it to UV light for 15–20 minutes discharges all floating-gate transistors back to 1s simultaneously.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q30",
+    "question": "What is the primary advantage of 'EEPROM (Electrically Erasable PROM)' over UV-EPROM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It stores data using mechanical relays instead of semiconductor gates"
+      },
+      {
+        "id": "B",
+        "text": "It is completely immune to any electrical write-cycle wear-out limits"
+      },
+      {
+        "id": "C",
+        "text": "It can be erased and reprogrammed electrically in-circuit without removing the chip"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "EEPROM eliminates the UV quartz window and allows selective byte-level electrical erasure and reprogramming directly on the circuit board.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q31",
+    "question": "What does 'EAROM' stand for in programmable semiconductor memory technologies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enhanced Asynchronous Register-Output Memory"
+      },
+      {
+        "id": "B",
+        "text": "Electrically Alterable Read-Only Memory"
+      },
+      {
+        "id": "C",
+        "text": "External Addressable Random-Only Memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "EAROM stands for Electrically Alterable Read-Only Memory, a non-volatile memory whose individual words/bytes can be modified electrically (an early precursor to modern EEPROM).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q32",
+    "question": "How does 'Flash Memory' differ structurally and operationally from traditional byte-alterable EEPROM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flash requires an external UV lamp to erase individual memory bytes"
+      },
+      {
+        "id": "B",
+        "text": "Flash erases large blocks/sectors at once, achieving higher density and faster write speeds"
+      },
+      {
+        "id": "C",
+        "text": "Flash loses all stored data immediately whenever power is disconnected"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Flash memory is a high-density variant of EEPROM that erases data in multi-kilobyte blocks/pages rather than single bytes, making it faster and cheaper for mass storage.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q33",
+    "question": "In Programmable Logic Devices (PLDs), how do PROM, PAL, and PLA differ in terms of programmable AND and OR arrays?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PROM has both programmable; PAL has fixed AND & programmable OR; PLA has fixed OR only"
+      },
+      {
+        "id": "B",
+        "text": "PROM has fixed AND & programmable OR; PAL has programmable AND & fixed OR; PLA has both programmable"
+      },
+      {
+        "id": "C",
+        "text": "All three devices have fixed AND arrays and fixed OR arrays"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "PROM = Fixed AND + Programmable OR; PAL (Programmable Array Logic) = Programmable AND + Fixed OR; PLA (Programmable Logic Array) = Programmable AND + Programmable OR.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q34",
+    "question": "Which physical transistor structure is used inside EPROM, EEPROM, and Flash memory cells to trap electrical charge without power?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unijunction Transistor (UJT)"
+      },
+      {
+        "id": "B",
+        "text": "Bipolar Junction Transistor (BJT)"
+      },
+      {
+        "id": "C",
+        "text": "Floating-Gate MOSFET (FAMOS)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Floating-gate MOSFETs store electrons on an electrically isolated polysilicon gate surrounded by oxide, retaining threshold voltage shifts for decades without power.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C05_Q35",
+    "question": "Where are non-volatile programmable memories such as EEPROM and Flash ROM most commonly utilized in a personal computer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acting as high-speed GPU frame buffers"
+      },
+      {
+        "id": "B",
+        "text": "Storing BIOS/UEFI firmware and CMOS configuration settings"
+      },
+      {
+        "id": "C",
+        "text": "Serving as CPU Level-1 instruction and data registers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Non-volatile Flash ROM/EEPROM stores the system BIOS/UEFI boot firmware and persistent hardware configuration settings.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

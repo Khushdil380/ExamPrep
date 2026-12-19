@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "M01_C02_Q01",
+    "question": "Which fundamental property of an algorithm guarantees that it must terminate after executing a finite number of steps?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Finiteness"
+      },
+      {
+        "id": "B",
+        "text": "Definiteness"
+      },
+      {
+        "id": "C",
+        "text": "Effectiveness"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Finiteness requires that an algorithm must always terminate after a finite number of steps for all valid inputs, whereas Definiteness requires every step to be clear and unambiguous.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q02",
+    "question": "In algorithmic theory, what does the property of 'Definiteness' strictly require for every instruction in an algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Each step must produce at least one output"
+      },
+      {
+        "id": "B",
+        "text": "Each step must be clear and unambiguous"
+      },
+      {
+        "id": "C",
+        "text": "Each step must execute in constant time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Definiteness means every instruction in an algorithm must be precisely defined with a single exact meaning so there is no ambiguity during execution.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q03",
+    "question": "Which of the following statements regarding inputs and outputs of a valid algorithm is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An algorithm can have zero or more inputs"
+      },
+      {
+        "id": "B",
+        "text": "An algorithm must produce at least one output"
+      },
+      {
+        "id": "C",
+        "text": "An algorithm must accept at least two inputs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Both A and B are standard properties of an algorithm (as defined by Donald Knuth and NCERT): an algorithm takes zero or more externally supplied inputs and must produce at least one output.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q04",
+    "question": "What does the 'Effectiveness' characteristic of an algorithm imply about its constituent operations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Operations must use minimum memory space"
+      },
+      {
+        "id": "B",
+        "text": "Operations must avoid conditional branching"
+      },
+      {
+        "id": "C",
+        "text": "Operations must be basic and executable"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Effectiveness means every operation in an algorithm must be sufficiently basic and feasible so that it can, in principle, be carried out accurately in a finite amount of time using pencil and paper.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q05",
+    "question": "In NCERT problem-solving methodology, which symbol in a standard flowchart is used to represent a decision-making or branching condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parallelogram"
+      },
+      {
+        "id": "B",
+        "text": "Diamond (Rhombus)"
+      },
+      {
+        "id": "C",
+        "text": "Rounded Rectangle"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In standard flowcharts, a Diamond (Rhombus) represents a decision/condition box, a Parallelogram represents Input/Output, a Rectangle represents a Process, and a Rounded Rectangle (Oval) represents Start/Stop.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q06",
+    "question": "What is the primary purpose of writing 'Pseudocode' during the algorithmic problem-solving phase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Generating directly executable machine code"
+      },
+      {
+        "id": "B",
+        "text": "Optimizing CPU hardware register allocation"
+      },
+      {
+        "id": "C",
+        "text": "Expressing logic independent of syntax rules"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Pseudocode is an informal, human-readable high-level description of an algorithm's logic that is independent of the strict syntax of any specific programming language.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q07",
+    "question": "Which pillar of computational and algorithmic thinking involves ignoring irrelevant details to focus only on essential features of a problem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pattern Recognition"
+      },
+      {
+        "id": "B",
+        "text": "Abstraction"
+      },
+      {
+        "id": "C",
+        "text": "Decomposition"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Abstraction filters out unnecessary implementation details so the problem solver can focus on the core model, while Decomposition breaks a problem into smaller parts and Pattern Recognition identifies similarities.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q08",
+    "question": "What is the correct sequence of steps in the standard problem-solving lifecycle as outlined in NCERT Computer Science?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analyze problem, Design algorithm, Code, Test"
+      },
+      {
+        "id": "B",
+        "text": "Design algorithm, Analyze problem, Test, Code"
+      },
+      {
+        "id": "C",
+        "text": "Code, Analyze problem, Design algorithm, Test"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "According to NCERT problem-solving methodology, the standard sequence is: (1) Analyzing the problem, (2) Developing/Designing an algorithm, (3) Coding, and (4) Testing and Debugging.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q09",
+    "question": "How does the 'Top-Down Design' approach solve a complex computational problem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By building low-level modules before main logic"
+      },
+      {
+        "id": "B",
+        "text": "By breaking main problem into smaller sub-problems"
+      },
+      {
+        "id": "C",
+        "text": "By combining unrelated functions into one block"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Top-Down Design starts with the overall main problem at the highest level and repeatedly decomposes it into smaller, manageable, and well-defined sub-problems (modules).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q10",
+    "question": "Which programming paradigm is most naturally aligned with Top-Down Design and functional decomposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Object-Oriented Programming"
+      },
+      {
+        "id": "B",
+        "text": "Logic Declarative Programming"
+      },
+      {
+        "id": "C",
+        "text": "Procedural Structured Programming"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Procedural structured programming (such as C) relies heavily on Top-Down Design, breaking a program into a hierarchy of functions/procedures, whereas OOP primarily follows a Bottom-Up design approach.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q11",
+    "question": "What is a major software engineering benefit of decomposing a large problem into independent sub-problems (modularization)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simplifies debugging and unit testing"
+      },
+      {
+        "id": "B",
+        "text": "Enables code reuse across modules"
+      },
+      {
+        "id": "C",
+        "text": "Allows parallel team development"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements (A, B, and C) are direct benefits of problem decomposition and modular design: smaller independent modules are easier to test/debug, reusable, and can be developed concurrently.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q12",
+    "question": "In a hierarchical structure chart created during Top-Down Design, what does the root node at the top level represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The lowest-level utility subroutine"
+      },
+      {
+        "id": "B",
+        "text": "The complete overall system task"
+      },
+      {
+        "id": "C",
+        "text": "The database storage schema layer"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a top-down structure chart, the single top-level root module represents the overall problem/main controller, which delegates specific subtasks to lower-level child modules.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q13",
+    "question": "During Top-Down testing of a partially decomposed program, what are temporary dummy routines used in place of unimplemented lower-level sub-modules called?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Drivers"
+      },
+      {
+        "id": "B",
+        "text": "Macros"
+      },
+      {
+        "id": "C",
+        "text": "Stubs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Top-Down design and testing, 'Stubs' act as temporary placeholder sub-modules called by a higher-level module, whereas 'Drivers' are used in Bottom-Up testing to call lower-level modules.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q14",
+    "question": "Which characteristic makes a decomposition of a problem into sub-problems well-structured and maintainable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High cohesion within each sub-module"
+      },
+      {
+        "id": "B",
+        "text": "Low coupling between separate sub-modules"
+      },
+      {
+        "id": "C",
+        "text": "High interdependency among all modules"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Both A and B are essential design principles for problem decomposition: high internal cohesion (each module does one focused task) and low coupling (minimal interdependence between modules).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q15",
+    "question": "How does 'Divide and Conquer' differ from general Top-Down problem decomposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sub-problems are smaller instances of same problem"
+      },
+      {
+        "id": "B",
+        "text": "Sub-problems are always solved iteratively only"
+      },
+      {
+        "id": "C",
+        "text": "Sub-problems never require combining results"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "While general top-down decomposition breaks a task into distinct functional sub-tasks (e.g., input, process, output), Divide and Conquer splits a problem into smaller self-similar instances of the exact same problem and combines their solutions.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q16",
+    "question": "Who formally introduced and popularized the 'Stepwise Refinement' methodology for systematic program development?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dennis Ritchie"
+      },
+      {
+        "id": "B",
+        "text": "Niklaus Wirth"
+      },
+      {
+        "id": "C",
+        "text": "Bjarne Stroustrup"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Computer scientist Niklaus Wirth formally introduced the Stepwise Refinement methodology in his classic 1971 paper 'Program Development by Stepwise Refinement'.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q17",
+    "question": "What is the core process followed in the Stepwise Refinement methodology when developing an algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Writing machine code before designing logic"
+      },
+      {
+        "id": "B",
+        "text": "Removing all loops from an existing program"
+      },
+      {
+        "id": "C",
+        "text": "Expanding abstract steps into detailed instructions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Stepwise refinement begins with a high-level, abstract specification of what the program must do and iteratively refines each abstract statement into more concrete, detailed algorithmic steps until executable code is reached.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q18",
+    "question": "According to structured programming and stepwise refinement principles (Bohm-Jacopini theorem), any algorithm can be constructed using which three fundamental control structures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sequence, Selection, and Iteration"
+      },
+      {
+        "id": "B",
+        "text": "Recursion, Branching, and Jump (GOTO)"
+      },
+      {
+        "id": "C",
+        "text": "Input, Compilation, and Execution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The structured program theorem states that every computable function/algorithm can be refined using only three basic control constructs: Sequence (linear steps), Selection (if-else/switch), and Iteration (loops).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q19",
+    "question": "When should language-specific syntax and low-level data structure implementation details be finalized during Stepwise Refinement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the very first initial design draft"
+      },
+      {
+        "id": "B",
+        "text": "Deferred until the final refinement stages"
+      },
+      {
+        "id": "C",
+        "text": "Before understanding the problem statement"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A key principle of Niklaus Wirth's stepwise refinement is deferring low-level representation and language-specific syntax decisions as late as possible so early stages remain clean and abstract.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q20",
+    "question": "In Stepwise Refinement, when has the refinement process reached its completion point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the algorithm contains exactly three steps"
+      },
+      {
+        "id": "B",
+        "text": "When all variables are declared as global constants"
+      },
+      {
+        "id": "C",
+        "text": "When every step maps directly to code constructs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Refinement stops when every high-level abstract operation has been broken down into primitive instructions that directly correspond to statements in the target programming language.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q21",
+    "question": "Which statement accurately describes 'Dry Run' (Trace Table verification) during Stepwise Refinement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It manually tracks variable states step-by-step"
+      },
+      {
+        "id": "B",
+        "text": "It detects boundary and off-by-one logic errors"
+      },
+      {
+        "id": "C",
+        "text": "It requires compiling code into binary format"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Statements A and B are both true: a dry run manually traces variable values on paper using sample test inputs before coding to catch logical and boundary errors early.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q22",
+    "question": "In formal mathematical specification of an algorithm, what do a 'Precondition' and a 'Postcondition' respectively define?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Valid input state and guaranteed output state"
+      },
+      {
+        "id": "B",
+        "text": "Compiler version and runtime memory limit"
+      },
+      {
+        "id": "C",
+        "text": "Loop counter initial value and step size"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Precondition specifies what must be true about the inputs before the algorithm executes, while a Postcondition specifies what the algorithm guarantees will be true about the outputs upon termination.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q23",
+    "question": "What is a 'Loop Invariant' when proving the correctness of an iterative mathematical algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A variable whose value never changes in memory"
+      },
+      {
+        "id": "B",
+        "text": "A condition true before and after each iteration"
+      },
+      {
+        "id": "C",
+        "text": "A loop that executes infinitely without halting"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Loop Invariant is a logical predicate that holds true before the first iteration, remains true after every iteration of the loop, and helps prove the postcondition upon loop termination.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q24",
+    "question": "In Euclid's mathematical algorithm for computing the Greatest Common Divisor (GCD) of two positive integers a and b (with a > b), which recurrence relation is used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GCD(a, b) = GCD(a, a + b)"
+      },
+      {
+        "id": "B",
+        "text": "GCD(a, b) = GCD(a mod b, a * b)"
+      },
+      {
+        "id": "C",
+        "text": "GCD(a, b) = GCD(b, a mod b)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Euclid's algorithm uses the mathematical identity GCD(a, b) = GCD(b, a mod b) repeatedly until the remainder becomes zero, at which point the non-zero divisor is the GCD.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q25",
+    "question": "To test whether a given integer N (N > 1) is a prime number, up to what upper bound is it mathematically sufficient to check for divisors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Square root of N"
+      },
+      {
+        "id": "B",
+        "text": "Half of N (N / 2)"
+      },
+      {
+        "id": "C",
+        "text": "Logarithm of N (log2 N)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If a composite number N has a factor greater than sqrt(N), its corresponding co-factor must be less than sqrt(N). Hence, checking divisibility only up to floor(sqrt(N)) is mathematically sufficient.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q26",
+    "question": "How does Horner's Rule optimize the algorithmic evaluation of a polynomial of degree n?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates all addition operations completely"
+      },
+      {
+        "id": "B",
+        "text": "Reduces multiplications from O(n^2) to O(n)"
+      },
+      {
+        "id": "C",
+        "text": "Evaluates polynomial without reading coefficients"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Horner's rule rewrites a_n*x^n + ... + a_0 as ((...((a_n*x + a_{n-1})*x + ...)*x + a_0), evaluating a degree-n polynomial using at most n multiplications and n additions (O(n)).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q27",
+    "question": "In iterative numerical algorithms (such as Newton-Raphson square root approximation), what serves as the standard mathematical termination condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iteration variable equals negative infinity"
+      },
+      {
+        "id": "B",
+        "text": "Output value becomes an exact integer only"
+      },
+      {
+        "id": "C",
+        "text": "Absolute error falls below tolerance epsilon"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Because floating-point approximations rarely hit exact mathematical equality, iterative numerical algorithms terminate when |x_{k+1} - x_k| < epsilon (a predefined error tolerance threshold).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q28",
+    "question": "Which mathematical algorithm efficiently finds all prime numbers up to a given limit N by iteratively marking multiples of each prime starting from 2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Euclid's Division Lemma"
+      },
+      {
+        "id": "B",
+        "text": "Newton-Raphson Method"
+      },
+      {
+        "id": "C",
+        "text": "Gaussian Elimination"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "The algorithm is the 'Sieve of Eratosthenes', which is not listed among A, B, or C; hence Option E (None of the above) is correct.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q29",
+    "question": "Which two essential components must every valid recursive algorithm possess to solve a problem with inductive characterization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A base case and a recursive step"
+      },
+      {
+        "id": "B",
+        "text": "A global array and a while loop"
+      },
+      {
+        "id": "C",
+        "text": "Two pointers and a static counter"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Analogous to mathematical induction (base case + inductive step), every recursive algorithm requires a terminating Base Case and a Recursive Step that reduces the problem toward the base case.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q30",
+    "question": "What runtime error typically occurs if a recursive function lacks a reachable base case or fails to progress toward it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Syntax Compilation Error"
+      },
+      {
+        "id": "B",
+        "text": "Stack Overflow"
+      },
+      {
+        "id": "C",
+        "text": "Linker Symbol Error"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each recursive call pushes a new activation record (stack frame) onto the call stack. Without a reachable base case, infinite recursion exhausts stack memory, causing a Stack Overflow.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q31",
+    "question": "Which data structure is implicitly used by the system runtime environment to manage active recursive function calls?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Queue (FIFO)"
+      },
+      {
+        "id": "B",
+        "text": "Priority Heap"
+      },
+      {
+        "id": "C",
+        "text": "Circular Linked List"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "The system Call Stack (a LIFO Stack) manages active recursive function calls. Since Stack is not listed among A, B, or C, Option E (None of the above) is correct.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q32",
+    "question": "For the classic Tower of Hanoi problem with n disks, what is the minimum number of disk moves required by its recursive solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^n + 1"
+      },
+      {
+        "id": "B",
+        "text": "n^2 - 1"
+      },
+      {
+        "id": "C",
+        "text": "2^n - 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The recurrence relation for Tower of Hanoi is T(n) = 2T(n-1) + 1 with T(1) = 1, which solves to exactly 2^n - 1 moves.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q33",
+    "question": "When is a recursive function classified as 'Tail Recursive'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recursive call occurs inside a nested loop"
+      },
+      {
+        "id": "B",
+        "text": "Recursive call is the very last operation"
+      },
+      {
+        "id": "C",
+        "text": "Recursive call has no base condition defined"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In Tail Recursion, the recursive call is the final action performed by the function with no pending computation left after the call returns, allowing compilers to optimize it into a loop.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q34",
+    "question": "Why does the naive recursive implementation of the n-th Fibonacci number F(n) = F(n-1) + F(n-2) exhibit exponential O(2^n) time complexity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It lacks a valid base case for n = 0 and n = 1"
+      },
+      {
+        "id": "B",
+        "text": "It uses dynamic heap allocation at every step"
+      },
+      {
+        "id": "C",
+        "text": "It recomputes overlapping sub-problems repeatedly"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Naive Fibonacci recursion forms a binary recursion tree that repeatedly solves the exact same smaller sub-problems (overlapping sub-problems), leading to exponential time complexity.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C02_Q35",
+    "question": "How does Recursion generally compare with Iteration in terms of execution efficiency and code structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recursion uses more stack memory overhead"
+      },
+      {
+        "id": "B",
+        "text": "Iteration avoids repeated function call overhead"
+      },
+      {
+        "id": "C",
+        "text": "Recursion gives cleaner code for inductive trees"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements (A, B, and C) are accurate: recursion incurs extra call-stack memory and function-call overhead compared to iteration, but provides much cleaner, natural solutions for inductively defined structures like trees and graphs.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  }
+]

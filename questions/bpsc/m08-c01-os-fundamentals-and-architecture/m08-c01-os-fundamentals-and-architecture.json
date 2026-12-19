@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "M08_C01_Q01",
+    "question": "What are the two primary roles of an Operating System in a computer system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hardware circuit fabricator and compiler syntax analyzer"
+      },
+      {
+        "id": "B",
+        "text": "Network packet router and relational database query parser"
+      },
+      {
+        "id": "C",
+        "text": "Extended machine (resource abstraction) and resource manager"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An OS acts as an Extended Machine (abstracting messy hardware into clean interfaces) and as a Resource Manager (allocating CPU, memory, and I/O).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q02",
+    "question": "Which core management functions are performed by a modern Operating System?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Process management and main memory management"
+      },
+      {
+        "id": "B",
+        "text": "File system management and I/O device management"
+      },
+      {
+        "id": "C",
+        "text": "Protection, security, and secondary storage management"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three groups—Process, Memory, File, I/O, Storage, and Security management—are core OS responsibilities.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q03",
+    "question": "What does 'Resource Abstraction' mean in Operating System design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Removing all physical RAM modules and running programs exclusively on magnetic tape"
+      },
+      {
+        "id": "B",
+        "text": "Hiding low-level hardware complexity behind clean software interfaces like files and sockets"
+      },
+      {
+        "id": "C",
+        "text": "Converting high-level Python scripts directly into analog voltage waveforms"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Resource abstraction turns raw disk sectors into files, raw CPU cycles into processes/threads, and raw network hardware into sockets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q04",
+    "question": "How do 'Time Multiplexing' and 'Space Multiplexing' differ in OS resource management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Time multiplexing applies only to monitors; space multiplexing applies only to keyboards"
+      },
+      {
+        "id": "B",
+        "text": "Time multiplexing shares a resource across turns; space multiplexing partitions capacity simultaneously"
+      },
+      {
+        "id": "C",
+        "text": "Time multiplexing divides RAM into fixed blocks; space multiplexing rotates CPU turns"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "CPU and printers are time-multiplexed (one user at a time in turns), while RAM and disks are space-multiplexed (divided among users concurrently).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q05",
+    "question": "How did early 'Batch Operating Systems' process user jobs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distributed threads across multiple cloud servers over high-speed fiber links"
+      },
+      {
+        "id": "B",
+        "text": "Grouped similar jobs together and executed them sequentially without user interaction"
+      },
+      {
+        "id": "C",
+        "text": "Switched CPU control between interactive terminals every 10 milliseconds"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Batch systems collected jobs on punch cards/tapes, batched similar jobs by operator, and ran them non-interactively.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q06",
+    "question": "What was the primary hardware limitation of early uniprogrammed 'Batch Systems'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Main memory was restricted strictly to read-only optical discs"
+      },
+      {
+        "id": "B",
+        "text": "Users could not submit more than one punch card per calendar week"
+      },
+      {
+        "id": "C",
+        "text": "CPU remained idle whenever a running job waited for slow I/O devices"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Because mechanical card readers and printers were much slower than the CPU, single-job batch execution left the CPU idle most of the time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q07",
+    "question": "What is the main objective of a 'Multiprogramming Operating System'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Provide instantaneous interactive keyboard feedback to every logged-in user"
+      },
+      {
+        "id": "B",
+        "text": "Maximize CPU utilization by keeping multiple jobs in memory and switching on I/O waits"
+      },
+      {
+        "id": "C",
+        "text": "Guarantee deterministic microsecond deadlines for industrial robot controllers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Multiprogramming holds several jobs in RAM simultaneously; when one blocks for I/O, the OS switches the CPU to another ready job.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q08",
+    "question": "How does a 'Time-Sharing (Multitasking) Operating System' extend Multiprogramming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates virtual memory paging and runs all programs in real physical mode"
+      },
+      {
+        "id": "B",
+        "text": "Switches CPU rapidly among jobs using short time slices for interactive response"
+      },
+      {
+        "id": "C",
+        "text": "Executes each job completely to termination before loading the next job"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Time-sharing uses preemptive timer interrupts (time quanta) so multiple interactive users/tasks share the CPU with low response time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q09",
+    "question": "What is the primary goal of Multiprogramming versus Time-Sharing Operating Systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Multiprogramming maximizes processor utilization; Time-sharing minimizes response time"
+      },
+      {
+        "id": "B",
+        "text": "Multiprogramming minimizes response time; Time-sharing maximizes disk fragmentation"
+      },
+      {
+        "id": "C",
+        "text": "Multiprogramming requires multiple CPUs; Time-sharing runs only on single-core chips"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Multiprogramming focuses on keeping the CPU busy (throughput), whereas Time-sharing focuses on fast interactive user responsiveness.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q10",
+    "question": "What defines a 'Real-Time Operating System (RTOS)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Correctness depends on both logical result and meeting strict timing deadlines"
+      },
+      {
+        "id": "B",
+        "text": "Throughput is maximized by delaying interactive jobs until overnight batch windows"
+      },
+      {
+        "id": "C",
+        "text": "All user applications run in kernel mode without memory protection boundaries"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An RTOS guarantees deterministic, bounded latency so critical tasks complete within rigid timing constraints.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q11",
+    "question": "How do 'Hard Real-Time Systems' and 'Soft Real-Time Systems' differ when a deadline is missed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hard RTOS runs only on desktop PCs; Soft RTOS runs only on nuclear reactors"
+      },
+      {
+        "id": "B",
+        "text": "Hard RTOS ignores task priorities; Soft RTOS enforces strict earliest-deadline preemption"
+      },
+      {
+        "id": "C",
+        "text": "Hard RTOS treats a missed deadline as total system failure; Soft RTOS degrades gracefully"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Missing a deadline in a Hard RTOS (pacemaker, flight control, airbag) is catastrophic, whereas in a Soft RTOS (video streaming, audio) it merely lowers quality.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q12",
+    "question": "Which of the following is an example of a 'Real-Time Operating System (RTOS)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "VxWorks and QNX"
+      },
+      {
+        "id": "B",
+        "text": "MS-DOS and CP/M"
+      },
+      {
+        "id": "C",
+        "text": "FreeRTOS and RTLinux"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "VxWorks, QNX, FreeRTOS, and RTLinux are RTOSs, whereas MS-DOS and CP/M are single-user non-real-time disk operating systems.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q13",
+    "question": "Why is standard 'Virtual Memory Demand Paging' typically avoided or locked in Hard Real-Time Systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Page faults introduce unpredictable secondary-storage delays violating timing guarantees"
+      },
+      {
+        "id": "B",
+        "text": "Demand paging cannot address more than 64 KB of physical SRAM"
+      },
+      {
+        "id": "C",
+        "text": "Hard real-time processors lack arithmetic logic units for address translation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Disk/flash page faults cause unbounded latency spikes incompatible with deterministic hard real-time deadlines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q14",
+    "question": "What is a 'Process Control System' in the context of Operating System classifications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A real-time system monitoring physical sensors and driving actuators in closed feedback loops"
+      },
+      {
+        "id": "B",
+        "text": "A web server hosting static HTML pages for remote browser clients"
+      },
+      {
+        "id": "C",
+        "text": "A batch payroll program sorting employee records on magnetic tape"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Process control systems (refineries, power plants, assembly lines) sample sensors continuously and adjust actuators within strict real-time bounds.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q15",
+    "question": "What was the primary design focus of early 'PC and Workstation Operating Systems' (such as MS-DOS, early Windows, and macOS)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "User convenience, responsiveness, and GUI usability rather than multi-user CPU utilization"
+      },
+      {
+        "id": "B",
+        "text": "Maximizing mainframe batch throughput across hundreds of remote card readers"
+      },
+      {
+        "id": "C",
+        "text": "Enforcing hard microsecond deadlines for industrial chemical reactors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Personal computer OSs prioritized single-user convenience and interactive responsiveness over mainframe-style resource utilization.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q16",
+    "question": "How do 'Symmetric Multiprocessing (SMP)' and 'Asymmetric Multiprocessing (AMP)' OS architectures differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SMP runs peer OS copies on all CPUs sharing memory; AMP assigns master-slave roles"
+      },
+      {
+        "id": "B",
+        "text": "SMP requires separate private disks per core; AMP shares a single L1 register file"
+      },
+      {
+        "id": "C",
+        "text": "SMP uses only one CPU core; AMP connects independent computers over the Internet"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In SMP, every processor runs identical OS kernel code as peers; in AMP, one master processor schedules tasks for slave processors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q17",
+    "question": "How does a 'Distributed Operating System' differ from a 'Network Operating System (NOS)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distributed OS forbids file sharing; NOS automatically migrates processes across cores"
+      },
+      {
+        "id": "B",
+        "text": "Distributed OS presents multiple autonomous nodes as one unified virtual system; NOS keeps nodes distinct"
+      },
+      {
+        "id": "C",
+        "text": "Distributed OS works only on a single motherboard; NOS requires quantum communication links"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Distributed OS provides single-system-image transparency across networked machines, whereas a NOS exposes separate machines requiring explicit remote login/file transfer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q18",
+    "question": "What is a 'Clustered System' in Operating System architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A virtual machine hypervisor running inside a web browser sandbox"
+      },
+      {
+        "id": "B",
+        "text": "A single microcontroller running an infinite polling loop without interrupts"
+      },
+      {
+        "id": "C",
+        "text": "Multiple independent systems linked via high-speed LAN sharing storage for high availability and HPC"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Clustered systems couple multiple nodes over a fast interconnect with shared storage to deliver high availability (failover) and parallel computing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q19",
+    "question": "What is an 'Embedded Operating System'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A mainframe OS managing thousands of concurrent timesharing terminals"
+      },
+      {
+        "id": "B",
+        "text": "A cloud hypervisor orchestrating ten thousand virtual containers"
+      },
+      {
+        "id": "C",
+        "text": "A compact, resource-constrained OS built into dedicated devices like routers, appliances, and cars"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Embedded OSs run on dedicated hardware with limited RAM/CPU/power and minimal or no user console.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q20",
+    "question": "Which of the following is NOT an Operating System?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Windows"
+      },
+      {
+        "id": "B",
+        "text": "Linux"
+      },
+      {
+        "id": "C",
+        "text": "Oracle"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Linux and Windows are Operating Systems, whereas Oracle is a Relational Database Management System (RDBMS).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q21",
+    "question": "What is 'Spooling' in Operating Systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Swapping inactive virtual memory pages into CPU Level-1 registers"
+      },
+      {
+        "id": "B",
+        "text": "Compiling C++ source files directly into bootable BIOS firmware"
+      },
+      {
+        "id": "C",
+        "text": "Buffering I/O jobs onto a high-speed disk so slow peripherals process them asynchronously"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Spooling (Simultaneous Peripheral Operations On-Line) uses disk as a buffer queue to overlap I/O of one job with CPU execution of another.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q22",
+    "question": "What is 'Degree of Multiprogramming'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The number of bits in a virtual memory page table entry"
+      },
+      {
+        "id": "B",
+        "text": "The total number of CPU cores soldered onto the system motherboard"
+      },
+      {
+        "id": "C",
+        "text": "The total number of active processes currently residing in main memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Degree of multiprogramming is the count of processes in memory, controlled primarily by the Long-Term (Job) Scheduler.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q23",
+    "question": "If each process spends fraction `p` of its time waiting for I/O and `n` processes reside in memory, what is the approximate CPU utilization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "p^n"
+      },
+      {
+        "id": "B",
+        "text": "1 - n * p"
+      },
+      {
+        "id": "C",
+        "text": "1 - p^n"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The probability that all n processes are simultaneously waiting for I/O is p^n, so CPU utilization is 1 - p^n.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q24",
+    "question": "What is 'Bootstrapping (Booting)' in an Operating System?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formatting all secondary hard drives whenever a user logs out"
+      },
+      {
+        "id": "B",
+        "text": "Loading a small firmware bootstrap loader from ROM/UEFI to initialize hardware and load the OS kernel"
+      },
+      {
+        "id": "C",
+        "text": "Compressing inactive user files into read-only ZIP archives"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "During power-on, firmware (BIOS/UEFI) runs POST and executes the bootstrap loader to load the OS kernel into RAM.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q25",
+    "question": "Which feature is an essential requirement of a 'Timesharing Operating System'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Virtual memory and preemptive CPU time-slicing"
+      },
+      {
+        "id": "B",
+        "text": "File protection and online disk storage"
+      },
+      {
+        "id": "C",
+        "text": "Interactive terminal I/O and process scheduling"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—preemptive time-slicing/scheduling, virtual memory, and interactive I/O with file protection—are essential to timesharing OSs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q26",
+    "question": "Why do modern processors provide at least two hardware execution modes: 'User Mode' and 'Kernel (Supervisor) Mode'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allow user applications to access hard disk sectors directly without drivers"
+      },
+      {
+        "id": "B",
+        "text": "Protect the OS kernel and hardware from errant or malicious user programs"
+      },
+      {
+        "id": "C",
+        "text": "Double the clock frequency of the Arithmetic Logic Unit during loops"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Dual-mode operation prevents user-mode code from executing privileged instructions or corrupting kernel memory.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q27",
+    "question": "How does the CPU hardware track whether it is currently executing in 'User Mode' or 'Kernel Mode'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using the most significant bit of the Program Counter register"
+      },
+      {
+        "id": "B",
+        "text": "Using a hidden text file stored inside the root directory"
+      },
+      {
+        "id": "C",
+        "text": "Using a hardware Mode Bit in the Processor Status Word (PSW) register"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A hardware Mode Bit (commonly 1 = User Mode, 0 = Kernel Mode) in the status register enforces privilege checks in hardware.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q28",
+    "question": "Which of the following are 'Privileged Instructions' executable ONLY in Kernel Mode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Halting the CPU and modifying base/limit memory protection registers"
+      },
+      {
+        "id": "B",
+        "text": "Enabling or disabling hardware interrupts and switching processor modes"
+      },
+      {
+        "id": "C",
+        "text": "Issuing direct I/O port commands and updating page table base registers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three pairs—halt/memory-protection, interrupt control/mode switch, and direct I/O/page-table updates—are privileged instructions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q29",
+    "question": "What happens when a user-mode program attempts to execute a privileged instruction directly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CPU automatically switches to Kernel Mode and executes the instruction silently"
+      },
+      {
+        "id": "B",
+        "text": "Hardware traps to the OS kernel as an illegal instruction exception and terminates the process"
+      },
+      {
+        "id": "C",
+        "text": "Instruction is ignored as a NOP without notifying the operating system"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The hardware raises a protection trap/exception, transferring control to the OS kernel to abort the offending process.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q30",
+    "question": "In x86 processor protection rings (Ring 0 to Ring 3), which rings are standardly used by the OS Kernel and User Applications respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ring 1 for OS Kernel and Ring 2 for User Applications"
+      },
+      {
+        "id": "B",
+        "text": "Ring 0 for OS Kernel and Ring 3 for User Applications"
+      },
+      {
+        "id": "C",
+        "text": "Ring 3 for OS Kernel and Ring 0 for User Applications"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Ring 0 has highest hardware privilege (used by the OS kernel), while Ring 3 is the least privileged ring (used by user-space programs).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q31",
+    "question": "What is the 'Kernel' of an Operating System?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The external C++ compiler suite installed by application developers"
+      },
+      {
+        "id": "B",
+        "text": "The core central program of the OS that remains resident in memory and manages hardware"
+      },
+      {
+        "id": "C",
+        "text": "The graphical desktop wallpaper and file explorer window manager"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The kernel is the core component loaded at boot that stays resident in RAM to handle CPU scheduling, memory, interrupts, and system calls.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q32",
+    "question": "How do 'Monolithic Kernels' and 'Microkernels' differ in architectural design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monolithic uses message passing for every call; Microkernel forbids all inter-process communication"
+      },
+      {
+        "id": "B",
+        "text": "Monolithic runs all services in user space; Microkernel runs everything inside BIOS ROM"
+      },
+      {
+        "id": "C",
+        "text": "Monolithic runs all OS services in kernel space; Microkernel runs minimal core in kernel and services in user space"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Monolithic kernels (Linux, traditional Unix) put scheduling, VFS, drivers, and networking in kernel space for speed, while Microkernels (Mach, QNX, Minix) move services to user-space servers for modularity and fault isolation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q33",
+    "question": "What is the primary performance trade-off of a 'Microkernel' compared to a 'Monolithic Kernel'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates all context switches, but cannot support multi-core processors"
+      },
+      {
+        "id": "B",
+        "text": "Higher modularity and fault isolation, but increased overhead from user-kernel IPC message passing"
+      },
+      {
+        "id": "C",
+        "text": "Faster direct function calls inside kernel space, but zero memory protection between drivers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Microkernels improve reliability and security, but communicating with user-space file/driver servers requires extra context switches and message copying.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q34",
+    "question": "What is a 'Hybrid Kernel' (used in Windows NT/10/11 and macOS XNU)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Combines microkernel modularity concepts with monolithic performance by keeping key services in kernel space"
+      },
+      {
+        "id": "B",
+        "text": "Executes all user programs directly inside hardware microcode without system calls"
+      },
+      {
+        "id": "C",
+        "text": "Runs two separate operating systems simultaneously without any hardware support"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hybrid kernels retain the structure of microkernels while running performance-critical subsystems inside kernel space to avoid message-passing overhead.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q35",
+    "question": "What are 'Loadable Kernel Modules (LKMs)' in modern operating systems like Linux?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static BIOS routines permanently burned into motherboard read-only chips"
+      },
+      {
+        "id": "B",
+        "text": "Object modules dynamically linked into and unloaded from the running kernel without rebooting"
+      },
+      {
+        "id": "C",
+        "text": "User-space Python scripts executed inside a browser JavaScript engine"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "LKMs allow device drivers and file systems to be inserted (`insmod`/`modprobe`) or removed (`rmmod`) dynamically at runtime.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q36",
+    "question": "What is a 'System Call' in an Operating System?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A direct hardware interrupt generated by a mechanical keyboard key press"
+      },
+      {
+        "id": "B",
+        "text": "A standard C++ library function that sorts an array purely in user memory"
+      },
+      {
+        "id": "C",
+        "text": "The programmatic interface allowing user-mode processes to request privileged services from the OS kernel"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "System calls provide controlled entry points into the kernel for process control, file I/O, device management, and networking.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q37",
+    "question": "Which mechanism triggers a transition from 'User Mode' to 'Kernel Mode' during a System Call?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Executing a software interrupt / trap instruction (`syscall`, `sysenter`, or `int 0x80`)"
+      },
+      {
+        "id": "B",
+        "text": "Calling a user-defined inline function inside the application's heap segment"
+      },
+      {
+        "id": "C",
+        "text": "Setting the Program Counter to zero using a standard user subtraction instruction"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A system call executes a special trap instruction that switches the hardware mode bit to Kernel Mode and jumps to the kernel's system-call handler.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q38",
+    "question": "What are the five standard functional categories of OS 'System Calls' (as classified by Silberschatz)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sorting, Searching, Hashing, Graph Coloring, and Matrix Multiplication"
+      },
+      {
+        "id": "B",
+        "text": "Process Control, File Management, Device Management, Information Maintenance, and Communications"
+      },
+      {
+        "id": "C",
+        "text": "Lexical Analysis, Parsing, Semantic Checking, Code Generation, and Linking"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "System calls fall into Process Control, File Management, Device Management, Information Maintenance, and Communications (plus Protection).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q39",
+    "question": "Which of the following Unix/Linux functions are true OS 'System Calls'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`fork()`, `exec()`, `wait()`, and `exit()`"
+      },
+      {
+        "id": "B",
+        "text": "`open()`, `read()`, `write()`, and `close()`"
+      },
+      {
+        "id": "C",
+        "text": "`pipe()`, `mmap()`, `brk()`, and `ioctl()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three sets—process control, file I/O, and IPC/memory/device functions—are genuine POSIX/Linux system calls.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q40",
+    "question": "How does a standard C library call like `printf()` or `fopen()` differ from an OS 'System Call' like `write()` or `open()`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Library functions run in user space and wrap underlying kernel system calls via an API"
+      },
+      {
+        "id": "B",
+        "text": "Library functions execute directly in Ring 0 without ever invoking kernel traps"
+      },
+      {
+        "id": "C",
+        "text": "System calls run purely in user mode without switching the CPU hardware mode bit"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "C library functions (`libc`) run in user mode (often buffering I/O) and invoke underlying kernel system calls (`write`, `open`) only when needed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q41",
+    "question": "What are the three standard methods used to pass parameters from a user program to the OS kernel during a System Call?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hard disk boot sectors, optical CD-ROM tracks, and printer status buffers"
+      },
+      {
+        "id": "B",
+        "text": "CPU registers, a memory block/table (passing block address in a register), and pushing onto the program stack"
+      },
+      {
+        "id": "C",
+        "text": "DNS lookup packets, SMTP email headers, and XML style sheets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Parameters are passed in registers (fastest for few parameters), in a memory block pointed to by a register, or pushed onto the stack.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q42",
+    "question": "How does a 'Trap (Software Interrupt / Exception)' differ from a 'Hardware Interrupt'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A trap comes from external keyboards; a hardware interrupt comes from division by zero"
+      },
+      {
+        "id": "B",
+        "text": "A trap runs only in user mode; a hardware interrupt never saves CPU registers"
+      },
+      {
+        "id": "C",
+        "text": "A trap is synchronous and triggered by executing an instruction; a hardware interrupt is asynchronous from external devices"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Traps (system calls, division by zero, page faults) are synchronous with instruction execution, whereas hardware interrupts (timers, I/O) arrive asynchronously.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q43",
+    "question": "What is the 'System Call Interface' (System Call Dispatch Table)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A graphical control panel used to adjust monitor brightness and screen resolution"
+      },
+      {
+        "id": "B",
+        "text": "A relational database index mapping primary keys to disk block offsets"
+      },
+      {
+        "id": "C",
+        "text": "A kernel table indexed by system-call numbers pointing to corresponding kernel service routines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Each system call has a unique integer ID; the system call interface uses this number to index the kernel's dispatch table safely.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q44",
+    "question": "What are 'System Programs (System Utilities)' in Operating System organization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical motherboard jumpers controlling bus clock multipliers"
+      },
+      {
+        "id": "B",
+        "text": "Privileged hardware instructions embedded inside the CPU Arithmetic Logic Unit"
+      },
+      {
+        "id": "C",
+        "text": "User-level utilities providing a convenient environment for program development and execution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "System programs (shells, compilers, file managers, editors, task monitors) sit above the kernel and use system calls to provide user utilities.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q45",
+    "question": "Which of the following are examples of 'System Programs' rather than core OS Kernel routines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Command interpreters (shells like Bash), compilers, and linkers"
+      },
+      {
+        "id": "B",
+        "text": "File management utilities (`cp`, `ls`, `mkdir`) and system status monitors"
+      },
+      {
+        "id": "C",
+        "text": "Text editors and background system daemons/services"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three groups—shells/compilers/linkers, file/status utilities, and editors/daemons—are user-space system programs built atop system calls.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q46",
+    "question": "What is the primary function of the 'Command Interpreter (Shell)' in an Operating System?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Read user commands interactively or from scripts and execute them via system calls"
+      },
+      {
+        "id": "B",
+        "text": "Translate virtual memory addresses into physical RAM frames on every memory read"
+      },
+      {
+        "id": "C",
+        "text": "Generate hardware clock pulses for synchronous system bus arbitration"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The shell (CLI like Bash/PowerShell or GUI shell) fetches user commands and invokes OS system calls (`fork`, `exec`) to run programs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q47",
+    "question": "What does 'POSIX' stand for, and what is its role in Operating Systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Processor Overclocking System Instruction; controls CPU thermal throttling"
+      },
+      {
+        "id": "B",
+        "text": "Peripheral Optical Storage Index; defines sector layouts for Blu-ray discs"
+      },
+      {
+        "id": "C",
+        "text": "Portable Operating System Interface; defines standard APIs for source-level portability across Unix-like OSs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "POSIX (IEEE 1003) standardizes system APIs, shell commands, and threading (`pthreads`) so applications port cleanly across compliant OSs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q48",
+    "question": "What is a 'Virtual Machine Hypervisor (Type-1 Bare-Metal vs Type-2 Hosted)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A C++ preprocessor macro that expands inline functions during compilation"
+      },
+      {
+        "id": "B",
+        "text": "A network firewall that blocks unauthorized UDP packets on port 80"
+      },
+      {
+        "id": "C",
+        "text": "Software creating isolated virtual hardware instances; Type-1 runs on bare hardware, Type-2 runs on a host OS"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Type-1 hypervisors (VMware ESXi, Xen, Hyper-V) run directly on hardware, whereas Type-2 hypervisors (VirtualBox, VMware Workstation) run atop a host OS.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q49",
+    "question": "How do 'OS Containers' (such as Docker) differ from traditional 'Hardware Virtual Machines'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Containers share the host OS kernel with isolated user spaces; VMs run separate full guest OS kernels"
+      },
+      {
+        "id": "B",
+        "text": "Containers require separate physical servers; VMs run only inside web browsers"
+      },
+      {
+        "id": "C",
+        "text": "Containers emulate full physical motherboards; VMs share a single user-space process table"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Containers use OS-level virtualization (namespaces and cgroups) sharing one host kernel, making them far lighter and faster to boot than full VMs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q50",
+    "question": "In Unix/Linux, what does the `fork()` system call return to the Parent process versus the newly created Child process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Returns the Child's positive PID to the Parent, and returns 0 to the Child"
+      },
+      {
+        "id": "B",
+        "text": "Returns 0 to the Parent, and returns the Parent's PID to the Child"
+      },
+      {
+        "id": "C",
+        "text": "Returns -1 to both the Parent and the Child upon successful creation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`fork()` creates a duplicate child process and returns the child's PID (> 0) to the parent, `0` to the child, and `-1` to the parent on failure.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q51",
+    "question": "What does the `exec()` family of system calls do in Unix/Linux?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Creates a brand-new child process without modifying the caller's code segment"
+      },
+      {
+        "id": "B",
+        "text": "Replaces the current process's memory image with a new executable program while keeping the same PID"
+      },
+      {
+        "id": "C",
+        "text": "Terminates all running processes owned by the current user immediately"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`exec()` loads a new program into the calling process's address space, overwriting its code/data/stack while preserving its Process ID (PID).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q52",
+    "question": "What is 'System Generation (SYSGEN)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting relational SQL databases into flat CSV spreadsheets"
+      },
+      {
+        "id": "B",
+        "text": "Automatically generating random user passwords during first boot"
+      },
+      {
+        "id": "C",
+        "text": "Configuring and building an OS kernel tailored to a specific machine's hardware and devices"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "SYSGEN configures OS parameters (CPU type, RAM size, available device drivers, buffer sizes) for a target hardware setup.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q53",
+    "question": "What is an 'Exokernel' in Operating System architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A bloated kernel that embeds web browsers and office suites inside Ring 0"
+      },
+      {
+        "id": "B",
+        "text": "A kernel designed exclusively for offline punch-card batch mainframes"
+      },
+      {
+        "id": "C",
+        "text": "A minimal kernel that securely multiplexes raw hardware resources while letting user-level library OSs manage abstractions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Exokernels separate resource protection (kernel) from resource management (application-level LibOS), giving apps direct low-level control.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q54",
+    "question": "Why is a 'Timer (Programmable Interval Timer)' essential in Operating System hardware protection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypts system call arguments before they enter kernel registers"
+      },
+      {
+        "id": "B",
+        "text": "Prevents a user process from entering an infinite loop and monopolizing the CPU forever"
+      },
+      {
+        "id": "C",
+        "text": "Increases the clock frequency of external SATA hard drives during file copies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A hardware timer generates periodic kernel-mode interrupts so the OS always regains CPU control from runaway user processes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C01_Q55",
+    "question": "Which statement accurately describes the relationship between User Applications, System Programs, System Calls, and the Kernel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "System programs run in Kernel Mode and invoke User Applications via hardware interrupts"
+      },
+      {
+        "id": "B",
+        "text": "User apps and system programs run in User Mode and invoke Kernel services via System Calls"
+      },
+      {
+        "id": "C",
+        "text": "User apps execute privileged I/O instructions directly and bypass the Kernel completely"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Layered OS organization places User Applications and System Programs in User Mode above the System Call interface, with the Kernel managing hardware in Kernel Mode.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "M04_C02_Q01",
+    "question": "What are the two mandatory structural components required in every valid terminating recursive function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two mutually calling functions with identical return types"
+      },
+      {
+        "id": "B",
+        "text": "A Base Case (stopping condition) and a Recursive Case moving toward it"
+      },
+      {
+        "id": "C",
+        "text": "A Global Loop Counter and a Static Heap Allocation block"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every terminating recursive function requires a non-recursive Base Case to terminate execution and a Recursive Step that reduces the problem size toward the base case.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q02",
+    "question": "Which data structure does the compiler and runtime environment use internally to manage active recursive function calls?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Call Stack (Run-Time System Stack)"
+      },
+      {
+        "id": "B",
+        "text": "FIFO Circular Queue"
+      },
+      {
+        "id": "C",
+        "text": "Doubly Linked Hash Table"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Each recursive invocation pushes an Activation Record (Stack Frame) onto the LIFO Call Stack and pops it upon returning.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q03",
+    "question": "What information is stored inside each 'Activation Record (Stack Frame)' pushed onto the run-time stack during a recursive call?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Local variables, function parameters, and return address"
+      },
+      {
+        "id": "B",
+        "text": "Operating system kernel page tables and device drivers"
+      },
+      {
+        "id": "C",
+        "text": "Global static constants and compiled machine opcodes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An activation record stores the parameters, local variables, saved registers, and return address for one active function invocation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q04",
+    "question": "What runtime error occurs if a recursive function lacks a reachable Base Case or recurses too deeply?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stack Overflow (Segmentation Fault / StackOverflowError)"
+      },
+      {
+        "id": "B",
+        "text": "Divide-by-Zero Arithmetic Exception"
+      },
+      {
+        "id": "C",
+        "text": "Syntax Compilation Error"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Infinite or excessively deep recursion exhausts the fixed call stack memory limit, triggering a Stack Overflow / Segmentation Fault.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q05",
+    "question": "What will be the runtime behavior of the following C++ recursive function when called as factorial(3)?\nlong factorial(long a) {\n  if (a > 1) return (a * factorial(a + 1));\n  else return 1;\n}",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stack Overflow / Segmentation fault due to infinite recursion"
+      },
+      {
+        "id": "B",
+        "text": "Returns 1 immediately without entering the if block"
+      },
+      {
+        "id": "C",
+        "text": "Returns 6 after three recursive multiplications"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because the recursive call passes (a + 1) instead of (a - 1), 'a' increases endlessly (3 -> 4 -> 5 ...) and never reaches the base case, causing a stack overflow/segmentation fault.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q06",
+    "question": "What is the maximum depth of the run-time call stack (auxiliary space complexity) when computing factorial(n) recursively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(n)"
+      },
+      {
+        "id": "C",
+        "text": "O(log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "factorial(n) makes n nested calls (n, n-1, ..., 1) before unwinding, requiring O(n) stack frames simultaneously.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q07",
+    "question": "What is the minimum number of disk moves required to solve the classic Tower of Hanoi problem for n disks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^2 - 1"
+      },
+      {
+        "id": "B",
+        "text": "2^n"
+      },
+      {
+        "id": "C",
+        "text": "2^n - 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Tower of Hanoi recurrence T(n) = 2T(n - 1) + 1 with T(1) = 1 solves to exactly 2^n - 1 moves.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q08",
+    "question": "For the Tower of Hanoi puzzle with 4 disks, how many moves are required and what is the maximum recursion depth on the call stack?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15 moves and maximum stack depth of 4"
+      },
+      {
+        "id": "B",
+        "text": "16 moves and maximum stack depth of 16"
+      },
+      {
+        "id": "C",
+        "text": "15 moves and maximum stack depth of 15"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Total moves = 2^4 - 1 = 15, while the maximum depth of the recursion tree at any instant is n = 4 stack frames (O(n) space).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q09",
+    "question": "What is the time complexity of the naive recursive Fibonacci function fib(n) = fib(n - 1) + fib(n - 2)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n) (Linear)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n) (Linearithmic)"
+      },
+      {
+        "id": "C",
+        "text": "O(2^n) (Exponential)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Naive recursive Fibonacci branches into two calls at almost every step and recomputes overlapping subproblems, taking exponential O(2^n) (specifically O(φ^n)) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q10",
+    "question": "What is the maximum auxiliary stack space used by the naive recursive Fibonacci function fib(n) = fib(n - 1) + fib(n - 2)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(2^n)"
+      },
+      {
+        "id": "C",
+        "text": "O(1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Even though O(2^n) total calls occur over time, stack frames are popped as branches return, so the maximum height of the recursion tree on the call stack at once is O(n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q11",
+    "question": "Which algorithmic optimization technique stores results of already-solved recursive subproblems in a table/cache to avoid redundant recomputation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loop Unrolling"
+      },
+      {
+        "id": "B",
+        "text": "Memoization (Top-Down Dynamic Programming)"
+      },
+      {
+        "id": "C",
+        "text": "Tail Call Elimination"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Memoization caches computed recursive return values (e.g., reducing Fibonacci from O(2^n) to O(n) time).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q12",
+    "question": "What is 'Indirect (Mutual) Recursion'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A recursive function uses a global array instead of parameters"
+      },
+      {
+        "id": "B",
+        "text": "A function calls itself twice inside the same return statement"
+      },
+      {
+        "id": "C",
+        "text": "Function A calls Function B, and Function B calls Function A"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Indirect (mutual) recursion occurs when two or more functions call one another in a cycle (e.g., isEven(n) calling isOdd(n-1) and vice versa).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q13",
+    "question": "What does 'Tree Recursion' (Multiple Recursion) refer to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A function that traverses only linear singly-linked lists"
+      },
+      {
+        "id": "B",
+        "text": "A recursive function having zero conditional branches"
+      },
+      {
+        "id": "C",
+        "text": "A function making more than one recursive call within its own body"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Tree recursion occurs when a function invokes itself two or more times per activation (such as Fibonacci, Merge Sort, or Binary Tree traversals).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q14",
+    "question": "What is the output printed when calling fun(3) on the following function?\nvoid fun(int n) {\n  if (n == 0) return;\n  fun(n - 1);\n  printf(\"%d \", n);\n}",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 2 3"
+      },
+      {
+        "id": "B",
+        "text": "3 2 1"
+      },
+      {
+        "id": "C",
+        "text": "1 2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because printf executes AFTER the recursive call fun(n - 1) returns (Head Recursion), values print while unwinding the stack: 1, then 2, then 3.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q15",
+    "question": "What is the output printed when calling fun(3) on the following function?\nvoid fun(int n) {\n  if (n == 0) return;\n  printf(\"%d \", n);\n  fun(n - 1);\n}",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 2 1"
+      },
+      {
+        "id": "B",
+        "text": "3 2"
+      },
+      {
+        "id": "C",
+        "text": "1 2 3"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because printf executes BEFORE the recursive call fun(n - 1) (Tail Recursion), values print while winding down the stack: 3, then 2, then 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q16",
+    "question": "What is 'Nested Recursion' in programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A recursive call whose argument itself is another recursive call, like f(f(n - 1))"
+      },
+      {
+        "id": "B",
+        "text": "A recursive function declared inside a nested for-loop"
+      },
+      {
+        "id": "C",
+        "text": "A function that calls two distinct base cases sequentially"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Nested recursion passes the result of an inner recursive call directly as the argument to an outer recursive call (classic example: McCarthy 91 function and Ackermann function).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q17",
+    "question": "Why is recursion generally slower and more memory-intensive than an equivalent iterative loop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compilers refuse to optimize arithmetic inside recursive functions"
+      },
+      {
+        "id": "B",
+        "text": "Repeated stack frame allocation, parameter passing, and return-address overhead"
+      },
+      {
+        "id": "C",
+        "text": "Recursive functions always run in exponential O(2^n) time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each recursive call incurs overhead for pushing/popping activation records on the call stack, whereas loops reuse the same local variables in-place.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q18",
+    "question": "What does the following recursive function compute for any positive integer n?\nint mystery(int n) {\n  if (n == 0) return 0;\n  return (n % 10) + mystery(n / 10);\n}",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reverse of the digits of n"
+      },
+      {
+        "id": "B",
+        "text": "Sum of decimal digits of n"
+      },
+      {
+        "id": "C",
+        "text": "Total count of digits in n"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "(n % 10) extracts the last decimal digit and (n / 10) strips it, recursively summing all digits of n.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q19",
+    "question": "According to the Church-Turing Thesis and computability theory, can EVERY recursive algorithm be converted into an equivalent iterative algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, by using an explicit Stack data structure to simulate the call stack"
+      },
+      {
+        "id": "B",
+        "text": "No, because tree recursion cannot be expressed with loops"
+      },
+      {
+        "id": "C",
+        "text": "Only if the recursive function has zero local variables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Any recursive algorithm can be transformed into an iterative one by explicitly managing state transitions on a user-defined Stack.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q20",
+    "question": "What is the time complexity of recursive Binary Search on a sorted array of n elements, described by T(n) = T(n/2) + O(1)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Each recursive step halves the search interval with O(1) work, taking log2(n) stack frames and O(log n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q21",
+    "question": "In Euclid's recursive GCD algorithm gcd(a, b) = gcd(b, a % b) with base case gcd(a, 0) = a, what is the worst-case time complexity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(a + b)"
+      },
+      {
+        "id": "B",
+        "text": "O(log(min(a, b)))"
+      },
+      {
+        "id": "C",
+        "text": "O(a * b)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Euclid's recursive GCD reduces the arguments logarithmically (worst case occurs on consecutive Fibonacci numbers), running in O(log(min(a, b))) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q22",
+    "question": "When is a recursive function formally classified as 'Tail Recursive'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the function contains no base case and runs indefinitely"
+      },
+      {
+        "id": "B",
+        "text": "When the recursive call is the very last operation executed before returning"
+      },
+      {
+        "id": "C",
+        "text": "When the recursive call is the very first statement inside the function"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In tail recursion, the recursive call is in tail position—no pending arithmetic, printing, or post-processing remains after the recursive call returns.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q23",
+    "question": "Why is the standard factorial implementation `return n * factorial(n - 1);` NOT tail recursive?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because factorial has only one base case instead of two"
+      },
+      {
+        "id": "B",
+        "text": "Because it uses subtraction instead of addition in the argument"
+      },
+      {
+        "id": "C",
+        "text": "Because the multiplication by n must wait until factorial(n - 1) returns"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The pending multiplication `n * (...)` executes AFTER the recursive call finishes, requiring the current stack frame to stay alive.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q24",
+    "question": "How is a non-tail-recursive function like factorial(n) transformed into a Tail-Recursive form?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By replacing the return statement with a global pointer array"
+      },
+      {
+        "id": "B",
+        "text": "By introducing an extra 'Accumulator' parameter that carries the partial result forward"
+      },
+      {
+        "id": "C",
+        "text": "By duplicating the recursive call inside an else-if branch"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Using an accumulator parameter `factTail(n, acc)`: `if (n == 0) return acc; return factTail(n - 1, n * acc);` makes the recursive call the final action.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q25",
+    "question": "What is 'Tail Call Optimization (TCO) / Tail Recursion Elimination' performed by modern compilers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unrolling all loops into sequential inline assembly instructions"
+      },
+      {
+        "id": "B",
+        "text": "Reusing the current stack frame instead of pushing a new one, reducing stack space to O(1)"
+      },
+      {
+        "id": "C",
+        "text": "Converting all recursive calls into asynchronous multi-threaded tasks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because nothing remains to be done in the caller after a tail call, the compiler overwrites the current activation record (via a jump/goto), achieving O(1) auxiliary space.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q26",
+    "question": "What is the most direct manual method for removing Tail Recursion from a function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insert a second base case at the end of the function"
+      },
+      {
+        "id": "B",
+        "text": "Allocate a dynamic binary search tree on the heap"
+      },
+      {
+        "id": "C",
+        "text": "Replace the tail recursive call with parameter updates inside a while/for loop"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Tail recursion maps directly to simple iteration: update the function arguments to the recursive call's arguments and jump back to the start of a `while` loop without needing an explicit stack.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q27",
+    "question": "Unlike Tail Recursion removal, what is generally required when converting a 'Non-Tail Recursive' function (such as Tree Traversal or Merge Sort) into an iterative version?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only a single boolean flag variable without any auxiliary storage"
+      },
+      {
+        "id": "B",
+        "text": "A FIFO queue with constant O(1) capacity"
+      },
+      {
+        "id": "C",
+        "text": "An explicit auxiliary Stack data structure to save pending states"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Non-tail recursion has pending work after recursive calls return, so removing it manually requires maintaining an explicit Stack to remember deferred operations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q28",
+    "question": "Which of the following standard recursive functions is naturally 'Tail Recursive' without needing an accumulator?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Euclid's GCD: gcd(a, b) = (b == 0) ? a : gcd(b, a % b)"
+      },
+      {
+        "id": "B",
+        "text": "Recursive Binary Search returning binarySearch(arr, mid+1, high, key)"
+      },
+      {
+        "id": "C",
+        "text": "Both Euclid's GCD and Recursive Binary Search"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Both Euclid's GCD (`return gcd(b, a % b)`) and standard recursive Binary Search (`return binarySearch(...)`) return the recursive call's result directly with zero post-call computation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q29",
+    "question": "In QuickSort, how is 'Tail Recursion Elimination' applied to limit the worst-case auxiliary stack space from O(n) to O(log n)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replace the partition step with bubble sort on every recursive call"
+      },
+      {
+        "id": "B",
+        "text": "Recurse first on the smaller partition and use a while loop (tail iteration) for the larger partition"
+      },
+      {
+        "id": "C",
+        "text": "Always recurse on the larger partition first and ignore the smaller partition"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Recursing on the smaller subarray guarantees stack depth <= log2(n), while handling the larger subarray iteratively via tail-call elimination keeps total stack space O(log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q30",
+    "question": "In Binary Tree traversals (Preorder, Inorder, Postorder), which recursive call in each traversal is in 'Tail Position' and can be eliminated with a simple loop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The left-subtree recursive call in Preorder and Inorder traversals"
+      },
+      {
+        "id": "B",
+        "text": "Both left and right recursive calls in Postorder traversal"
+      },
+      {
+        "id": "C",
+        "text": "The right-subtree recursive call in Preorder and Inorder traversals"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Preorder (Root-Left-Right) and Inorder (Left-Root-Right), the `traverse(root->right)` call is the final statement (tail call) and can be replaced by `root = root->right` inside a loop.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q31",
+    "question": "What is 'Head Recursion' as contrasted with Tail Recursion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The recursive call is the first action in the function before any other processing"
+      },
+      {
+        "id": "B",
+        "text": "The recursive call appears inside the return type declaration"
+      },
+      {
+        "id": "C",
+        "text": "The function executes only when the head pointer of a list is NULL"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Head Recursion, the recursive call happens first before any other work, meaning all processing occurs during stack unwinding (reverse order).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q32",
+    "question": "What is 'Continuation-Passing Style (CPS)' in compiler theory and functional programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passing an explicit callback function (continuation) representing 'what to do next' to turn non-tail calls into tail calls"
+      },
+      {
+        "id": "B",
+        "text": "A hardware circuit that caches return addresses inside ALU registers"
+      },
+      {
+        "id": "C",
+        "text": "A debugging technique that pauses execution after every base case"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "CPS transforms arbitrary non-tail-recursive functions into tail-recursive form by passing the remaining computation as a continuation argument.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q33",
+    "question": "Which programming languages mandate Tail Call Optimization (TCO) in their official language specification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Standard ANSI C89 and Java JVM bytecode"
+      },
+      {
+        "id": "B",
+        "text": "Scheme (and functional languages like Haskell/Erlang)"
+      },
+      {
+        "id": "C",
+        "text": "Classic BASIC and Fortran 77"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Scheme mandates proper tail-call optimization in its specification (whereas Java and Python do not guarantee TCO, and C/C++ compilers perform TCO only as an optional optimization at -O2/-O3).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q34",
+    "question": "Compare the auxiliary space complexity of Tail-Recursive Factorial (with TCO enabled) versus Standard Non-Tail-Recursive Factorial for input n:",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n) for both implementations"
+      },
+      {
+        "id": "B",
+        "text": "O(1) for Tail-Recursive with TCO; O(n) for Standard Recursive"
+      },
+      {
+        "id": "C",
+        "text": "O(n) for Tail-Recursive with TCO; O(1) for Standard Recursive"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "With Tail Call Optimization, tail-recursive factorial reuses a single stack frame in O(1) space, whereas standard factorial builds n stack frames in O(n) space.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C02_Q35",
+    "question": "Which of the following is a valid technique used in compiler design to eliminate recursion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replacing tail calls with loop jumps (TCO)"
+      },
+      {
+        "id": "B",
+        "text": "Using an explicit stack to simulate activation records"
+      },
+      {
+        "id": "C",
+        "text": "Applying Continuation-Passing Style (CPS) with accumulator parameters"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—TCO loop conversion, explicit stack simulation, and CPS/accumulator transformation—are standard methods for recursion removal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

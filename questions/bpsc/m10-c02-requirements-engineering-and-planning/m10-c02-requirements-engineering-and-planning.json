@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M10_C02_Q01",
+    "question": "What are the seven distinct tasks of the 'Requirements Engineering Process' (as defined by Pressman)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inception, Elicitation, Elaboration, Negotiation, Specification, Validation, Management"
+      },
+      {
+        "id": "B",
+        "text": "Fetching, Decoding, Executing, Memory Access, Write-Back, Interrupts, Halting"
+      },
+      {
+        "id": "C",
+        "text": "Selection, Projection, Union, Set Difference, Cartesian Product, Rename, Join"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Requirements engineering spans Inception, Elicitation, Elaboration, Negotiation, Specification, Validation, and Requirements Management.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q02",
+    "question": "How do 'Functional Requirements' and 'Non-Functional Requirements' differ in software specification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Functional specify hardware voltage levels; Non-Functional specify C++ naming styles"
+      },
+      {
+        "id": "B",
+        "text": "Functional apply only to database backups; Non-Functional apply only to printers"
+      },
+      {
+        "id": "C",
+        "text": "Functional define WHAT the system does; Non-Functional define HOW WELL it performs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Functional requirements describe specific behaviors/services (inputs -> outputs), whereas non-functional requirements specify constraints like performance, security, reliability, and usability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q03",
+    "question": "Which of the following is NOT a valid category of software development requirements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "System Requirements"
+      },
+      {
+        "id": "B",
+        "text": "Functional Requirements"
+      },
+      {
+        "id": "C",
+        "text": "Physical Requirements"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Software requirements include Functional, Non-Functional, User, and System requirements; 'Physical requirements' is not a standard software engineering requirement category.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q04",
+    "question": "Which of the following are examples of 'Non-Functional Requirements'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Response time under 2 seconds and 99.9% system availability"
+      },
+      {
+        "id": "B",
+        "text": "AES-256 encryption compliance and role-based security"
+      },
+      {
+        "id": "C",
+        "text": "Portability across Linux/Windows and intuitive user usability"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three pairs—Performance/Availability, Security/Compliance, and Portability/Usability—are classic non-functional quality requirements.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q05",
+    "question": "What is 'Quality Function Deployment (QFD)' in Requirements Engineering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blocks incoming ICMP echo packets on port 80 using a network firewall"
+      },
+      {
+        "id": "B",
+        "text": "Translates customer voice into Normal, Expected, and Exciting requirements"
+      },
+      {
+        "id": "C",
+        "text": "Unrolls nested `for` loops into fast assembly instructions during compilation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "QFD identifies Normal requirements (explicitly stated), Expected requirements (implicit basics), and Exciting requirements (delightful features beyond expectation).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q06",
+    "question": "What is 'FAST (Facilitated Application Specification Techniques)' / JAD (Joint Application Development)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sorting algorithm partitioning arrays around a random pivot in O(n log n) time"
+      },
+      {
+        "id": "B",
+        "text": "Collaborative team workshops where customers and developers define requirements"
+      },
+      {
+        "id": "C",
+        "text": "Hardware diagnostic utility testing motherboard RAM sticks during cold boot"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "FAST/JAD brings stakeholders and engineers together in structured facilitated meetings to eliminate misunderstandings rapidly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q07",
+    "question": "In 'Scenario-Based Modeling' (UML Use Cases), what do an 'Actor', a 'Use Case', and the 'System Boundary' represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Actor is external role; Use Case is functional goal; Boundary encloses scope"
+      },
+      {
+        "id": "B",
+        "text": "Actor is SQL table column; Use Case is primary key; Boundary is foreign key"
+      },
+      {
+        "id": "C",
+        "text": "Actor is CPU register; Use Case is instruction opcode; Boundary is system bus"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Use-case diagrams capture external actors interacting with system functions enclosed inside the system boundary box.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q08",
+    "question": "In UML Use Case Diagrams, how do `<<include>>` and `<<extend>>` relationships differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`<<include>>` deletes obsolete classes; `<<extend>>` compiles Java into binary"
+      },
+      {
+        "id": "B",
+        "text": "`<<include>>` mandates common sub-behavior; `<<extend>>` adds optional behavior"
+      },
+      {
+        "id": "C",
+        "text": "`<<include>>` connects two databases; `<<extend>>` encrypts network sockets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`<<include>>` factors out mandatory shared steps, whereas `<<extend>>` models optional or exceptional flows at extension points.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q09",
+    "question": "What are the five core dimensions evaluated in a 'Feasibility Study (TELOS)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CPU clock, L1 cache hit rate, RAM voltage, disk RPM, and fan speed"
+      },
+      {
+        "id": "B",
+        "text": "Relational normal forms 1NF, 2NF, 3NF, BCNF, and 4NF"
+      },
+      {
+        "id": "C",
+        "text": "Technical, Economic, Legal, Operational, and Schedule feasibility"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A feasibility study determines whether the proposed system is technically, economically (cost-benefit), legally, operationally, and schedule-wise viable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q10",
+    "question": "What is a 'Requirements Traceability Matrix (RTM)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Memory page table mapping virtual page numbers to physical RAM frames"
+      },
+      {
+        "id": "B",
+        "text": "Adjacency matrix storing edge weights in Dijkstra's shortest-path algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Table linking requirements forward to design/tests and backward to origins"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An RTM ensures every requirement is implemented and tested (forward traceability) and every feature justifies its business need (backward traceability).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q11",
+    "question": "What is 'Scope Creep' in software project requirements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Automatic compression of source files when disk space drops below ten percent"
+      },
+      {
+        "id": "B",
+        "text": "Gradual degradation of copper network signal strength over long cable runs"
+      },
+      {
+        "id": "C",
+        "text": "Uncontrolled growth in requirements after project start without budget/time updates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Scope creep occurs when new features are added informally without formal change control, schedule extension, or budget adjustment.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q12",
+    "question": "What are the four core categories of 'Requirements Analysis Modeling' elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sequential, Linked, Indexed, and Hashed storage models"
+      },
+      {
+        "id": "B",
+        "text": "Scenario-based, Class-based, Behavioral, and Flow-oriented models"
+      },
+      {
+        "id": "C",
+        "text": "Simplex, Half-Duplex, Full-Duplex, and Multiplex models"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Analysis modeling views requirements from four perspectives: Scenario-based (use cases), Class-based (CRC/class diagrams), Behavioral (state/sequence), and Flow-oriented (DFDs).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q13",
+    "question": "What does a 'Data Flow Diagram (DFD)' depict in Flow-Oriented Modeling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "How data moves through processes, data stores, and external entities"
+      },
+      {
+        "id": "B",
+        "text": "Physical network topology showing routers, switches, and fiber cables"
+      },
+      {
+        "id": "C",
+        "text": "Low-level `if-else` loops, variable declarations, and memory pointers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "DFDs model data transformation from external inputs through processes and data stores to external outputs—without depicting control flow or loops.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q14",
+    "question": "What are the four standard symbols used in a 'Data Flow Diagram (DFD)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "External Entity, Process (Bubble), Data Flow (Arrow), and Data Store"
+      },
+      {
+        "id": "B",
+        "text": "Actor, Use Case, System Boundary, and Inheritance Arrow"
+      },
+      {
+        "id": "C",
+        "text": "Entity Rectangle, Attribute Oval, Relationship Diamond, and Key Underline"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Every DFD is constructed solely from External Entities, Processes, Data Flows, and Data Stores.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q15",
+    "question": "What is a 'Context Diagram (Level-0 DFD)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical hardware diagram mapping CPU registers to main memory address buses"
+      },
+      {
+        "id": "B",
+        "text": "Lowest-level DFD showing individual C++ class methods and private member variables"
+      },
+      {
+        "id": "C",
+        "text": "Top-level DFD showing the entire system as one process interacting with external entities"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Context Diagram (Level-0 DFD) defines the system boundary by showing one central process and its external data inflows/outflows (no data stores shown).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q16",
+    "question": "What is 'DFD Balancing' during hierarchical decomposition from Level-0 to Level-1 DFDs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ensuring net input and output flows of a parent process match its child diagram"
+      },
+      {
+        "id": "B",
+        "text": "Ensuring every process bubble has an identical geometric radius in pixels"
+      },
+      {
+        "id": "C",
+        "text": "Ensuring the number of external entities equals the number of SQL tables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "DFD balancing preserves data conservation across hierarchy levels so no data flows mysteriously appear or vanish.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q17",
+    "question": "Which DFD connection rule is INVALID in standard structured analysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data flow from an External Entity directly into a Process bubble"
+      },
+      {
+        "id": "B",
+        "text": "Direct data flow between two External Entities or between two Data Stores"
+      },
+      {
+        "id": "C",
+        "text": "Data flow from a Process bubble directly into a Data Store"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Data cannot move directly between external entities or between data stores without passing through a transforming process.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q18",
+    "question": "What is a 'Data Dictionary' in structured analysis modeling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hash table storing user login session cookies inside web browser memory"
+      },
+      {
+        "id": "B",
+        "text": "English-to-Hindi spell-checker plugin bundled inside desktop word processors"
+      },
+      {
+        "id": "C",
+        "text": "Centralized repository defining structure, types, and ranges of all DFD data items"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Data Dictionary complements DFDs by precisely specifying the composition of every data flow and data store.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q19",
+    "question": "What does 'SRS' stand for, and what is its primary role in Software Engineering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "System Recovery Service; restores deleted disk partitions after power failure"
+      },
+      {
+        "id": "B",
+        "text": "Software Requirements Specification; formal contract between customer and developer"
+      },
+      {
+        "id": "C",
+        "text": "Structured Routing Standard; exchanges BGP tables between autonomous networks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The SRS documents complete functional and non-functional requirements unambiguously as the baseline agreement for design, coding, and testing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q20",
+    "question": "Which IEEE standard defines the recommended practice and structure for writing a 'Software Requirements Specification (SRS)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IEEE 802.3 (Ethernet LAN standard)"
+      },
+      {
+        "id": "B",
+        "text": "IEEE 830 (superseded by ISO/IEC/IEEE 29148)"
+      },
+      {
+        "id": "C",
+        "text": "IEEE 754 (Floating-Point arithmetic)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "IEEE 830 is the classic standard governing SRS structure and quality characteristics (succeeded by ISO/IEC/IEEE 29148).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q21",
+    "question": "Which quality characteristics are essential for a good 'Software Requirements Specification (SRS)' per IEEE 830?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Correct, Unambiguous, Complete, and Consistent"
+      },
+      {
+        "id": "B",
+        "text": "Ranked for importance/stability, Verifiable, Modifiable, and Traceable"
+      },
+      {
+        "id": "C",
+        "text": "Free of implementation/design bias"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three groups—Correct/Unambiguous/Complete/Consistent, Ranked/Verifiable/Modifiable/Traceable, and Implementation-independent—are core IEEE 830 SRS qualities.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q22",
+    "question": "What does 'Verifiability' mean as a characteristic of an SRS requirement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A finite, cost-effective process exists to check whether the software meets it"
+      },
+      {
+        "id": "B",
+        "text": "The requirement dictates exact C++ variable names and sorting algorithms"
+      },
+      {
+        "id": "C",
+        "text": "The requirement uses subjective adjectives like 'fast', 'easy', and 'robust'"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Quantified statements (e.g., '95% of queries respond within 500 ms') are verifiable, whereas subjective phrases ('fast') are unverifiable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q23",
+    "question": "What are the three main sections of a standard 'IEEE 830 SRS Document'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Header Files, Main Function, and Return Statement"
+      },
+      {
+        "id": "B",
+        "text": "Introduction, Overall Description, and Specific Requirements"
+      },
+      {
+        "id": "C",
+        "text": "Physical Layer, Data Link Layer, and Network Layer"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "IEEE 830 organizes an SRS into Section 1 (Introduction), Section 2 (Overall Description), and Section 3 (Specific Requirements).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q24",
+    "question": "What are the 'Four P's' of effective 'Software Project Management' (Pressman)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "People, Product, Process, and Project"
+      },
+      {
+        "id": "B",
+        "text": "Planning, Programming, Prototyping, and Publishing"
+      },
+      {
+        "id": "C",
+        "text": "Paging, Pipelining, Partitioning, and Polling"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Effective software project management focuses on People (most important), Product, Process, and Project.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q25",
+    "question": "How do 'Lines of Code (LOC)' and 'Function Points (FP)' differ as software size metrics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LOC measures CPU clock cycles; FP measures network packet arrival jitter"
+      },
+      {
+        "id": "B",
+        "text": "LOC is computed from UML use cases early; FP counts keystrokes in assembly code"
+      },
+      {
+        "id": "C",
+        "text": "LOC is language-dependent and late; FP is language-independent and estimable early"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Albrecht's Function Points measure functionality delivered to the user independent of programming language, unlike LOC.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q26",
+    "question": "What are the five information domain counts used to compute 'Unadjusted Function Points (UFP)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Classes, Objects, Methods, Attributes, and Inheritance Relationships"
+      },
+      {
+        "id": "B",
+        "text": "Processes, Threads, Semaphores, Mutexes, and Condition Variables"
+      },
+      {
+        "id": "C",
+        "text": "External Inputs, External Outputs, External Inquiries, Internal Files, External Interface Files"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Function Point Analysis weights EI, EO, EQ, ILF, and EIF by complexity and adjusts via 14 Value Adjustment Factors (VAF).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q27",
+    "question": "Who developed the 'COCOMO (Constructive Cost Model)' for software effort and schedule estimation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alan Turing"
+      },
+      {
+        "id": "B",
+        "text": "Edsger Dijkstra"
+      },
+      {
+        "id": "C",
+        "text": "Barry Boehm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Barry Boehm introduced COCOMO (1981) and COCOMO II to estimate person-months effort and development duration from software size (KLOC).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q28",
+    "question": "What are the three project modes in 'Basic COCOMO'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linear, Iterative, and Spiral"
+      },
+      {
+        "id": "B",
+        "text": "Simplex, Half-Duplex, and Full-Duplex"
+      },
+      {
+        "id": "C",
+        "text": "Organic, Semi-Detached, and Embedded"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Basic COCOMO classifies projects as Organic (small/familiar), Semi-Detached (medium/mixed), and Embedded (tight hardware/real-time constraints).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q29",
+    "question": "In 'Basic COCOMO', what are the equations for 'Effort (E in person-months)' and 'Development Time (D in months)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "E = log2(KLOC) and D = 2^E"
+      },
+      {
+        "id": "B",
+        "text": "E = a_b + b_b * KLOC and D = c_b / E"
+      },
+      {
+        "id": "C",
+        "text": "E = a_b * (KLOC)^(b_b) and D = c_b * (E)^(d_b)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Basic COCOMO computes Effort = a * (KLOC)^b person-months and Duration = c * (Effort)^d months, with Average Staff Size = E / D.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q30",
+    "question": "What is the 'Putnam Estimation Model (SLIM)' based on?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Karnaugh map minimization for 5-variable Boolean logic expressions"
+      },
+      {
+        "id": "B",
+        "text": "Markov chain queueing theory for Ethernet switch packet buffers"
+      },
+      {
+        "id": "C",
+        "text": "Rayleigh-Norden curve relating effort, development time, and delivered size"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Putnam's dynamic multivariable model uses the Rayleigh staffing curve and shows compressing schedule time sharply increases effort (`E ∝ 1 / T^4`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q31",
+    "question": "What is a 'Work Breakdown Structure (WBS)' in project scheduling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hardware circuit diagram showing NAND gate connections on a chip"
+      },
+      {
+        "id": "B",
+        "text": "Hierarchical decomposition of project scope into manageable work packages"
+      },
+      {
+        "id": "C",
+        "text": "Binary search tree storing sorted employee salary records in memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "WBS breaks a complex project down into granular, estimable, assignable deliverables and tasks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q32",
+    "question": "What is a 'Gantt Chart (Timeline Chart)' used for in project scheduling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pie chart showing the percentage of RAM used by operating system processes"
+      },
+      {
+        "id": "B",
+        "text": "State transition diagram modeling TCP three-way handshake connection states"
+      },
+      {
+        "id": "C",
+        "text": "Horizontal bar chart showing project tasks along a calendar timeline and overlaps"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Gantt charts visually map task start/end dates, parallel activities, and milestones against time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q33",
+    "question": "How do 'PERT' and 'CPM (Critical Path Method)' differ in project scheduling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PERT draws pie charts of CPU usage; CPM compiles C++ header files into binaries"
+      },
+      {
+        "id": "B",
+        "text": "PERT applies only to hardware factories; CPM applies only to Agile daily standups"
+      },
+      {
+        "id": "C",
+        "text": "PERT uses probabilistic three-time estimates for uncertain tasks; CPM uses deterministic times"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "PERT handles uncertain activity durations via `t_e = (t_o + 4*t_m + t_p)/6`, whereas CPM assumes deterministic durations and analyzes time-cost crashing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q34",
+    "question": "What is the 'Critical Path' in a PERT/CPM project network diagram?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shortest path of optional tasks that can be skipped without affecting delivery"
+      },
+      {
+        "id": "B",
+        "text": "Longest path of dependent tasks determining minimum total project duration (zero slack)"
+      },
+      {
+        "id": "C",
+        "text": "Path with the fewest programmers assigned to write automated unit tests"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Critical Path has zero float/slack; any delay to a task on the critical path directly delays the entire project's completion date.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q35",
+    "question": "In PERT scheduling, if a task has Optimistic time `t_o = 4` days, Most Likely time `t_m = 7` days, and Pessimistic time `t_p = 16` days, what is its Expected Duration `t_e`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9 days"
+      },
+      {
+        "id": "B",
+        "text": "7 days"
+      },
+      {
+        "id": "C",
+        "text": "8 days"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "PERT expected time t_e = (t_o + 4*t_m + t_p) / 6 = (4 + 4*7 + 16) / 6 = 48 / 6 = 8 days.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q36",
+    "question": "What is 'Slack (Float)' of a task in project network scheduling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Total number of lines of commented-out dead code in a source repository"
+      },
+      {
+        "id": "B",
+        "text": "Unused bandwidth remaining on a gigabit Ethernet switch port interface"
+      },
+      {
+        "id": "C",
+        "text": "Maximum time a task can be delayed without delaying overall project completion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Slack = Latest Start - Earliest Start (or Latest Finish - Earliest Finish); critical path tasks have Slack = 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q37",
+    "question": "What is 'Earned Value Analysis (EVA)' in project tracking?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sorting algorithm ranking programmers by lines of code typed per minute"
+      },
+      {
+        "id": "B",
+        "text": "Database index technique speeding up relational SQL `GROUP BY` queries"
+      },
+      {
+        "id": "C",
+        "text": "Compares Planned Value, Earned Value, and Actual Cost to track schedule and cost"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "EVA computes Schedule Variance (`SV = EV - PV`), Cost Variance (`CV = EV - AC`), `SPI = EV/PV`, and `CPI = EV/AC` objectively.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q38",
+    "question": "What are the two defining characteristics of any 'Software Risk'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uncertainty (probability < 100%) and Loss (negative impact if realized)"
+      },
+      {
+        "id": "B",
+        "text": "Syntax correctness and O(1) runtime execution speed in production"
+      },
+      {
+        "id": "C",
+        "text": "Certainty (100% guaranteed) and Profit (financial bonus upon delivery)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Risk involves an uncertain future event (`0 < P < 1`) that, if realized, causes schedule slip, cost overrun, or quality loss.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q39",
+    "question": "How do 'Reactive Risk Management' and 'Proactive Risk Management' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reactive scrambles after problems occur; Proactive identifies and mitigates risks early"
+      },
+      {
+        "id": "B",
+        "text": "Reactive deletes backups before coding; Proactive ignores all schedule delays"
+      },
+      {
+        "id": "C",
+        "text": "Reactive uses Agile Scrum; Proactive prohibits any contingency planning"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Proactive risk management anticipates potential threats early and builds mitigation/contingency plans, whereas reactive management merely fights fires.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q40",
+    "question": "What are the three broad categories of 'Software Risks' (Pressman)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical Risks, Data Link Risks, and Network Risks"
+      },
+      {
+        "id": "B",
+        "text": "Project Risks, Technical Risks, and Business Risks"
+      },
+      {
+        "id": "C",
+        "text": "Syntax Risks, Linker Risks, and Runtime Risks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Project risks threaten schedule/budget, Technical risks threaten quality/timeliness of implementation, and Business risks threaten product market/organizational viability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q41",
+    "question": "How do 'Known Risks', 'Predictable Risks', and 'Unpredictable Risks' differ during Risk Identification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Known apply only to hardware; Predictable apply only to databases; Unpredictable to compilers"
+      },
+      {
+        "id": "B",
+        "text": "Known are found in plans/specs; Predictable come from past experience; Unpredictable occur suddenly"
+      },
+      {
+        "id": "C",
+        "text": "Known happen only after retirement; Predictable cannot be estimated; Unpredictable are in SRS"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Risk identification categorizes risks by visibility: Known (unrealistic delivery date), Predictable (staff turnover), and Unpredictable (sudden regulatory/market shock).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q42",
+    "question": "What are the four steps of 'Risk Projection (Risk Estimation)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Create SQL table, insert rows, normalize to 3NF, and commit transaction"
+      },
+      {
+        "id": "B",
+        "text": "Establish likelihood scale, delineate consequences, estimate impact, note accuracy"
+      },
+      {
+        "id": "C",
+        "text": "Write source code, compile binary, run unit tests, and deploy to production"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Risk projection rates each risk's probability of occurrence and severity of consequences to prioritize high-threat items.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q43",
+    "question": "How is 'Risk Exposure (RE)' calculated in quantitative risk projection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RE = P * C (Probability of risk occurrence multiplied by Cost/Loss)"
+      },
+      {
+        "id": "B",
+        "text": "RE = P + C (Probability plus Cost)"
+      },
+      {
+        "id": "C",
+        "text": "RE = C / P (Cost divided by Probability)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Risk Exposure (`RE = P * C`) quantifies expected loss—for example, a 40% probability of a $50,000 overrun yields RE = $20,000.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q44",
+    "question": "What is a 'Risk Table' used for in software risk assessment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stores relational database foreign keys linking customer orders to invoices"
+      },
+      {
+        "id": "B",
+        "text": "Maps virtual memory page numbers to physical RAM frames inside the kernel"
+      },
+      {
+        "id": "C",
+        "text": "Lists identified risks sorted by Risk Exposure with a cutoff line for active management"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Sorting the Risk Table by `Probability * Impact` highlights the critical few risks above the cutoff line that warrant RMMM planning.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q45",
+    "question": "What is 'Risk Refinement' in risk management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increasing project budget arbitrarily without identifying specific root causes"
+      },
+      {
+        "id": "B",
+        "text": "Deleting all low-probability risks permanently from project documentation"
+      },
+      {
+        "id": "C",
+        "text": "Decomposing a broad risk into detailed Condition-Transition-Consequence (CTC) sub-risks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Risk refinement expresses a general risk in `Given <condition>, there is concern that <consequence>` (CTC) form to uncover actionable sub-risks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q46",
+    "question": "What does 'RMMM' stand for in Software Risk Management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Risk Mitigation, Monitoring, and Management"
+      },
+      {
+        "id": "B",
+        "text": "Requirement Modeling, Measurement, and Maintenance"
+      },
+      {
+        "id": "C",
+        "text": "Resource Memory Management Module"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An RMMM Plan documents proactive avoidance actions (Mitigation), ongoing indicator tracking (Monitoring), and contingency responses (Management).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q47",
+    "question": "In an 'RMMM Plan', how do 'Risk Mitigation', 'Risk Monitoring', and 'Risk Management' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mitigation compiles C++ code; Monitoring runs SQL queries; Management formats backup tapes"
+      },
+      {
+        "id": "B",
+        "text": "Mitigation acts proactively to reduce risk; Monitoring tracks indicators; Management executes fallbacks"
+      },
+      {
+        "id": "C",
+        "text": "Mitigation ignores risks until release; Monitoring deletes bug reports; Management cancels projects"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Mitigation is proactive prevention (cross-training staff), Monitoring watches warning signs (overtime/morale), and Management activates contingency plans if turnover happens.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q48",
+    "question": "Which software risk category does 'building an excellent software product that nobody wants or can sell' belong to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Business Risk (Market Risk)"
+      },
+      {
+        "id": "B",
+        "text": "Technical Risk"
+      },
+      {
+        "id": "C",
+        "text": "Syntax Risk"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Market risk—building a product with no market demand—is a classic Business Risk.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q49",
+    "question": "What is the '80-20 Rule (Pareto Principle)' as applied to software risks and defects?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every software project spends 80% of time compiling and 20% booting"
+      },
+      {
+        "id": "B",
+        "text": "Roughly 80% of risk exposure or defects stem from 20% of identified causes/modules"
+      },
+      {
+        "id": "C",
+        "text": "Exactly 80% of programmers write code while 20% write user documentation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Pareto analysis helps project managers focus mitigation and testing on the vital 20% of risks/modules causing 80% of impact.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C02_Q50",
+    "question": "What are 'Risk Referent Points (Referent Levels)' in risk assessment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CPU instruction pointers saved onto the stack during a hardware interrupt"
+      },
+      {
+        "id": "B",
+        "text": "HTML anchor hyperlinks jumping between sections of a web page document"
+      },
+      {
+        "id": "C",
+        "text": "Threshold values of cost, schedule, or performance beyond which a project is terminated"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Referent points define the unacceptable boundary thresholds for cost overrun, schedule slip, or performance degradation where management must intervene or cancel.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

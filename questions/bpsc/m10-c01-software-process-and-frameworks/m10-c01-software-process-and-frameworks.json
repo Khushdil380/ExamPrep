@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M10_C01_Q01",
+    "question": "What is the primary goal of 'Software Engineering' (as defined by IEEE and Pressman)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Writing short C++ code using the newest compiler optimization flags"
+      },
+      {
+        "id": "B",
+        "text": "Designing silicon microprocessors with maximum clock frequency"
+      },
+      {
+        "id": "C",
+        "text": "Developing reliable software meeting user requirements within budget and schedule"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Software Engineering applies systematic, disciplined, quantifiable engineering principles to build reliable, maintainable software on time and within budget.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q02",
+    "question": "How does 'Software' fundamentally differ from 'Hardware' in its lifecycle behavior?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Software requires constant mechanical lubrication to prevent friction"
+      },
+      {
+        "id": "B",
+        "text": "Software is manufactured in assembly factories and rusts over physical time"
+      },
+      {
+        "id": "C",
+        "text": "Software is engineered rather than manufactured, and does not wear out"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Unlike hardware (which wears out physically), software is engineered logically and deteriorates only due to accumulated unmaintained changes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q03",
+    "question": "In the hardware vs. software failure-rate curves, why does the software failure curve spike after updates?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CPU registers lose magnetic charge after running 1,000 loops"
+      },
+      {
+        "id": "B",
+        "text": "Hard disk platters physically melt whenever an IF-ELSE branch executes"
+      },
+      {
+        "id": "C",
+        "text": "Changes introduce side-effect defects that increase failure rates over time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Hardware follows the 'Bathtub Curve' (infant mortality -> low flat life -> wear-out), whereas software spikes whenever modifications introduce regressions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q04",
+    "question": "What are the three components that collectively define 'Computer Software'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Executable programs, data structures, and descriptive documentation"
+      },
+      {
+        "id": "B",
+        "text": "Motherboard circuits, optical fiber cables, and cooling fans"
+      },
+      {
+        "id": "C",
+        "text": "Keyboard switches, monitor pixels, and laser printer cartridges"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Software comprises instructions (programs), data structures manipulating information, and operational/user documentation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q05",
+    "question": "What is 'Legacy Software' and why do organizations continue maintaining it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Older mission-critical systems that remain vital to core business operations"
+      },
+      {
+        "id": "B",
+        "text": "Newly released mobile apps built exclusively with modern cloud frameworks"
+      },
+      {
+        "id": "C",
+        "text": "Trial shareware games that expire automatically after seven calendar days"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Legacy software often has poor design/documentation from decades ago, yet supports core business logic too risky or costly to discard abruptly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q06",
+    "question": "Which software category solves numerical problems in science and engineering using number-crunching algorithms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Embedded Software"
+      },
+      {
+        "id": "B",
+        "text": "Engineering and Scientific Software"
+      },
+      {
+        "id": "C",
+        "text": "System Software"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Engineering/scientific software (CAD, simulation, weather modeling) relies on heavy numerical computation, unlike system or embedded software.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q07",
+    "question": "Which software category resides inside read-only memory to control consumer or industrial hardware products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Web/Mobile Application Software"
+      },
+      {
+        "id": "B",
+        "text": "Embedded Software"
+      },
+      {
+        "id": "C",
+        "text": "Artificial Intelligence Software"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Embedded software runs inside dedicated hardware (microwave ovens, automotive ECUs, washing machines) with tight memory and real-time constraints.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q08",
+    "question": "What is 'Software Crisis' (coined at the 1968 NATO Software Engineering Conference)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A virus outbreak that erased every floppy disk in university labs"
+      },
+      {
+        "id": "B",
+        "text": "A global shortage of raw silicon sand needed to fabricate RAM chips"
+      },
+      {
+        "id": "C",
+        "text": "Projects running over budget, behind schedule, unmaintainable, and failing requirements"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The 1968 NATO conference coined 'Software Engineering' to address chronic cost overruns, late deliveries, and buggy, unmaintainable software.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q09",
+    "question": "According to 'Brooks' Law' in software project management, what happens when adding manpower to a late software project?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cuts the remaining delivery schedule linearly in exact half"
+      },
+      {
+        "id": "B",
+        "text": "Makes the project even later due to onboarding and communication overhead"
+      },
+      {
+        "id": "C",
+        "text": "Automatically eliminates all existing bugs without extra testing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Fred Brooks observed that adding developers increases ramp-up time and `n(n-1)/2` communication paths, delaying a late project further.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q10",
+    "question": "What are 'Lehman's Laws of Software Evolution' primarily concerned with?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calculating clock cycle speeds of RISC pipelined microprocessors"
+      },
+      {
+        "id": "B",
+        "text": "Continuous adaptation and growing complexity of real-world (E-type) software"
+      },
+      {
+        "id": "C",
+        "text": "Routing IPv6 multicast packets across inter-domain BGP gateways"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Lehman's laws state that E-type software must continually evolve to remain useful, and its complexity increases unless actively refactored.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q11",
+    "question": "What are the four layers of 'Software Engineering as a Layered Technology' (Pressman) from bottom to top?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tools, Methods, Process, and A Quality Focus"
+      },
+      {
+        "id": "B",
+        "text": "Hardware, Kernel, System Calls, and User Shell"
+      },
+      {
+        "id": "C",
+        "text": "A Quality Focus, Process, Methods, and Tools"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Pressman's layered model rests on a bedrock Quality Focus, followed upward by Process, Methods, and automated Tools.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q12",
+    "question": "What are the five generic 'Software Process Framework Activities' defined by Pressman?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Communication, Planning, Modeling, Construction, and Deployment"
+      },
+      {
+        "id": "B",
+        "text": "Fetching, Decoding, Executing, Memory Access, and Write-Back"
+      },
+      {
+        "id": "C",
+        "text": "Selection, Projection, Union, Set Difference, and Cartesian Product"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Every software process framework encompasses Communication, Planning, Modeling (Analysis/Design), Construction (Coding/Testing), and Deployment.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q13",
+    "question": "What are 'Umbrella Activities' in a Software Process Framework?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Final user acceptance tests run only on the last day before deployment"
+      },
+      {
+        "id": "B",
+        "text": "Support activities applied throughout the entire project lifecycle across all phases"
+      },
+      {
+        "id": "C",
+        "text": "Hardware installation steps performed before installing an operating system"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Umbrella activities (tracking, risk management, SQA, configuration management, technical reviews, measurement) span the entire software process.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q14",
+    "question": "Which of the following are standard 'Umbrella Activities' in Software Engineering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Software Project Tracking/Control and Risk Management"
+      },
+      {
+        "id": "B",
+        "text": "Software Quality Assurance (SQA) and Formal Technical Reviews"
+      },
+      {
+        "id": "C",
+        "text": "Software Configuration Management (SCM) and Reusability Management"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three pairs are classic umbrella activities executed continuously alongside core framework activities.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q15",
+    "question": "What is 'Software Configuration Management (SCM)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypting database passwords using salted SHA-256 hash functions"
+      },
+      {
+        "id": "B",
+        "text": "Configuring BIOS boot order and monitor refresh rates on desktops"
+      },
+      {
+        "id": "C",
+        "text": "Controlling, tracking, and auditing changes to software artifacts and versions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "SCM manages version control, change control, baselines, and configuration audits across evolving source code and documents.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q16",
+    "question": "How do 'Linear', 'Iterative', and 'Evolutionary' process flows execute the five framework activities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linear uses only Agile sprints; Iterative uses no planning; Evolutionary bans feedback"
+      },
+      {
+        "id": "B",
+        "text": "Linear runs once; Iterative repeats steps; Evolutionary runs in circular increments"
+      },
+      {
+        "id": "C",
+        "text": "Linear runs all phases backward; Iterative skips testing; Evolutionary runs once"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Process flows differ in how Communication, Planning, Modeling, Construction, and Deployment are sequenced and repeated.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q17",
+    "question": "Which of the following are standard 'Software Development Lifecycle (SDLC) Models'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Waterfall Model"
+      },
+      {
+        "id": "B",
+        "text": "Agile Model"
+      },
+      {
+        "id": "C",
+        "text": "Spiral Model"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Waterfall, Agile, and Spiral are all established SDLC process models.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q18",
+    "question": "When is the classic 'Waterfall Model' (Linear Sequential Model) most appropriate to use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When requirements are well-understood, stable, and unlikely to change"
+      },
+      {
+        "id": "B",
+        "text": "When user requirements are vague, rapidly evolving, and exploratory"
+      },
+      {
+        "id": "C",
+        "text": "When building a quick throwaway UI mockup within two calendar days"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Waterfall model works best when requirements are clearly defined upfront and fixed, as revisiting earlier phases is costly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q19",
+    "question": "What is the major drawback of the classic 'Waterfall Model'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It requires daily customer standup meetings every fifteen minutes"
+      },
+      {
+        "id": "B",
+        "text": "It forbids writing any requirements or design documentation before coding"
+      },
+      {
+        "id": "C",
+        "text": "A working version of the software is not available until late in the project"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Waterfall, customers see a working executable only near the end, making late-discovered requirement flaws expensive to fix.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q20",
+    "question": "What is the 'V-Model' in Software Engineering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A database normalization algorithm for decomposing relations into 3NF"
+      },
+      {
+        "id": "B",
+        "text": "A Waterfall variation mapping each development phase directly to a test level"
+      },
+      {
+        "id": "C",
+        "text": "An Agile framework that eliminates all unit and integration testing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The V-Model pairs Requirements -> Acceptance Testing, System Design -> System Testing, Architectural Design -> Integration Testing, and Module Design -> Unit Testing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q21",
+    "question": "How does the 'Incremental Process Model' deliver software functionality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Builds the entire system in one monolithic release without intermediate versions"
+      },
+      {
+        "id": "B",
+        "text": "Delivers working software in staged releases, adding features per increment"
+      },
+      {
+        "id": "C",
+        "text": "Delivers only empty documentation until the final year of the contract"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Incremental development delivers an operational core product early (Increment 1) and adds functional capabilities in subsequent increments.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q22",
+    "question": "What is 'RAD (Rapid Application Development)' and what is its typical development timeframe?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Five-year formal mathematical proof process for space shuttle flight firmware"
+      },
+      {
+        "id": "B",
+        "text": "Manual assembly-language coding method prohibiting reusable software libraries"
+      },
+      {
+        "id": "C",
+        "text": "High-speed incremental model using component reuse and code generation (60–90 days)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "RAD achieves rapid delivery (typically 60–90 days) by combining parallel team tracks, reusable software components, and automated tools.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q23",
+    "question": "What is the primary purpose of building a 'Software Prototype'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serve directly as the final hardened production system without testing"
+      },
+      {
+        "id": "B",
+        "text": "Clarify ambiguous requirements early via quick mockups and user feedback"
+      },
+      {
+        "id": "C",
+        "text": "Replace all software architecture design and security reviews permanently"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Prototyping helps customers and developers validate unclear requirements quickly before committing to full-scale engineering.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q24",
+    "question": "How do 'Throwaway (Rapid) Prototyping' and 'Evolutionary Prototyping' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Throwaway uses only C++ code; Evolutionary uses only assembly machine language"
+      },
+      {
+        "id": "B",
+        "text": "Throwaway deploys directly to production; Evolutionary is deleted after one demo"
+      },
+      {
+        "id": "C",
+        "text": "Throwaway discards mockup after specs; Evolutionary refines it into final system"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Throwaway prototypes are built fast with shortcuts to explore requirements and then discarded, whereas evolutionary prototypes are engineered to grow into the final system.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q25",
+    "question": "Who proposed the 'Spiral Model', and what is its defining characteristic compared to other SDLC models?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Barry Boehm; explicitly incorporates iterative Risk Analysis in every cycle"
+      },
+      {
+        "id": "B",
+        "text": "Edsger Dijkstra; eliminates all conditional `GOTO` statements from code"
+      },
+      {
+        "id": "C",
+        "text": "Winston Royce; prohibits revisiting any completed development phase"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Barry Boehm's Spiral Model combines prototyping's iterative nature with Waterfall's systematic control, driven explicitly by risk assessment in every loop.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q26",
+    "question": "What are the four quadrants traversed in each loop of Barry Boehm's 'Spiral Model'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fetching, Decoding, Executing, and Register Write-Back"
+      },
+      {
+        "id": "B",
+        "text": "Atomicity, Consistency, Isolation, and Database Durability"
+      },
+      {
+        "id": "C",
+        "text": "Objective Setting, Risk Assessment, Development/Validation, and Planning"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Each spiral loop determines objectives, evaluates and resolves risks, develops/verifies the product level, and plans the next iteration.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q27",
+    "question": "Why is the 'Spiral Model' generally NOT suitable for small, low-risk projects?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High cost and specialized expertise required for continuous risk assessment"
+      },
+      {
+        "id": "B",
+        "text": "Inability to support any form of prototyping or customer feedback"
+      },
+      {
+        "id": "C",
+        "text": "Strict prohibition against writing object-oriented source code"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Risk analysis overhead makes the Spiral Model expensive and unnecessary for small, straightforward projects.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q28",
+    "question": "What is the 'Concurrent Development Model (Concurrent Engineering)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Requires every programmer to edit the exact same single text file simultaneously"
+      },
+      {
+        "id": "B",
+        "text": "Runs software testing strictly after the software has been retired"
+      },
+      {
+        "id": "C",
+        "text": "Represents process activities as a network of states running concurrently"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Concurrent modeling defines a series of events triggering transitions from state to state for each engineering activity simultaneously.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q29",
+    "question": "What are the four core values stated in the 'Agile Manifesto' (2001)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Waterfall milestones, Gantt charts, heavy bureaucracy, and late integration"
+      },
+      {
+        "id": "B",
+        "text": "Comprehensive documentation, rigid contracts, strict hierarchy, and zero changes"
+      },
+      {
+        "id": "C",
+        "text": "Individuals/interactions, working software, customer collaboration, responding to change"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Agile values individuals & interactions over processes/tools, working software over comprehensive docs, customer collaboration over contract negotiation, and responding to change over following a plan.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q30",
+    "question": "In 'Scrum' (the most popular Agile framework), what are the three defined roles?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Project Sponsor, Legal Auditor, and Hardware Technician"
+      },
+      {
+        "id": "B",
+        "text": "Product Owner, Scrum Master, and Development Team"
+      },
+      {
+        "id": "C",
+        "text": "Database Administrator, Network Router, and Compiler"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Scrum defines the Product Owner (maximizes product value/backlog), Scrum Master (servant-leader/impediment remover), and self-organizing Developers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q31",
+    "question": "In 'Scrum', what is a 'Sprint', and how long does a typical Sprint last?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A two-year sequential phase dedicated solely to writing SRS documents"
+      },
+      {
+        "id": "B",
+        "text": "A single 15-minute daily status meeting held standing up in the morning"
+      },
+      {
+        "id": "C",
+        "text": "A fixed time-boxed iteration (1 to 4 weeks) producing a usable increment"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Sprint is a time-boxed iteration (usually 2–4 weeks, max 1 month) in which a Potentially Shippable Product Increment is built.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q32",
+    "question": "Which Agile methodology emphasizes 'Pair Programming', 'Test-Driven Development (TDD)', 'Continuous Integration', and 'Refactoring'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Classic Waterfall Model"
+      },
+      {
+        "id": "B",
+        "text": "Extreme Programming (XP)"
+      },
+      {
+        "id": "C",
+        "text": "Cleanroom Software Engineering"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Kent Beck's Extreme Programming (XP) pairs two developers at one workstation, writes unit tests before code (TDD), and integrates continuously.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q33",
+    "question": "What is 'Test-Driven Development (TDD)' in Agile software engineering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Writing all production code first and running manual tests after release"
+      },
+      {
+        "id": "B",
+        "text": "Eliminating all automated tests in favor of customer bug reports"
+      },
+      {
+        "id": "C",
+        "text": "Writing a failing unit test first, minimal code to pass, then refactoring"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "TDD follows the 'Red -> Green -> Refactor' cycle, ensuring high test coverage and modular design.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q34",
+    "question": "How does 'Kanban' differ from 'Scrum' in Agile workflow management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kanban requires 100-page upfront SRS docs; Scrum forbids any product backlog"
+      },
+      {
+        "id": "B",
+        "text": "Kanban prohibits visual task boards; Scrum prohibits daily team communication"
+      },
+      {
+        "id": "C",
+        "text": "Kanban uses continuous flow with WIP limits; Scrum uses fixed-length Sprints"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Kanban limits Work-In-Progress (WIP) to optimize continuous flow without mandatory fixed-time Sprints.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q35",
+    "question": "What are the four phases of the 'Unified Process (RUP — Rational Unified Process)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analysis, Design, Coding, and Maintenance"
+      },
+      {
+        "id": "B",
+        "text": "Inception, Elaboration, Construction, and Transition"
+      },
+      {
+        "id": "C",
+        "text": "Communication, Planning, Modeling, and Deployment"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "RUP is use-case driven, architecture-centric, and iterative across Inception, Elaboration, Construction, and Transition.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q36",
+    "question": "What is 'Component-Based Software Engineering (CBSE)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assembling apps from pre-built, tested, reusable components via interfaces"
+      },
+      {
+        "id": "B",
+        "text": "Writing every software module from scratch in raw machine binary code"
+      },
+      {
+        "id": "C",
+        "text": "Soldering physical resistors and capacitors onto printed circuit boards"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "CBSE emphasizes commercial off-the-shelf (COTS) and in-house reusable components to reduce development time and cost.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q37",
+    "question": "What is 'DevOps' in modern software process frameworks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Separating programmers and sysadmins with strict multi-month approval walls"
+      },
+      {
+        "id": "B",
+        "text": "Replacing all cloud servers with standalone offline desktop workstations"
+      },
+      {
+        "id": "C",
+        "text": "Integrating development and IT operations via CI/CD automation for fast delivery"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "DevOps bridges Dev and Ops through Continuous Integration, Continuous Delivery/Deployment (CI/CD), Infrastructure-as-Code, and automated monitoring.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q38",
+    "question": "What does 'CMMI' stand for, and what is its primary purpose in software organizations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compiler Memory Management Interface; allocates heap pointers in C++ programs"
+      },
+      {
+        "id": "B",
+        "text": "Central Microprocessor Module Index; ranks CPU clock speeds across vendors"
+      },
+      {
+        "id": "C",
+        "text": "Capability Maturity Model Integration; assesses and improves process maturity"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Developed by SEI (Carnegie Mellon), CMMI provides a structured framework to appraise and improve an organization's software engineering processes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q39",
+    "question": "What are the five 'Maturity Levels' in the Staged Representation of 'CMMI' from Level 1 to Level 5?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Initial, Managed, Defined, Quantitatively Managed, and Optimizing"
+      },
+      {
+        "id": "B",
+        "text": "Ad-hoc, Coded, Compiled, Tested, and Deployed"
+      },
+      {
+        "id": "C",
+        "text": "Inception, Elaboration, Construction, Transition, and Retirement"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "CMMI Staged Maturity Levels progress from 1 (Initial/ad-hoc) -> 2 (Managed) -> 3 (Defined) -> 4 (Quantitatively Managed) -> 5 (Optimizing).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q40",
+    "question": "At which 'CMMI Maturity Level' are processes documented, standardized, and integrated into an organization-wide standard software process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Level 3: Defined"
+      },
+      {
+        "id": "B",
+        "text": "Level 1: Initial"
+      },
+      {
+        "id": "C",
+        "text": "Level 5: Optimizing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "At Level 2 (Managed), processes are planned per project; at Level 3 (Defined), processes are standardized across the entire organization.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q41",
+    "question": "At which 'CMMI Maturity Level' does an organization use statistical and quantitative techniques to control process performance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Level 1: Initial"
+      },
+      {
+        "id": "B",
+        "text": "Level 4: Quantitatively Managed"
+      },
+      {
+        "id": "C",
+        "text": "Level 2: Managed"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Level 4 (Quantitatively Managed) establishes quantitative objectives for quality and process performance using statistical process control.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q42",
+    "question": "What characterizes 'CMMI Level 5: Optimizing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chaotic, heroic individual effort with unpredictable schedules and budgets"
+      },
+      {
+        "id": "B",
+        "text": "Basic project-level requirements tracking without organizational standards"
+      },
+      {
+        "id": "C",
+        "text": "Continuous process improvement via quantitative feedback and innovation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Level 5 focuses on continual incremental and innovative process improvements based on measurable root-cause analysis.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q43",
+    "question": "How do CMMI's 'Staged Representation' and 'Continuous Representation' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staged uses Agile Scrum exclusively; Continuous uses Waterfall model exclusively"
+      },
+      {
+        "id": "B",
+        "text": "Staged applies only to hardware factories; Continuous applies only to mobile games"
+      },
+      {
+        "id": "C",
+        "text": "Staged rates overall Maturity Levels (1–5); Continuous rates Process Capability (0–5)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Staged gives a single organizational maturity rating (1–5), whereas Continuous lets organizations improve selected process areas independently (Capability Levels 0–5).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q44",
+    "question": "What are the four types of 'Software Maintenance' performed after software deployment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simplex, Half-Duplex, Full-Duplex, and Multiplex Maintenance"
+      },
+      {
+        "id": "B",
+        "text": "Sequential, Binary, Hashing, and Indexing Maintenance"
+      },
+      {
+        "id": "C",
+        "text": "Corrective, Adaptive, Perfective, and Preventive Maintenance"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Maintenance fixes bugs (Corrective), adapts to new OS/hardware environments (Adaptive), adds enhancements (Perfective), and improves future maintainability (Preventive).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q45",
+    "question": "Which type of 'Software Maintenance' accounts for the largest share (~50–60%) of total maintenance effort in industry?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Corrective Maintenance (fixing residual syntax typos)"
+      },
+      {
+        "id": "B",
+        "text": "Preventive Maintenance (reformatting hard disk partitions)"
+      },
+      {
+        "id": "C",
+        "text": "Perfective Maintenance (adding new features and enhancements)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Evolving user needs mean Perfective maintenance (enhancements and new capabilities) consumes the majority of post-release maintenance effort.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q46",
+    "question": "How do 'Reverse Engineering' and 'Reengineering' differ in software maintenance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reverse engineering extracts design from code; Reengineering rebuilds an improved system"
+      },
+      {
+        "id": "B",
+        "text": "Reverse engineering deletes all source files; Reengineering installs new RAM modules"
+      },
+      {
+        "id": "C",
+        "text": "Reverse engineering compiles C++ into assembly; Reengineering converts XML into HTML"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Reverse engineering recovers design abstractions from legacy code, while Forward/Reengineering restructures and rebuilds the system with modern architecture.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q47",
+    "question": "What is 'Cleanroom Software Engineering'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A formal process using mathematical verification and statistical testing to prevent defects"
+      },
+      {
+        "id": "B",
+        "text": "A hardware manufacturing room filtered to remove microscopic dust particles"
+      },
+      {
+        "id": "C",
+        "text": "An informal coding style where developers skip all design and code reviews"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cleanroom uses box-structure specification, formal correctness proofs, and statistical usage testing to prevent defects before execution.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q48",
+    "question": "What is 'Technical Debt' in software engineering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The total number of syntax errors reported by a C++ compiler"
+      },
+      {
+        "id": "B",
+        "text": "Future rework cost incurred by choosing quick, suboptimal shortcuts today"
+      },
+      {
+        "id": "C",
+        "text": "The monthly electricity bill paid to host cloud database servers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Like financial debt, taking design shortcuts speeds up short-term delivery but accrues maintenance 'interest' until refactored.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q49",
+    "question": "Which SDLC model is best suited when a core system is needed quickly by users, followed by planned feature releases over time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Incremental Model"
+      },
+      {
+        "id": "B",
+        "text": "Classic Waterfall Model"
+      },
+      {
+        "id": "C",
+        "text": "Big-Bang Model"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Incremental Model delivers a working core product in the first release and adds functionality in subsequent planned increments.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C01_Q50",
+    "question": "Which ISO standard specifies requirements for an organization's 'Quality Management System (QMS)' in software development?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ISO 9001 (with ISO/IEC 90003 guidelines)"
+      },
+      {
+        "id": "B",
+        "text": "IEEE 802.11 (Wireless Local Area Networks)"
+      },
+      {
+        "id": "C",
+        "text": "ISO 27001 (Information Security Management)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ISO 9001 certifies quality management processes across organizations, complemented by ISO/IEC 90003 specifically for computer software.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

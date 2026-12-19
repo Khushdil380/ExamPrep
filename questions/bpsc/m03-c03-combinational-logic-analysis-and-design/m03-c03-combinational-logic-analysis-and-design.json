@@ -1,0 +1,2032 @@
+[
+  {
+    "id": "M03_C03_Q01",
+    "question": "What is a 'Minterm' in a Boolean function of n variables?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A sum (OR) term containing all n variables in true or complemented form"
+      },
+      {
+        "id": "B",
+        "text": "Any simplified product term having fewer than n variables"
+      },
+      {
+        "id": "C",
+        "text": "A product (AND) term containing all n variables in true or complemented form"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A minterm (standard product) is an AND term in which every variable of the n-variable function appears exactly once, either uncomplemented (1) or complemented (0).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q02",
+    "question": "What is a 'Maxterm' in a Boolean function of n variables?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A product (AND) term containing all n variables in true or complemented form"
+      },
+      {
+        "id": "B",
+        "text": "A sum (OR) term containing all n variables in true or complemented form"
+      },
+      {
+        "id": "C",
+        "text": "A product term that always evaluates to logic 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A maxterm (standard sum) is an OR term in which every variable appears once; in a maxterm, 0 represents uncomplemented and 1 represents complemented.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q03",
+    "question": "For a 3-variable Boolean function F(A, B, C), which minterm corresponds to the binary input combination A = 1, B = 0, C = 1 (m_5)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A + B' + C"
+      },
+      {
+        "id": "B",
+        "text": "A' . B . C'"
+      },
+      {
+        "id": "C",
+        "text": "A . B' . C"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In minterm notation, 1 maps to uncomplemented and 0 maps to complemented: A=1 (A), B=0 (B'), C=1 (C) -> m_5 = A.B'.C.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q04",
+    "question": "For a 3-variable Boolean function F(A, B, C), which maxterm corresponds to the binary input combination A = 1, B = 0, C = 1 (M_5)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A' + B + C'"
+      },
+      {
+        "id": "B",
+        "text": "A + B' + C"
+      },
+      {
+        "id": "C",
+        "text": "A' . B . C'"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In maxterm notation, 0 maps to uncomplemented and 1 maps to complemented so the sum equals 0 for that input: M_5 (101) = A' + B + C'.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q05",
+    "question": "What is the logical relationship between the i-th minterm (m_i) and the i-th maxterm (M_i) of the same n variables?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their logical product is always equal to 1"
+      },
+      {
+        "id": "B",
+        "text": "They are identical expressions (M_i = m_i)"
+      },
+      {
+        "id": "C",
+        "text": "They are exact complements of each other (M_i = m_i')"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By De Morgan's theorem, the complement of any minterm m_i equals the corresponding maxterm M_i (m_i' = M_i and M_i' = m_i).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q06",
+    "question": "If a 3-variable Boolean function is expressed in Canonical SOP form as F(A, B, C) = ∑m(0, 2, 4, 6, 7), what is its equivalent Canonical POS form?",
+    "options": [
+      {
+        "id": "A",
+        "text": "∏M(1, 2, 3, 5)"
+      },
+      {
+        "id": "B",
+        "text": "∏M(1, 3, 5)"
+      },
+      {
+        "id": "C",
+        "text": "∏M(0, 2, 4, 6, 7)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A 3-variable function has 8 indices (0 to 7). The Canonical POS form takes the product of maxterms for all indices absent from the SOP minterm list: {0..7} - {0,2,4,6,7} = {1, 3, 5}.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q07",
+    "question": "How does 'Canonical SOP' form differ from 'Minimal (Standard) SOP' form?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Canonical SOP omits complemented literals; Minimal SOP keeps all literals"
+      },
+      {
+        "id": "B",
+        "text": "Canonical SOP uses full minterms; Minimal SOP uses simplified product terms"
+      },
+      {
+        "id": "C",
+        "text": "Canonical SOP uses OR-AND gates; Minimal SOP uses AND-OR gates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In Canonical (Disjunctive Normal) SOP, every product term is a complete minterm containing all n variables, whereas Minimal SOP reduces literals via Boolean algebra/K-maps.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q08",
+    "question": "What is the logical sum (OR) of all 2^n minterms of an n-variable Boolean function equal to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "n"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Since every input combination activates exactly one minterm, the OR sum of all 2^n minterms evaluates to constant 1 (and the AND product of all 2^n maxterms evaluates to 0).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q09",
+    "question": "Which expression represents a valid Product-of-Sums (POS) form?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(A + B')(B + C)(A' + C')"
+      },
+      {
+        "id": "B",
+        "text": "AB' + BC + A'C'"
+      },
+      {
+        "id": "C",
+        "text": "(A . B') + (B . C)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "(A + B')(B + C)(A' + C') is an AND product of OR sum clauses, which is the standard POS structure.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q10",
+    "question": "Convert the non-canonical SOP expression F(A, B) = A + B into its Canonical SOP minterm list ∑m(...).",
+    "options": [
+      {
+        "id": "A",
+        "text": "∑m(1, 2)"
+      },
+      {
+        "id": "B",
+        "text": "∑m(0, 1, 2)"
+      },
+      {
+        "id": "C",
+        "text": "∑m(1, 2, 3)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A + B = A(B + B') + B(A + A') = AB + AB' + A'B = m_3 + m_2 + m_1 = ∑m(1, 2, 3).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q11",
+    "question": "What is the primary functional difference between a 'Combinational Circuit' and a 'Sequential Circuit'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Combinational circuits store past states inside edge-triggered latches"
+      },
+      {
+        "id": "B",
+        "text": "Combinational output depends solely on present inputs without memory"
+      },
+      {
+        "id": "C",
+        "text": "Combinational circuits require feedback loops and master clocks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Combinational logic circuits have no memory elements or feedback paths; their outputs are determined strictly by the current combination of inputs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q12",
+    "question": "When a 4-variable Boolean function has 16 minterms in its ∑m list (∑m(0, 1, ..., 15)), what does the function simplify to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constant 1"
+      },
+      {
+        "id": "B",
+        "text": "Constant 0"
+      },
+      {
+        "id": "C",
+        "text": "A XOR B XOR C XOR D"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Including all 16 minterms covers every row of the 4-variable truth table with 1, simplifying the function to logic 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q13",
+    "question": "How many cells are present in a 4-variable Karnaugh Map (K-Map) and a 5-variable K-Map respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16 cells and 64 cells"
+      },
+      {
+        "id": "B",
+        "text": "16 cells and 32 cells"
+      },
+      {
+        "id": "C",
+        "text": "8 cells and 16 cells"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An n-variable K-map contains 2^n cells: 2^4 = 16 cells for 4 variables, and 2^5 = 32 cells (typically drawn as two 16-cell overlays) for 5 variables.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q14",
+    "question": "Which binary code sequence is used to label consecutive rows and columns of a Karnaugh Map so adjacent cells differ by only one variable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Natural Binary Code (00, 01, 10, 11)"
+      },
+      {
+        "id": "B",
+        "text": "Excess-3 Code (0011, 0100, 0101, 0110)"
+      },
+      {
+        "id": "C",
+        "text": "Gray Code (00, 01, 11, 10)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "K-maps use Gray code ordering (00, 01, 11, 10) so that physically adjacent (and wrap-around) cells differ in strictly one bit position.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q15",
+    "question": "In a 4-variable K-Map, how many variables are eliminated when forming a valid group of 2 cells (Pair), 4 cells (Quad), and 8 cells (Octet) respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3, 2, and 1 variables"
+      },
+      {
+        "id": "B",
+        "text": "1, 2, and 3 variables"
+      },
+      {
+        "id": "C",
+        "text": "2, 4, and 8 variables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Grouping 2^k adjacent cells eliminates k variables: a pair (2^1) eliminates 1 variable, a quad (2^2) eliminates 2 variables, and an octet (2^3) eliminates 3 variables.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q16",
+    "question": "In a 4-variable K-Map, grouping all 8 cells of two adjacent rows or two adjacent columns produces a simplified term containing how many literals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 literals"
+      },
+      {
+        "id": "B",
+        "text": "3 literals"
+      },
+      {
+        "id": "C",
+        "text": "1 literal"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a 4-variable K-map, an octet (8 cells = 2^3) eliminates 3 variables, leaving 4 - 3 = 1 literal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q17",
+    "question": "In a 4-variable K-Map, which cells are logically adjacent to the top-left corner cell m_0 (0000) via wrap-around adjacency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "m_1, m_2, m_4, and m_8"
+      },
+      {
+        "id": "B",
+        "text": "m_1, m_3, m_5, and m_7"
+      },
+      {
+        "id": "C",
+        "text": "m_5, m_10, and m_15"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cell m_0 (0000) is adjacent to all four cells differing by 1 bit: 0001 (m_1), 0010 (m_2), 0100 (m_4), and 1000 (m_8).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q18",
+    "question": "What is the purpose of 'Don't Care' conditions (marked as X or d) during Karnaugh Map simplification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They must always be excluded from every K-map group"
+      },
+      {
+        "id": "B",
+        "text": "They indicate hardware short-circuits in the truth table"
+      },
+      {
+        "id": "C",
+        "text": "They can be treated as either 1 or 0 to form larger groups"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Don't care combinations never occur (or their output doesn't matter), so they can be included in groups as 1s (for SOP) or 0s (for POS) to maximize group size and minimize literals.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q19",
+    "question": "What is an 'Essential Prime Implicant (EPI)' in K-Map minimization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A prime implicant covering at least one minterm covered by no other prime implicant"
+      },
+      {
+        "id": "B",
+        "text": "Any single ungrouped cell containing a 1 in the K-map"
+      },
+      {
+        "id": "C",
+        "text": "A redundant group whose minterms are all covered by other groups"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An Essential Prime Implicant covers at least one distinguished 1-cell (minterm) that is not covered by any other prime implicant, so it must be included in the minimal expression.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q20",
+    "question": "In a 4-variable K-Map for F(A, B, C, D) = ∑m(0, 2, 8, 10) (the four corner cells), what is the simplified SOP expression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A' . C'"
+      },
+      {
+        "id": "B",
+        "text": "B' . D'"
+      },
+      {
+        "id": "C",
+        "text": "B . D"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The four corners are m_0 (0000), m_2 (0010), m_8 (1000), and m_10 (1010). Across all four cells, B = 0 and D = 0 remain constant, giving B'.D'.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q21",
+    "question": "In a 5-variable K-Map for F(A, B, C, D, E) structured as two 4x4 grids (for A = 0 and A = 1), when are two cells in different 4x4 grids considered adjacent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Whenever they lie along the main diagonal of either 4x4 grid"
+      },
+      {
+        "id": "B",
+        "text": "When they occupy the exact same row and column position in both grids"
+      },
+      {
+        "id": "C",
+        "text": "Two cells in separate A=0 and A=1 grids can never be grouped"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a 5-variable overlay K-map, corresponding cells in the identical (row, column) coordinates of the A=0 and A=1 maps differ only in variable A and are therefore adjacent.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q22",
+    "question": "What happens in a K-Map when all 1s appear in a strict 'Checkerboard Pattern' (such as F(A, B, C, D) = ∑m(1, 2, 4, 7, 8, 11, 13, 14))?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No two 1s are adjacent; the function represents an XOR/XNOR network"
+      },
+      {
+        "id": "B",
+        "text": "The function simplifies immediately to constant 0"
+      },
+      {
+        "id": "C",
+        "text": "All 1s combine into a single 8-cell octet with 1 literal"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A checkerboard pattern of 1s in a K-map has zero adjacent pairs and corresponds to a multi-variable XOR or XNOR parity function.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q23",
+    "question": "When using a K-Map to obtain a minimal Product-of-Sums (POS) expression instead of SOP, which cells are grouped together?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cells containing 1s only"
+      },
+      {
+        "id": "B",
+        "text": "Cells containing 0s (and optional Don't Cares)"
+      },
+      {
+        "id": "C",
+        "text": "Only the four corner cells of the map"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "To derive a minimal POS expression directly, group adjacent 0s (and useful X's) to write maxterm sum clauses (where 0 = uncomplemented, 1 = complemented).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q24",
+    "question": "Which tabular minimization method is preferred over K-Maps when simplifying Boolean functions having more than 5 or 6 variables?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quine-McCluskey (Tabulation) Method"
+      },
+      {
+        "id": "B",
+        "text": "Booth's Encoding Method"
+      },
+      {
+        "id": "C",
+        "text": "Warshall's Matrix Method"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "K-maps become visually impractical beyond 5–6 variables, whereas the Quine-McCluskey tabular algorithm systematically minimizes functions of any number of variables.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q25",
+    "question": "In a 4-variable K-Map, if F(A, B, C, D) = ∑m(5, 7, 13, 15), what is the simplified SOP term?",
+    "options": [
+      {
+        "id": "A",
+        "text": "B' . D'"
+      },
+      {
+        "id": "B",
+        "text": "A . C"
+      },
+      {
+        "id": "C",
+        "text": "B . D"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Minterms 5 (0101), 7 (0111), 13 (1101), and 15 (1111) form a 2x2 quad in the center where B = 1 and D = 1 stay constant, giving B.D.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q26",
+    "question": "What is a 'Static-1 Hazard' in a combinational circuit, and how is it prevented using a K-Map?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clock skew between flip-flops; fixed by lowering clock frequency"
+      },
+      {
+        "id": "B",
+        "text": "Permanent stuck-at-1 fault on an output pin; fixed by adding a buffer"
+      },
+      {
+        "id": "C",
+        "text": "Momentary 0-glitch when switching between adjacent 1-groups; fixed by adding a redundant consensus group"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A static-1 hazard occurs when an input transition moves between two non-overlapping K-map groups of 1s; adding an overlapping redundant prime implicant bridges the transition.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q27",
+    "question": "Why is a Multiplexer (MUX) commonly referred to as a 'Data Selector'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It distributes a single data input line onto multiple output lines"
+      },
+      {
+        "id": "B",
+        "text": "It routes one of several input lines to a single output line based on select lines"
+      },
+      {
+        "id": "C",
+        "text": "It converts parallel binary data into decimal seven-segment digits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A multiplexer selects one of 2^n data input channels and forwards it to a single shared output line as controlled by n select lines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q28",
+    "question": "How many select lines are required for an 8:1 Multiplexer and a 16:1 Multiplexer respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 select lines and 8 select lines"
+      },
+      {
+        "id": "B",
+        "text": "2 select lines and 3 select lines"
+      },
+      {
+        "id": "C",
+        "text": "3 select lines and 4 select lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A 2^n : 1 MUX requires n select lines: 8 = 2^3 -> 3 select lines, and 16 = 2^4 -> 4 select lines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q29",
+    "question": "What is the Boolean output equation Y of a 2:1 Multiplexer with data inputs I_0, I_1 and select line S?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Y = (S + I_0)(S' + I_1)"
+      },
+      {
+        "id": "B",
+        "text": "Y = S' . I_0 + S . I_1"
+      },
+      {
+        "id": "C",
+        "text": "Y = S . I_0 + S' . I_1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When S = 0, Y selects I_0 (S'.I_0); when S = 1, Y selects I_1 (S.I_1), giving Y = S'.I_0 + S.I_1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q30",
+    "question": "What is the Boolean output equation Y of a 4:1 Multiplexer with data inputs I_0, I_1, I_2, I_3 and select lines S_1 (MSB), S_0 (LSB)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Y = I_0 + I_1 + I_2 + I_3 + S_1 + S_0"
+      },
+      {
+        "id": "B",
+        "text": "Y = S_1S_0I_0 + S_1S_0'I_1 + S_1'S_0I_2 + S_1'S_0'I_3"
+      },
+      {
+        "id": "C",
+        "text": "Y = S_1'S_0'I_0 + S_1'S_0I_1 + S_1S_0'I_2 + S_1S_0I_3"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Each 2-bit select code S_1 S_0 (00, 01, 10, 11) enables its corresponding input I_0, I_1, I_2, or I_3.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q31",
+    "question": "How many 2:1 Multiplexers are required to construct a single 8:1 Multiplexer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "8"
+      },
+      {
+        "id": "C",
+        "text": "7"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Building a 2^n : 1 MUX from 2:1 MUXes always requires 2^n - 1 multiplexers (4 + 2 + 1 = 7 for an 8:1 MUX).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q32",
+    "question": "How many 4:1 Multiplexers (with enable/additional 2:1 MUX) are needed to construct a 16:1 Multiplexer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Four 4:1 Multiplexers"
+      },
+      {
+        "id": "B",
+        "text": "Five 4:1 Multiplexers"
+      },
+      {
+        "id": "C",
+        "text": "Eight 4:1 Multiplexers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Four 4:1 MUXes handle the 16 inputs in groups of 4, and a fifth 4:1 MUX selects among the 4 intermediate outputs (4 + 1 = 5).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q33",
+    "question": "Why is a Multiplexer considered a 'Universal Logic Circuit'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A multiplexer requires zero power supply to switch signals"
+      },
+      {
+        "id": "B",
+        "text": "Every multiplexer internally contains D flip-flops for state storage"
+      },
+      {
+        "id": "C",
+        "text": "Any n-variable Boolean function can be implemented using a 2^(n-1):1 MUX"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By connecting n-1 variables to the select lines and feeding 0, 1, or the remaining variable (or its complement) to data inputs, a 2^(n-1):1 MUX realizes any n-variable Boolean function.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q34",
+    "question": "A 4:1 Multiplexer has select lines S_1 = A and S_0 = B, with data inputs tied to I_0 = 0, I_1 = 1, I_2 = 1, and I_3 = 0. Which logic gate does this circuit implement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "EX-OR (XOR) gate"
+      },
+      {
+        "id": "B",
+        "text": "EX-NOR (XNOR) gate"
+      },
+      {
+        "id": "C",
+        "text": "NAND gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Output Y = A'B'(0) + A'B(1) + AB'(1) + AB(0) = A'B + AB' = A XOR B.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q35",
+    "question": "What is the primary function of a 'Demultiplexer (DEMUX)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Combines 2^n input lines onto a single shared output line"
+      },
+      {
+        "id": "B",
+        "text": "Converts an 8-bit binary number into a 3-bit priority code"
+      },
+      {
+        "id": "C",
+        "text": "Routes a single data input line to one of 2^n output lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Demultiplexer acts as a 'Data Distributor', steering a single input signal to one selected output channel among 2^n outputs based on n select lines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q36",
+    "question": "How many select lines are required for a 1:4 Demultiplexer and a 1:8 Demultiplexer respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 select line and 2 select lines"
+      },
+      {
+        "id": "B",
+        "text": "2 select lines and 3 select lines"
+      },
+      {
+        "id": "C",
+        "text": "4 select lines and 8 select lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A 1 : 2^n Demultiplexer uses n select lines to choose among 2^n outputs: 2 select lines for 1:4 DEMUX and 3 select lines for 1:8 DEMUX.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q37",
+    "question": "What are the two output equations Y_0 and Y_1 of a 1:2 Demultiplexer with data input D and select line S?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Y_0 = S' + D and Y_1 = S + D"
+      },
+      {
+        "id": "B",
+        "text": "Y_0 = S . D and Y_1 = S' . D"
+      },
+      {
+        "id": "C",
+        "text": "Y_0 = S' . D and Y_1 = S . D"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "When S = 0, input D is routed to Y_0 (Y_0 = S'.D, Y_1 = 0); when S = 1, input D is routed to Y_1 (Y_0 = 0, Y_1 = S.D).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q38",
+    "question": "Which standard combinational circuit can directly function as a 1:8 Demultiplexer when its active-HIGH 'Enable' input is used as the Data input line?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8-to-3 Encoder"
+      },
+      {
+        "id": "B",
+        "text": "8-bit Magnitude Comparator"
+      },
+      {
+        "id": "C",
+        "text": "3-to-8 Decoder"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A n-to-2^n Decoder with an Enable pin behaves identically to a 1:2^n Demultiplexer when the Enable pin receives the serial data input and address lines act as select lines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q39",
+    "question": "What is the primary function of the 'Enable (Strobe)' input pin found on commercial Multiplexer and Decoder ICs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inverts all data inputs from active-HIGH to active-LOW"
+      },
+      {
+        "id": "B",
+        "text": "Activates or disables the entire IC chip"
+      },
+      {
+        "id": "C",
+        "text": "Doubles the number of available select lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Enable/Strobe pin turns the chip ON or OFF and allows cascading smaller MUX/Decoder ICs to build larger ones.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q40",
+    "question": "Which pair of circuits is commonly used together at the transmitter and receiver ends for Parallel-to-Serial and Serial-to-Parallel data conversion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Half Adder at transmitter and Full Subtractor at receiver"
+      },
+      {
+        "id": "B",
+        "text": "Multiplexer at transmitter and Demultiplexer at receiver"
+      },
+      {
+        "id": "C",
+        "text": "Decoder at transmitter and Encoder at receiver"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A MUX converts parallel inputs into a single serial stream at the sender, and a DEMUX distributes that serial stream back into parallel outputs at the receiver.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q41",
+    "question": "In a Half Adder circuit with two binary inputs A and B, what are the Boolean expressions for Sum (S) and Carry (C)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sum = A + B and Carry = A' . B"
+      },
+      {
+        "id": "B",
+        "text": "Sum = A . B and Carry = A XOR B"
+      },
+      {
+        "id": "C",
+        "text": "Sum = A XOR B and Carry = A . B"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Half Adder adds two 1-bit numbers: Sum = A ⊕ B (EX-OR gate) and Carry = A . B (AND gate).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q42",
+    "question": "What is the primary limitation of a Half Adder that necessitates using a Full Adder in multi-bit binary addition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It cannot generate a carry-out bit when both inputs are 1"
+      },
+      {
+        "id": "B",
+        "text": "It requires three clock cycles to compute a single sum bit"
+      },
+      {
+        "id": "C",
+        "text": "It cannot accept a carry-in bit from a previous less-significant stage"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Half Adder has only two inputs (A and B) and lacks a third input for Carry-in (C_in), so it can only add the least significant bit column.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q43",
+    "question": "In a Full Adder circuit with inputs A, B, and Carry-in (C_in), what are the Boolean expressions for Sum (S) and Carry-out (C_out)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sum = A XOR B XOR C_in and C_out = AB + BC_in + AC_in"
+      },
+      {
+        "id": "B",
+        "text": "Sum = AB + BC_in + AC_in and C_out = A XOR B XOR C_in"
+      },
+      {
+        "id": "C",
+        "text": "Sum = A + B + C_in and C_out = A . B . C_in"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Full Adder Sum is the 3-input XOR (A ⊕ B ⊕ C_in) and Carry-out is the 3-input majority function (AB + BC_in + AC_in, or AB + C_in(A ⊕ B)).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q44",
+    "question": "How many Half Adders and OR gates are required to construct a single Full Adder circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 Half Adders and 1 XOR gate"
+      },
+      {
+        "id": "B",
+        "text": "2 Half Adders and 1 AND gate"
+      },
+      {
+        "id": "C",
+        "text": "2 Half Adders and 1 OR gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Full Adder is built by cascading 2 Half Adders (first adds A and B; second adds that partial sum with C_in) and combining their two Carry outputs with 1 OR gate.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q45",
+    "question": "What is the minimum number of 2-input NAND gates required to implement a Half Adder and a Full Adder respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 NAND gates for Half Adder; 8 NAND gates for Full Adder"
+      },
+      {
+        "id": "B",
+        "text": "5 NAND gates for Half Adder; 9 NAND gates for Full Adder"
+      },
+      {
+        "id": "C",
+        "text": "6 NAND gates for Half Adder; 12 NAND gates for Full Adder"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a Half Adder, Sum (XOR) takes 4 NAND gates and Carry (A.B) taps an internal NAND node plus 1 inverter = 5 NAND gates total; a Full Adder takes 9 NAND gates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q46",
+    "question": "In a Half Subtractor circuit subtracting bit B from bit A (A - B), what are the Boolean expressions for Difference (D) and Borrow (B_out)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Difference = A XOR B and Borrow = A . B'"
+      },
+      {
+        "id": "B",
+        "text": "Difference = A XOR B and Borrow = A' . B"
+      },
+      {
+        "id": "C",
+        "text": "Difference = A' . B and Borrow = A XOR B"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In A - B, Difference = A ⊕ B (same as Half Adder Sum), while Borrow = A'.B (a borrow occurs only when A = 0 and B = 1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q47",
+    "question": "In a Full Subtractor circuit with minuend A, subtrahend B, and borrow-in B_in (computing A - B - B_in), what are Difference (D) and Borrow-out (B_out)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "D = A XOR B XOR B_in and B_out = AB + AB_in + BB_in"
+      },
+      {
+        "id": "B",
+        "text": "D = A XOR B XOR B_in and B_out = A'B + A'B_in + BB_in"
+      },
+      {
+        "id": "C",
+        "text": "D = A'B + BB_in and B_out = A XOR B XOR B_in"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Full Subtractor Difference equals A ⊕ B ⊕ B_in, and Borrow-out equals A'B + A'B_in + BB_in (identical to Full Adder C_out with input A complemented).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q48",
+    "question": "How is an n-bit Binary Parallel Adder converted into an n-bit Adder/Subtractor circuit using a single mode control line M (where M = 0 for Add, M = 1 for Subtract)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replace all Full Adders with Half Subtractors when M = 1"
+      },
+      {
+        "id": "B",
+        "text": "Feed each A_i through an AND gate with M, and ground C_in"
+      },
+      {
+        "id": "C",
+        "text": "Feed each B_i through an XOR gate with M, and connect M to C_in of LSB"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "When M = 0, B_i ⊕ 0 = B_i and C_in = 0 (computes A + B). When M = 1, B_i ⊕ 1 = B_i' (1's complement) and C_in = 1, computing A + B' + 1 = A - B (2's complement subtraction).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q49",
+    "question": "What is the main performance bottleneck of an n-bit 'Ripple Carry Adder (RCA)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It consumes twice as many gates as a Carry Look-Ahead Adder"
+      },
+      {
+        "id": "B",
+        "text": "Propagation delay grows linearly O(n) as carry ripples through every stage"
+      },
+      {
+        "id": "C",
+        "text": "It can only add unsigned numbers up to 4 bits wide"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a Ripple Carry Adder, each Full Adder stage must wait for the carry-out from the preceding stage, causing worst-case delay proportional to n.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q50",
+    "question": "Which high-speed adder architecture eliminates the linear carry propagation delay of a Ripple Carry Adder by computing carry signals in advance using Generate (G_i) and Propagate (P_i) terms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Half-Wave Rectifier Adder"
+      },
+      {
+        "id": "B",
+        "text": "Serial Bit-by-Bit Adder"
+      },
+      {
+        "id": "C",
+        "text": "Carry Look-Ahead Adder (CLA)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Carry Look-Ahead Adder pre-calculates carries in parallel using G_i = A_i.B_i and P_i = A_i ⊕ B_i, dramatically reducing addition delay.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q51",
+    "question": "In a 4-bit BCD Adder, when is a binary correction of +6 (0110) added to the 4-bit binary sum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the 4-bit sum exceeds 9 (1001) or produces a carry-out C_out = 1"
+      },
+      {
+        "id": "B",
+        "text": "Whenever the least significant bit of the sum equals 1"
+      },
+      {
+        "id": "C",
+        "text": "Only when both BCD input digits are equal to zero"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A 4-bit binary sum > 9 (detected by C_out + S_3.S_2 + S_3.S_1 = 1) is invalid in BCD, so adding 0110 skips the 6 invalid states and generates a decimal carry.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q52",
+    "question": "How many Full Adders are required to construct a 4-bit parallel binary adder?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 Full Adders (or 3 Full Adders and 1 Half Adder)"
+      },
+      {
+        "id": "B",
+        "text": "2 Full Adders and 2 Half Adders"
+      },
+      {
+        "id": "C",
+        "text": "8 Full Adders"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Adding two 4-bit numbers requires 4 Full Adders (with LSB C_in = 0, the first stage can optionally be a Half Adder, giving 3 FA + 1 HA).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q53",
+    "question": "When a Full Adder has inputs A = 1, B = 1, and C_in = 1, what are its Sum and Carry-out outputs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sum = 1 and Carry-out = 0"
+      },
+      {
+        "id": "B",
+        "text": "Sum = 1 and Carry-out = 1"
+      },
+      {
+        "id": "C",
+        "text": "Sum = 0 and Carry-out = 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "1 + 1 + 1 = 3 in decimal, which is (11)_2 in binary: Sum = 1 and Carry-out = 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q54",
+    "question": "What is the total number of rows in the truth table of a Full Adder circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8"
+      },
+      {
+        "id": "B",
+        "text": "16"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Full Adder has 3 binary inputs (A, B, C_in), so its truth table has 2^3 = 8 rows.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q55",
+    "question": "How can a Half Adder be converted into a Half Subtractor by adding a single gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add a NOT gate to input B before feeding the XOR gate"
+      },
+      {
+        "id": "B",
+        "text": "Add a NOT gate to input A before feeding the AND gate for Borrow"
+      },
+      {
+        "id": "C",
+        "text": "Add an OR gate between Sum and Carry outputs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Half Adder has Sum = A ⊕ B and Carry = A.B; inverting A into the AND gate changes Carry (A.B) into Borrow (A'.B) while keeping Difference = A ⊕ B.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q56",
+    "question": "What is the primary function of a 'Binary Decoder' (such as a 3-to-8 line decoder)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converts an n-bit binary input code into at most 2^n unique output lines"
+      },
+      {
+        "id": "B",
+        "text": "Compresses 2^n input lines into an n-bit binary output code"
+      },
+      {
+        "id": "C",
+        "text": "Stores an n-bit binary number until the next clock edge"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A decoder accepts an n-bit binary input address and activates exactly one of its 2^n output lines corresponding to that minterm.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q57",
+    "question": "In a 3-to-8 line Decoder (e.g., IC 74138) with active-HIGH outputs, how many outputs are simultaneously HIGH when the decoder is enabled?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exactly 1 output line"
+      },
+      {
+        "id": "B",
+        "text": "3 output lines"
+      },
+      {
+        "id": "C",
+        "text": "All 8 output lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A 3-to-8 decoder activates only the single output line D_i corresponding to the 3-bit input binary number (000 to 111), while the other 7 outputs remain 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q58",
+    "question": "How many 3-to-8 line Decoders (with Enable inputs) are required to build a 4-to-16 line Decoder without external logic gates?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Using the 4th (MSB) input line connected directly to Enable of one 3-to-8 decoder and inverted (or via active-LOW/active-HIGH enable pins) to the second 3-to-8 decoder yields a 4-to-16 decoder using 2 chips.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q59",
+    "question": "How can any n-variable Boolean function be implemented using an n-to-2^n Decoder and a single external OR gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tie all decoder outputs directly to ground through pull-down resistors"
+      },
+      {
+        "id": "B",
+        "text": "Connect all minterm output lines of the decoder that belong to the function to the OR gate"
+      },
+      {
+        "id": "C",
+        "text": "Connect all maxterm output lines of the decoder to an XOR gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each output line i of an n-to-2^n decoder generates minterm m_i; OR-ing together the outputs listed in ∑m(...) directly synthesizes the Boolean function.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q60",
+    "question": "What is the primary function of an 'Encoder' (such as an 8-line-to-3-line Octal-to-Binary encoder)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Generates an n-bit binary output code corresponding to an active input among 2^n lines"
+      },
+      {
+        "id": "B",
+        "text": "Multiplexes 8 serial channels onto a single fiber-optic cable"
+      },
+      {
+        "id": "C",
+        "text": "Decodes a 3-bit binary address to drive a 7-segment LED display"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An encoder performs the inverse operation of a decoder: it takes 2^n input lines (only one active at a time) and produces an n-bit binary code.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q61",
+    "question": "In an 8-to-3 line Octal-to-Binary Encoder with inputs D_0 through D_7 and outputs A_2 (MSB), A_1, A_0 (LSB), what is the Boolean equation for output A_2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A_2 = D_1 + D_3 + D_5 + D_7"
+      },
+      {
+        "id": "B",
+        "text": "A_2 = D_4 + D_5 + D_6 + D_7"
+      },
+      {
+        "id": "C",
+        "text": "A_2 = D_2 + D_3 + D_6 + D_7"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MSB A_2 is 1 for octal digits 4 (100), 5 (101), 6 (110), and 7 (111), so A_2 = D_4 + D_5 + D_6 + D_7.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q62",
+    "question": "What problem occurs in a basic (non-priority) 8-to-3 Encoder if two or more input lines are active (1) simultaneously, and how is it solved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Forces all outputs to 111; solved by adding a parity bit"
+      },
+      {
+        "id": "B",
+        "text": "Produces an invalid/ambiguous output code; solved by using a Priority Encoder"
+      },
+      {
+        "id": "C",
+        "text": "Causes permanent IC burnout; solved by adding a heat sink"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A basic encoder assumes only one active input; if multiple inputs are active simultaneously, a Priority Encoder resolves the conflict by encoding only the highest-priority active input.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q63",
+    "question": "In a Priority Encoder (such as IC 74148), what is the purpose of the 'Valid (V)' status output indicator?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Signals when the internal clock oscillator has stabilized"
+      },
+      {
+        "id": "B",
+        "text": "Indicates whether the output binary code has even or odd parity"
+      },
+      {
+        "id": "C",
+        "text": "Distinguishes between input D_0 being active and no inputs being active at all"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "When no inputs are active, outputs default to 000, which looks identical to D_0 = 1; the Valid (V) flag is 1 when at least one input is active and 0 when all inputs are 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q64",
+    "question": "Which combinational circuit is used in digital clocks, calculators, and railway display boards to convert a 4-bit BCD digit into signals that illuminate LED segments a through g?",
+    "options": [
+      {
+        "id": "A",
+        "text": "BCD-to-Seven-Segment Decoder (e.g., IC 7447)"
+      },
+      {
+        "id": "B",
+        "text": "1:8 Demultiplexer"
+      },
+      {
+        "id": "C",
+        "text": "8-to-3 Priority Encoder"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A BCD-to-7-segment decoder translates a 4-bit BCD input (0000 to 1001) into 7 output signals (a-g) to display decimal digits 0–9.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q65",
+    "question": "What is the primary purpose of a 'Code Converter' combinational circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amplifies weak analog sensor voltages into 5V TTL pulses"
+      },
+      {
+        "id": "B",
+        "text": "Translates information represented in one binary coding system into another coding system"
+      },
+      {
+        "id": "C",
+        "text": "Divides a high-frequency system clock by an integer modulus"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A code converter is a combinational logic network that converts input bit patterns from one code (e.g., Binary, BCD, Gray, Excess-3) into another.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q66",
+    "question": "How many output bits are required for a 4-bit Binary-to-BCD Code Converter covering all 4-bit binary inputs from 0000 (0) to 1111 (15)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 output bits (1 tens bit + 4 ones BCD bits)"
+      },
+      {
+        "id": "B",
+        "text": "8 output bits"
+      },
+      {
+        "id": "C",
+        "text": "4 output bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "4-bit binary spans 0 to 15. Numbers 10 to 15 require 1 bit for the tens digit (1) plus 4 bits for the units BCD digit (0–5), totaling 5 output bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q67",
+    "question": "What is the standard hardware algorithm used to convert multi-bit Binary numbers into BCD digits using shift and +3 operations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quine-McCluskey Tabulation Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Double Dabble (Shift-and-Add-3) Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Booth's Recoding Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Double Dabble (Shift-and-Add-3) algorithm shifts binary bits left into BCD registers and adds 3 whenever any BCD nibble reaches 5 or greater.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q68",
+    "question": "In a 4-bit Binary-to-Gray Code Converter with binary inputs B_3 (MSB), B_2, B_1, B_0 (LSB) and Gray outputs G_3, G_2, G_1, G_0, which logic gates are used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Three 2-input EX-OR gates (with G_3 = B_3)"
+      },
+      {
+        "id": "B",
+        "text": "Four 2-input AND gates"
+      },
+      {
+        "id": "C",
+        "text": "Three 2-input NAND gates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Binary-to-Gray conversion uses G_3 = B_3, G_2 = B_3 ⊕ B_2, G_1 = B_2 ⊕ B_1, and G_0 = B_1 ⊕ B_0, requiring just 3 XOR gates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q69",
+    "question": "In a 4-bit BCD-to-Excess-3 Code Converter, how many of the 16 possible 4-bit input combinations are treated as 'Don't Care' conditions during K-Map design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 combinations (0000 through 1001)"
+      },
+      {
+        "id": "B",
+        "text": "4 combinations (1100 through 1111)"
+      },
+      {
+        "id": "C",
+        "text": "6 combinations (1010 through 1111)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Valid BCD inputs are 0000 to 1001 (10 states); the remaining 6 states (1010 to 1111) never occur in valid BCD and are treated as Don't Cares.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C03_Q70",
+    "question": "When converting a 2-digit BCD number (D_1 D_0, where D_1 is tens digit and D_0 is units digit) into its pure Binary equivalent, which arithmetic formula is implemented?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary = 10 * D_1 + D_0"
+      },
+      {
+        "id": "B",
+        "text": "Binary = 8 * D_1 + D_0"
+      },
+      {
+        "id": "C",
+        "text": "Binary = 16 * D_1 + D_0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A 2-digit BCD number represents decimal value 10 * D_1 + D_0, which in hardware is computed by adding (8 * D_1 + 2 * D_1) + D_0 using binary adders.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

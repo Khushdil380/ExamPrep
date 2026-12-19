@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M07_C03_Q01",
+    "question": "What defines a 'Database Transaction' in transaction processing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A read-only HTML interface rendered inside a client web browser"
+      },
+      {
+        "id": "B",
+        "text": "A permanent physical backup archive copied onto external magnetic tape"
+      },
+      {
+        "id": "C",
+        "text": "A single logical unit of database work executing completely or not at all"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A transaction is an indivisible logical sequence of operations that transitions the database from one consistent state to another.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q02",
+    "question": "What do the four letters in the database 'ACID' properties stand for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Availability, Concurrency, Integrity, and Dependency"
+      },
+      {
+        "id": "B",
+        "text": "Authentication, Compression, Indexing, and Distribution"
+      },
+      {
+        "id": "C",
+        "text": "Atomicity, Consistency, Isolation, and Durability"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ACID stands for Atomicity, Consistency, Isolation, and Durability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q03",
+    "question": "Which ACID property guarantees that a transaction executes all-or-nothing, rolling back partial updates on failure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isolation"
+      },
+      {
+        "id": "B",
+        "text": "Atomicity"
+      },
+      {
+        "id": "C",
+        "text": "Durability"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Atomicity ensures either every operation of a transaction is reflected in the database or none is.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q04",
+    "question": "Which ACID property ensures that once a transaction commits, its updates survive subsequent power outages or crashes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atomicity"
+      },
+      {
+        "id": "B",
+        "text": "Durability"
+      },
+      {
+        "id": "C",
+        "text": "Isolation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Durability guarantees committed changes persist permanently in non-volatile storage even after an immediate system crash.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q05",
+    "question": "Which DBMS components enforce 'Isolation' and 'Atomicity/Durability' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data Dictionary for Durability; SQL Precompiler for Concurrency Control"
+      },
+      {
+        "id": "B",
+        "text": "Concurrency Control Manager for Isolation; Recovery Manager for Atomicity and Durability"
+      },
+      {
+        "id": "C",
+        "text": "Query Optimizer for Isolation; Buffer Pool Manager for Primary Key Uniqueness"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Concurrency Control Manager enforces Isolation, while the Recovery Manager enforces Atomicity and Durability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q06",
+    "question": "What are the five standard states in a database transaction's lifecycle diagram?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Created, Parsed, Indexed, Joined, and Dropped"
+      },
+      {
+        "id": "B",
+        "text": "New, Ready, Running, Waiting, and Swapped"
+      },
+      {
+        "id": "C",
+        "text": "Active, Partially Committed, Committed, Failed, and Aborted"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A transaction moves from Active to Partially Committed after its final statement, then to Committed (or Failed -> Aborted).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q07",
+    "question": "When does a transaction enter the 'Partially Committed' state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediately after a system crash rolls back all uncommitted modifications"
+      },
+      {
+        "id": "B",
+        "text": "Immediately after executing the BEGIN TRANSACTION statement in SQL"
+      },
+      {
+        "id": "C",
+        "text": "After executing its final statement, before commit log records reach disk"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A transaction is Partially Committed after its last instruction executes, becoming Committed once its commit log record is flushed to stable storage.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q08",
+    "question": "Which SQL Transaction Control Language (TCL) command marks an intermediate point inside a transaction for partial rollback?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TRUNCATE"
+      },
+      {
+        "id": "B",
+        "text": "SAVEPOINT"
+      },
+      {
+        "id": "C",
+        "text": "GRANT"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "SAVEPOINT creates a named marker inside a transaction so `ROLLBACK TO SAVEPOINT` can undo recent work without aborting the entire transaction.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q09",
+    "question": "What is the primary benefit of executing multiple database transactions concurrently rather than strictly serially?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Improves system throughput and resource utilization while lowering wait time"
+      },
+      {
+        "id": "B",
+        "text": "Prevents the database transaction log file from growing on disk"
+      },
+      {
+        "id": "C",
+        "text": "Eliminates the need for primary keys and foreign key constraints"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Interleaving CPU-bound and I/O-bound operations across concurrent transactions boosts throughput and reduces response time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q10",
+    "question": "Which concurrency anomaly occurs when T2 reads uncommitted data written by T1, and T1 subsequently aborts?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phantom Read"
+      },
+      {
+        "id": "B",
+        "text": "Lost Update"
+      },
+      {
+        "id": "C",
+        "text": "Dirty Read"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Dirty Read (WR conflict) happens when a transaction reads uncommitted updates from another transaction that later rolls back.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q11",
+    "question": "Which concurrency anomaly occurs when two transactions read the same item and update it, causing one update to overwrite the other?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unrepeatable Read"
+      },
+      {
+        "id": "B",
+        "text": "Dirty Read"
+      },
+      {
+        "id": "C",
+        "text": "Lost Update"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a Lost Update (WW conflict), T2 blindly overwrites T1's update without incorporating T1's change.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q12",
+    "question": "Which concurrency anomaly occurs when re-running a range query within a transaction returns newly inserted rows committed by another transaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lost Update"
+      },
+      {
+        "id": "B",
+        "text": "Dirty Read"
+      },
+      {
+        "id": "C",
+        "text": "Phantom Read"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Phantom Read occurs when a transaction repeats a search query and sees new rows inserted (or deleted) by another committed transaction.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q13",
+    "question": "When is a concurrent schedule of transactions called 'Conflict Serializable'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When every transaction executes all read operations before any write operations"
+      },
+      {
+        "id": "B",
+        "text": "When all transactions commit in exact ascending order of their transaction IDs"
+      },
+      {
+        "id": "C",
+        "text": "When it transforms into a serial schedule by swapping non-conflicting operations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Conflict serializability means the schedule is conflict-equivalent to some serial schedule via swaps of non-conflicting adjacent operations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q14",
+    "question": "How is 'Conflict Serializability' tested for a schedule S using a Precedence (Serialization) Graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "S is conflict serializable iff its precedence graph contains no directed cycles"
+      },
+      {
+        "id": "B",
+        "text": "S is conflict serializable iff its precedence graph is a complete undirected graph"
+      },
+      {
+        "id": "C",
+        "text": "S is conflict serializable iff every vertex has out-degree equal to zero"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Directed edges `T_i -> T_j` represent conflicting operations; an acyclic graph guarantees a topological serial order.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q15",
+    "question": "How do 'Conflict Serializability' and 'View Serializability' relate to each other?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every view-serializable schedule is conflict-serializable, with zero exceptions"
+      },
+      {
+        "id": "B",
+        "text": "Every conflict-serializable schedule is view-serializable, but not vice versa"
+      },
+      {
+        "id": "C",
+        "text": "Conflict serializability and view serializability are completely disjoint sets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "View serializability is broader because schedules containing blind writes can be view-serializable without being conflict-serializable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q16",
+    "question": "What defines a 'Cascadeless Schedule' in transaction concurrency control?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All transactions are prohibited from acquiring Shared locks on shared tables"
+      },
+      {
+        "id": "B",
+        "text": "Every transaction reads only values written by already committed transactions"
+      },
+      {
+        "id": "C",
+        "text": "Aborting one transaction forces all other active transactions to roll back"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cascadeless schedules disallow dirty reads, preventing cascading aborts (and guaranteeing recoverability).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q17",
+    "question": "Which lock compatibility rule governs 'Shared Lock (S)' and 'Exclusive Lock (X)' in lock-based protocols?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Multiple X-locks are compatible together, whereas an S-lock blocks all other readers"
+      },
+      {
+        "id": "B",
+        "text": "Both S-locks and X-locks allow unlimited concurrent writers on the same data item"
+      },
+      {
+        "id": "C",
+        "text": "Multiple S-locks are compatible together, whereas an X-lock conflicts with all locks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Read-Read (S-S) is compatible, while Read-Write (S-X) and Write-Write (X-X) are incompatible.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q18",
+    "question": "What are the two phases of the 'Two-Phase Locking (2PL)' protocol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Growing Phase (acquires locks only) and Shrinking Phase (releases locks only)"
+      },
+      {
+        "id": "B",
+        "text": "Parsing Phase (builds syntax tree) and Execution Phase (scans disk indexes)"
+      },
+      {
+        "id": "C",
+        "text": "Checkpoint Phase (flushes buffers) and Archival Phase (compresses log records)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "2PL ensures conflict serializability by requiring every lock acquisition to occur before the first lock release.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q19",
+    "question": "How does 'Strict Two-Phase Locking (Strict 2PL)' improve upon basic 2PL?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates lock tables completely by using random transaction timestamps"
+      },
+      {
+        "id": "B",
+        "text": "Releases all Exclusive locks immediately after each write operation completes"
+      },
+      {
+        "id": "C",
+        "text": "Holds all Exclusive locks until commit or abort to prevent cascading rollbacks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Strict 2PL retains X-locks until commit/abort, preventing dirty reads and cascading aborts (though deadlocks remain possible).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q20",
+    "question": "Why is 'Timestamp-Ordering Concurrency Control' guaranteed to be free from deadlocks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transactions never wait on locks; conflicting transactions abort and restart instead"
+      },
+      {
+        "id": "B",
+        "text": "Transactions always acquire locks in strict alphabetical order of table names"
+      },
+      {
+        "id": "C",
+        "text": "Transactions execute sequentially one at a time on a single processor core"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because Timestamp Ordering uses rollback/restart rather than blocking waits on conflicts, circular wait (deadlock) cannot form.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q21",
+    "question": "Under 'Thomas' Write Rule' in Timestamp Ordering, what happens when a transaction attempts an obsolete write?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The outdated write is ignored without aborting the transaction"
+      },
+      {
+        "id": "B",
+        "text": "The database switches permanently into read-only maintenance mode"
+      },
+      {
+        "id": "C",
+        "text": "Both conflicting transactions are aborted and rolled back immediately"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Thomas' Write Rule skips obsolete writes (where a younger transaction already wrote the item), reducing unnecessary aborts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q22",
+    "question": "What is the main concurrency advantage of 'Multiversion Concurrency Control (MVCC)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stores duplicate copies of every database table across five separate servers"
+      },
+      {
+        "id": "B",
+        "text": "Readers never block writers and writers never block readers via version snapshots"
+      },
+      {
+        "id": "C",
+        "text": "Forces all SELECT queries to acquire table-level Exclusive locks before scanning"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MVCC keeps multiple versions of items so readers read consistent past snapshots without locking out writers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q23",
+    "question": "In timestamp-based deadlock prevention, how do 'Wait-Die' and 'Wound-Wait' handle an older transaction T_old requesting a lock held by younger T_young?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both Wait-Die and Wound-Wait abort T_old immediately on any lock conflict"
+      },
+      {
+        "id": "B",
+        "text": "Wait-Die aborts T_young; Wound-Wait makes T_old abort itself"
+      },
+      {
+        "id": "C",
+        "text": "Wait-Die makes T_old wait; Wound-Wait preempts (aborts) T_young"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Wait-Die is non-preemptive (older waits, younger dies); Wound-Wait is preemptive (older wounds younger, younger waits).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q24",
+    "question": "Which ordering lists the four ANSI SQL 'Transaction Isolation Levels' from lowest isolation to highest isolation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SERIALIZABLE, REPEATABLE READ, READ COMMITTED, READ UNCOMMITTED"
+      },
+      {
+        "id": "B",
+        "text": "READ COMMITTED, READ UNCOMMITTED, SERIALIZABLE, REPEATABLE READ"
+      },
+      {
+        "id": "C",
+        "text": "READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ANSI SQL isolation levels increase in strictness from READ UNCOMMITTED up to SERIALIZABLE.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q25",
+    "question": "What is the role of 'Intention Locks (IS, IX, SIX)' in Multiple Granularity Locking?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Signal ancestor nodes that finer-grained locks are held at lower hierarchy levels"
+      },
+      {
+        "id": "B",
+        "text": "Compress large text fields into fixed-size integer hash values"
+      },
+      {
+        "id": "C",
+        "text": "Encrypt database columns using variable-length symmetric cipher keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Intention locks on Database/Table levels allow fast top-down compatibility checks without scanning millions of row locks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q26",
+    "question": "What is the core responsibility of a DBMS 'Recovery System'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Translate relational database schemas into XML web service definitions"
+      },
+      {
+        "id": "B",
+        "text": "Optimize SQL JOIN ordering using B+ tree column histogram statistics"
+      },
+      {
+        "id": "C",
+        "text": "Restore database consistency after transaction errors, crashes, or disk failures"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The recovery subsystem preserves Atomicity and Durability across logical aborts, power failures, and media crashes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q27",
+    "question": "What rule does the 'Write-Ahead Logging (WAL)' protocol enforce before dirty data pages are written to disk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All active user connections must close before flushing a single log record"
+      },
+      {
+        "id": "B",
+        "text": "Dirty data pages must reach disk before any log records enter memory"
+      },
+      {
+        "id": "C",
+        "text": "Log records for the update must reach stable storage before the dirty page"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "WAL guarantees undo/redo information is safely persisted on stable log storage before dirty data pages overwrite disk blocks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q28",
+    "question": "During Log-Based Crash Recovery, which transactions require 'UNDO' and which require 'REDO'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uncommitted transactions require UNDO; committed transactions require REDO"
+      },
+      {
+        "id": "B",
+        "text": "Both committed and uncommitted transactions are permanently deleted from disk"
+      },
+      {
+        "id": "C",
+        "text": "Committed transactions require UNDO; uncommitted transactions require REDO"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Uncommitted transactions are undone to ensure atomicity, while committed transactions are redone to ensure durability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q29",
+    "question": "How do 'Deferred Database Modification' and 'Immediate Database Modification' differ during crash recovery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deferred uses no log files; Immediate uses no main memory buffer pool"
+      },
+      {
+        "id": "B",
+        "text": "Deferred needs only UNDO; Immediate needs neither UNDO nor REDO"
+      },
+      {
+        "id": "C",
+        "text": "Deferred needs only REDO; Immediate needs both UNDO and REDO"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Deferred modification writes updates to disk only after commit (no UNDO needed), whereas Immediate allows early dirty-page writes (needing UNDO + REDO).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q30",
+    "question": "Why does a DBMS periodically perform 'Checkpointing' in Log-Based Recovery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converts primary key B+ tree indexes into unindexed sequential heap files"
+      },
+      {
+        "id": "B",
+        "text": "Permanently erases all historical user tables every twenty-four hours"
+      },
+      {
+        "id": "C",
+        "text": "Limits how far back crash recovery must scan the transaction log"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Checkpoints flush dirty buffers and record active transactions, bounding the log scan window required after a crash.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q31",
+    "question": "How does 'Shadow Paging' achieve atomic commit without writing UNDO/REDO log records?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Writes updates to shadow copies and atomically switches the page-table root pointer"
+      },
+      {
+        "id": "B",
+        "text": "Stores duplicate copies of every table inside CPU Level-1 cache registers"
+      },
+      {
+        "id": "C",
+        "text": "Rebuilds all database indexes from scratch after every single SELECT query"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Shadow paging preserves the old shadow page table untouched until commit, switching the root pointer atomically.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q32",
+    "question": "What are the three sequential recovery phases of the 'ARIES' crash recovery algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Growing, Shrinking, and Validation"
+      },
+      {
+        "id": "B",
+        "text": "Fetch, Decode, and Execute"
+      },
+      {
+        "id": "C",
+        "text": "Analysis, Redo, and Undo"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ARIES executes Analysis (finds dirty pages and loser transactions), Redo (repeats history), and Undo (rolls back losers).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q33",
+    "question": "In recovery buffer management, what do 'STEAL' and 'NO-FORCE' policies allow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "STEAL flushes uncommitted pages early; NO-FORCE skips disk flush at commit"
+      },
+      {
+        "id": "B",
+        "text": "STEAL deletes committed log files; NO-FORCE disables transaction rollbacks"
+      },
+      {
+        "id": "C",
+        "text": "STEAL blocks all buffer writes until commit; NO-FORCE forces disk flush on reads"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "STEAL/NO-FORCE maximizes runtime throughput (STEAL requires UNDO logging; NO-FORCE requires REDO logging).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q34",
+    "question": "What does 'Idempotence' mean for REDO and UNDO operations during crash recovery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every recovery operation completes in O(1) constant time regardless of log size"
+      },
+      {
+        "id": "B",
+        "text": "Repeating the same REDO or UNDO step multiple times yields the exact same state"
+      },
+      {
+        "id": "C",
+        "text": "Crash recovery fails permanently if a second power loss interrupts restart"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Idempotence guarantees recovery stays consistent even if repeated crashes interrupt the recovery process itself.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q35",
+    "question": "What is the role of a 'Compensation Log Record (CLR)' in ARIES recovery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defines temporary SQL views created during outer join optimization"
+      },
+      {
+        "id": "B",
+        "text": "Records an undo step during rollback so it is redone rather than undone again"
+      },
+      {
+        "id": "C",
+        "text": "Tracks billing charges for users exceeding database query quotas"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "CLRs are redo-only records written during undo so repeated crashes never undo the same action twice.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q36",
+    "question": "What does 'XML' stand for, and what data model structure does it represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "External Memory Linker; a low-level binary hardware bus protocol"
+      },
+      {
+        "id": "B",
+        "text": "Extensible Markup Language; a hierarchical tree-structured semi-structured model"
+      },
+      {
+        "id": "C",
+        "text": "Executable Machine Language; a flat fixed-schema relational table model"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "XML (Extensible Markup Language) represents self-describing, hierarchical tree-structured data for web exchange.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q37",
+    "question": "How does 'XML' differ fundamentally from 'HTML' in web applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "XML describes data structure with custom tags; HTML formats display with fixed tags"
+      },
+      {
+        "id": "B",
+        "text": "XML runs only inside offline compilers; HTML runs only inside database kernels"
+      },
+      {
+        "id": "C",
+        "text": "XML styles page colors and fonts; HTML executes relational SQL joins"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "HTML focuses on visual presentation using predefined tags, whereas XML focuses on storing and transporting structured data.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q38",
+    "question": "How does a 'Well-Formed XML Document' differ from a 'Valid XML Document'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Well-formed obeys XML syntax rules; Valid also conforms to a DTD or XML Schema"
+      },
+      {
+        "id": "B",
+        "text": "Well-formed uses a DTD grammar; Valid contains intentionally unclosed tags"
+      },
+      {
+        "id": "C",
+        "text": "Well-formed stores only integers; Valid stores only compressed binary images"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Well-formedness checks basic XML syntax (single root, nested/closed tags), while validity checks conformance against a DTD or XSD.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q39",
+    "question": "Which syntax rule is mandatory for an XML document to be 'Well-Formed'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exactly one root element with properly nested and closed tags"
+      },
+      {
+        "id": "B",
+        "text": "Case-sensitive matching between opening and closing tags"
+      },
+      {
+        "id": "C",
+        "text": "Attribute values enclosed in single or double quotes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three rules—single root element, proper nesting/closing, case-sensitivity, and quoted attributes—are mandatory in XML.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q40",
+    "question": "What are 'DTD (Document Type Definition)' and 'XML Schema (XSD)' used for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compressing XML trees into relational B+ tree index pages"
+      },
+      {
+        "id": "B",
+        "text": "Defining legal elements, attributes, structure, and data types of XML documents"
+      },
+      {
+        "id": "C",
+        "text": "Encrypting XML payloads over HTTPS using symmetric block ciphers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "DTD and XSD define structural schemas for validating XML documents.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q41",
+    "question": "What is the primary advantage of 'XML Schema (XSD)' over 'DTD'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates closing tags completely and ignores all syntax errors"
+      },
+      {
+        "id": "B",
+        "text": "Uses XML syntax itself and supports built-in data types and namespaces"
+      },
+      {
+        "id": "C",
+        "text": "Compiles XML documents directly into native x86 machine binaries"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Unlike DTD (non-XML syntax, weak typing), XSD is written in XML and supports rich data types like integer, date, and decimal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q42",
+    "question": "What is the purpose of 'XML Namespaces (`xmlns`)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevent element and attribute name conflicts when combining XML vocabularies"
+      },
+      {
+        "id": "B",
+        "text": "Compress repeated XML tags into single binary control characters"
+      },
+      {
+        "id": "C",
+        "text": "Assign auto-increment primary key IDs to every XML attribute"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "XML namespaces qualify element names with unique URIs to avoid tag collisions across merged documents.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q43",
+    "question": "How do 'XPath' and 'XQuery' relate in XML database querying?",
+    "options": [
+      {
+        "id": "A",
+        "text": "XPath styles XML fonts; XQuery converts XML documents into PNG images"
+      },
+      {
+        "id": "B",
+        "text": "XPath encrypts XML files; XQuery formats secondary hard disk partitions"
+      },
+      {
+        "id": "C",
+        "text": "XPath navigates XML tree paths; XQuery is a full query language built on XPath"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "XPath selects XML nodes via path expressions, while XQuery extends XPath with FLWOR expressions to query and construct XML.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q44",
+    "question": "What do the five letters in an XQuery 'FLWOR' expression represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "From, Limit, With, Outer, Rollback"
+      },
+      {
+        "id": "B",
+        "text": "For, Let, Where, Order by, Return"
+      },
+      {
+        "id": "C",
+        "text": "Fetch, Link, Write, Open, Read"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "FLWOR (`for`, `let`, `where`, `order by`, `return`) is the core query construct of XQuery.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q45",
+    "question": "What is 'XSLT (Extensible Stylesheet Language Transformations)' used for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Managing lock tables inside a relational transaction manager"
+      },
+      {
+        "id": "B",
+        "text": "Compiling Java servlets into native machine opcodes"
+      },
+      {
+        "id": "C",
+        "text": "Transforming XML documents into HTML, plain text, or another XML structure"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "XSLT uses template rules and XPath to transform XML documents into HTML web pages or other XML formats.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q46",
+    "question": "How do 'DOM' and 'SAX' XML parsers differ in memory usage and processing style?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DOM is an event-driven stream parser; SAX builds a full in-memory tree"
+      },
+      {
+        "id": "B",
+        "text": "DOM parses only SQL tables; SAX parses only CSS stylesheets"
+      },
+      {
+        "id": "C",
+        "text": "DOM builds a full in-memory tree; SAX is a low-memory event-driven stream parser"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "DOM loads the entire XML tree into RAM for random access, whereas SAX processes tags sequentially via events in O(1) memory.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q47",
+    "question": "What are the two main architectural approaches for storing XML data in databases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CPU L1 Instruction Caches and BIOS Firmware Chips"
+      },
+      {
+        "id": "B",
+        "text": "Magnetic Tape Archives and Optical CD-ROM File Systems"
+      },
+      {
+        "id": "C",
+        "text": "XML-Enabled Relational Databases and Native XML Databases"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "XML can be stored in XML-Enabled RDBMSs (via relational shredding or native `XML` columns) or in Native XML DBMSs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q48",
+    "question": "What characterizes 'Semi-Structured Data' in web-based databases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Schema-flexible data containing embedded tags or markers rather than rigid tables"
+      },
+      {
+        "id": "B",
+        "text": "Data consisting exclusively of unformatted raw audio waveforms"
+      },
+      {
+        "id": "C",
+        "text": "Data stored strictly in fixed-width binary COBOL sequential records"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Semi-structured data (XML, JSON) embeds self-describing tags/keys, allowing flexible attributes across records.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q49",
+    "question": "What does 'JSON' stand for, and why is it widely preferred over XML in modern REST APIs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Java Serialized Object Network; supports relational foreign keys and ACID triggers"
+      },
+      {
+        "id": "B",
+        "text": "Joined Structured Output Node; compiles directly into x86 assembly instructions"
+      },
+      {
+        "id": "C",
+        "text": "JavaScript Object Notation; lighter syntax, smaller payload, and faster parsing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "JSON avoids verbose closing tags, producing smaller payloads and direct mapping to native objects/dictionaries.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C03_Q50",
+    "question": "What is 'SOAP' in web-based database services?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A sorting algorithm for unbalanced binary search trees"
+      },
+      {
+        "id": "B",
+        "text": "A binary disk-defragmentation tool for relational database indexes"
+      },
+      {
+        "id": "C",
+        "text": "An XML-based messaging protocol for exchanging structured data in web services"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "SOAP (Simple Object Access Protocol) exchanges structured XML messages over HTTP/SMTP in enterprise web services.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

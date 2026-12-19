@@ -1,0 +1,1887 @@
+[
+  {
+    "id": "M01_C04_Q01",
+    "question": "Which programming design approach does Object-Oriented Programming primarily follow when structuring software systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Top-Down design approach"
+      },
+      {
+        "id": "B",
+        "text": "Bottom-Up design approach"
+      },
+      {
+        "id": "C",
+        "text": "Linear sequential design approach"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "OOP follows a Bottom-Up approach by designing fundamental objects and classes first and combining them into higher-level systems, unlike procedural languages that use Top-Down design.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q02",
+    "question": "What is the fundamental building block of an Object-Oriented Programming system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Global shared variable table"
+      },
+      {
+        "id": "B",
+        "text": "Object combining data and methods"
+      },
+      {
+        "id": "C",
+        "text": "Function and procedure"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In OOP, an object is the basic runtime entity that bundles state (data members) and behavior (member functions) together.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q03",
+    "question": "Which of the following is universally recognized as one of the four core pillars of Object-Oriented Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encapsulation"
+      },
+      {
+        "id": "B",
+        "text": "Polymorphism"
+      },
+      {
+        "id": "C",
+        "text": "Inheritance"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Encapsulation, Polymorphism, and Inheritance (along with Data Abstraction)—are the four foundational pillars of OOP.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q04",
+    "question": "Which programming language is historically recognized as the very first Object-Oriented Programming language?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Smalltalk"
+      },
+      {
+        "id": "B",
+        "text": "C++"
+      },
+      {
+        "id": "C",
+        "text": "Simula 67"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Simula 67 (developed by Ole-Johan Dahl and Kristen Nygaard) introduced classes, objects, and inheritance, making it the first OOP language.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q05",
+    "question": "Why is C++ classified as a hybrid (multi-paradigm) OOP language rather than a pure OOP language?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It supports primitive non-object data types"
+      },
+      {
+        "id": "B",
+        "text": "It allows standalone global functions outside classes"
+      },
+      {
+        "id": "C",
+        "text": "It permits procedural programming without classes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements are valid reasons why C++ is a multi-paradigm/hybrid OOP language rather than a pure OOP language like Smalltalk.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q06",
+    "question": "How do objects communicate with one another in an Object-Oriented system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Through direct modification of private memory"
+      },
+      {
+        "id": "B",
+        "text": "Through global goto jump statements"
+      },
+      {
+        "id": "C",
+        "text": "Through message passing via method calls"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Objects interact by sending messages to one another, which translates to invoking public member functions (methods) on target objects.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q07",
+    "question": "What is the primary limitation of Procedural Oriented Programming (POP) that OOP was designed to overcome?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Absence of arithmetic and logical operators"
+      },
+      {
+        "id": "B",
+        "text": "Unrestricted global data access across functions"
+      },
+      {
+        "id": "C",
+        "text": "Inability to use conditional loop constructs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In POP, global data moves freely across functions and can be accidentally modified, whereas OOP binds data tightly to functions that operate on it.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q08",
+    "question": "In OOP terminology, what does 'Modularity' primarily refer to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partitioning a program into independent units"
+      },
+      {
+        "id": "B",
+        "text": "Inheriting multiple classes into one child"
+      },
+      {
+        "id": "C",
+        "text": "Overloading operators with different meanings"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Modularity is the practice of dividing a complex software system into distinct, self-contained modules (classes/packages) with clear interfaces.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q09",
+    "question": "Which OOP principle allows existing software components to be extended with new features without rewriting tested code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dynamic memory deallocation"
+      },
+      {
+        "id": "B",
+        "text": "Compile-time macro substitution"
+      },
+      {
+        "id": "C",
+        "text": "Code reusability via inheritance"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Inheritance promotes code reusability by enabling a derived class to reuse and extend the attributes and methods of an existing base class.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q10",
+    "question": "What is 'Dynamic Binding' (Late Binding) in Object-Oriented Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assigning constant values to variables at compile time"
+      },
+      {
+        "id": "B",
+        "text": "Allocating static global arrays before main starts"
+      },
+      {
+        "id": "C",
+        "text": "Linking a function call to its body at runtime"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Dynamic binding resolves which overridden method implementation to execute at runtime based on the actual object type rather than pointer type.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q11",
+    "question": "Which statement accurately differentiates Procedural Programming from Object-Oriented Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "POP emphasizes algorithms; OOP emphasizes data"
+      },
+      {
+        "id": "B",
+        "text": "POP uses top-down design; OOP uses bottom-up design"
+      },
+      {
+        "id": "C",
+        "text": "POP separates data/functions; OOP binds them"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three contrasts accurately distinguish Procedural Oriented Programming (POP) from Object-Oriented Programming (OOP).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q12",
+    "question": "In pure Object-Oriented Programming (such as Smalltalk), how are basic values like integers and booleans treated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As raw unboxed hardware registers"
+      },
+      {
+        "id": "B",
+        "text": "As preprocessor text replacement macros"
+      },
+      {
+        "id": "C",
+        "text": "As first-class objects with methods"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a pure OOP language, everything—including numbers, characters, and classes themselves—is treated as an object.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q13",
+    "question": "Which term describes the degree to which the elements inside a single class belong together and serve a single focused purpose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coupling"
+      },
+      {
+        "id": "B",
+        "text": "Cohesion"
+      },
+      {
+        "id": "C",
+        "text": "Instantiation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cohesion measures how strongly related the responsibilities of a single class are; good OOP design aims for high cohesion and low coupling.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q14",
+    "question": "What does 'Low Coupling' between two classes signify in Object-Oriented design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minimal dependency on each other's internals"
+      },
+      {
+        "id": "B",
+        "text": "Identical memory size of both class objects"
+      },
+      {
+        "id": "C",
+        "text": "Sharing all private attributes as public"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Low coupling means classes interact through clean, minimal public interfaces without relying on internal implementation details of other classes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q15",
+    "question": "Which of the following is an example of a pure Object-Oriented Programming language?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pascal"
+      },
+      {
+        "id": "B",
+        "text": "ANSI C"
+      },
+      {
+        "id": "C",
+        "text": "Smalltalk"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Smalltalk is a pure OOP language where every entity is an object, whereas ANSI C and standard Pascal are procedural languages.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q16",
+    "question": "What does 'Encapsulation' fundamentally mean in Object-Oriented Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wrapping data and methods into a single unit"
+      },
+      {
+        "id": "B",
+        "text": "Deriving a new class from an existing class"
+      },
+      {
+        "id": "C",
+        "text": "Creating multiple functions with the same name"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Encapsulation is the mechanism of bundling data (attributes) and the methods that manipulate that data into a single cohesive unit (a class).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q17",
+    "question": "How is 'Data Abstraction' best defined in Object-Oriented Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Storing duplicate copies of data across classes"
+      },
+      {
+        "id": "B",
+        "text": "Converting object references into raw pointers"
+      },
+      {
+        "id": "C",
+        "text": "Showing essential features while hiding internals"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Data abstraction exposes only the relevant interface/behavior to the user while concealing complex background implementation details.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q18",
+    "question": "Which mechanism is primarily used in C++ and Java to achieve 'Data Hiding' within a class?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Declaring data members with private access specifier"
+      },
+      {
+        "id": "B",
+        "text": "Declaring all member functions as global static"
+      },
+      {
+        "id": "C",
+        "text": "Declaring class objects inside the heap segment"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Making data members private prevents external code from directly reading or modifying internal state, enforcing controlled access via public methods.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q19",
+    "question": "In C++, what is the default access specifier for members of a class if none is explicitly mentioned?",
+    "options": [
+      {
+        "id": "A",
+        "text": "private"
+      },
+      {
+        "id": "B",
+        "text": "protected"
+      },
+      {
+        "id": "C",
+        "text": "public"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By default, all members (both variables and functions) of a C++ class are private, whereas members of a C++ struct are public by default.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q20",
+    "question": "Which access specifier allows class members to be accessed inside the same class and its derived subclasses, but not by unrelated external code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "private"
+      },
+      {
+        "id": "B",
+        "text": "public"
+      },
+      {
+        "id": "C",
+        "text": "protected"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The protected access specifier restricts direct access from outside code while permitting access within the defining class and its derived classes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q21",
+    "question": "In C++, how are controlled read and write operations on private data members conventionally implemented to preserve encapsulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using preprocessor #define constants"
+      },
+      {
+        "id": "B",
+        "text": "Using public getter and setter methods"
+      },
+      {
+        "id": "C",
+        "text": "Using global friend pointers everywhere"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Public getter (accessor) and setter (mutator) methods provide validated, controlled access to private attributes without exposing raw fields.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q22",
+    "question": "What is the primary role of a 'friend' function in C++ with respect to encapsulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is inherited automatically by child classes"
+      },
+      {
+        "id": "B",
+        "text": "It becomes a regular member inside the class"
+      },
+      {
+        "id": "C",
+        "text": "It can access private and protected members"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A friend function is a non-member function granted special permission by a class to access its private and protected members.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q23",
+    "question": "Which statement is true regarding friendship between classes in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Friendship transfers transitively to subclasses"
+      },
+      {
+        "id": "B",
+        "text": "Friendship is automatically symmetric both ways"
+      },
+      {
+        "id": "C",
+        "text": "Friendship is neither inherited nor mutual"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In C++, if Class A declares Class B as a friend, B does not automatically make A a friend (not symmetric), nor do B's derived classes inherit that friendship.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q24",
+    "question": "How is an 'Abstract Class' defined in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A class containing at least one pure virtual function"
+      },
+      {
+        "id": "B",
+        "text": "A class having zero member variables inside"
+      },
+      {
+        "id": "C",
+        "text": "A class declared with the abstract keyword"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In C++, any class that declares or inherits at least one unimplemented pure virtual function (= 0) becomes an abstract class and cannot be instantiated.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q25",
+    "question": "What happens if you attempt to instantiate an object directly from an abstract class?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A runtime warning is logged to console"
+      },
+      {
+        "id": "B",
+        "text": "A null object is created on the heap"
+      },
+      {
+        "id": "C",
+        "text": "A compile-time error occurs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Abstract classes are incomplete blueprints; attempting to create an instance of an abstract class triggers a compile-time error.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q26",
+    "question": "Which of the following are valid ways to achieve Data Abstraction in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using classes with access specifiers"
+      },
+      {
+        "id": "B",
+        "text": "Using header files to separate interface"
+      },
+      {
+        "id": "C",
+        "text": "Using abstract base classes and interfaces"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three mechanisms—classes with private/public specifiers, header/implementation separation, and abstract classes—implement abstraction in C++.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q27",
+    "question": "What is the key conceptual difference between Data Abstraction and Encapsulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Abstraction hides complexity; encapsulation binds code"
+      },
+      {
+        "id": "B",
+        "text": "Abstraction works at design level; encapsulation at code level"
+      },
+      {
+        "id": "C",
+        "text": "Abstraction uses interfaces; encapsulation uses access control"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements accurately contrast abstraction (design-level hiding of implementation complexity) and encapsulation (implementation-level bundling and protection of data/methods).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q28",
+    "question": "In Java, what is the default access level of a class member when no access modifier (public, private, protected) is specified?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Strictly private to the class"
+      },
+      {
+        "id": "B",
+        "text": "Package-private (default access)"
+      },
+      {
+        "id": "C",
+        "text": "Globally public across all packages"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In Java, omitting an access modifier gives package-private access, making the member accessible to all classes within the same package.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q29",
+    "question": "Which C++ keyword prevents a member function from modifying any non-mutable data members of its object?",
+    "options": [
+      {
+        "id": "A",
+        "text": "volatile"
+      },
+      {
+        "id": "B",
+        "text": "const"
+      },
+      {
+        "id": "C",
+        "text": "static"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Appending 'const' after a member function signature guarantees read-only access to the calling object's non-mutable attributes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q30",
+    "question": "Why does declaring a data member as 'public' violate the principle of Data Hiding?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any external function can alter it without validation"
+      },
+      {
+        "id": "B",
+        "text": "It prevents the class from having constructors"
+      },
+      {
+        "id": "C",
+        "text": "It forces the variable into read-only ROM memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Public data members can be directly read or overwritten anywhere in the program, bypassing invariant checks and breaking data integrity.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q31",
+    "question": "Which statement accurately describes the relationship between a Class and an Object?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A class is a blueprint; an object is an instance"
+      },
+      {
+        "id": "B",
+        "text": "An object is a blueprint; a class is an instance"
+      },
+      {
+        "id": "C",
+        "text": "Both class and object occupy equal heap memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A class is a user-defined logical template/blueprint, whereas an object is a concrete runtime instance created from that blueprint.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q32",
+    "question": "When is physical memory allocated for the non-static data members of a class?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the class definition is parsed by compiler"
+      },
+      {
+        "id": "B",
+        "text": "When an object of the class is instantiated"
+      },
+      {
+        "id": "C",
+        "text": "When header files are included by preprocessor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A class definition only describes structure without allocating instance storage; memory is allocated when an object is instantiated.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q33",
+    "question": "What is the size of an empty class (having no data members and no virtual functions) in standard C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0 bytes"
+      },
+      {
+        "id": "B",
+        "text": "1 byte"
+      },
+      {
+        "id": "C",
+        "text": "4 bytes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In C++, an empty class has a non-zero size (typically 1 byte) so that two distinct objects of that class always have unique memory addresses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q34",
+    "question": "Which special member function is automatically invoked whenever a new object of a class is created?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Destructor"
+      },
+      {
+        "id": "B",
+        "text": "Friend function"
+      },
+      {
+        "id": "C",
+        "text": "Constructor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A constructor has the exact same name as the class, has no return type, and is automatically called to initialize a newly created object.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q35",
+    "question": "Which of the following rules applies to Constructors in C++ and Java?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constructors have the same name as the class"
+      },
+      {
+        "id": "B",
+        "text": "Constructors do not specify any return type"
+      },
+      {
+        "id": "C",
+        "text": "Constructors can be overloaded with parameters"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three rules (A, B, and C) hold true for constructors in both C++ and Java.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q36",
+    "question": "When is a 'Copy Constructor' invoked in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When initializing an object from another object"
+      },
+      {
+        "id": "B",
+        "text": "When passing an object by value to a function"
+      },
+      {
+        "id": "C",
+        "text": "When returning a local object by value"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three scenarios (A, B, and C) trigger the copy constructor in C++ to construct a new object as a copy of an existing object.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q37",
+    "question": "What is the primary purpose of a 'Destructor' in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Overloading binary operators for class objects"
+      },
+      {
+        "id": "B",
+        "text": "Releasing resources before an object is destroyed"
+      },
+      {
+        "id": "C",
+        "text": "Allocating initial memory for static class fields"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A destructor (~ClassName) runs automatically when an object goes out of scope or is deleted, freeing dynamic memory, file handles, or locks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q38",
+    "question": "How many destructors can a single class have in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Up to two overloaded destructors"
+      },
+      {
+        "id": "B",
+        "text": "One per constructor defined"
+      },
+      {
+        "id": "C",
+        "text": "Only one destructor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Unlike constructors, destructors take no parameters and cannot be overloaded; therefore, a class can have at most one destructor.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q39",
+    "question": "What does a 'static' data member inside a class signify?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single copy is shared by all class objects"
+      },
+      {
+        "id": "B",
+        "text": "Its value cannot be changed after initialization"
+      },
+      {
+        "id": "C",
+        "text": "Each object gets its own separate private copy"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A static data member belongs to the class itself rather than any individual object, so all instances share that single memory location.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q40",
+    "question": "Which restriction applies to a 'static' member function in C++ and Java?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It cannot directly access non-static instance members"
+      },
+      {
+        "id": "B",
+        "text": "It does not receive an implicit 'this' pointer"
+      },
+      {
+        "id": "C",
+        "text": "It can be called using the class name directly"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements (A, B, and C) are true for static member functions because they operate at the class level without an object instance.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q41",
+    "question": "What does the 'this' pointer in C++ (or 'this' reference in Java) hold inside a non-static member function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Address or reference of the current calling object"
+      },
+      {
+        "id": "B",
+        "text": "Total byte size of the instantiated class object"
+      },
+      {
+        "id": "C",
+        "text": "Address of the base class virtual function table"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The 'this' pointer/reference points to the specific object instance on which the non-static member function was invoked.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q42",
+    "question": "Which operator is used in C++ to define a member function outside its class declaration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrow pointer access operator (->)"
+      },
+      {
+        "id": "B",
+        "text": "Member selection dot operator (.)"
+      },
+      {
+        "id": "C",
+        "text": "Scope resolution operator (::)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The scope resolution operator (ClassName::methodName) links an external function definition to its class declaration.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q43",
+    "question": "What is the key difference between a 'Shallow Copy' and a 'Deep Copy' of an object containing dynamic pointers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shallow works on classes; deep works only on structs"
+      },
+      {
+        "id": "B",
+        "text": "Shallow copies pointer address; deep duplicates target data"
+      },
+      {
+        "id": "C",
+        "text": "Shallow allocates new heap memory; deep shares addresses"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A shallow copy duplicates only the pointer value (causing two objects to share the same heap block), whereas a deep copy allocates separate memory and copies the underlying data.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q44",
+    "question": "In what order are constructors and destructors executed for local objects declared within the same block scope in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constructors in declaration order; destructors in reverse"
+      },
+      {
+        "id": "B",
+        "text": "Both constructors and destructors in declaration order"
+      },
+      {
+        "id": "C",
+        "text": "Constructors in reverse order; destructors in forward"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Local objects on the stack are constructed in the exact order they are declared and destroyed in reverse (LIFO) order when leaving scope.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q45",
+    "question": "Which OOP relationship represents a 'HAS-A' association where one class contains an object of another class as a member?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Generalization / Inheritance"
+      },
+      {
+        "id": "B",
+        "text": "Composition / Aggregation"
+      },
+      {
+        "id": "C",
+        "text": "Operator Overloading"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Composition and Aggregation model a 'HAS-A' relationship (e.g., a Car has an Engine), whereas Inheritance models an 'IS-A' relationship.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q46",
+    "question": "Which real-world conceptual relationship is modeled by 'Inheritance' in Object-Oriented Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HAS-A relationship"
+      },
+      {
+        "id": "B",
+        "text": "IS-A relationship"
+      },
+      {
+        "id": "C",
+        "text": "USES-A relationship"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Inheritance represents an 'IS-A' specialization hierarchy (e.g., a Student IS-A Person), allowing a derived class to inherit base traits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q47",
+    "question": "What is the correct C++ syntax for declaring a class 'Derived' that publicly inherits from 'Base'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "class Base : public Derived { };"
+      },
+      {
+        "id": "B",
+        "text": "class Derived : public Base { };"
+      },
+      {
+        "id": "C",
+        "text": "class Derived extends public Base { };"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In C++, inheritance is specified using a single colon followed by the visibility mode and base class name: class Derived : public Base { };.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q48",
+    "question": "Which type of inheritance occurs when a single derived class inherits directly from two or more independent base classes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hierarchical Inheritance"
+      },
+      {
+        "id": "B",
+        "text": "Multilevel Inheritance"
+      },
+      {
+        "id": "C",
+        "text": "Multiple Inheritance"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Multiple inheritance allows one subclass to inherit features from multiple parent classes simultaneously (supported in C++, avoided for classes in Java).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q49",
+    "question": "What is the 'Diamond Problem' in Object-Oriented Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ambiguity when inheriting a common ancestor via two paths"
+      },
+      {
+        "id": "B",
+        "text": "Memory leak when deleting an array of base pointers"
+      },
+      {
+        "id": "C",
+        "text": "Runtime crash caused by infinite recursive constructors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Diamond Problem arises in hybrid/multiple inheritance when two intermediate classes inherit from the same base class and a fourth class inherits from both, creating duplicate base copies.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q50",
+    "question": "How does C++ resolve the ambiguity and duplicate base subobject issue caused by the Diamond Problem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using private destructors in all parent classes"
+      },
+      {
+        "id": "B",
+        "text": "Using virtual inheritance (virtual base class)"
+      },
+      {
+        "id": "C",
+        "text": "Using inline static variables in main function"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Declaring the intermediate classes with 'virtual public Base' ensures only one shared instance of the common base class subobject exists.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q51",
+    "question": "In C++, when a base class is inherited using 'private' visibility mode, how do public and protected members of the base class behave inside the derived class?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both become private members of the derived class"
+      },
+      {
+        "id": "B",
+        "text": "Both remain public members of the derived class"
+      },
+      {
+        "id": "C",
+        "text": "Public becomes protected; protected stays protected"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Under private inheritance, both public and protected members of the base class become private members of the derived class.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q52",
+    "question": "In what sequence are base and derived class constructors and destructors executed when a derived object is created and destroyed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Derived constructor first; Base destructor first"
+      },
+      {
+        "id": "B",
+        "text": "Base constructor first; Base destructor first"
+      },
+      {
+        "id": "C",
+        "text": "Base constructor first; Derived destructor first"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Constructors execute top-down (Base then Derived) to build the foundation first, while destructors execute bottom-up (Derived then Base).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q53",
+    "question": "Which members of a base class are NEVER inherited by a derived class in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constructors and destructors"
+      },
+      {
+        "id": "B",
+        "text": "Overloaded assignment operators"
+      },
+      {
+        "id": "C",
+        "text": "Friend function declarations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—constructors, destructors, assignment operators (=), and friend declarations—are specific to the defining class and are not inherited.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q54",
+    "question": "What does 'Polymorphism' literally signify in Object-Oriented Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Splitting a large source file into modules"
+      },
+      {
+        "id": "B",
+        "text": "Hiding private variables inside a single struct"
+      },
+      {
+        "id": "C",
+        "text": "Ability of one interface to take multiple forms"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Polymorphism ('many forms') allows a single function name, operator, or base pointer to behave differently depending on context or runtime object type.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q55",
+    "question": "Which mechanisms implement 'Compile-Time (Static) Polymorphism' in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Function Overloading"
+      },
+      {
+        "id": "B",
+        "text": "Operator Overloading"
+      },
+      {
+        "id": "C",
+        "text": "Function Templates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Function Overloading, Operator Overloading, and Templates—are resolved by the compiler at compile time (early binding).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q56",
+    "question": "How is 'Runtime (Dynamic) Polymorphism' achieved in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Function overriding using virtual functions and base pointers"
+      },
+      {
+        "id": "B",
+        "text": "Macro expansion using #define preprocessor directives"
+      },
+      {
+        "id": "C",
+        "text": "Function overloading with different parameter counts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Runtime polymorphism is achieved when a base class pointer or reference invokes an overridden 'virtual' function on a derived object.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q57",
+    "question": "Which condition is mandatory for valid 'Function Overloading' within the same scope?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Functions must differ only in their return type"
+      },
+      {
+        "id": "B",
+        "text": "Functions must be declared inside separate files"
+      },
+      {
+        "id": "C",
+        "text": "Functions must differ in parameter types or count"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Overloaded functions must have identical names but distinct parameter lists (number, type, or order of arguments); differing only by return type causes a compile error.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q58",
+    "question": "Which of the following C++ operators CANNOT be overloaded?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scope resolution operator (::)"
+      },
+      {
+        "id": "B",
+        "text": "Ternary conditional operator (?:)"
+      },
+      {
+        "id": "C",
+        "text": "Member access dot operator (.)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three operators—scope resolution (::), ternary conditional (?:), and member access (.) along with sizeof and .*—cannot be overloaded in C++.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q59",
+    "question": "What is the key difference between 'Function Overloading' and 'Function Overriding'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Overloading occurs in same scope; overriding across hierarchy"
+      },
+      {
+        "id": "B",
+        "text": "Overloading requires virtual keyword; overriding does not"
+      },
+      {
+        "id": "C",
+        "text": "Overloading uses same signature; overriding changes arguments"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Overloading defines multiple functions with the same name but different signatures in the same scope, while overriding redefines a base method with the exact same signature in a derived class.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q60",
+    "question": "What is the syntax for declaring a 'Pure Virtual Function' inside a C++ base class?",
+    "options": [
+      {
+        "id": "A",
+        "text": "virtual void display() = null;"
+      },
+      {
+        "id": "B",
+        "text": "pure virtual void display();"
+      },
+      {
+        "id": "C",
+        "text": "virtual void display() = 0;"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A pure virtual function is declared by assigning '= 0' (pure specifier) at the end of a virtual function declaration in the base class.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q61",
+    "question": "Why should a base class with virtual functions always declare a 'virtual destructor' in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To ensure derived class destructor runs when deleted via base pointer"
+      },
+      {
+        "id": "B",
+        "text": "To allow static functions to access non-static variables"
+      },
+      {
+        "id": "C",
+        "text": "To prevent derived classes from overriding base methods"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Deleting a derived object through a base class pointer without a virtual destructor causes undefined behavior and skips the derived class destructor, leaking resources.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q62",
+    "question": "What is 'Object Slicing' in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deleting half of a dynamically allocated linked list"
+      },
+      {
+        "id": "B",
+        "text": "Dividing a large array into smaller sub-arrays"
+      },
+      {
+        "id": "C",
+        "text": "Assigning a derived object by value to a base object"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "When a derived class object is copied by value into a base class variable, the derived-specific attributes and vptr behavior are 'sliced' off.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q63",
+    "question": "Which internal mechanism do C++ compilers typically use to implement dynamic dispatch for virtual functions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Precomputed ASCII lookup hash table"
+      },
+      {
+        "id": "B",
+        "text": "Compile-time inline macro substitution"
+      },
+      {
+        "id": "C",
+        "text": "Virtual Table (vtable) and Virtual Pointer (vptr)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Each class with virtual functions maintains a vtable of function pointers, and each object holds a hidden vptr pointing to its class's vtable for runtime resolution.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q64",
+    "question": "In Java, which keyword is used by a class to inherit from a superclass and from an interface respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "extends for class; implements for interface"
+      },
+      {
+        "id": "B",
+        "text": "implements for class; extends for interface"
+      },
+      {
+        "id": "C",
+        "text": "inherits for class; derives for interface"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Java, a class uses 'extends' to inherit from a single superclass and 'implements' to adopt one or more interfaces.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M01_C04_Q65",
+    "question": "Which keyword in Java prevents a class from being subclassed and prevents a method from being overridden?",
+    "options": [
+      {
+        "id": "A",
+        "text": "final"
+      },
+      {
+        "id": "B",
+        "text": "static"
+      },
+      {
+        "id": "C",
+        "text": "abstract"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Java, declaring a class as 'final' prohibits inheritance, and declaring a method as 'final' prohibits overriding in subclasses (similar to 'final' in C++11).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

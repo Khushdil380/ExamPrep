@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "M07_C02_Q01",
+    "question": "Who introduced the Entity-Relationship (ER) conceptual data model in 1976?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edgar F. Codd"
+      },
+      {
+        "id": "B",
+        "text": "Raymond Boyce"
+      },
+      {
+        "id": "C",
+        "text": "Peter Chen"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Peter Chen proposed the Entity-Relationship (ER) model in 1976 for high-level conceptual database design.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q02",
+    "question": "In standard ER Diagram notation, what do Rectangles, Ellipses, and Diamonds respectively represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Weak Entities, Primary Keys, and Foreign Keys"
+      },
+      {
+        "id": "B",
+        "text": "Attributes, Relationship Sets, and Entity Sets"
+      },
+      {
+        "id": "C",
+        "text": "Entity Sets, Attributes, and Relationship Sets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Rectangles depict Entity Sets, Ellipses depict Attributes, and Diamonds depict Relationship Sets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q03",
+    "question": "How are 'Key Attributes', 'Multivalued Attributes', and 'Derived Attributes' drawn in an ER diagram?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Double-outlined diamond, underlined rectangle, and solid circle"
+      },
+      {
+        "id": "B",
+        "text": "Dashed oval, double-outlined rectangle, and underlined diamond"
+      },
+      {
+        "id": "C",
+        "text": "Underlined oval, double-outlined oval, and dashed-outlined oval"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Key attributes are underlined, multivalued attributes use double ellipses, and derived attributes use dashed ellipses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q04",
+    "question": "How is a 'Composite Attribute' (such as `Address` split into `Street, City, Pin`) mapped into a Relational Table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only its simple leaf sub-attributes become columns in the table"
+      },
+      {
+        "id": "B",
+        "text": "A separate child table is created for every single sub-attribute"
+      },
+      {
+        "id": "C",
+        "text": "A single combined column stores all sub-attributes separated by commas"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In ER-to-Relational mapping, composite attributes are flattened so only their atomic component attributes appear as columns.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q05",
+    "question": "How is a 'Multivalued Attribute' (such as `Phone_Numbers` of an Employee) mapped to a Relational Database?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adds ten fixed columns named Phone1 through Phone10 in the main table"
+      },
+      {
+        "id": "B",
+        "text": "Stores comma-separated phone numbers inside a single VARCHAR column"
+      },
+      {
+        "id": "C",
+        "text": "Creates a new separate table containing the multivalued attribute and the owner's primary key"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "To satisfy First Normal Form (1NF), each multivalued attribute maps to a separate relation whose primary key is `(Owner_PK, Multivalued_Attr)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q06",
+    "question": "How are 'Derived Attributes' (such as `Age` computed from `Date_of_Birth`) handled during ER-to-Relational mapping?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Always stored as mandatory primary key columns in every table"
+      },
+      {
+        "id": "B",
+        "text": "Converted into separate foreign-key lookup tables"
+      },
+      {
+        "id": "C",
+        "text": "Omitted as physical table columns and computed dynamically via queries or views"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Derived attributes are generally not stored physically to avoid update anomalies and wasted storage, unless materialized for performance.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q07",
+    "question": "How is a 'Weak Entity Set' (represented by a double rectangle) mapped to a Relational Table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assigns an auto-generated global primary key independent of the owner entity"
+      },
+      {
+        "id": "B",
+        "text": "Creates a table combining its partial key (discriminator) with the owner entity's primary key"
+      },
+      {
+        "id": "C",
+        "text": "Merges all weak entity rows directly into the owner entity's primary key column"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A weak entity table includes all its attributes plus the owner's primary key as a foreign key; together `(Owner_PK, Partial_Key)` form its primary key.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q08",
+    "question": "What participation constraint must a Weak Entity Set always have with its Identifying Owner Entity Set?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partial participation (represented by a single line)"
+      },
+      {
+        "id": "B",
+        "text": "Total participation (represented by a double line)"
+      },
+      {
+        "id": "C",
+        "text": "Many-to-Many recursive participation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every weak entity instance must be associated with an owner entity instance to exist, requiring total participation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q09",
+    "question": "When mapping a binary '1:1 (One-to-One)' relationship between E1 and E2 where E2 has Total Participation, which mapping design is optimal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Include E1's primary key as a foreign key inside E2's table (or merge both into one table)"
+      },
+      {
+        "id": "B",
+        "text": "Place E2's primary key inside E1's table with mandatory NULLs"
+      },
+      {
+        "id": "C",
+        "text": "Create a mandatory third junction table containing only E1's attributes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Placing the foreign key on the total-participation side (E2) guarantees zero NULL foreign keys and avoids an extra join table.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q10",
+    "question": "When mapping a binary '1:N (One-to-Many)' relationship from E1 (1-side) to E2 (N-side), where should the Foreign Key be placed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Always create a separate relationship table even when participation is partial"
+      },
+      {
+        "id": "B",
+        "text": "Place the primary key of the 1-side (E1) as a foreign key inside the N-side table (E2)"
+      },
+      {
+        "id": "C",
+        "text": "Place the primary key of the N-side (E2) as a foreign key inside the 1-side table (E1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a 1:N relationship, each N-side tuple relates to at most one 1-side tuple, so E2 stores E1's primary key as a foreign key.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q11",
+    "question": "How is a binary 'M:N (Many-to-Many)' relationship between E1 and E2 mapped to a Relational Database?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adds E1's primary key into E2 and E2's primary key into E1 without a third table"
+      },
+      {
+        "id": "B",
+        "text": "Creates a new relationship table containing primary keys of both E1 and E2 plus relationship attributes"
+      },
+      {
+        "id": "C",
+        "text": "Merges E1 and E2 permanently into a single unnormalized table"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An M:N relationship always requires a separate associative/junction table whose primary key is the composite `(E1_PK, E2_PK)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q12",
+    "question": "When a binary relationship `R` (such as `Works_On` in M:N or `Manages` in 1:1) has its own 'Descriptive Attributes' (like `Hours` or `Start_Date`), where are they placed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discarded during logical schema conversion because relationships cannot hold data"
+      },
+      {
+        "id": "B",
+        "text": "Inside whichever table receives the foreign key (or inside the new M:N relationship table)"
+      },
+      {
+        "id": "C",
+        "text": "Placed inside a separate system catalog table inaccessible to SQL queries"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Relationship attributes migrate alongside the foreign key in 1:1/1:N mappings or sit in the new junction relation for M:N mappings.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q13",
+    "question": "How is a 'Recursive (Unary) Relationship' (such as `Employee` supervises `Employee`) mapped to a relational table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Duplicates the entire Employee table into two identical physical files"
+      },
+      {
+        "id": "B",
+        "text": "Prohibits any self-referencing foreign key constraints in SQL"
+      },
+      {
+        "id": "C",
+        "text": "Adds a foreign key column in the same table referencing its own primary key (for 1:N)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For a 1:N unary relationship, adding `Supervisor_ID` referencing `Employee_ID` in the same table represents the hierarchy cleanly (while M:N unary uses a 2-column self-join table).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q14",
+    "question": "How is an 'n-ary Relationship' (degree >= 3, such as Ternary `Supplier–Part–Project`) mapped to a Relational Database?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Creates a separate relationship table containing primary keys of all participating entities as foreign keys"
+      },
+      {
+        "id": "B",
+        "text": "Splits the ternary relationship into two independent binary 1:1 tables without loss"
+      },
+      {
+        "id": "C",
+        "text": "Embeds foreign keys inside whichever entity has the fewest attributes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An n-ary relationship maps to a new relation whose primary key is generally the combination of all participating entity primary keys (excluding any 1-cardinality entity PKs).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q15",
+    "question": "In an ER diagram with two strong entities E1 and E2 connected by a 1:N relationship (with total participation on N-side) and no multivalued attributes, what is the minimum number of relational tables required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 table"
+      },
+      {
+        "id": "B",
+        "text": "3 tables"
+      },
+      {
+        "id": "C",
+        "text": "2 tables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "E1 gets 1 table and E2 gets 1 table (absorbing E1's primary key as a non-null foreign key), totaling 2 tables.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q16",
+    "question": "In an ER diagram with two strong entities E1 and E2 connected by an M:N relationship, what is the minimum number of relational tables required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 tables"
+      },
+      {
+        "id": "B",
+        "text": "2 tables"
+      },
+      {
+        "id": "C",
+        "text": "3 tables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "E1 gets 1 table, E2 gets 1 table, and the M:N relationship requires 1 junction table, totaling 3 tables.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q17",
+    "question": "In Extended ER (EER) modeling, what do 'Specialization' and 'Generalization' represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Horizontal table partitioning and vertical index compression"
+      },
+      {
+        "id": "B",
+        "text": "Top-down division into subclasses and bottom-up abstraction into a shared superclass"
+      },
+      {
+        "id": "C",
+        "text": "Primary key encryption and foreign key cascade deletion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Specialization is top-down subgrouping (Employee -> Engineer, Manager); Generalization is bottom-up synthesis (Car, Truck -> Vehicle).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q18",
+    "question": "In EER inheritance hierarchies, what do the constraints 'Disjoint vs Overlapping' and 'Total vs Partial' specify?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Whether tables are stored on SSD or HDD, and whether indexes are clustered or unclustered"
+      },
+      {
+        "id": "B",
+        "text": "Whether an entity can belong to at most one or multiple subclasses, and whether every superclass entity must belong to a subclass"
+      },
+      {
+        "id": "C",
+        "text": "Whether primary keys are numeric or string, and whether foreign keys allow CASCADE"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Disjoint (`d`) restricts an entity to at most one subclass, Overlapping (`o`) allows multiple, Total (double line) requires subclass membership, and Partial (single line) allows superclass-only entities.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q19",
+    "question": "What is 'Aggregation' in Extended ER (EER) modeling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treating a relationship set and its participating entities as a higher-level abstract entity to participate in another relationship"
+      },
+      {
+        "id": "B",
+        "text": "Computing SUM, AVG, and COUNT inside an SQL GROUP BY clause"
+      },
+      {
+        "id": "C",
+        "text": "Combining all database tables into a single unnormalized flat file"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Aggregation overcomes the ER limitation that relationships cannot directly link to other relationships (e.g., `(Employee Works_On Project) Requires Machinery`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q20",
+    "question": "What is a 'Cardinality Ratio' in a binary ER relationship?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The ratio of primary keys to candidate keys in a database schema"
+      },
+      {
+        "id": "B",
+        "text": "The maximum number of relationship instances an entity can participate in (1:1, 1:N, N:1, M:N)"
+      },
+      {
+        "id": "C",
+        "text": "The total number of columns present in the resulting relational table"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cardinality ratio specifies the upper bound (1 or Many) on relationship participation for each participating entity set.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q21",
+    "question": "What does the Functional Dependency `X -> Y` (X functionally determines Y) mean in a relation R?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Whenever two tuples in R agree on Y, they must always have distinct values on X"
+      },
+      {
+        "id": "B",
+        "text": "Whenever two tuples in R agree on all attributes of X, they must also agree on all attributes of Y"
+      },
+      {
+        "id": "C",
+        "text": "Attributes X and Y must always contain identical integer data types"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Functional dependency X -> Y means each X-value uniquely determines at most one Y-value in any valid instance of R.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q22",
+    "question": "When is a Functional Dependency `X -> Y` classified as 'Trivial' versus 'Non-Trivial'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trivial if Y is a subset of X; Non-trivial if Y is not a subset of X"
+      },
+      {
+        "id": "B",
+        "text": "Trivial if X is a subset of Y; Non-trivial if X and Y are disjoint"
+      },
+      {
+        "id": "C",
+        "text": "Trivial if X is a foreign key; Non-trivial if Y is a primary key"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because a set always determines its own subsets (`AB -> A`), `X -> Y` is trivial iff `Y ⊆ X` (and completely non-trivial if `X ∩ Y = ∅`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q23",
+    "question": "What are the three primary 'Armstrong's Axioms' (inference rules) for Functional Dependencies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reflexivity, Augmentation, and Transitivity"
+      },
+      {
+        "id": "B",
+        "text": "Atomicity, Consistency, and Durability"
+      },
+      {
+        "id": "C",
+        "text": "Commutativity, Associativity, and Distributivity"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Armstrong's axioms—Reflexivity (if Y ⊆ X, X -> Y), Augmentation (X -> Y => XZ -> YZ), and Transitivity (X -> Y, Y -> Z => X -> Z)—are sound and complete.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q24",
+    "question": "Which additional inference rules are directly derived from Armstrong's three primary axioms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Union Rule (X -> Y and X -> Z implies X -> YZ)"
+      },
+      {
+        "id": "B",
+        "text": "Decomposition Rule (X -> YZ implies X -> Y and X -> Z)"
+      },
+      {
+        "id": "C",
+        "text": "Pseudo-Transitivity Rule (X -> Y and WY -> Z implies WX -> Z)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Union, Decomposition, and Pseudo-Transitivity—are sound derived inference rules proven from Armstrong's axioms.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q25",
+    "question": "What is the 'Attribute Closure (X+)' of an attribute set X under a set of functional dependencies F?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The set of all attributes functionally determined by X using the dependencies in F"
+      },
+      {
+        "id": "B",
+        "text": "The set of all candidate keys that do not contain any attribute from X"
+      },
+      {
+        "id": "C",
+        "text": "The set of all NULL values eliminated when decomposing relation R"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Attribute closure X+ is computed iteratively starting with X and adding Y whenever A -> Y has A ⊆ X+, running in polynomial time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q26",
+    "question": "How is 'Attribute Closure (X+)' used to test whether an attribute set X is a 'Super Key' of relation R?",
+    "options": [
+      {
+        "id": "A",
+        "text": "X is a Super Key if and only if X+ contains zero attributes of relation R"
+      },
+      {
+        "id": "B",
+        "text": "X is a Super Key if and only if X+ equals the empty set"
+      },
+      {
+        "id": "C",
+        "text": "X is a Super Key if and only if X+ contains all attributes of relation R"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "If X+ = R, then X functionally determines every attribute in R, proving X is a Super Key (and if minimal, a Candidate Key).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q27",
+    "question": "Given relation R(A, B, C, D, E) and FDs {A -> B, BC -> D, D -> E}, what is the Attribute Closure `{A, C}+`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "{A, B, C} only"
+      },
+      {
+        "id": "B",
+        "text": "{A, B, C, D, E} (so AC is a Candidate Key)"
+      },
+      {
+        "id": "C",
+        "text": "{A, C, D} only"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Start with {A, C}; A -> B adds B ({A, B, C}); BC -> D adds D ({A, B, C, D}); D -> E adds E ({A, B, C, D, E}). Thus AC determines all attributes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q28",
+    "question": "What is a 'Prime Attribute' versus a 'Non-Prime Attribute' in relational schema design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prime attribute belongs to at least one Candidate Key; Non-prime attribute belongs to no Candidate Key"
+      },
+      {
+        "id": "B",
+        "text": "Prime attribute is an integer primary key; Non-prime attribute is a text column"
+      },
+      {
+        "id": "C",
+        "text": "Prime attribute allows NULL values; Non-prime attribute prohibits NULL values"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An attribute is prime if it is part of ANY candidate key of R, and non-prime otherwise.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q29",
+    "question": "What are 'Full Functional Dependency' and 'Partial Functional Dependency'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Full means Y depends on the entire composite key X and no proper subset; Partial means Y depends on a proper subset of X"
+      },
+      {
+        "id": "B",
+        "text": "Full means X -> Y is trivial; Partial means X -> Y is transitive"
+      },
+      {
+        "id": "C",
+        "text": "Full means Y is a candidate key; Partial means Y contains NULL values"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If composite key is (A, B) and A -> C holds, then C is partially dependent on (A, B), which violates 2NF.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q30",
+    "question": "What is a 'Transitive Functional Dependency' `X -> Z` in a relation R?",
+    "options": [
+      {
+        "id": "A",
+        "text": "X -> Y and Y -> Z hold where Y is neither a candidate key nor a subset of any key, and Z is non-prime"
+      },
+      {
+        "id": "B",
+        "text": "X -> Z holds only when every attribute in R is part of the primary key"
+      },
+      {
+        "id": "C",
+        "text": "X -> Z holds directly because Z is a proper subset of primary key X"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A non-prime attribute Z depending on a candidate key X through an intermediate non-key attribute Y (`X -> Y -> Z`) creates a transitive dependency.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q31",
+    "question": "What is a 'Canonical Cover (Minimal Cover)' of a set of functional dependencies F?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An equivalent minimal set of FDs with singleton right-hand sides, no extraneous attributes, and no redundant FDs"
+      },
+      {
+        "id": "B",
+        "text": "The largest possible set of all trivial and non-trivial FDs implied by F"
+      },
+      {
+        "id": "C",
+        "text": "A single composite primary key formed by concatenating all columns of R"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A canonical cover F_c has the exact same closure as F (F_c+ = F+) with all redundant dependencies and extraneous left-side attributes stripped.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q32",
+    "question": "What are the three 'Data Anomalies' caused by poor unnormalized database design that Normalization eliminates?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deadlock Anomaly, Starvation Anomaly, and Thrashing Anomaly"
+      },
+      {
+        "id": "B",
+        "text": "Syntax Anomaly, Linker Anomaly, and Runtime Anomaly"
+      },
+      {
+        "id": "C",
+        "text": "Insertion Anomaly, Deletion Anomaly, and Update (Modification) Anomaly"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Redundant data storage causes Insertion anomalies (cannot insert independent facts), Deletion anomalies (unintended data loss), and Update anomalies (inconsistent duplicates).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q33",
+    "question": "What requirement defines 'First Normal Form (1NF)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every non-prime attribute is fully functionally dependent on the primary key"
+      },
+      {
+        "id": "B",
+        "text": "Every determinant in every non-trivial functional dependency is a super key"
+      },
+      {
+        "id": "C",
+        "text": "Every attribute domain contains only atomic (indivisible) single values with no repeating groups or nested relations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "1NF forbids multivalued attributes, composite attributes, and nested tables inside cell values.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q34",
+    "question": "What condition must a relation satisfy to be in 'Second Normal Form (2NF)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is in 1NF and every attribute in the table is a Candidate Key"
+      },
+      {
+        "id": "B",
+        "text": "It is in 1NF and has no Partial Functional Dependency of any non-prime attribute on any Candidate Key"
+      },
+      {
+        "id": "C",
+        "text": "It is in 1NF and has no Transitive Functional Dependency between non-prime attributes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "2NF eliminates partial dependencies where a non-prime attribute depends on only part of a composite candidate key.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q35",
+    "question": "When is a relation in 1NF automatically guaranteed to be in 'Second Normal Form (2NF)' without checking FDs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Whenever the table has more than ten non-prime attributes"
+      },
+      {
+        "id": "B",
+        "text": "Whenever every Candidate Key consists of a single attribute (no composite candidate keys)"
+      },
+      {
+        "id": "C",
+        "text": "Whenever the table contains zero foreign key columns"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A single-attribute candidate key has no non-empty proper subsets, making partial dependency impossible.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q36",
+    "question": "What formal condition defines 'Third Normal Form (3NF)' for every non-trivial FD `X -> A` in a relation R?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both X and A are Non-Prime Attributes"
+      },
+      {
+        "id": "B",
+        "text": "Either X is a Super Key of R OR A is a Prime Attribute"
+      },
+      {
+        "id": "C",
+        "text": "X is a Super Key of R in every case without exception"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "3NF allows X -> A if X is a super key OR if the right-hand side A belongs to at least one candidate key (eliminating non-prime transitive dependencies).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q37",
+    "question": "What formal condition defines 'Boyce-Codd Normal Form (BCNF)' for every non-trivial FD `X -> A` in a relation R?",
+    "options": [
+      {
+        "id": "A",
+        "text": "X must be a single-column primary key with zero foreign keys"
+      },
+      {
+        "id": "B",
+        "text": "Either X is a Super Key OR A is a Prime Attribute"
+      },
+      {
+        "id": "C",
+        "text": "X must be a Super Key of R for every non-trivial functional dependency"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "BCNF (also called 3.5NF) strengthens 3NF by removing the prime-attribute exception: every determinant X must be a super key.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q38",
+    "question": "What is the exact strict containment hierarchy among normal forms (from strictest to most general)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "BCNF ⊂ 3NF ⊂ 2NF ⊂ 1NF (every BCNF relation is automatically in 3NF, 2NF, and 1NF)"
+      },
+      {
+        "id": "B",
+        "text": "3NF ⊂ BCNF ⊂ 1NF ⊂ 2NF"
+      },
+      {
+        "id": "C",
+        "text": "1NF ⊂ 2NF ⊂ 3NF ⊂ BCNF (every 1NF relation is automatically in BCNF)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Each higher normal form imposes stricter constraints, so BCNF implies 3NF, 3NF implies 2NF, and 2NF implies 1NF.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q39",
+    "question": "Under which condition is a 3NF relation automatically guaranteed to be in 'BCNF'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the relation contains at least two overlapping composite candidate keys"
+      },
+      {
+        "id": "B",
+        "text": "When all Candidate Keys are single-attribute (or non-overlapping disjoint keys)"
+      },
+      {
+        "id": "C",
+        "text": "When the relation has zero non-prime attributes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A relation can be in 3NF yet fail BCNF only when it has overlapping composite candidate keys with an FD from a non-superkey to a prime attribute.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q40",
+    "question": "Consider relation R(A, B, C) with Candidate Keys `{A, B}` and `{B, C}`, and functional dependency `C -> A`. Which highest Normal Form is R in?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3NF (but NOT BCNF)"
+      },
+      {
+        "id": "B",
+        "text": "BCNF"
+      },
+      {
+        "id": "C",
+        "text": "2NF (but NOT 3NF)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In `C -> A`, C is not a super key (violates BCNF), but A is a prime attribute (part of key AB), so R satisfies 3NF.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q41",
+    "question": "What are the two essential properties required for a 'Good Relational Decomposition' of R into R1 and R2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Row-Major Ordering and Fixed-Length Column Padding"
+      },
+      {
+        "id": "B",
+        "text": "Lossless-Join (Non-additive Join) Property and Dependency Preservation"
+      },
+      {
+        "id": "C",
+        "text": "Primary Key Encryption and Full Outer Join Closure"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A valid decomposition must reconstruct the original relation without spurious tuples (Lossless Join) and enforce FDs without cross-table joins (Dependency Preservation).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q42",
+    "question": "What is the necessary and sufficient condition for a binary decomposition of R into R1 and R2 to be a 'Lossless-Join Decomposition'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(R1 ∩ R2) is completely empty (R1 and R2 share zero attributes)"
+      },
+      {
+        "id": "B",
+        "text": "R1 and R2 have the exact same number of attributes"
+      },
+      {
+        "id": "C",
+        "text": "(R1 ∩ R2) -> R1  OR  (R1 ∩ R2) -> R2 (common attributes form a super key of R1 or R2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "If the intersection `R1 ∩ R2` functionally determines all attributes of R1 or R2, natural joining `R1 ⋈ R2` recovers R with zero spurious tuples.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q43",
+    "question": "Which statement accurately compares '3NF Decomposition' and 'BCNF Decomposition' regarding Lossless Join and Dependency Preservation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3NF always guarantees BOTH Lossless Join and Dependency Preservation; BCNF guarantees Lossless Join but may NOT preserve all dependencies"
+      },
+      {
+        "id": "B",
+        "text": "Neither 3NF nor BCNF can guarantee a Lossless-Join decomposition"
+      },
+      {
+        "id": "C",
+        "text": "BCNF always guarantees BOTH Lossless Join and Dependency Preservation; 3NF loses dependency preservation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "There always exists a lossless-join, dependency-preserving 3NF decomposition, whereas achieving BCNF can sometimes sacrifice dependency preservation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q44",
+    "question": "What does 'Fourth Normal Form (4NF)' eliminate beyond BCNF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partial dependencies on single-attribute primary keys"
+      },
+      {
+        "id": "B",
+        "text": "Join dependencies across five or more tables"
+      },
+      {
+        "id": "C",
+        "text": "Non-trivial Multivalued Dependencies (MVDs: X ->> Y) where X is not a super key"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "4NF addresses multivalued dependencies (where two independent 1:N attributes are stored in one table) by requiring X to be a super key for every non-trivial X ->> Y.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q45",
+    "question": "What does 'Fifth Normal Form (5NF / Project-Join Normal Form - PJNF)' address?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transitive functional dependencies between non-prime attributes"
+      },
+      {
+        "id": "B",
+        "text": "Multivalued attributes violating First Normal Form atomicity"
+      },
+      {
+        "id": "C",
+        "text": "Join Dependencies (JDs) that cannot be decomposed further without loss"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "5NF ensures a relation cannot be losslessly reconstructed from smaller projections unless every join dependency is implied by candidate keys.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q46",
+    "question": "Given relation R(A, B, C, D) with FDs {AB -> C, C -> D}, what is the Candidate Key and highest Normal Form of R?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Candidate Key is AB; highest Normal Form is BCNF"
+      },
+      {
+        "id": "B",
+        "text": "Candidate Key is ABC; highest Normal Form is 3NF"
+      },
+      {
+        "id": "C",
+        "text": "Candidate Key is AB; highest Normal Form is 2NF"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "AB+ = {A, B, C, D}, so AB is the sole key. There are no partial dependencies on AB (2NF holds), but AB -> C -> D is a transitive dependency on non-prime D (violates 3NF).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q47",
+    "question": "Given relation R(A, B, C, D) with FDs {AB -> CD, B -> C}, why does R violate Second Normal Form (2NF)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prime attribute B depends transitively on non-prime attribute D"
+      },
+      {
+        "id": "B",
+        "text": "Non-prime attribute C depends partially on proper subset B of composite Candidate Key AB"
+      },
+      {
+        "id": "C",
+        "text": "Attribute D contains multivalued repeating groups"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "AB is the candidate key, and non-prime C is determined by B alone (a proper subset of AB), violating 2NF.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q48",
+    "question": "If a relation R(A, B, C) has NO non-trivial functional dependencies at all (only trivial FDs hold), what is its Candidate Key and highest Normal Form?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Candidate Key is A, and R is in 1NF only"
+      },
+      {
+        "id": "B",
+        "text": "Candidate Key is ABC, and R is in BCNF"
+      },
+      {
+        "id": "C",
+        "text": "R has no Candidate Key and violates 2NF"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "With only trivial FDs, all attributes together (ABC) are needed to determine the tuple, and every non-trivial FD vacuously satisfies BCNF.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q49",
+    "question": "When a relation is decomposed into multiple tables via Normalization, what is the primary performance trade-off in SQL query execution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates all JOIN operations, but increases duplicate storage tenfold"
+      },
+      {
+        "id": "B",
+        "text": "Reduces redundancy and anomalies, but read queries require more JOIN operations"
+      },
+      {
+        "id": "C",
+        "text": "Slows down INSERT/UPDATE operations while removing all primary keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Normalization eliminates update/insert/delete anomalies at the cost of extra joins during reads (which is why read-heavy data warehouses sometimes use controlled Denormalization).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q50",
+    "question": "What is 'Denormalization' in practical database design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Splitting every 1NF table into 5NF projections to maximize join counts"
+      },
+      {
+        "id": "B",
+        "text": "Deleting all indexes and foreign keys to convert SQL tables into text files"
+      },
+      {
+        "id": "C",
+        "text": "Intentionally introducing controlled redundancy into a normalized schema to speed up read-heavy queries by reducing joins"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Denormalization trades extra storage and careful write maintenance to accelerate read-intensive analytical workloads.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q51",
+    "question": "How many total functional dependencies (including trivial ones) can exist on a relation with 'n' attributes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^n functional dependencies"
+      },
+      {
+        "id": "B",
+        "text": "n! functional dependencies"
+      },
+      {
+        "id": "C",
+        "text": "2^(2n) functional dependencies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Both left-hand side X and right-hand side Y can be any of the 2^n subsets of attributes, giving 2^n * 2^n = 2^(2n) possible FDs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q52",
+    "question": "In relation R(A, B, C, D) with FDs {A -> B, B -> C, C -> D, D -> A}, how many Candidate Keys exist and what is the highest Normal Form?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 Candidate Key (A), and R is in 2NF"
+      },
+      {
+        "id": "B",
+        "text": "4 Candidate Keys (A, B, C, D), and R is in BCNF"
+      },
+      {
+        "id": "C",
+        "text": "2 Candidate Keys (AB, CD), and R is in 3NF"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A+ = B+ = C+ = D+ = {A, B, C, D}, so each single attribute is a candidate key and every determinant is a super key (BCNF).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q53",
+    "question": "If a relation R(A, B) has only TWO attributes, what is the highest Normal Form it is ALWAYS guaranteed to satisfy (assuming atomic values)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1NF only"
+      },
+      {
+        "id": "B",
+        "text": "2NF only"
+      },
+      {
+        "id": "C",
+        "text": "BCNF"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In any 2-attribute relation R(A, B), any non-trivial FD is A -> B (making A a key), B -> A (making B a key), or both—so every determinant is always a super key (BCNF).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q54",
+    "question": "What are 'Spurious Tuples' in relational database decomposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Duplicate primary key rows deleted automatically during table creation"
+      },
+      {
+        "id": "B",
+        "text": "Rows containing NULL values in non-prime attributes"
+      },
+      {
+        "id": "C",
+        "text": "Invalid extra rows generated when joining relations produced by a lossy decomposition"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A lossy decomposition loses join-key uniqueness, causing natural join to pair unrelated rows into false (spurious) tuples.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C02_Q55",
+    "question": "Which algorithm synthesizes a Lossless-Join and Dependency-Preserving 3NF decomposition directly from a Canonical Cover F_c?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kruskal's Spanning Tree Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Bernstein's 3NF Synthesis Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Dijkstra's Shortest Path Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Bernstein's synthesis creates one relation `XY` for each FD `X -> Y` in canonical cover F_c and adds a candidate key relation if none contains a key.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "M05_C01_Q01",
+    "question": "Which CPU register holds the memory address of the NEXT instruction to be fetched and executed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Program Counter (PC)"
+      },
+      {
+        "id": "B",
+        "text": "Instruction Register (IR)"
+      },
+      {
+        "id": "C",
+        "text": "Memory Address Register (MAR / AR)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Program Counter (PC) holds the address of the next instruction in sequence and increments after each fetch.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q02",
+    "question": "Which CPU register holds the binary opcode/word of the instruction CURRENTLY being decoded and executed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Instruction Register (IR)"
+      },
+      {
+        "id": "B",
+        "text": "Program Counter (PC)"
+      },
+      {
+        "id": "C",
+        "text": "Accumulator (AC)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Once fetched from memory via MDR/DR, the instruction word is loaded into the Instruction Register (IR) for decoding.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q03",
+    "question": "What are the respective roles of the Memory Address Register (MAR / AR) and the Memory Data Register (MDR / DR)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MAR stores keyboard ASCII characters; MDR stores screen pixel colors"
+      },
+      {
+        "id": "B",
+        "text": "MAR holds the arithmetic ALU result; MDR holds the next instruction address"
+      },
+      {
+        "id": "C",
+        "text": "MAR holds the target memory address; MDR holds the data being read from or written to memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "MAR specifies the memory location on the address bus, while MDR buffers data transferred over the data bus.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q04",
+    "question": "In Morris Mano's Basic Computer architecture (4096 x 16-bit memory), how many bits wide are PC, AR, and DR respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 bits, 12 bits, and 16 bits"
+      },
+      {
+        "id": "B",
+        "text": "12 bits, 16 bits, and 16 bits"
+      },
+      {
+        "id": "C",
+        "text": "16 bits, 16 bits, and 12 bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since 4096 = 2^12 words, address registers (PC, AR) are 12 bits wide, while word registers (DR, AC, IR, TR) are 16 bits wide.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q05",
+    "question": "What is the primary purpose of the 'Accumulator (AC)' register in a single-accumulator CPU architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Read-only configuration register storing the CPU manufacturer serial code"
+      },
+      {
+        "id": "B",
+        "text": "Dedicated address pointer that tracks the top of the user stack in RAM"
+      },
+      {
+        "id": "C",
+        "text": "Processor register that holds one ALU operand and stores intermediate arithmetic/logic results"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Accumulator (AC) supplies one input operand to the ALU and receives the result of ALU operations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q06",
+    "question": "In a Common Bus System built using Multiplexers for 8 registers of 16 bits each, how many multiplexers and select lines are required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16 multiplexers of size 8x1, controlled by 3 selection lines"
+      },
+      {
+        "id": "B",
+        "text": "3 multiplexers of size 8x1, controlled by 16 selection lines"
+      },
+      {
+        "id": "C",
+        "text": "8 multiplexers of size 16x1, controlled by 4 selection lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Each bit position (0..15) requires one 8-to-1 MUX (16 MUXes total), and 8 inputs need log2(8) = 3 select lines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q07",
+    "question": "How can a Common Bus System be constructed WITHOUT using multiplexers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using Tri-State Buffers connected to a common bus line with a decoder enabling at most one buffer"
+      },
+      {
+        "id": "B",
+        "text": "Using full adders connected in ripple-carry mode across all register outputs"
+      },
+      {
+        "id": "C",
+        "text": "Using unclocked S-R latches tied permanently to logic HIGH"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Tri-state buffers drive a shared bus when enabled and enter High-Impedance (Hi-Z) when disabled, preventing bus contention.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q08",
+    "question": "What is the fundamental architectural difference between 'Von Neumann Architecture' and 'Harvard Architecture'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Von Neumann executes instructions in parallel; Harvard executes only unary bitwise shifts"
+      },
+      {
+        "id": "B",
+        "text": "Von Neumann uses separate caches for instructions and data; Harvard uses a single unified magnetic tape"
+      },
+      {
+        "id": "C",
+        "text": "Von Neumann uses one shared memory/bus for instructions and data; Harvard uses separate memories and buses"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Von Neumann stores instructions and data in a single memory space, whereas Harvard separates instruction and data memories/buses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q09",
+    "question": "What does the 'Stored-Program Computer' concept (attributed to John von Neumann) mean?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Instructions are stored exclusively inside external optical CD-ROM drives"
+      },
+      {
+        "id": "B",
+        "text": "Both program instructions and data are stored together in the same read-write main memory in binary form"
+      },
+      {
+        "id": "C",
+        "text": "Programs must be physically rewired on plugboards before every execution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Instructions reside in main memory alongside data in binary form, enabling sequential fetch-execute cycles and self-modifying code.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q10",
+    "question": "What are the two main fields of a basic machine instruction format?",
+    "options": [
+      {
+        "id": "A",
+        "text": "File Extension and Sector Header field"
+      },
+      {
+        "id": "B",
+        "text": "Operation Code (Opcode) and Operand / Address field"
+      },
+      {
+        "id": "C",
+        "text": "Parity Bit and Checksum field"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every machine instruction specifies WHAT operation to perform (Opcode) and WHERE to find the data (Operand/Address field).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q11",
+    "question": "In a 16-bit basic computer instruction format with a 1-bit Indirect Mode (I), a 3-bit Opcode, and a 12-bit Address field, how many Memory-Reference Instructions can be encoded directly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16 Memory-Reference Instructions"
+      },
+      {
+        "id": "B",
+        "text": "8 Memory-Reference Instructions (opcodes 000 through 111)"
+      },
+      {
+        "id": "C",
+        "text": "7 Memory-Reference Instructions (opcodes 000 through 110)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Opcodes 000-110 encode 7 memory-reference instructions, while 111 is reserved for Register-Reference (I=0) and I/O (I=1) instructions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q12",
+    "question": "What is the primary function of the 'Control Unit (CU)' inside a CPU?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Performs floating-point multiplication and division directly on binary mantissas"
+      },
+      {
+        "id": "B",
+        "text": "Generates synchronized timing and control signals to direct data flow across ALU, registers, and memory"
+      },
+      {
+        "id": "C",
+        "text": "Stores permanent BIOS firmware inside non-volatile flash memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Control Unit decodes instructions in IR and issues control/timing signals to coordinate CPU, memory, and I/O units.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q13",
+    "question": "What are the two main design approaches for implementing a CPU's Control Unit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Optical Laser Control and Magnetic Core Control"
+      },
+      {
+        "id": "B",
+        "text": "Hardwired Control Unit and Microprogrammed Control Unit"
+      },
+      {
+        "id": "C",
+        "text": "Synchronous Ripple Control and Asynchronous Flash Control"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Hardwired control uses fixed combinational logic gates/decoders, while Microprogrammed control reads microinstructions from Control Memory.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q14",
+    "question": "Compare 'Hardwired Control Unit' and 'Microprogrammed Control Unit':",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both use identical combinational PLA arrays with zero control memory"
+      },
+      {
+        "id": "B",
+        "text": "Microprogrammed is faster than hardwired; Hardwired uses a writable control store ROM"
+      },
+      {
+        "id": "C",
+        "text": "Hardwired is faster but rigid to modify; Microprogrammed is easier to modify via control memory updates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Hardwired control is faster (used in RISC), whereas microprogrammed control stores control words in Control Memory, simplifying complex ISAs (CISC).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q15",
+    "question": "What is 'Register Transfer Language (RTL)' used for in Computer Architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A symbolic notation for describing micro-operations and data transfers between hardware registers"
+      },
+      {
+        "id": "B",
+        "text": "A database query language used to join relational tables"
+      },
+      {
+        "id": "C",
+        "text": "A high-level web scripting language used to style browser pages"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "RTL (e.g., R2 <- R1) concisely specifies parallel micro-operations and control conditions at the register-transfer level.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q16",
+    "question": "What are the four fundamental categories of Micro-operations performed on data stored in CPU registers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fetch, Decode, Compile, and Link micro-operations"
+      },
+      {
+        "id": "B",
+        "text": "Paging, Segmentation, Swapping, and Spooling micro-operations"
+      },
+      {
+        "id": "C",
+        "text": "Register Transfer, Arithmetic, Logic, and Shift micro-operations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Digital micro-operations fall into Register Transfer, Arithmetic, Logic, and Shift categories.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q17",
+    "question": "What is the role of the 'Sequence Counter (SC)' and 'Timing Decoder' in a Hardwired Basic Computer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Counts the total number of syntax errors in an assembly program"
+      },
+      {
+        "id": "B",
+        "text": "Generates sequential timing signals (T0, T1, T2, ...) that step through each phase of an instruction cycle"
+      },
+      {
+        "id": "C",
+        "text": "Tracks the remaining battery voltage of the CMOS clock chip"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A modulo-n Sequence Counter drives a decoder to assert consecutive timing pulses T0, T1, T2, ... until reset to 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q18",
+    "question": "What is a 'Control Word' in a Microprogrammed Control Unit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An English keyword reserved in C++ for exception handling"
+      },
+      {
+        "id": "B",
+        "text": "A 32-bit IPv4 subnet mask used by network routers"
+      },
+      {
+        "id": "C",
+        "text": "A binary string whose individual bits specify active micro-operations to execute during one clock cycle"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Control Word is a binary pattern stored in Control Memory where bits/fields control multiplexers, register loads, and ALU functions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q19",
+    "question": "What is 'Endianness (Big-Endian vs Little-Endian)' in memory organization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The physical orientation of RAM DIMM slots on a motherboard"
+      },
+      {
+        "id": "B",
+        "text": "The clock frequency difference between Northbridge and Southbridge chips"
+      },
+      {
+        "id": "C",
+        "text": "The byte-ordering convention used to store multi-byte words in byte-addressable memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Big-Endian stores the MSB at the lowest memory address, whereas Little-Endian (x86) stores the LSB at the lowest address.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q20",
+    "question": "What is the 'Stack Pointer (SP)' register used for in CPU architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Holds the result of floating-point division operations"
+      },
+      {
+        "id": "B",
+        "text": "Holds the memory address of the top element of the hardware/system stack in RAM"
+      },
+      {
+        "id": "C",
+        "text": "Stores the base address of the operating system kernel page directory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "SP tracks the top of the call/operand stack in RAM and automatically updates during PUSH, POP, CALL, and RETURN.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q21",
+    "question": "What is the 'Program Status Word (PSW) / Flag Register'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A register storing the ASCII password required to boot the OS"
+      },
+      {
+        "id": "B",
+        "text": "A special register storing condition code flags (Zero, Carry, Sign, Overflow) and processor status bits"
+      },
+      {
+        "id": "C",
+        "text": "A 64-bit buffer holding the entire instruction cache block"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The PSW/Flags register records ALU outcome flags (Z, C, S, V, P) and CPU mode/interrupt enable bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q22",
+    "question": "How does 'Horizontal Microprogramming' differ from 'Vertical Microprogramming'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Horizontal uses encoded fields with decoders; Vertical uses 1 bit per control signal"
+      },
+      {
+        "id": "B",
+        "text": "Horizontal stores microcode on hard disks; Vertical stores microcode in CPU caches"
+      },
+      {
+        "id": "C",
+        "text": "Horizontal uses wide control words with 1 bit per signal (fast, parallel); Vertical uses encoded fields requiring decoders (compact)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Horizontal microinstructions directly control individual lines without decoding, whereas vertical microinstructions encode signals into compact fields.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q23",
+    "question": "Which bus width directly determines the maximum physical memory capacity that a CPU can directly address?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Address Bus width (an n-bit address bus addresses up to 2^n memory locations)"
+      },
+      {
+        "id": "B",
+        "text": "Control Bus width"
+      },
+      {
+        "id": "C",
+        "text": "Data Bus width"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An n-bit Address Bus carries 2^n distinct addresses (e.g., 32 bits address up to 2^32 = 4 GB).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q24",
+    "question": "What are the four standard sequential phases of a complete 'Instruction Cycle' in a basic computer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Input -> Spool -> Format -> Shutdown"
+      },
+      {
+        "id": "B",
+        "text": "Fetch -> Decode -> Effective Address (if indirect) -> Execute"
+      },
+      {
+        "id": "C",
+        "text": "Compile -> Assemble -> Link -> Load"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each instruction cycle fetches the instruction, decodes the opcode, resolves any indirect effective address, and executes it.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q25",
+    "question": "Which sequence of Register Transfer micro-operations accurately describes the 'Instruction Fetch' phase (T0 and T1)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "T0: AR <- PC;  T1: IR <- M[AR], PC <- PC + 1"
+      },
+      {
+        "id": "B",
+        "text": "T0: DR <- AC;  T1: M[AR] <- DR, PC <- 0"
+      },
+      {
+        "id": "C",
+        "text": "T0: PC <- IR;  T1: AR <- M[PC], IR <- IR + 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "At T0, PC is copied to AR; at T1, M[AR] is read into IR while PC increments to the next instruction.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q26",
+    "question": "What is the 'Effective Address (EA)' in a Memory-Reference Instruction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The 3-bit binary opcode stored inside the Instruction Register"
+      },
+      {
+        "id": "B",
+        "text": "The final actual memory address where the target operand is located"
+      },
+      {
+        "id": "C",
+        "text": "The clock frequency of the front-side memory bus"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Effective Address is the computed target address of the operand in main memory after applying the addressing mode.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q27",
+    "question": "In a basic computer instruction with an Indirect Mode bit (I = 1), how is the Effective Address obtained during timing state T3?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AR <- M[AR] (memory is read using the address in AR to fetch the actual operand address)"
+      },
+      {
+        "id": "B",
+        "text": "AR <- AR + 1 (the address field is simply incremented by one)"
+      },
+      {
+        "id": "C",
+        "text": "AR <- AC (the accumulator contents replace the address register)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When I = 1 (Indirect Addressing), an extra memory read `AR <- M[AR]` retrieves the actual operand address.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q28",
+    "question": "In Morris Mano's Basic Computer, which of the following is a 'Memory-Reference Instruction'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LDA (Load AC from memory) and STA (Store AC to memory)"
+      },
+      {
+        "id": "B",
+        "text": "ADD (Add memory word to AC) and AND (AND memory word to AC)"
+      },
+      {
+        "id": "C",
+        "text": "BUN (Branch Unconditionally) and BSA (Branch and Save Return Address)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All six—LDA, STA, ADD, AND, BUN, and BSA (along with ISZ)—are the 7 standard Memory-Reference Instructions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q29",
+    "question": "What is the function of the 'BSA (Branch and Save Return Address)' instruction in basic computer design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stores the return address (PC) at M[EA] and branches to EA + 1 to call a subroutine"
+      },
+      {
+        "id": "B",
+        "text": "Adds two signed integers and saves the carry flag into the Accumulator"
+      },
+      {
+        "id": "C",
+        "text": "Halts the CPU clock until an external keyboard interrupt arrives"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "BSA implements subroutine calls by writing PC into M[EA] and setting PC = EA + 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q30",
+    "question": "What does the 'ISZ (Increment and Skip if Zero)' memory-reference instruction do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increments the Accumulator by 1 and resets the memory location to zero"
+      },
+      {
+        "id": "B",
+        "text": "Divides M[EA] by 2 and branches unconditionally to address 0"
+      },
+      {
+        "id": "C",
+        "text": "Increments M[EA] by 1, and if the result equals 0, increments PC by 1 to skip the next instruction"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ISZ increments a memory counter M[EA] and skips the next instruction when M[EA] reaches 0, enabling loop control.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q31",
+    "question": "Why is a Memory Read needed inside the execution phase of `ADD X` or `LDA X`, whereas `STA X` requires only a Memory Write?",
+    "options": [
+      {
+        "id": "A",
+        "text": "STA uses CPU registers only and never accesses main memory"
+      },
+      {
+        "id": "B",
+        "text": "ADD and LDA always execute in zero clock cycles"
+      },
+      {
+        "id": "C",
+        "text": "ADD and LDA must fetch the operand from M[EA] into DR first, whereas STA writes AC directly to M[EA]"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The ALU cannot add directly from main memory, so `ADD`/`LDA` load M[EA] into DR first, whereas `STA` directly executes `M[AR] <- AC`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q32",
+    "question": "Which registers handle character input and output in a Basic Computer's I/O subsystem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "INPR (8-bit Input Register) and OUTR (8-bit Output Register) along with 1-bit flags FGI and FGO"
+      },
+      {
+        "id": "B",
+        "text": "MAR (Memory Address Register) and SP (Stack Pointer)"
+      },
+      {
+        "id": "C",
+        "text": "PC (Program Counter) and IR (Instruction Register) along with Parity Flag"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "INPR holds an 8-bit input character (flag FGI), and OUTR holds an 8-bit output character (flag FGO).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q33",
+    "question": "What is the primary drawback of 'Programmed I/O (Polling)' compared to 'Interrupt-Driven I/O'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The CPU wastes clock cycles repeatedly checking device status flags (busy-waiting)"
+      },
+      {
+        "id": "B",
+        "text": "Programmed I/O cannot read or write single ASCII characters"
+      },
+      {
+        "id": "C",
+        "text": "Programmed I/O requires an external DMA controller chip for every keyboard press"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Programmed I/O, the CPU stays tied up in a polling loop checking FGI/FGO flags instead of doing useful work.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q34",
+    "question": "How does 'Interrupt-Driven I/O' improve CPU utilization over Programmed I/O?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The CPU disables all memory buses until every peripheral finishes printing"
+      },
+      {
+        "id": "B",
+        "text": "The I/O interface alerts the CPU via an Interrupt Request (IRQ) only when data transfer is ready"
+      },
+      {
+        "id": "C",
+        "text": "The I/O device bypasses the CPU completely and writes directly to L1 cache"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "With interrupts, the CPU runs normal programs and pauses briefly to execute an ISR only when a peripheral asserts an interrupt.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q35",
+    "question": "When a hardware interrupt occurs during instruction execution, when does the CPU normally check the Interrupt Flag?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only after the entire user program terminates and halts"
+      },
+      {
+        "id": "B",
+        "text": "At the end of the current instruction's execution phase (before fetching the next instruction)"
+      },
+      {
+        "id": "C",
+        "text": "Immediately in the middle of an ALU addition micro-operation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The CPU completes the current instruction's execute cycle before servicing pending interrupts so instructions remain atomic.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q36",
+    "question": "During an Interrupt Cycle in a basic computer, what happens to the current PC and Interrupt Enable (IEN) flip-flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Current PC is saved (at address 0 or on stack), PC jumps to ISR address, and IEN is cleared to 0"
+      },
+      {
+        "id": "B",
+        "text": "Accumulator is copied into IR, and the system reboots"
+      },
+      {
+        "id": "C",
+        "text": "Current PC is permanently erased, and IEN is set to 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The return address (PC) is saved, PC loads the ISR vector, and IEN is cleared to 0 to prevent nested interference.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q37",
+    "question": "What is the difference between a 'Vectored Interrupt' and a 'Non-Vectored Interrupt'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In Vectored Interrupt, the device supplies the specific ISR vector/address; in Non-Vectored, control jumps to a fixed default handler"
+      },
+      {
+        "id": "B",
+        "text": "Vectored interrupts are generated only by software divide-by-zero errors"
+      },
+      {
+        "id": "C",
+        "text": "In Vectored Interrupt, no ISR is executed; in Non-Vectored, the CPU halts permanently"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Vectored interrupts directly provide the branch vector/address of the ISR, avoiding software polling to identify the device.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q38",
+    "question": "What distinguishes a 'Maskable Interrupt' from a 'Non-Maskable Interrupt (NMI)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maskable interrupts occur only in ROM; NMI occurs only in secondary hard disks"
+      },
+      {
+        "id": "B",
+        "text": "Maskable interrupts can be ignored/delayed via the Interrupt Enable bit; NMI cannot be disabled and handles critical faults"
+      },
+      {
+        "id": "C",
+        "text": "Maskable interrupts have higher priority than NMI; NMI is used for routine mouse clicks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Maskable interrupts can be disabled by software, whereas NMI always triggers immediate service for critical events like power failure.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q39",
+    "question": "How do 'Hardware Interrupts' differ from 'Software Interrupts (Traps / Exceptions)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hardware interrupts never save the Program Counter; Software interrupts always reboot the BIOS"
+      },
+      {
+        "id": "B",
+        "text": "Hardware interrupts are caused by syntax errors; Software interrupts are caused by keyboard presses"
+      },
+      {
+        "id": "C",
+        "text": "Hardware interrupts are triggered asynchronously by external peripherals; Software interrupts are triggered synchronously by instructions or runtime faults"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Hardware interrupts come from external I/O pins, whereas software interrupts/traps come from `INT`/`SYSCALL` instructions or divide-by-zero.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q40",
+    "question": "What is 'Daisy Chaining' in interrupt priority handling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Connecting devices serially so the device physically closest to the CPU receives Interrupt Acknowledge first (highest priority)"
+      },
+      {
+        "id": "B",
+        "text": "Storing interrupt handlers inside a circular doubly linked list in ROM"
+      },
+      {
+        "id": "C",
+        "text": "Connecting all I/O devices in a mesh network without any control lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Daisy chaining passes Interrupt Acknowledge (INTA) serially from highest-priority device down the chain until intercepted.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q41",
+    "question": "What is 'Memory-Mapped I/O' versus 'Isolated (I/O-Mapped) I/O'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Memory-Mapped I/O uses separate IN/OUT instructions; Isolated I/O shares the same address space"
+      },
+      {
+        "id": "B",
+        "text": "Memory-Mapped I/O works only with magnetic tapes; Isolated I/O works only with GPUs"
+      },
+      {
+        "id": "C",
+        "text": "Memory-Mapped I/O shares one address space and memory instructions for RAM and I/O; Isolated I/O uses separate address spaces and IN/OUT instructions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Memory-Mapped I/O places I/O registers in the main memory address space, whereas Isolated I/O uses a separate I/O space and dedicated IN/OUT instructions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q42",
+    "question": "What is 'Direct Memory Access (DMA)' and why is it essential for high-speed devices like disks and network cards?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates main RAM so disks communicate directly with ALU registers"
+      },
+      {
+        "id": "B",
+        "text": "Allows a DMA controller to transfer large data blocks directly between I/O and RAM without CPU intervention per byte"
+      },
+      {
+        "id": "C",
+        "text": "Forces the CPU to copy every single byte from disk through the Accumulator register"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "DMA offloads bulk data transfers to a DMA controller, interrupting the CPU only once when the entire block transfer completes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q43",
+    "question": "What is 'Cycle Stealing' in Direct Memory Access (DMA) operation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The DMA controller temporarily takes control of the system bus for one memory cycle while the CPU pauses memory access"
+      },
+      {
+        "id": "B",
+        "text": "A computer virus that steals CPU clock cycles to mine cryptocurrency"
+      },
+      {
+        "id": "C",
+        "text": "A pipeline hazard caused by branch misprediction"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Cycle Stealing mode, the DMA controller acquires the memory bus for a single bus cycle at a time to transfer a word without a full context switch.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q44",
+    "question": "Which control signals are used between the CPU and DMA Controller to request and grant control of the system bus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RTS (Request to Send) and CTS (Clear to Send)"
+      },
+      {
+        "id": "B",
+        "text": "RAS (Row Address Strobe) and CAS (Column Address Strobe)"
+      },
+      {
+        "id": "C",
+        "text": "HOLD (or Bus Request BR) and HLDA (or Bus Grant BG)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The DMA controller asserts HOLD / Bus Request (BR), and the CPU responds with HLDA / Bus Grant (BG) once it floats its bus lines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q45",
+    "question": "What is a 'Machine Cycle (Bus Cycle)' compared to an 'Instruction Cycle'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A Machine Cycle executes an entire C++ program; an Instruction Cycle executes one function"
+      },
+      {
+        "id": "B",
+        "text": "Both terms always denote the exact same single clock tick"
+      },
+      {
+        "id": "C",
+        "text": "A Machine Cycle is the time for one basic bus/memory/I/O operation; an Instruction Cycle consists of one or more Machine Cycles"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An Instruction Cycle (fetch + decode + execute) comprises multiple Machine Cycles (Opcode Fetch, Memory Read, Memory Write).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q46",
+    "question": "What are the three functional line groups that constitute a standard 'System Bus' connecting CPU, Memory, and I/O modules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Instruction Bus, Cache Bus, and Register Bus"
+      },
+      {
+        "id": "B",
+        "text": "Input Bus, Output Bus, and Power Bus"
+      },
+      {
+        "id": "C",
+        "text": "Data Bus, Address Bus, and Control Bus"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A system bus consists of Data lines, Address lines, and Control lines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q47",
+    "question": "Which directionality characteristics apply to the Address Bus, Data Bus, and Control Bus respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All three buses are strictly unidirectional from Memory to CPU"
+      },
+      {
+        "id": "B",
+        "text": "Address Bus is bidirectional; Data Bus is unidirectional; Control Bus is strictly unidirectional"
+      },
+      {
+        "id": "C",
+        "text": "Address Bus is unidirectional (CPU to Memory/I/O); Data Bus is bidirectional; Control Bus lines are individually unidirectional"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The CPU drives addresses outward on the unidirectional Address Bus and transfers data both ways on the bidirectional Data Bus.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q48",
+    "question": "What is 'Bus Arbitration' in a multi-master computer system (such as CPU + DMA Controller)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The mechanism that decides which bus master gets exclusive control of the shared system bus when multiple devices request it"
+      },
+      {
+        "id": "B",
+        "text": "The process of compressing data packets before transmitting them over Ethernet"
+      },
+      {
+        "id": "C",
+        "text": "The algorithm that allocates virtual memory pages on hard disks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because only one unit can transmit on a shared bus at a time, Bus Arbitration resolves simultaneous bus requests among multiple masters.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q49",
+    "question": "What are the three standard hardware schemes used for Centralized Bus Arbitration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Daisy Chaining, Polling, and Independent Requesting"
+      },
+      {
+        "id": "B",
+        "text": "Inorder, Preorder, and Postorder"
+      },
+      {
+        "id": "C",
+        "text": "Paging, Segmentation, and Swapping"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Centralized bus arbitration uses Daisy Chaining, Polling, or Independent Requesting (dedicated BR/BG lines).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q50",
+    "question": "How do 'Synchronous Bus Timing' and 'Asynchronous Bus Timing' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Synchronous bus uses handshaking signals without a clock; Asynchronous bus uses a fixed master crystal clock"
+      },
+      {
+        "id": "B",
+        "text": "Synchronous bus coordinates events via a common system clock; Asynchronous bus uses handshaking signals (Ready/Acknowledge)"
+      },
+      {
+        "id": "C",
+        "text": "Synchronous bus transfers 1 bit per second; Asynchronous bus transfers 1 TB per second"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Synchronous buses tie phases to fixed clock edges, whereas asynchronous buses use handshaking so fast and slow devices can interoperate.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q51",
+    "question": "What is 'Bus Skew' in parallel bus interconnection design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A deliberate encryption of address bits before reaching RAM"
+      },
+      {
+        "id": "B",
+        "text": "The total number of peripheral slots on a motherboard"
+      },
+      {
+        "id": "C",
+        "text": "Arrival time difference of parallel bits across separate bus lines due to unequal wire lengths or capacitance"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Bus skew occurs when parallel bits arrive at slightly different instants, limiting maximum parallel bus clock speed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q52",
+    "question": "Why do modern computer architectures use a 'Multiple-Bus Hierarchy' instead of a single shared system bus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates the need for any bridge chips or I/O controllers on the motherboard"
+      },
+      {
+        "id": "B",
+        "text": "Reduces capacitive loading delay and prevents slow I/O peripherals from bottlenecking high-speed CPU-memory traffic"
+      },
+      {
+        "id": "C",
+        "text": "Allows all USB keyboards to run at the exact same GHz clock as CPU registers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Hierarchical buses isolate fast CPU-RAM traffic from slower peripherals via bridges, avoiding heavy bus loading.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q53",
+    "question": "Which high-speed serial point-to-point interconnect standard replaced legacy parallel PCI and AGP buses for GPUs and NVMe SSDs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RS-232 Serial Port"
+      },
+      {
+        "id": "B",
+        "text": "PCI Express (PCIe)"
+      },
+      {
+        "id": "C",
+        "text": "ISA (Industry Standard Architecture)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "PCI Express (PCIe) uses differential serial point-to-point lanes instead of a shared parallel bus, eliminating parallel bus skew.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q54",
+    "question": "In traditional PC chipset architecture, what were the respective responsibilities of the 'Northbridge' and 'Southbridge'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Northbridge connected CPU to high-speed RAM and graphics (AGP/PCIe); Southbridge managed slower I/O buses (USB, SATA, PCI, BIOS)"
+      },
+      {
+        "id": "B",
+        "text": "Northbridge managed USB and audio ports; Southbridge connected CPU L1 cache to ALU"
+      },
+      {
+        "id": "C",
+        "text": "Northbridge controlled hard drive motors; Southbridge controlled monitor refresh rates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Northbridge handled high-speed CPU-RAM-GPU links, while Southbridge handled slower peripherals (now integrated into CPU/PCH).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C01_Q55",
+    "question": "What is 'Bus Bandwidth (Data Transfer Rate)' and how is it calculated for a synchronous parallel bus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propagation Delay added to Interrupt Latency"
+      },
+      {
+        "id": "B",
+        "text": "Address Bus Width divided by Number of CPU Cores"
+      },
+      {
+        "id": "C",
+        "text": "Bus Width (in bytes) multiplied by Bus Clock Frequency (transfers per second)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A 64-bit (8-byte) bus at 100 MHz achieves a peak bandwidth of 8 bytes * 100 MHz = 800 MB/s.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

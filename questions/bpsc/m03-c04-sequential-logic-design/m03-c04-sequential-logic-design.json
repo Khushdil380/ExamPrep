@@ -1,0 +1,1887 @@
+[
+  {
+    "id": "M03_C04_Q01",
+    "question": "How many bits of binary information can a single Flip-Flop store at any given instant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 bits"
+      },
+      {
+        "id": "B",
+        "text": "4 bits"
+      },
+      {
+        "id": "C",
+        "text": "1 bit"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A flip-flop is a bistable multivibrator having two stable states (0 and 1), allowing it to store exactly 1 bit of binary data.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q02",
+    "question": "What is the fundamental operational difference between a 'Latch' and a 'Flip-Flop'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A latch is level-triggered, whereas a flip-flop is edge-triggered"
+      },
+      {
+        "id": "B",
+        "text": "A latch stores 8 bits, whereas a flip-flop stores 1 bit"
+      },
+      {
+        "id": "C",
+        "text": "A latch uses a system clock, whereas a flip-flop has no clock"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Latches respond continuously whenever the enable/clock level is active (level-sensitive), whereas flip-flops sample inputs only at the rising or falling clock transition (edge-triggered).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q03",
+    "question": "What is the minimum number of 2-input NOR gates (or 2-input NAND gates) required to build a basic 1-bit S-R Latch?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 gates"
+      },
+      {
+        "id": "B",
+        "text": "3 gates"
+      },
+      {
+        "id": "C",
+        "text": "2 gates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A basic cross-coupled S-R latch is built using just 2 cross-coupled NOR gates (active-HIGH) or 2 cross-coupled NAND gates (active-LOW).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q04",
+    "question": "In a NOR-based S-R Flip-Flop, which input combination leads to an 'Invalid / Forbidden / Indeterminate' state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "S = 1 and R = 1"
+      },
+      {
+        "id": "B",
+        "text": "S = 0 and R = 0"
+      },
+      {
+        "id": "C",
+        "text": "S = 1 and R = 0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When S = 1 and R = 1 in an active-HIGH S-R flip-flop, both outputs Q and Q' are forced to 0 simultaneously, violating Q' = complement(Q) and causing an unpredictable state when inputs return to 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q05",
+    "question": "What happens to the output Q(t+1) of a clocked S-R Flip-Flop when both inputs S = 0 and R = 0 on an active clock edge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resets output Q(t+1) to 0"
+      },
+      {
+        "id": "B",
+        "text": "Toggles output to complement Q'(t)"
+      },
+      {
+        "id": "C",
+        "text": "No change (retains previous state Q(t))"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "When S = 0 and R = 0, an S-R flip-flop remains in its 'Hold / Memory' state: Q(t+1) = Q(t).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q06",
+    "question": "What is the Characteristic Equation of a clocked S-R Flip-Flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Q(t+1) = J.Q'(t) + K'.Q(t)"
+      },
+      {
+        "id": "B",
+        "text": "Q(t+1) = S.R + Q'(t)"
+      },
+      {
+        "id": "C",
+        "text": "Q(t+1) = S + R'.Q(t) with constraint S.R = 0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The next-state characteristic equation of an S-R flip-flop is Q(t+1) = S + R'.Q(t), subject to the forbidden condition S.R = 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q07",
+    "question": "How does a 'J-K Flip-Flop' improve upon the forbidden state (S = 1, R = 1) of an S-R Flip-Flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When J = 1 and K = 1, the output toggles to Q'(t)"
+      },
+      {
+        "id": "B",
+        "text": "When J = 1 and K = 1, the clock pulse is automatically disabled"
+      },
+      {
+        "id": "C",
+        "text": "When J = 1 and K = 1, the output resets permanently to 0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A J-K flip-flop eliminates the invalid state of S-R FF by feeding outputs back to the input gates so that J = 1, K = 1 cleanly toggles Q(t+1) = Q'(t).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q08",
+    "question": "What is the Characteristic Equation of a J-K Flip-Flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Q(t+1) = J'.Q(t) + K.Q'(t)"
+      },
+      {
+        "id": "B",
+        "text": "Q(t+1) = J.Q'(t) + K'.Q(t)"
+      },
+      {
+        "id": "C",
+        "text": "Q(t+1) = J.K + Q(t)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For a J-K flip-flop, Q(t+1) = J.Q'(t) + K'.Q(t). Checking J=1, K=1 gives Q'(t) + 0 = Q'(t) (Toggle).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q09",
+    "question": "When does the 'Race-Around Condition' occur in a level-triggered J-K Latch / Flip-Flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When J = 1, K = 1, and clock pulse width t_p exceeds propagation delay t_pd"
+      },
+      {
+        "id": "B",
+        "text": "When Preset and Clear pins are both held inactive"
+      },
+      {
+        "id": "C",
+        "text": "When J = 0, K = 0, and clock frequency is reduced to zero"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In a level-sensitive J-K flip-flop with J = K = 1, if the clock remains HIGH longer than the gate propagation delay (t_p > t_pd), the output toggles repeatedly/unpredictably within a single clock pulse.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q10",
+    "question": "Which circuit configuration is specifically designed to eliminate the Race-Around Condition in a J-K Flip-Flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Master-Slave J-K Flip-Flop"
+      },
+      {
+        "id": "B",
+        "text": "Edge-triggered J-K Flip-Flop"
+      },
+      {
+        "id": "C",
+        "text": "Reducing clock pulse width t_p < t_pd"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three approaches—using a Master-Slave J-K configuration, edge-triggering, or keeping clock pulse width shorter than propagation delay—prevent the race-around condition.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q11",
+    "question": "In a 'Master-Slave J-K Flip-Flop', how are the Master and Slave sections clocked?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both Master and Slave are triggered simultaneously on the rising edge"
+      },
+      {
+        "id": "B",
+        "text": "Master is unclocked while Slave uses an asynchronous RC timer"
+      },
+      {
+        "id": "C",
+        "text": "Master is enabled on positive clock level; Slave on inverted (negative) clock level"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a Master-Slave flip-flop, the Slave receives the inverted clock signal so Master and Slave are never enabled at the exact same time, isolating input feedback.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q12",
+    "question": "Why is a 'D-type (Data / Delay) Flip-Flop' widely used as a basic memory storage cell and delay element?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its next state Q(t+1) directly follows input D on the active clock edge"
+      },
+      {
+        "id": "B",
+        "text": "It requires two separate complementary data input lines"
+      },
+      {
+        "id": "C",
+        "text": "It toggles its stored bit whenever input D equals 0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A D flip-flop has characteristic equation Q(t+1) = D, transferring the input bit D directly to output Q at the active clock edge without any invalid state.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q13",
+    "question": "How is a D Flip-Flop constructed from an S-R Flip-Flop or a J-K Flip-Flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Connect D directly to S (or J) and inverted D' to R (or K)"
+      },
+      {
+        "id": "B",
+        "text": "Tie S and R (or J and K) together to input D"
+      },
+      {
+        "id": "C",
+        "text": "Connect D to the clock input and tie J and K to ground"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Feeding D to S/J and D' (via an inverter) to R/K ensures S and R are always complements (0,1 or 1,0), yielding Q(t+1) = D.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q14",
+    "question": "How is a 'T (Toggle) Flip-Flop' obtained from a J-K Flip-Flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By connecting J = T and K = T' through an inverter"
+      },
+      {
+        "id": "B",
+        "text": "By tying both J and K inputs together as a single input T"
+      },
+      {
+        "id": "C",
+        "text": "By grounding K and feeding T only to J"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Connecting J = K = T makes the J-K flip-flop hold when T = 0 (J=0, K=0) and toggle when T = 1 (J=1, K=1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q15",
+    "question": "What is the Characteristic Equation of a T (Toggle) Flip-Flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Q(t+1) = T XOR Q(t) = T.Q'(t) + T'.Q(t)"
+      },
+      {
+        "id": "B",
+        "text": "Q(t+1) = T + Q'(t)"
+      },
+      {
+        "id": "C",
+        "text": "Q(t+1) = T . Q(t)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When T = 0, Q(t+1) = Q(t); when T = 1, Q(t+1) = Q'(t). Combining both gives Q(t+1) = T ⊕ Q(t).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q16",
+    "question": "How can a D Flip-Flop be converted into a T Flip-Flop using a single external logic gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Feed (T + Q) into the D input using an OR gate"
+      },
+      {
+        "id": "B",
+        "text": "Feed (T XOR Q) into the D input using an EX-OR gate"
+      },
+      {
+        "id": "C",
+        "text": "Feed (T . Q) into the D input using an AND gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Since a D flip-flop obeys Q(t+1) = D and a T flip-flop requires Q(t+1) = T ⊕ Q(t), setting D = T ⊕ Q converts a D flip-flop into a T flip-flop.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q17",
+    "question": "What is the primary function of asynchronous 'Preset (PR)' and 'Clear (CLR)' inputs on a clocked Flip-Flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Divide the incoming clock frequency by a factor of two"
+      },
+      {
+        "id": "B",
+        "text": "Synchronize multiple flip-flops to a common external crystal oscillator"
+      },
+      {
+        "id": "C",
+        "text": "Force Q to 1 or 0 immediately regardless of clock and synchronous inputs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Preset (sets Q = 1) and Clear (resets Q = 0) are asynchronous overriding inputs used to initialize a flip-flop independently of the clock signal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q18",
+    "question": "In a flip-flop circuit symbol, what does a small triangle (wedge) at the clock input indicate, and what does a bubble with a triangle indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Positive (rising) edge-triggered; Negative (falling) edge-triggered"
+      },
+      {
+        "id": "B",
+        "text": "Negative (falling) edge-triggered; Positive (rising) edge-triggered"
+      },
+      {
+        "id": "C",
+        "text": "Active-HIGH level-triggered; Active-LOW level-triggered"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A dynamic indicator triangle alone on the clock pin denotes positive-edge triggering (0 -> 1), while a bubble + triangle denotes negative-edge triggering (1 -> 0).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q19",
+    "question": "In a J-K Flip-Flop, if the current state is Q(t) = 0 and the desired next state is Q(t+1) = 1, what must the inputs J and K be according to its Excitation Table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "J = 1 and K = X (Don't Care)"
+      },
+      {
+        "id": "B",
+        "text": "J = X (Don't Care) and K = 1"
+      },
+      {
+        "id": "C",
+        "text": "J = 0 and K = X (Don't Care)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "To transition from Q(t) = 0 to Q(t+1) = 1, either Set (J=1, K=0) or Toggle (J=1, K=1) works; therefore J = 1 and K = X.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q20",
+    "question": "In a J-K Flip-Flop, if the current state is Q(t) = 1 and the desired next state is Q(t+1) = 1, what are the required Excitation Table inputs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "J = X (Don't Care) and K = 0"
+      },
+      {
+        "id": "B",
+        "text": "J = 1 and K = X (Don't Care)"
+      },
+      {
+        "id": "C",
+        "text": "J = 0 and K = 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "To remain at 1 from Q(t) = 1, either Hold (J=0, K=0) or Set (J=1, K=0) works; thus J = X and K = 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q21",
+    "question": "What do 'Setup Time (t_su)' and 'Hold Time (t_h)' define for a clocked edge-triggered Flip-Flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maximum propagation delay from Preset pin to output Q"
+      },
+      {
+        "id": "B",
+        "text": "Minimum time data input must remain stable before and after the active clock edge"
+      },
+      {
+        "id": "C",
+        "text": "Minimum clock period required to prevent power supply overheating"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Setup time is the minimum interval data must be stable BEFORE the clock edge, and Hold time is the minimum interval data must stay stable AFTER the clock edge to avoid metastability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q22",
+    "question": "Which flip-flop is also commonly referred to as a 'Transparent Latch' when operated in level-triggered mode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "J-K Master-Slave Latch"
+      },
+      {
+        "id": "B",
+        "text": "D Latch"
+      },
+      {
+        "id": "C",
+        "text": "T Latch"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When Enable = 1 in a level-triggered D latch, output Q immediately mirrors input D (making the latch 'transparent'); when Enable = 0, it freezes the last value.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q23",
+    "question": "If a T Flip-Flop has its input permanently tied to logic HIGH (T = 1) and is driven by a 100 kHz clock signal, what is the output frequency at Q?",
+    "options": [
+      {
+        "id": "A",
+        "text": "200 kHz"
+      },
+      {
+        "id": "B",
+        "text": "50 kHz"
+      },
+      {
+        "id": "C",
+        "text": "100 kHz"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "With T = 1, the flip-flop toggles on every active clock edge, taking two clock cycles to complete one full output cycle—acting as a divide-by-2 frequency divider (100 kHz / 2 = 50 kHz).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q24",
+    "question": "What is the Excitation Table requirement for a T Flip-Flop to transition from Q(t) = 1 to Q(t+1) = 0?",
+    "options": [
+      {
+        "id": "A",
+        "text": "T = 1"
+      },
+      {
+        "id": "B",
+        "text": "T = X (Don't Care)"
+      },
+      {
+        "id": "C",
+        "text": "T = 0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Whenever the state changes (0 -> 1 or 1 -> 0), a T flip-flop must toggle, requiring T = 1; whenever state stays unchanged (0 -> 0 or 1 -> 1), T = 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q25",
+    "question": "Which basic circuit element is formed by connecting two NOT gates (inverters) in a closed loop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 1-bit half-adder sum generator"
+      },
+      {
+        "id": "B",
+        "text": "A 2-to-1 combinational multiplexer"
+      },
+      {
+        "id": "C",
+        "text": "A basic 1-bit bistable memory cell"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Two cross-coupled inverters form a regenerative feedback loop with two stable states (0 and 1), representing the simplest bistable memory element.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q26",
+    "question": "In an active-LOW NAND-based S'-R' Latch, which input condition causes the invalid/forbidden output state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "S' = 1 and R' = 0"
+      },
+      {
+        "id": "B",
+        "text": "S' = 1 and R' = 1"
+      },
+      {
+        "id": "C",
+        "text": "S' = 0 and R' = 0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In an active-LOW NAND latch, S' = 0, R' = 0 forces both Q and Q' to 1 simultaneously (forbidden), while S' = 1, R' = 1 is the Hold state.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q27",
+    "question": "Which of the following is a valid application of Flip-Flops in digital systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data storage registers and RAM cells"
+      },
+      {
+        "id": "B",
+        "text": "Frequency division and binary counters"
+      },
+      {
+        "id": "C",
+        "text": "Switch debouncing and data synchronization"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—registers/static memory, frequency dividers/counters, and mechanical switch debouncing—are standard applications of flip-flops.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q28",
+    "question": "What is 'Metastability' in a clocked flip-flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Automatic conversion from binary to Gray code during reset"
+      },
+      {
+        "id": "B",
+        "text": "An unstable intermediate voltage state caused by violating setup or hold time"
+      },
+      {
+        "id": "C",
+        "text": "Normal steady-state operation when Preset is tied to logic 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When data changes inside the setup/hold window around a clock edge, the flip-flop can enter an indeterminate metastable voltage state for an unbounded time before settling to 0 or 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q29",
+    "question": "How many Flip-Flops are required to construct an n-bit Shift Register or an n-bit Binary Ripple Counter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n Flip-Flops"
+      },
+      {
+        "id": "B",
+        "text": "n - 1 Flip-Flops"
+      },
+      {
+        "id": "C",
+        "text": "2^n Flip-Flops"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since each flip-flop stores 1 bit, an n-bit register or n-bit binary counter (MOD-2^n) requires exactly n flip-flops.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q30",
+    "question": "What is the key structural difference between an 'Asynchronous (Ripple) Counter' and a 'Synchronous Counter'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A ripple counter uses D flip-flops only, whereas a synchronous counter uses S-R latches only"
+      },
+      {
+        "id": "B",
+        "text": "In a ripple counter only the first FF receives the external clock; in synchronous all FFs share the same clock"
+      },
+      {
+        "id": "C",
+        "text": "In a ripple counter all FFs share the same clock; in synchronous each FF has a separate crystal"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In an asynchronous (ripple) counter, the output of one flip-flop drives the clock input of the next stage, whereas in a synchronous counter all flip-flops are clocked simultaneously by a common clock.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q31",
+    "question": "Why is a Synchronous Counter significantly faster than an Asynchronous (Ripple) Counter for large bit widths?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Synchronous counters require zero combinational logic gates"
+      },
+      {
+        "id": "B",
+        "text": "Synchronous counters double the external oscillator frequency"
+      },
+      {
+        "id": "C",
+        "text": "All flip-flops change state simultaneously without cumulative ripple delay"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In an n-bit ripple counter, propagation delay accumulates across all n stages (n * t_pd), whereas in a synchronous counter all flip-flops switch together in one flip-flop delay.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q32",
+    "question": "What does the 'Modulus (MOD-N)' of a counter represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The number of parallel data output pins on the IC package"
+      },
+      {
+        "id": "B",
+        "text": "The total number of distinct states the counter sequences through before repeating"
+      },
+      {
+        "id": "C",
+        "text": "The maximum clock frequency in MHz supported by the flip-flops"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The modulus (MOD number) of a counter equals the total number of unique states in its counting cycle (e.g., a MOD-10 decade counter counts 0 through 9).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q33",
+    "question": "What is the minimum number of Flip-Flops required to design a MOD-10 (Decade / BCD) Counter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 Flip-Flops"
+      },
+      {
+        "id": "B",
+        "text": "10 Flip-Flops"
+      },
+      {
+        "id": "C",
+        "text": "3 Flip-Flops"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For a MOD-N counter, we need n flip-flops such that 2^n >= N. Since 2^3 = 8 < 10 and 2^4 = 16 >= 10, 4 flip-flops are required (with 6 unused states).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q34",
+    "question": "How many unused (invalid) states exist in a 4-bit MOD-12 Counter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 unused states"
+      },
+      {
+        "id": "B",
+        "text": "2 unused states"
+      },
+      {
+        "id": "C",
+        "text": "4 unused states"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "4 flip-flops provide 2^4 = 16 total states. A MOD-12 counter uses 12 states (0 to 11), leaving 16 - 12 = 4 unused states.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q35",
+    "question": "If a 4-bit binary ripple counter is driven by an input clock frequency of 64 kHz, what is the output frequency at the MSB (4th flip-flop Q_3)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16 kHz"
+      },
+      {
+        "id": "B",
+        "text": "8 kHz"
+      },
+      {
+        "id": "C",
+        "text": "4 kHz"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An n-bit binary counter (MOD-2^n) divides the input clock frequency by 2^n. For n = 4, f_out = 64 kHz / 2^4 = 64 / 16 = 4 kHz.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q36",
+    "question": "How many Flip-Flops are required to construct a MOD-60 counter (used in digital clocks for seconds/minutes)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 Flip-Flops"
+      },
+      {
+        "id": "B",
+        "text": "7 Flip-Flops"
+      },
+      {
+        "id": "C",
+        "text": "6 Flip-Flops"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Checking 2^n >= 60: 2^5 = 32 < 60 and 2^6 = 64 >= 60, so 6 flip-flops are needed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q37",
+    "question": "If a MOD-6 counter and a MOD-10 counter are cascaded in series, what is the overall Modulus of the combined counter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MOD-600"
+      },
+      {
+        "id": "B",
+        "text": "MOD-16"
+      },
+      {
+        "id": "C",
+        "text": "MOD-60"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Cascading a MOD-M counter and a MOD-N counter produces a combined counter with modulus M * N = 6 * 10 = 60.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q38",
+    "question": "What is a 'Ring Counter' and how is it constructed from a Shift Register?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A twisted shift register where inverted Q' output of the last FF feeds back to the first FF"
+      },
+      {
+        "id": "B",
+        "text": "A circular shift register where Q output of the last FF feeds back to D input of the first FF"
+      },
+      {
+        "id": "C",
+        "text": "An asynchronous counter where every flip-flop has J = K = 0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a Ring Counter, the non-inverted output Q of the final flip-flop is connected directly back to the serial input of the first flip-flop, circulating a single '1' bit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q39",
+    "question": "How many distinct states (Modulus) does an n-bit 'Ring Counter' have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2n states (MOD-2n)"
+      },
+      {
+        "id": "B",
+        "text": "2^n states (MOD-2^n)"
+      },
+      {
+        "id": "C",
+        "text": "n states (MOD-n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An n-bit Ring Counter circulates a single 1 (or 0) through n positions, giving exactly n valid states (MOD-n) and requiring no external decoding gates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q40",
+    "question": "What is a 'Johnson Counter' (Twisted Ring / Switch-Tail Ring Counter) and what is its Modulus for n Flip-Flops?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inverted output Q' of last FF feeds back to first FF; Modulus is 2n"
+      },
+      {
+        "id": "B",
+        "text": "All flip-flops toggle together; Modulus is 2^n - 1"
+      },
+      {
+        "id": "C",
+        "text": "Non-inverted output Q of last FF feeds back to first FF; Modulus is n"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Johnson (twisted-ring) counter feeds the complemented output Q' of the last stage back to the first stage, producing 2n distinct states (MOD-2n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q41",
+    "question": "How many Flip-Flops are required to build a Ring Counter and a Johnson Counter respectively for a MOD-8 counting sequence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 FFs for Ring Counter; 4 FFs for Johnson Counter"
+      },
+      {
+        "id": "B",
+        "text": "8 FFs for Ring Counter; 4 FFs for Johnson Counter"
+      },
+      {
+        "id": "C",
+        "text": "4 FFs for Ring Counter; 8 FFs for Johnson Counter"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For MOD-N: a Ring Counter needs N flip-flops (8 FFs), whereas a Johnson Counter needs N/2 flip-flops (8/2 = 4 FFs).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q42",
+    "question": "What is a 'Lock-Out Condition' in a counter with unused states?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When all output LEDs remain permanently illuminated at logic 1"
+      },
+      {
+        "id": "B",
+        "text": "When the counter accidentally enters an unused state and cycles among unused states without returning to valid states"
+      },
+      {
+        "id": "C",
+        "text": "When the power supply voltage drops below 3.3 V during switching"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If noise forces a counter into an unused state and the next-state logic transitions only among unused states, the counter is 'locked out' of its valid sequence; self-correcting counters avoid this.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q43",
+    "question": "Which Shift Register operating mode is used to convert Parallel data into Serial data, and which mode converts Serial data into Parallel data?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PISO for Parallel-to-Serial; SIPO for Serial-to-Parallel"
+      },
+      {
+        "id": "B",
+        "text": "SISO for Parallel-to-Serial; PIPO for Serial-to-Parallel"
+      },
+      {
+        "id": "C",
+        "text": "SIPO for Parallel-to-Serial; PISO for Serial-to-Parallel"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Parallel-In Serial-Out (PISO) loads bits in parallel and shifts them out serially, while Serial-In Parallel-Out (SIPO) shifts bits in serially and reads them out in parallel.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q44",
+    "question": "How many clock pulses are required to serially shift an 8-bit byte completely INTO an 8-bit SISO shift register, and how many total clock pulses to shift it completely OUT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 clock pulses to load; 15 total clock pulses to shift completely out"
+      },
+      {
+        "id": "B",
+        "text": "8 clock pulses to load; 8 total clock pulses to shift completely out"
+      },
+      {
+        "id": "C",
+        "text": "4 clock pulses to load; 8 total clock pulses to shift completely out"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In an n-bit SISO register, n = 8 clock pulses load all 8 bits (with the 1st bit already at the output), and n - 1 = 7 more pulses shift the remaining 7 bits out, totaling 2n - 1 = 15 pulses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q45",
+    "question": "In an asynchronous binary ripple counter built with negative-edge-triggered J-K flip-flops (J = K = 1), how must the clock inputs be connected to make it count UP (0, 1, 2, ...)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Connect inverted output Q' of each stage to the clock input of the next stage"
+      },
+      {
+        "id": "B",
+        "text": "Connect normal output Q of each stage to the clock input of the next stage"
+      },
+      {
+        "id": "C",
+        "text": "Connect the external clock directly to all flip-flop clock pins in parallel"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "With negative-edge-triggered flip-flops, connecting Q to the next clock causes the next bit to toggle whenever Q falls from 1 to 0, producing an UP count (connecting Q' produces a DOWN count).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q46",
+    "question": "What is the highest decimal count reached by a 4-bit binary UP counter starting from 0000 before rolling back to 0000?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9 (1001)"
+      },
+      {
+        "id": "B",
+        "text": "16 (10000)"
+      },
+      {
+        "id": "C",
+        "text": "15 (1111)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A 4-bit binary counter has 2^4 = 16 states ranging from 0000 (0) to 1111 (15).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q47",
+    "question": "What happens to an unsigned binary integer stored in a shift register when it is shifted RIGHT by 1 bit position (with 0 shifted into MSB)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is multiplied by 2"
+      },
+      {
+        "id": "B",
+        "text": "It is incremented by 1"
+      },
+      {
+        "id": "C",
+        "text": "It is integer-divided by 2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A logical right shift by 1 bit divides an unsigned binary number by 2 (dropping the remainder bit), whereas a left shift by 1 bit multiplies by 2.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q48",
+    "question": "Which shift register is also known as a 'Universal Shift Register' (such as IC 74194)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A register with infinite storage capacity using optical fiber"
+      },
+      {
+        "id": "B",
+        "text": "A register that works only with negative-edge triggered S-R latches"
+      },
+      {
+        "id": "C",
+        "text": "A bidirectional shift register capable of SISO, SIPO, PISO, and PIPO operations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Universal Shift Register supports left shift, right shift, parallel load, and hold modes across all four I/O configurations (SISO, SIPO, PISO, PIPO).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q49",
+    "question": "In a 4-bit ripple counter with each flip-flop having a propagation delay of 15 ns, what is the maximum cumulative propagation delay?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15 ns"
+      },
+      {
+        "id": "B",
+        "text": "60 ns"
+      },
+      {
+        "id": "C",
+        "text": "30 ns"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a ripple counter, worst-case delay occurs when all flip-flops toggle in cascade: n * t_pd = 4 * 15 ns = 60 ns.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q50",
+    "question": "Which basic flip-flop type is used inside standard Shift Registers for reliable data transfer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "S-R Flip-Flop"
+      },
+      {
+        "id": "B",
+        "text": "D Flip-Flop"
+      },
+      {
+        "id": "C",
+        "text": "Unclocked R-S Latch"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "D flip-flops are ideal for shift registers because each clock edge cleanly transfers the output Q_i of stage i into D_{i+1} of stage i+1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q51",
+    "question": "What is the fundamental distinction between a 'Moore Machine' and a 'Mealy Machine' in synchronous sequential circuits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moore output depends on present input only; Mealy output depends on next state only"
+      },
+      {
+        "id": "B",
+        "text": "Moore machines use no flip-flops; Mealy machines use no combinational gates"
+      },
+      {
+        "id": "C",
+        "text": "Moore output depends only on present state; Mealy output depends on both present state and present input"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a Moore finite state machine, outputs are associated strictly with states (Z = f(S)), whereas in a Mealy machine, outputs are associated with transitions (Z = f(S, X)).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q52",
+    "question": "When designing a sequential 'Sequence Detector' (e.g., to detect pattern '1011'), which FSM model typically requires fewer states (often 1 state less)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both always require the exact same number of states"
+      },
+      {
+        "id": "B",
+        "text": "Moore Machine"
+      },
+      {
+        "id": "C",
+        "text": "Mealy Machine"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Because Mealy outputs depend on inputs as well as states, a Mealy machine can assert its output on the final input transition without needing an extra final accepting state.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q53",
+    "question": "How are outputs represented in the 'State Diagram' of a Moore Machine versus a Mealy Machine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Along the transition arrow for Moore; inside the state circle for Mealy"
+      },
+      {
+        "id": "B",
+        "text": "Inside the state circle (State/Output) for Moore; along the transition arrow (Input/Output) for Mealy"
+      },
+      {
+        "id": "C",
+        "text": "In a separate truth table outside the diagram for both"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a Moore state diagram, each node is labeled 'State / Output'; in a Mealy state diagram, each directed edge is labeled 'Input / Output'.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q54",
+    "question": "What are the four standard columns present in a 'State Table' of a clocked sequential circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Present State, Input, Next State, and Output"
+      },
+      {
+        "id": "B",
+        "text": "Preset, Clear, Supply Voltage, and Temperature"
+      },
+      {
+        "id": "C",
+        "text": "Minterm, Maxterm, K-Map Group, and Fan-Out"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A state table tabulates every combination of Present State and Input alongside the resulting Next State and Output.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q55",
+    "question": "In sequential circuit design, if a State Diagram has 9 distinct states after state reduction, what is the minimum number of Flip-Flops required for state assignment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9 Flip-Flops"
+      },
+      {
+        "id": "B",
+        "text": "4 Flip-Flops"
+      },
+      {
+        "id": "C",
+        "text": "3 Flip-Flops"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "To encode S states in binary, we need n flip-flops such that 2^n >= S. For S = 9, 2^3 = 8 < 9 and 2^4 = 16 >= 9, so 4 flip-flops are required.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q56",
+    "question": "What is the goal of 'State Reduction (State Minimization)' in sequential machine design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Convert every Moore machine into an unclocked combinational adder"
+      },
+      {
+        "id": "B",
+        "text": "Eliminate equivalent redundant states to reduce the number of flip-flops and gates"
+      },
+      {
+        "id": "C",
+        "text": "Increase the clock period so all combinational paths become asynchronous"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "State reduction merges equivalent states (states that produce identical outputs and transition to equivalent next states for all inputs), potentially reducing flip-flop count and hardware cost.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q57",
+    "question": "When are two states S_a and S_b in a sequential machine defined as 'Equivalent States'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They both have self-loops for input X = 0 regardless of output"
+      },
+      {
+        "id": "B",
+        "text": "They share the exact same binary flip-flop encoding during initialization"
+      },
+      {
+        "id": "C",
+        "text": "For every possible input sequence, they produce identical output sequences and transition to identical/equivalent next states"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Two states are equivalent if no input sequence can distinguish them by their outputs, and their next states are also equivalent for every input.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q58",
+    "question": "Which tabular method is systematically used to find equivalent states in an incompletely or completely specified state table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Karnaugh Map Overlay Method"
+      },
+      {
+        "id": "B",
+        "text": "Booth's Recoding Table Method"
+      },
+      {
+        "id": "C",
+        "text": "Implication Table (Chart) Method"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Implication Table method pairs all states and iteratively eliminates non-equivalent pairs based on output mismatches and implied next-state pairs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q59",
+    "question": "What is the correct sequence of steps in designing a Synchronous Sequential Circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "K-Map -> Truth Table -> State Reduction -> State Diagram -> Word spec"
+      },
+      {
+        "id": "B",
+        "text": "State Assignment -> Excitation Table -> State Diagram -> State Table"
+      },
+      {
+        "id": "C",
+        "text": "Word spec -> State Diagram -> State Table -> State Reduction -> State Assignment -> Excitation Table -> K-Map & Logic Diagram"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Standard sequential synthesis flows from problem specification to State Diagram, State Table, State Minimization, Binary State Assignment, Flip-Flop Excitation Table, and K-Map simplification.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q60",
+    "question": "In a Moore Machine, why can a change in the external input never cause an immediate glitch at the output before the next active clock edge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because Moore machines disable all external inputs once powered on"
+      },
+      {
+        "id": "B",
+        "text": "Because Moore outputs depend solely on the current flip-flop state, which updates only at the clock edge"
+      },
+      {
+        "id": "C",
+        "text": "Because Moore machines contain zero combinational logic gates in the output path"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Since a Moore machine's output is purely a function of its synchronized state register, input noise or asynchronous transitions cannot affect the output until the next clock edge updates the state.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q61",
+    "question": "What is the difference between a 'Characteristic Table' and an 'Excitation Table' of a Flip-Flop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both tables are identical in columns and ordering for every flip-flop"
+      },
+      {
+        "id": "B",
+        "text": "Characteristic table gives Next State from Present State & Inputs; Excitation table gives required Inputs from Present & Next State"
+      },
+      {
+        "id": "C",
+        "text": "Characteristic table is used for combinational circuits; Excitation table is used for DC power supplies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Characteristic tables are used for circuit ANALYSIS (finding Q(t+1) from Q(t) and inputs), while Excitation tables are used for circuit DESIGN/SYNTHESIS (finding required inputs to achieve Q(t) -> Q(t+1)).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q62",
+    "question": "In a Finite State Machine (FSM) State Diagram, what does a 'Self-Loop' (an arrow starting and ending at the same state circle) signify?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The system clock has stopped oscillating"
+      },
+      {
+        "id": "B",
+        "text": "The sequential circuit has entered an unrecoverable hardware short-circuit"
+      },
+      {
+        "id": "C",
+        "text": "For that input condition, the machine remains in the same state on the next clock edge"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A self-loop indicates that when the specified input occurs in that state, Next State = Present State.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q63",
+    "question": "How many states are required in a Mealy Sequence Detector vs a Moore Sequence Detector to detect a non-overlapping 4-bit sequence '1010'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 states for both Mealy and Moore"
+      },
+      {
+        "id": "B",
+        "text": "5 states for Mealy; 4 states for Moore"
+      },
+      {
+        "id": "C",
+        "text": "4 states for Mealy; 5 states for Moore"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "To detect an N-bit sequence, a Mealy machine requires N states (4 states for 4 bits), whereas a Moore machine requires N + 1 states (5 states).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q64",
+    "question": "What is 'One-Hot State Assignment' in sequential machine design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using N flip-flops for N states where exactly one flip-flop is 1 for each state"
+      },
+      {
+        "id": "B",
+        "text": "Assigning all zeros (00...0) to every state in the state table"
+      },
+      {
+        "id": "C",
+        "text": "Using log2(N) flip-flops encoded in standard Gray code"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "One-hot encoding allocates one flip-flop per state (only one bit is HIGH at a time), simplifying next-state combinational logic at the expense of more flip-flops.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C04_Q65",
+    "question": "What distinguishes a 'Synchronous Sequential Circuit' from an 'Asynchronous Sequential Circuit'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Synchronous circuits use latches only; asynchronous circuits use edge-triggered D flip-flops only"
+      },
+      {
+        "id": "B",
+        "text": "Synchronous circuits use a common clock to update memory elements; asynchronous circuits respond immediately to input changes"
+      },
+      {
+        "id": "C",
+        "text": "Synchronous circuits have no feedback paths; asynchronous circuits use multiplexers only"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Synchronous sequential circuits synchronize all state transitions to discrete clock edges, whereas asynchronous sequential circuits change state immediately whenever inputs change (subject to gate propagation delays).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

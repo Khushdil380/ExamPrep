@@ -1,0 +1,1887 @@
+[
+  {
+    "id": "M07_C01_Q01",
+    "question": "Who proposed the Relational Data Model for database management systems in 1970?",
+    "options": [
+      {
+        "id": "A",
+        "text": "E. F. Codd"
+      },
+      {
+        "id": "B",
+        "text": "Peter Chen"
+      },
+      {
+        "id": "C",
+        "text": "Charles Bachman"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Edgar F. Codd introduced the Relational Model at IBM in 1970 based on mathematical set theory and predicate logic.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q02",
+    "question": "In relational database terminology, what do the terms 'Relation', 'Tuple', and 'Attribute' correspond to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Schema, Index, and View"
+      },
+      {
+        "id": "B",
+        "text": "Table, Row, and Column"
+      },
+      {
+        "id": "C",
+        "text": "Column, Table, and Row"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Relation is a table, a Tuple is a single row/record, and an Attribute is a named column.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q03",
+    "question": "In a relational database, what do the terms 'Degree (Arity)' and 'Cardinality' of a relation denote?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Number of tuples (rows) and number of attributes (columns)"
+      },
+      {
+        "id": "B",
+        "text": "Number of primary keys and number of foreign keys"
+      },
+      {
+        "id": "C",
+        "text": "Number of attributes (columns) and number of tuples (rows)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Degree is the column count of a relation, while Cardinality is the row count at a given database state.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q04",
+    "question": "A relation initially has Degree 5 and Cardinality 10. If 2 new columns are added and 3 rows are deleted, what are its new Degree and Cardinality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Degree 3 and Cardinality 12"
+      },
+      {
+        "id": "B",
+        "text": "Degree 7 and Cardinality 7"
+      },
+      {
+        "id": "C",
+        "text": "Degree 8 and Cardinality 7"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Adding 2 attributes increases Degree from 5 to 7; deleting 3 tuples reduces Cardinality from 10 to 7.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q05",
+    "question": "What is a 'Domain' in the Relational Data Model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The total number of candidate keys in a schema"
+      },
+      {
+        "id": "B",
+        "text": "The set of permitted atomic values for an attribute"
+      },
+      {
+        "id": "C",
+        "text": "The physical hard disk sector storing table indexes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A domain defines the valid data type and allowable value set for each column (attribute).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q06",
+    "question": "Which property must every valid Relation satisfy under First Normal Form / Relational Model rules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every column must contain at least one NULL value"
+      },
+      {
+        "id": "B",
+        "text": "All attribute values are atomic and no two tuples are identical"
+      },
+      {
+        "id": "C",
+        "text": "Rows must always be stored in sorted primary-key order on disk"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A mathematical relation is a set of distinct tuples with atomic attribute values and unordered rows/columns.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q07",
+    "question": "How do 'Database Schema (Intension)' and 'Database Instance (Extension)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Schema is the current row count; Instance is the permanent table definition"
+      },
+      {
+        "id": "B",
+        "text": "Schema is the structural design; Instance is the actual data snapshot at a moment"
+      },
+      {
+        "id": "C",
+        "text": "Schema stores only foreign keys; Instance stores only stored procedures"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The schema (intension) specifies table names, columns, and constraints, whereas the instance (extension) is the current set of tuples.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q08",
+    "question": "In the Three-Schema ANSI/SPARC Architecture, what are the three levels of data abstraction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Client, Middleware, and Cloud Storage levels"
+      },
+      {
+        "id": "B",
+        "text": "Network, Hierarchical, and Object-Oriented levels"
+      },
+      {
+        "id": "C",
+        "text": "External (View), Conceptual (Logical), and Internal (Physical) levels"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ANSI/SPARC defines External level (user views), Conceptual level (logical whole-DB schema), and Internal level (physical storage structures).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q09",
+    "question": "What is 'Logical Data Independence' in the Three-Schema Architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ability to execute SQL queries without declaring primary keys"
+      },
+      {
+        "id": "B",
+        "text": "Ability to move files across disk partitions without altering the conceptual schema"
+      },
+      {
+        "id": "C",
+        "text": "Ability to modify the conceptual schema without rewriting external views or applications"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Logical data independence insulates external user views from changes in the logical/conceptual schema (such as adding new attributes/tables).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q10",
+    "question": "What is the exact relationship among 'Super Key', 'Candidate Key', and 'Primary Key'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Candidate Key is a minimal Super Key; Primary Key is one chosen Candidate Key"
+      },
+      {
+        "id": "B",
+        "text": "Primary Key allows duplicate values; Super Key prohibits NULL values"
+      },
+      {
+        "id": "C",
+        "text": "Super Key is a minimal Candidate Key; Foreign Key is a chosen Primary Key"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Any attribute set uniquely identifying tuples is a Super Key; removing redundant attributes gives a Candidate Key, from which one Primary Key is selected.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q11",
+    "question": "What are 'Alternate Keys' in a relational table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All Candidate Keys that were not chosen as the Primary Key"
+      },
+      {
+        "id": "B",
+        "text": "All non-prime attributes containing duplicate values"
+      },
+      {
+        "id": "C",
+        "text": "All Foreign Keys referencing parent primary keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If a table has 3 candidate keys and 1 is designated as the Primary Key, the remaining 2 are Alternate Keys.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q12",
+    "question": "How many Primary Keys can a single relational table have, and how many UNIQUE constraints can it have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At most 1 Primary Key, and at most 1 UNIQUE constraint"
+      },
+      {
+        "id": "B",
+        "text": "At most 1 Primary Key, and multiple UNIQUE constraints"
+      },
+      {
+        "id": "C",
+        "text": "Multiple Primary Keys, and at most 1 UNIQUE constraint"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A table can have only one Primary Key (which disallows NULLs), but multiple UNIQUE columns (which typically permit NULLs).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q13",
+    "question": "What does the 'Entity Integrity Constraint' state in a relational database?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No attribute of a Primary Key can contain a NULL value"
+      },
+      {
+        "id": "B",
+        "text": "Every Foreign Key must match an existing Primary Key value"
+      },
+      {
+        "id": "C",
+        "text": "Every table must have at least two Candidate Keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Entity integrity guarantees every tuple is uniquely identifiable by forbidding NULLs in any Primary Key column.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q14",
+    "question": "What does the 'Referential Integrity Constraint' enforce between a referencing relation R1 and a referenced relation R2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every Primary Key in R2 must have at least one matching row in R1"
+      },
+      {
+        "id": "B",
+        "text": "Every column in R1 must have the exact same column name as in R2"
+      },
+      {
+        "id": "C",
+        "text": "Every non-null Foreign Key value in R1 must match an existing Primary Key value in R2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Referential integrity ensures foreign key references point to valid existing tuples in the parent table (or are NULL).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q15",
+    "question": "Which of the following are valid 'Referential Integrity Actions' when a referenced parent tuple is deleted or updated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ON DELETE CASCADE and ON DELETE SET NULL"
+      },
+      {
+        "id": "B",
+        "text": "ON DELETE RESTRICT / NO ACTION"
+      },
+      {
+        "id": "C",
+        "text": "ON DELETE SET DEFAULT"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All of these—CASCADE, SET NULL, RESTRICT/NO ACTION, and SET DEFAULT—are standard SQL referential integrity actions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q16",
+    "question": "What does `NULL` signify in relational databases and SQL?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An unknown, missing, or inapplicable attribute value"
+      },
+      {
+        "id": "B",
+        "text": "The integer zero or an empty blank text string"
+      },
+      {
+        "id": "C",
+        "text": "A corrupted disk block requiring immediate recovery"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "NULL represents missing/unknown/not-applicable data and is distinct from 0 or empty string ''.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q17",
+    "question": "In SQL Three-Valued Logic (TRUE, FALSE, UNKNOWN), what does the comparison `NULL = NULL` evaluate to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FALSE"
+      },
+      {
+        "id": "B",
+        "text": "UNKNOWN"
+      },
+      {
+        "id": "C",
+        "text": "TRUE"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because NULL represents an unknown value, `NULL = NULL` yields UNKNOWN; SQL uses `IS NULL` / `IS NOT NULL` to test for nulls.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q18",
+    "question": "What is a 'Weak Entity Set' in ER-to-Relational mapping?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An entity set containing zero rows in the physical database"
+      },
+      {
+        "id": "B",
+        "text": "An entity set lacking sufficient attributes to form its own primary key without an owner entity"
+      },
+      {
+        "id": "C",
+        "text": "An entity set having more than five composite primary keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A weak entity depends on an identifying owner entity via a partial key (discriminator) and total participation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q19",
+    "question": "What is 'Relational Algebra' in database theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A physical disk-formatting utility for creating B+ tree index files"
+      },
+      {
+        "id": "B",
+        "text": "A procedural query language specifying step-by-step operations to transform relations"
+      },
+      {
+        "id": "C",
+        "text": "A declarative non-procedural language describing what data to retrieve without steps"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Relational Algebra is a procedural query formalism taking one or two relations as input and producing a new relation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q20",
+    "question": "Which six operators form the 'Fundamental (Minimal Complete) Set' of Relational Algebra?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Natural Join, Division, Intersection, Outer Join, Group By, and Order By"
+      },
+      {
+        "id": "B",
+        "text": "Insert, Update, Delete, Commit, Rollback, and Grant"
+      },
+      {
+        "id": "C",
+        "text": "Selection, Projection, Union, Set Difference, Cartesian Product, and Rename"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The 6 primitive operators (σ, π, ∪, −, ×, ρ) can express all other derived relational algebra operations like Join, Intersection, and Division.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q21",
+    "question": "What do the unary Relational Algebra operators 'Selection (σ)' and 'Projection (π)' respectively filter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Selection filters vertical columns (attributes); Projection filters horizontal rows (tuples)"
+      },
+      {
+        "id": "B",
+        "text": "Selection filters horizontal rows (tuples); Projection filters vertical columns (attributes)"
+      },
+      {
+        "id": "C",
+        "text": "Selection sorts rows alphabetically; Projection deletes duplicate tables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Selection (σ_condition(R)) selects rows satisfying a predicate; Projection (π_cols(R)) extracts specified columns and eliminates duplicate tuples.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q22",
+    "question": "Does Relational Algebra 'Projection (π)' automatically eliminate duplicate tuples in its output relation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, because relational algebra relations are mathematical sets without duplicates"
+      },
+      {
+        "id": "B",
+        "text": "No, relational algebra always keeps all duplicate rows like SQL SELECT"
+      },
+      {
+        "id": "C",
+        "text": "Only when the projected column is explicitly declared as a Foreign Key"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unlike SQL `SELECT` (which uses bag/multiset semantics unless `DISTINCT` is added), Relational Algebra `π` produces a true set with duplicates removed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q23",
+    "question": "What two conditions are required for two relations R and S to be 'Union-Compatible' (for ∪, ∩, −)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Same physical file size on disk and identical index structures"
+      },
+      {
+        "id": "B",
+        "text": "Same cardinality (number of rows) and identical primary key values"
+      },
+      {
+        "id": "C",
+        "text": "Same degree (number of attributes) and compatible domains for corresponding columns"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Set operations Union, Intersection, and Set Difference require equal column counts and domain-compatible attributes in order.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q24",
+    "question": "If relation R has Degree 3, Cardinality 4 and relation S has Degree 2, Cardinality 5, what are the Degree and Cardinality of their 'Cartesian Product (R × S)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Degree 5 and Cardinality 9"
+      },
+      {
+        "id": "B",
+        "text": "Degree 5 and Cardinality 20"
+      },
+      {
+        "id": "C",
+        "text": "Degree 6 and Cardinality 9"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cartesian Product concatenates attributes (3 + 2 = 5) and pairs every tuple of R with every tuple of S (4 * 5 = 20).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q25",
+    "question": "How is 'Set Intersection (R ∩ S)' expressed using only the fundamental Set Difference (−) operator?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(R − S) − (S − R)"
+      },
+      {
+        "id": "B",
+        "text": "R − (S − R)"
+      },
+      {
+        "id": "C",
+        "text": "R − (R − S)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Subtracting the elements of R that are NOT in S (`R − S`) from R leaves only elements common to both R and S.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q26",
+    "question": "How does 'Natural Join (R ⋈ S)' combine two relations R and S?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Retains only tuples from R that have no matching attribute values in S"
+      },
+      {
+        "id": "B",
+        "text": "Combines every tuple of R with every tuple of S without checking any condition"
+      },
+      {
+        "id": "C",
+        "text": "Matches tuples having equal values on all common attribute names and removes duplicate common columns"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Natural Join performs an equi-join on all identically named attributes and projects out one copy of each shared column.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q27",
+    "question": "What does the 'Relational Division (R ÷ S)' operator typically answer in database queries?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Finds tuples in R that have NULL values in every attribute of S"
+      },
+      {
+        "id": "B",
+        "text": "Finds the arithmetic ratio between the cardinalities of R and S"
+      },
+      {
+        "id": "C",
+        "text": "Finds tuples in R associated with ALL tuples in S (universal quantification)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Division (e.g., finding students enrolled in EVERY course offered) implements 'for all' universal queries.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q28",
+    "question": "How do 'Left Outer Join (⟕)', 'Right Outer Join (⟖)', and 'Full Outer Join (⟗)' handle unmatched tuples?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pad unmatched tuples from left, right, or both relations with NULL values"
+      },
+      {
+        "id": "B",
+        "text": "Throw a referential integrity runtime exception whenever a tuple fails to match"
+      },
+      {
+        "id": "C",
+        "text": "Discard all unmatched tuples from both relations like an Inner Join"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Outer joins preserve unmatched tuples from the left, right, or both tables by filling missing attributes with NULLs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q29",
+    "question": "How does 'Tuple Relational Calculus (TRC)' differ from 'Relational Algebra'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TRC is a non-procedural declarative formalism; Relational Algebra is procedural"
+      },
+      {
+        "id": "B",
+        "text": "TRC can only insert rows; Relational Algebra can only delete tables"
+      },
+      {
+        "id": "C",
+        "text": "TRC uses procedural loops; Relational Algebra uses first-order predicate variables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Relational Calculus (TRC and DRC) specifies *what* result is desired declaratively, whereas Relational Algebra specifies *how* to compute it.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q30",
+    "question": "What is 'Relational Completeness' (defined by E. F. Codd)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Requirement that every table contain zero NULL values and zero foreign keys"
+      },
+      {
+        "id": "B",
+        "text": "Ability of a DBMS to store at least 1 billion rows without partitioning"
+      },
+      {
+        "id": "C",
+        "text": "Expressive power equivalent to or greater than basic Relational Algebra / Safe Relational Calculus"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A query language is relationally complete if it can express every query expressible in basic Relational Algebra.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q31",
+    "question": "Which classification correctly groups SQL commands into DDL, DML, DCL, and TCL?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DDL: CREATE/ALTER/DROP; DML: SELECT/INSERT/UPDATE/DELETE; DCL: GRANT/REVOKE; TCL: COMMIT/ROLLBACK"
+      },
+      {
+        "id": "B",
+        "text": "DDL: INSERT/UPDATE/DELETE; DML: CREATE/DROP; DCL: COMMIT/ROLLBACK; TCL: GRANT/REVOKE"
+      },
+      {
+        "id": "C",
+        "text": "DDL: GRANT/REVOKE; DML: COMMIT/SAVEPOINT; DCL: SELECT/INSERT; TCL: ALTER/TRUNCATE"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Data Definition (CREATE, ALTER, DROP, TRUNCATE), Data Manipulation (SELECT, INSERT, UPDATE, DELETE), Data Control (GRANT, REVOKE), Transaction Control (COMMIT, ROLLBACK, SAVEPOINT).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q32",
+    "question": "What are the key differences between SQL `DELETE`, `TRUNCATE`, and `DROP` commands?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DELETE removes filtered rows (DML, logged); TRUNCATE removes all rows fast (DDL); DROP deletes table structure and data"
+      },
+      {
+        "id": "B",
+        "text": "DELETE drops the table schema; TRUNCATE filters rows with WHERE; DROP deletes only primary keys"
+      },
+      {
+        "id": "C",
+        "text": "DELETE cannot be rolled back; TRUNCATE and DROP always preserve existing table rows"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "DELETE is a row-by-row DML command supporting WHERE; TRUNCATE is a DDL reset removing all rows; DROP destroys the entire table definition and data.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q33",
+    "question": "What is the logical execution order of clauses in a standard SQL `SELECT` query?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SELECT -> FROM -> WHERE -> GROUP BY -> HAVING -> ORDER BY -> DISTINCT"
+      },
+      {
+        "id": "B",
+        "text": "WHERE -> FROM -> SELECT -> HAVING -> GROUP BY -> ORDER BY -> DISTINCT"
+      },
+      {
+        "id": "C",
+        "text": "FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> DISTINCT -> ORDER BY"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "SQL evaluates FROM/JOIN first, filters rows with WHERE, forms groups with GROUP BY, filters groups with HAVING, projects SELECT/DISTINCT, and sorts with ORDER BY.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q34",
+    "question": "What is the fundamental difference between the `WHERE` clause and the `HAVING` clause in SQL?",
+    "options": [
+      {
+        "id": "A",
+        "text": "WHERE allows aggregate functions like SUM(); HAVING prohibits all aggregate functions"
+      },
+      {
+        "id": "B",
+        "text": "WHERE filters individual rows before grouping; HAVING filters grouped rows after GROUP BY"
+      },
+      {
+        "id": "C",
+        "text": "WHERE filters grouped rows after GROUP BY; HAVING filters individual rows before grouping"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "WHERE operates on base tuples prior to aggregation (cannot use SUM/COUNT directly), whereas HAVING filters groups produced by GROUP BY.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q35",
+    "question": "How do SQL aggregate functions such as `COUNT(column_name)`, `SUM()`, and `AVG()` treat `NULL` values compared to `COUNT(*)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "COUNT(column), SUM, and AVG ignore NULL values, whereas COUNT(*) counts all rows including NULLs"
+      },
+      {
+        "id": "B",
+        "text": "All aggregate functions return NULL whenever a single NULL appears in the column"
+      },
+      {
+        "id": "C",
+        "text": "COUNT(column) counts NULLs, whereas COUNT(*) ignores rows containing any NULL value"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Column-specific aggregates skip NULLs, while `COUNT(*)` counts total tuples regardless of NULL fields.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q36",
+    "question": "Which of the following is NOT a valid standard SQL aggregate function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "COUNT"
+      },
+      {
+        "id": "B",
+        "text": "AVG"
+      },
+      {
+        "id": "C",
+        "text": "COMPUTE"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The five standard SQL aggregate functions are COUNT, SUM, AVG, MIN, and MAX; COMPUTE is not a standard SQL aggregate function.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q37",
+    "question": "In an SQL `ORDER BY` clause, what is the default sort direction if neither `ASC` nor `DESC` is specified?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Random insertion order"
+      },
+      {
+        "id": "B",
+        "text": "DESC (Descending order)"
+      },
+      {
+        "id": "C",
+        "text": "ASC (Ascending order)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "SQL sorts results in ascending (`ASC`) order by default when no sort direction keyword is given.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q38",
+    "question": "Which wildcards are used with the SQL `LIKE` operator for pattern matching?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`_` matches zero or more characters; `%` matches exactly one single character"
+      },
+      {
+        "id": "B",
+        "text": "`*` matches exactly two characters; `?` matches all numeric digits only"
+      },
+      {
+        "id": "C",
+        "text": "`%` matches zero or more characters; `_` matches exactly one single character"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In standard SQL `LIKE`, `%` is the multi-character wildcard and `_` (underscore) matches any single character.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q39",
+    "question": "How do `UNION` and `UNION ALL` differ when combining two SQL query results?",
+    "options": [
+      {
+        "id": "A",
+        "text": "UNION retains duplicate rows; UNION ALL removes duplicate rows and sorts descending"
+      },
+      {
+        "id": "B",
+        "text": "UNION joins columns horizontally; UNION ALL deletes mismatched rows"
+      },
+      {
+        "id": "C",
+        "text": "UNION removes duplicate rows; UNION ALL retains all duplicate rows and runs faster"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "UNION performs duplicate elimination (usually via sorting/hashing), whereas UNION ALL concatenates both result sets directly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q40",
+    "question": "What does the SQL `ROUND(65.726, -1)` function return?",
+    "options": [
+      {
+        "id": "A",
+        "text": "65.7"
+      },
+      {
+        "id": "B",
+        "text": "70"
+      },
+      {
+        "id": "C",
+        "text": "66"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A negative second argument `-1` rounds to the nearest tens place: 65.726 rounds up to 70.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q41",
+    "question": "What is the difference between `CHAR(10)` and `VARCHAR(10)` data types in SQL?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CHAR(10) is variable-length; VARCHAR(10) always allocates 10 KB on disk"
+      },
+      {
+        "id": "B",
+        "text": "CHAR(10) stores up to 10 integers; VARCHAR(10) stores only floating-point numbers"
+      },
+      {
+        "id": "C",
+        "text": "CHAR(10) is fixed-length padded with spaces; VARCHAR(10) is variable-length storing actual characters"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "CHAR(n) reserves fixed n characters (right-padded), whereas VARCHAR(n) uses only the actual string length plus 1–2 length bytes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q42",
+    "question": "What is an SQL `VIEW` (Virtual Table)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A stored named query whose rows are dynamically derived from underlying base tables"
+      },
+      {
+        "id": "B",
+        "text": "A system log file recording every failed user login attempt"
+      },
+      {
+        "id": "C",
+        "text": "A physically duplicated backup table stored on a separate optical disk"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A View is a virtual table defined by a SELECT query; it stores no data of its own (unless materialized) and enhances security and abstraction.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q43",
+    "question": "What is the purpose of the SQL `WITH` clause (Common Table Expression - CTE)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Grants administrative superuser privileges to external network clients"
+      },
+      {
+        "id": "B",
+        "text": "Permanently drops all foreign key constraints across the entire database"
+      },
+      {
+        "id": "C",
+        "text": "Defines a temporary named result set scoped to a single SQL statement"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The `WITH` clause defines a readable temporary relation (CTE) available within the immediately following SELECT/INSERT/UPDATE/DELETE query.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q44",
+    "question": "How does a 'Correlated Subquery' differ from a regular 'Nested (Uncorrelated) Subquery' in SQL?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A correlated subquery references columns from the outer query and runs once per outer row"
+      },
+      {
+        "id": "B",
+        "text": "A correlated subquery executes once before the outer query and never reads outer columns"
+      },
+      {
+        "id": "C",
+        "text": "A correlated subquery can only be used inside CREATE TABLE statements"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Uncorrelated subqueries execute independently once, whereas correlated subqueries depend on outer query values and re-evaluate per outer tuple.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q45",
+    "question": "What does the SQL `EXISTS` operator test when used with a subquery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Returns the exact count of duplicate rows matched by the subquery"
+      },
+      {
+        "id": "B",
+        "text": "Returns TRUE only if every column in the subquery contains non-zero integers"
+      },
+      {
+        "id": "C",
+        "text": "Returns TRUE if the subquery produces at least one row, and FALSE if empty"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "EXISTS checks non-emptiness of a subquery result set and short-circuits as soon as one matching row is found.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q46",
+    "question": "How do `IN` and `BETWEEN a AND b` predicates behave in an SQL `WHERE` clause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`IN` works only on dates; `BETWEEN` works only on primary key columns"
+      },
+      {
+        "id": "B",
+        "text": "`IN` tests an exclusive range (a, b); `BETWEEN` tests pattern matching with wildcards"
+      },
+      {
+        "id": "C",
+        "text": "`IN` tests membership in a discrete value list; `BETWEEN a AND b` tests an inclusive range [a, b]"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`x IN (v1, v2, v3)` checks equality against any listed value, while `x BETWEEN a AND b` evaluates `x >= a AND x <= b` inclusively.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q47",
+    "question": "What is a 'Self Join' in SQL?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Creating an identical copy of a table schema without copying its rows"
+      },
+      {
+        "id": "B",
+        "text": "Joining a table with itself using table aliases to compare rows within the same table"
+      },
+      {
+        "id": "C",
+        "text": "Automatically joining all tables in a database without any ON condition"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A self join aliases the same table twice (e.g., `Employee E1 JOIN Employee E2 ON E1.mgr_id = E2.emp_id`) to query hierarchical or intra-table relationships.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q48",
+    "question": "What is an SQL `TRIGGER`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A manual command-line backup utility run once per month by administrators"
+      },
+      {
+        "id": "B",
+        "text": "A primary key index automatically created on every VARCHAR column"
+      },
+      {
+        "id": "C",
+        "text": "A stored procedural block automatically executed by the DBMS before or after INSERT, UPDATE, or DELETE events"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Triggers enforce complex business rules, auditing, and derived updates automatically when specified DML events fire on a table.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q49",
+    "question": "Which SQL command adds a new column to an existing table structure, and which command modifies existing row values?",
+    "options": [
+      {
+        "id": "A",
+        "text": "UPDATE adds a column; ALTER TABLE modifies existing row values"
+      },
+      {
+        "id": "B",
+        "text": "ALTER TABLE adds a column; UPDATE modifies existing row values"
+      },
+      {
+        "id": "C",
+        "text": "INSERT adds a column; MODIFY TABLE changes existing row values"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`ALTER TABLE ... ADD` alters table schema (DDL), whereas `UPDATE ... SET ... WHERE` updates tuple values (DML).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q50",
+    "question": "If table T1 has 4 rows and table T2 has 3 rows, how many rows are returned by `SELECT * FROM T1 CROSS JOIN T2;`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "7 rows"
+      },
+      {
+        "id": "B",
+        "text": "12 rows"
+      },
+      {
+        "id": "C",
+        "text": "4 rows"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A CROSS JOIN produces the Cartesian product of T1 and T2: 4 * 3 = 12 rows.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q51",
+    "question": "What is the difference between `RANK()` and `DENSE_RANK()` SQL window functions when ties occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RANK() leaves gaps in rank numbers after ties; DENSE_RANK() assigns consecutive ranks without gaps"
+      },
+      {
+        "id": "B",
+        "text": "RANK() assigns consecutive ranks without gaps; DENSE_RANK() skips numbers after ties"
+      },
+      {
+        "id": "C",
+        "text": "RANK() sorts ascending only; DENSE_RANK() removes tied rows from the output"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For tied values [100, 100, 90], RANK() produces [1, 1, 3] whereas DENSE_RANK() produces [1, 1, 2].",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q52",
+    "question": "Which SQL constraint ensures that every value entered into a column satisfies a specified Boolean condition (e.g., `salary > 0`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FOREIGN KEY constraint"
+      },
+      {
+        "id": "B",
+        "text": "DEFAULT constraint"
+      },
+      {
+        "id": "C",
+        "text": "CHECK constraint"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A `CHECK (condition)` constraint validates domain rules on column values during INSERT and UPDATE.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q53",
+    "question": "What is 'Embedded SQL' in database application programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting relational tables into physical magnetic tape archives"
+      },
+      {
+        "id": "B",
+        "text": "Writing SQL statements directly inside a general-purpose host language such as C, C++, COBOL, or Java"
+      },
+      {
+        "id": "C",
+        "text": "Running a database engine inside a browser without any host programming language"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Embedded SQL integrates declarative SQL queries inside procedural host languages (e.g., `EXEC SQL SELECT ...`) to combine database power with general computation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q54",
+    "question": "Which prefix is standardly used in C/C++ Embedded SQL to distinguish SQL statements from regular host-language code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "BEGIN DB"
+      },
+      {
+        "id": "B",
+        "text": "EXEC SQL"
+      },
+      {
+        "id": "C",
+        "text": "RUN QUERY"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Embedded SQL statements start with `EXEC SQL` (and end with `;` in C/C++) so a precompiler can recognize and translate them.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q55",
+    "question": "What happens during the compilation pipeline of an 'Embedded SQL' program before the standard C/C++ compiler runs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The operating system kernel executes all SQL queries directly at boot time"
+      },
+      {
+        "id": "B",
+        "text": "An Embedded SQL Precompiler scans `EXEC SQL` blocks, validates syntax, and replaces them with host-language DBMS API calls"
+      },
+      {
+        "id": "C",
+        "text": "The linker converts SQL strings into HTML tables automatically"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A dedicated SQL precompiler translates `EXEC SQL` statements into native host-language function calls and data structures before standard compilation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q56",
+    "question": "What are 'Host Variables' in Embedded SQL, and how are they prefixed inside an `EXEC SQL` statement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Read-only system constants prefixed with an ampersand (`&const`) inside SQL"
+      },
+      {
+        "id": "B",
+        "text": "Host-language variables shared between the program and SQL, prefixed with a colon (`:var_name`) inside SQL"
+      },
+      {
+        "id": "C",
+        "text": "Global database tables prefixed with a dollar sign (`$table_name`) inside SQL"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Host variables declared in `EXEC SQL BEGIN DECLARE SECTION` pass parameters into SQL and receive output via `:variable` syntax.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q57",
+    "question": "Why is a 'Database Cursor' required in Embedded SQL when a `SELECT` query returns multiple rows?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cursors encrypt each row with a separate private key before transmission"
+      },
+      {
+        "id": "B",
+        "text": "Relational tables cannot store more than one row without a cursor index"
+      },
+      {
+        "id": "C",
+        "text": "Host languages process one record at a time, whereas SQL queries return multi-row sets (impedance mismatch)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Cursors bridge the set-oriented vs tuple-at-a-time impedance mismatch by letting host programs iterate through query results row by row.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q58",
+    "question": "What is the correct lifecycle sequence of operations for using a 'Cursor' in Embedded SQL?",
+    "options": [
+      {
+        "id": "A",
+        "text": "OPEN -> FETCH -> DECLARE CURSOR -> DROP"
+      },
+      {
+        "id": "B",
+        "text": "DECLARE CURSOR -> OPEN -> FETCH (in loop) -> CLOSE"
+      },
+      {
+        "id": "C",
+        "text": "FETCH -> DECLARE CURSOR -> CLOSE -> OPEN"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A cursor is first defined with `DECLARE`, executed with `OPEN`, iterated row-by-row with `FETCH ... INTO`, and released with `CLOSE`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q59",
+    "question": "What are `SQLCODE` and `SQLSTATE` in Embedded SQL error handling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encryption ciphers used to protect database connection strings"
+      },
+      {
+        "id": "B",
+        "text": "Standard status variables populated by the DBMS after every SQL call to indicate success, end-of-data, or errors"
+      },
+      {
+        "id": "C",
+        "text": "Primary key columns automatically added to every user-defined table"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "SQLSTATE (5-character standard code like `'00000'` for success, `'02000'` for no more rows) and SQLCODE report execution status to the host program.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q60",
+    "question": "What are 'Indicator Variables' used for in Embedded SQL?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Detecting whether a retrieved database column value is NULL (typically indicated by a negative value like -1)"
+      },
+      {
+        "id": "B",
+        "text": "Specifying the CPU core affinity for executing parallel SQL joins"
+      },
+      {
+        "id": "C",
+        "text": "Counting the total number of tables inside the active database schema"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since standard C variables lack a native NULL state, an associated short integer indicator variable (`:val :ind`) signals NULL when `< 0`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q61",
+    "question": "How does 'Static Embedded SQL' differ from 'Dynamic SQL'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static SQL queries are fixed and compiled at precompile time; Dynamic SQL constructs and parses queries at runtime"
+      },
+      {
+        "id": "B",
+        "text": "Static SQL runs only in web browsers; Dynamic SQL runs only on offline mainframe tapes"
+      },
+      {
+        "id": "C",
+        "text": "Static SQL cannot use WHERE clauses; Dynamic SQL cannot use SELECT statements"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Static SQL compiles execution plans ahead of time, while Dynamic SQL (`PREPARE` and `EXECUTE`) handles queries built dynamically at runtime.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q62",
+    "question": "Which industry-standard Call-Level Interfaces (APIs) allow applications to execute SQL dynamically without precompilation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ODBC (Open Database Connectivity)"
+      },
+      {
+        "id": "B",
+        "text": "JDBC (Java Database Connectivity)"
+      },
+      {
+        "id": "C",
+        "text": "ADO.NET / Python DB-API"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—ODBC, JDBC, and ADO.NET/DB-API—are standard Call-Level Interfaces that pass SQL strings to database drivers at runtime.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q63",
+    "question": "In JDBC / Embedded SQL programming, why are 'Parameterized Queries (PreparedStatements)' strongly preferred over string concatenation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevent SQL Injection attacks and reuse precompiled query execution plans"
+      },
+      {
+        "id": "B",
+        "text": "Convert all relational tables into unstructured plain-text files"
+      },
+      {
+        "id": "C",
+        "text": "Eliminate the need for primary keys and foreign keys in relational tables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Prepared statements bind parameters safely (blocking SQL injection) and allow the DBMS to cache and reuse the parsed execution plan.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q64",
+    "question": "What is 'Object-Relational Impedance Mismatch' in database application development?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Conceptual and structural differences between object-oriented in-memory objects and flat relational tables"
+      },
+      {
+        "id": "B",
+        "text": "Voltage difference between database server RAM and solid-state storage drives"
+      },
+      {
+        "id": "C",
+        "text": "Syntax incompatibility between SQL SELECT and SQL UPDATE keywords"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Impedance mismatch arises because OOP languages use object graphs, inheritance, and pointers while relational databases store normalized flat tuples.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M07_C01_Q65",
+    "question": "Which Embedded SQL statement executes a single-row `SELECT` query directly into host variables without needing a cursor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FETCH NEXT FROM :host_var1"
+      },
+      {
+        "id": "B",
+        "text": "DECLARE CURSOR FOR :host_var1"
+      },
+      {
+        "id": "C",
+        "text": "SELECT ... INTO :host_var1, :host_var2 FROM ..."
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "When a query returns at most one tuple, `EXEC SQL SELECT col1 INTO :var1 FROM table WHERE ...` fetches directly without declaring a cursor.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

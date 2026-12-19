@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "M03_C01_Q01",
+    "question": "What is the radix (base) of the Hexadecimal and Octal number systems respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16 and 8"
+      },
+      {
+        "id": "B",
+        "text": "10 and 2"
+      },
+      {
+        "id": "C",
+        "text": "8 and 16"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hexadecimal is a base-16 positional number system (digits 0-9 and A-F), while Octal is a base-8 positional number system (digits 0-7).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q02",
+    "question": "How many bits are required to uniquely represent a single Hexadecimal digit and a single Octal digit respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 bits and 3 bits"
+      },
+      {
+        "id": "B",
+        "text": "3 bits and 4 bits"
+      },
+      {
+        "id": "C",
+        "text": "8 bits and 4 bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since 16 = 2^4, each hexadecimal digit maps to 4 binary bits (a nibble), and since 8 = 2^3, each octal digit maps to 3 binary bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q03",
+    "question": "In Binary Coded Decimal (BCD / 8421 code), what is the valid range of 4-bit binary combinations used to represent decimal digits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0000 to 1111"
+      },
+      {
+        "id": "B",
+        "text": "0000 to 1001"
+      },
+      {
+        "id": "C",
+        "text": "0001 to 1010"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "BCD encodes each decimal digit (0 through 9) into its 4-bit binary equivalent (0000 to 1001). The six 4-bit combinations from 1010 (10) to 1111 (15) are invalid in BCD.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q04",
+    "question": "How many bits are required to represent the decimal number 859 in standard 8421 BCD format?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 bits"
+      },
+      {
+        "id": "B",
+        "text": "10 bits"
+      },
+      {
+        "id": "C",
+        "text": "8 bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In BCD, each of the 3 decimal digits (8, 5, and 9) requires 4 bits independently: 8 (1000), 5 (0101), 9 (1001), totaling 3 x 4 = 12 bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q05",
+    "question": "Which of the following is a 'Weighted' binary code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8421 BCD code"
+      },
+      {
+        "id": "B",
+        "text": "2421 code"
+      },
+      {
+        "id": "C",
+        "text": "Excess-3 code"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Both 8421 BCD and 2421 are weighted codes where each bit position carries a fixed positional weight, whereas Excess-3 is an unweighted self-complementing code.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q06",
+    "question": "Why is the 'Excess-3' code classified as a 'Self-Complementing' code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every valid code word contains an equal number of 1s and 0s"
+      },
+      {
+        "id": "B",
+        "text": "Adjacent decimal digits differ by strictly one bit position"
+      },
+      {
+        "id": "C",
+        "text": "The 9's complement of a decimal digit is its 1's complement"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Excess-3 code (formed by adding 3 to each BCD digit), inverting all bits (1's complement) directly yields the Excess-3 representation of the 9's complement of that decimal digit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q07",
+    "question": "What is the maximum unsigned decimal integer value that can be represented using an n-bit binary number?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^(n - 1)"
+      },
+      {
+        "id": "B",
+        "text": "2^n - 1"
+      },
+      {
+        "id": "C",
+        "text": "2^n"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An n-bit unsigned binary number represents values from 0 up to 2^n - 1 (for example, 8 bits represent 0 to 255).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q08",
+    "question": "Which of the following 4-bit patterns is an INVALID code word in standard 8421 BCD?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0111"
+      },
+      {
+        "id": "B",
+        "text": "1001"
+      },
+      {
+        "id": "C",
+        "text": "1100"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "1100 equals decimal 12, which is greater than 9 and therefore invalid in single-digit 8421 BCD (valid codes are 0000 to 1001).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q09",
+    "question": "In positional number systems, what is the decimal value of the hexadecimal digit 'D'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "13"
+      },
+      {
+        "id": "B",
+        "text": "12"
+      },
+      {
+        "id": "C",
+        "text": "14"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In hexadecimal, A = 10, B = 11, C = 12, D = 13, E = 14, and F = 15.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q10",
+    "question": "What is the maximum value that can be represented in a single valid BCD digit during BCD addition before a +6 (0110) correction is needed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15"
+      },
+      {
+        "id": "B",
+        "text": "10"
+      },
+      {
+        "id": "C",
+        "text": "9"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A single BCD digit represents decimal values 0 to 9. If a 4-bit binary sum exceeds 9 (1001) or produces a carry out, 6 (0110) must be added to skip the 6 invalid BCD states.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q11",
+    "question": "What is the Excess-3 code representation for the decimal digit 6?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1001"
+      },
+      {
+        "id": "B",
+        "text": "1010"
+      },
+      {
+        "id": "C",
+        "text": "0110"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "To obtain Excess-3 code, add 3 to the decimal digit: 6 + 3 = 9, whose 4-bit binary equivalent is 1001.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q12",
+    "question": "Which code is widely used in alphanumeric representation alongside ASCII and EBCDIC to represent symbols in digital systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hamming Code"
+      },
+      {
+        "id": "B",
+        "text": "Unicode"
+      },
+      {
+        "id": "C",
+        "text": "Gray Code"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Unicode (along with ASCII and EBCDIC) is an alphanumeric character encoding standard, whereas Gray code is a unit-distance code and Hamming code is an error-correcting code.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q13",
+    "question": "In a number system with radix r, what is the largest valid single digit symbol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "r - 1"
+      },
+      {
+        "id": "B",
+        "text": "r"
+      },
+      {
+        "id": "C",
+        "text": "r + 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A positional number system with base/radix r uses r distinct digit symbols ranging from 0 to r - 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q14",
+    "question": "What is the last hexadecimal memory address in a 64 KB (65,536 bytes) byte-addressable memory starting at address 0000H?",
+    "options": [
+      {
+        "id": "A",
+        "text": "7FFF"
+      },
+      {
+        "id": "B",
+        "text": "FFFE"
+      },
+      {
+        "id": "C",
+        "text": "FFFF"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "64 KB = 65,536 = 2^16 bytes, indexed from 0 to 65,535. In hexadecimal, 65,535 equals FFFF.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q15",
+    "question": "What are the binary, octal, and hexadecimal equivalents of the decimal number 250?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary: 11101010, Octal: 352, Hex: EA"
+      },
+      {
+        "id": "B",
+        "text": "Binary: 11110110, Octal: 366, Hex: F6"
+      },
+      {
+        "id": "C",
+        "text": "Binary: 11111010, Octal: 372, Hex: FA"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "250 = 128+64+32+16+8+2 = 11111010 in binary; grouping in 3s gives 011 111 010 = 372 in octal; grouping in 4s gives 1111 1010 = FA in hex.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q16",
+    "question": "What is the decimal equivalent of the fractional binary number (1011.101)_2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "13.625"
+      },
+      {
+        "id": "B",
+        "text": "11.625"
+      },
+      {
+        "id": "C",
+        "text": "11.525"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Integer part: 1*8 + 0*4 + 1*2 + 1*1 = 11. Fractional part: 1*(1/2) + 0*(1/4) + 1*(1/8) = 0.5 + 0.125 = 0.625. Total = 11.625.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q17",
+    "question": "What is the hexadecimal equivalent of the octal number (756)_8?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3EE"
+      },
+      {
+        "id": "B",
+        "text": "1EE"
+      },
+      {
+        "id": "C",
+        "text": "1DE"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Convert octal 756 to binary: 7=111, 5=101, 6=110 -> 111101110. Group into 4 bits from right: 0001 1110 1110 -> 1 E E = 1EE.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q18",
+    "question": "What is the octal equivalent of the hexadecimal number (2B9)_16?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1371"
+      },
+      {
+        "id": "B",
+        "text": "1271"
+      },
+      {
+        "id": "C",
+        "text": "1261"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Hex 2B9 in binary: 2=0010, B=1011, 9=1001 -> 001010111001. Group in 3s from right: 001 010 111 001 -> 1 2 7 1 = 1271.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q19",
+    "question": "How many 1s are present in the binary representation of the decimal expression (16^3 * 9 + 16^2 * 7 + 16 * 5 + 3)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9"
+      },
+      {
+        "id": "B",
+        "text": "10"
+      },
+      {
+        "id": "C",
+        "text": "8"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The expression equals hexadecimal (9753)_16. In binary: 9 (1001 -> two 1s) + 7 (0111 -> three 1s) + 5 (0101 -> two 1s) + 3 (0011 -> two 1s) = 2 + 3 + 2 + 2 = 9 ones.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q20",
+    "question": "If (11X1Y)_8 = (12C9)_16, what are the values of the octal digits X and Y?",
+    "options": [
+      {
+        "id": "A",
+        "text": "X = 5, Y = 1"
+      },
+      {
+        "id": "B",
+        "text": "X = 3, Y = 7"
+      },
+      {
+        "id": "C",
+        "text": "X = 3, Y = 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Convert (12C9)_16 to binary: 0001 0010 1100 1001. Group into 3-bit octal digits from right: 001 (1) 001 (1) 011 (3) 001 (1) 001 (1) = (11311)_8. Thus X = 3 and Y = 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q21",
+    "question": "When converting a decimal fraction (such as 0.6875) to binary, which arithmetic method is used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeated subtraction of powers of 10"
+      },
+      {
+        "id": "B",
+        "text": "Repeated multiplication by 2 taking integer parts"
+      },
+      {
+        "id": "C",
+        "text": "Repeated division by 2 taking remainders"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Decimal fractions are converted to base b by repeatedly multiplying the fractional part by b (here 2) and recording the generated integer parts from top to bottom.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q22",
+    "question": "What is the 2's complement of the 8-bit binary number 01011000?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10101001"
+      },
+      {
+        "id": "B",
+        "text": "10101000"
+      },
+      {
+        "id": "C",
+        "text": "10100111"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Shortcut for 2's complement: copy bits from right up to and including the first '1' (1000), then invert all remaining bits to the left (0101 -> 1010), giving 10101000.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q23",
+    "question": "Which of the following 4-bit binary numbers is equal to its own 2's complement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1000"
+      },
+      {
+        "id": "B",
+        "text": "0000"
+      },
+      {
+        "id": "C",
+        "text": "1111"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Both 0000 (0) and 1000 (-8 in 4-bit 2's complement) equal their own 2's complement (inverting 1000 gives 0111; adding 1 gives 1000).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q24",
+    "question": "What is the 10's complement of the decimal number 4720?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5380"
+      },
+      {
+        "id": "B",
+        "text": "5279"
+      },
+      {
+        "id": "C",
+        "text": "5280"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "9's complement of 4720 is 9999 - 4720 = 5279. Adding 1 gives the 10's complement: 5279 + 1 = 5280.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q25",
+    "question": "In a number system with base r, how is the radix complement (r's complement) of an n-digit number N defined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "r^n - N"
+      },
+      {
+        "id": "B",
+        "text": "(r^n - 1) - N"
+      },
+      {
+        "id": "C",
+        "text": "r^(n - 1) - N"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The r's complement (radix complement) of an n-digit number N is r^n - N, whereas the (r - 1)'s complement (diminished radix complement) is (r^n - 1) - N.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q26",
+    "question": "If you take the 2's complement of a binary number twice in succession, what do you obtain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All zeros regardless of input"
+      },
+      {
+        "id": "B",
+        "text": "The original binary number itself"
+      },
+      {
+        "id": "C",
+        "text": "The 1's complement of the number"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Taking the 2's complement is an involution (negation): -(-N) = N, so applying 2's complement twice restores the original number.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q27",
+    "question": "What is the decimal value of the 8-bit 2's complement signed binary number 11110110?",
+    "options": [
+      {
+        "id": "A",
+        "text": "-9"
+      },
+      {
+        "id": "B",
+        "text": "-10"
+      },
+      {
+        "id": "C",
+        "text": "-12"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Since MSB is 1, the number is negative. Taking 2's complement of 11110110 gives 00001010 = 8 + 2 = 10, so the signed value is -10.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q28",
+    "question": "Which base conversion can be performed directly by grouping bits without first converting to decimal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary to Octal (groups of 3 bits)"
+      },
+      {
+        "id": "B",
+        "text": "Binary to Hexadecimal (groups of 4 bits)"
+      },
+      {
+        "id": "C",
+        "text": "Octal to Hexadecimal via Binary grouping"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three conversions are performed directly via bit grouping because 8 = 2^3 and 16 = 2^4 are exact powers of 2.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q29",
+    "question": "What is the 8-bit 2's complement binary representation of the decimal integer -45?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10101101"
+      },
+      {
+        "id": "B",
+        "text": "11010011"
+      },
+      {
+        "id": "C",
+        "text": "11010010"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "+45 in 8-bit binary is 00101101. Its 1's complement is 11010010, and adding 1 gives 11010011.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q30",
+    "question": "If (24)_x = (22)_10, what is the unknown radix (base) x?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9"
+      },
+      {
+        "id": "B",
+        "text": "11"
+      },
+      {
+        "id": "C",
+        "text": "8"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Expanding (24)_x in base 10: 2*x^1 + 4*x^0 = 22 => 2x + 4 = 22 => 2x = 18 => x = 9.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q31",
+    "question": "What is the valid range of signed integers that can be represented in an 8-bit 2's complement representation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "-128 to +128"
+      },
+      {
+        "id": "B",
+        "text": "-127 to +127"
+      },
+      {
+        "id": "C",
+        "text": "-128 to +127"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For an n-bit 2's complement system, the range is -2^(n-1) to +2^(n-1) - 1. For n = 8, this is -128 to +127.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q32",
+    "question": "What is the valid range of signed integers in an n-bit 1's complement or Sign-Magnitude representation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "-2^(n-1) to +(2^(n-1) - 1)"
+      },
+      {
+        "id": "B",
+        "text": "-(2^(n-1) - 1) to +(2^(n-1) - 1)"
+      },
+      {
+        "id": "C",
+        "text": "-2^n to +(2^n - 1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Both Sign-Magnitude and 1's complement have symmetric ranges from -(2^(n-1) - 1) to +(2^(n-1) - 1) because they allocate two representations for zero (+0 and -0).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q33",
+    "question": "Why is 2's complement representation preferred over Sign-Magnitude and 1's complement in modern computer ALUs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has a unique representation for zero"
+      },
+      {
+        "id": "B",
+        "text": "Addition and subtraction use same adder circuitry"
+      },
+      {
+        "id": "C",
+        "text": "No end-around carry step is required"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three advantages—single representation for 0, unified addition/subtraction hardware, and no end-around carry—make 2's complement universal in modern CPUs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q34",
+    "question": "In 1's complement binary subtraction (A - B = A + 1's complement of B), what must be done if an end-around carry of 1 is generated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add the carry 1 to the least significant bit"
+      },
+      {
+        "id": "B",
+        "text": "Set the overflow flag and halt execution"
+      },
+      {
+        "id": "C",
+        "text": "Discard the carry and take 2's complement"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In 1's complement arithmetic, an end-around carry of 1 indicates a positive result and must be added back to the LSB to get the final answer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q35",
+    "question": "When does signed arithmetic 'Overflow' occur during the addition of two n-bit 2's complement numbers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Whenever the carry-out of the MSB equals 1"
+      },
+      {
+        "id": "B",
+        "text": "When carry-in to MSB differs from carry-out of MSB"
+      },
+      {
+        "id": "C",
+        "text": "When two numbers of opposite signs are added"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In 2's complement addition, overflow occurs when adding two same-sign numbers produces an opposite-sign result, which happens iff Carry_in(MSB) XOR Carry_out(MSB) = 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q36",
+    "question": "What is the result of the binary addition: (10110)_2 + (01101)_2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "100101"
+      },
+      {
+        "id": "B",
+        "text": "100011"
+      },
+      {
+        "id": "C",
+        "text": "110011"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "22 + 13 = 35. In binary: 10110 + 01101 = 100011 (32 + 2 + 1 = 35).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q37",
+    "question": "What is the binary product when multiplying (1101)_2 by (101)_2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1000001"
+      },
+      {
+        "id": "B",
+        "text": "1100001"
+      },
+      {
+        "id": "C",
+        "text": "1000101"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "(1101)_2 = 13 and (101)_2 = 5. Their product is 13 * 5 = 65 = 64 + 1 = (1000001)_2.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q38",
+    "question": "What happens to the value of an unsigned binary integer when its bits are shifted left by k positions (with zeros filled on the right, assuming no overflow)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is divided by 2^k"
+      },
+      {
+        "id": "B",
+        "text": "It is incremented by 2^k"
+      },
+      {
+        "id": "C",
+        "text": "It is multiplied by 2^k"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Each left bit-shift multiplies an integer by 2, so shifting left by k positions multiplies the number by 2^k.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q39",
+    "question": "How is 'Sign Extension' performed when converting a smaller signed 2's complement number (e.g., 4-bit) into a wider format (e.g., 8-bit)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By shifting the number left and padding trailing zeros"
+      },
+      {
+        "id": "B",
+        "text": "By replicating the sign bit (MSB) into all new upper bits"
+      },
+      {
+        "id": "C",
+        "text": "By filling all new upper bit positions with zeros"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Sign extension preserves the numerical value of a signed 2's complement integer by copying its Most Significant Bit (sign bit) into all newly added left-hand bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q40",
+    "question": "In 2's complement subtraction A - B (computed as A + 2's complement of B), if a final carry-out of 1 is generated from the MSB, what does it indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The carry must be added back to the LSB"
+      },
+      {
+        "id": "B",
+        "text": "The result is negative and must be complemented"
+      },
+      {
+        "id": "C",
+        "text": "The carry is discarded and result is in true form"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In 2's complement subtraction, a carry-out of 1 means the result is non-negative and already in true form, so the carry-out is simply discarded.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q41",
+    "question": "What are the two representations of zero in an 8-bit Sign-Magnitude system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "01111111 and 11111111"
+      },
+      {
+        "id": "B",
+        "text": "00000000 and 11111111"
+      },
+      {
+        "id": "C",
+        "text": "00000000 and 10000000"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In 8-bit sign-magnitude, +0 is 00000000 and -0 is 10000000 (whereas in 1's complement, -0 is 11111111).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q42",
+    "question": "When multiplying two unsigned binary integers of m bits and n bits respectively, what is the maximum possible bit-length of the product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "m + n bits"
+      },
+      {
+        "id": "B",
+        "text": "max(m, n) bits"
+      },
+      {
+        "id": "C",
+        "text": "m * n bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since (2^m - 1)(2^n - 1) < 2^(m+n), the product of an m-bit and an n-bit binary number requires at most m + n bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q43",
+    "question": "Which algorithm is specifically designed to multiply signed binary integers in 2's complement representation efficiently?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Booth's Multiplication Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Euclidean Division Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Huffman Coding Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Booth's algorithm performs signed 2's complement binary multiplication by examining pairs of multiplier bits and skipping runs of 1s.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q44",
+    "question": "What is the defining property of 'Gray Code' (Reflected Binary Code)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Each bit position has a fixed power-of-2 weight"
+      },
+      {
+        "id": "B",
+        "text": "Every valid code word has an even number of 1s"
+      },
+      {
+        "id": "C",
+        "text": "Two successive values differ in only one bit position"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Gray code is an unweighted, unit-distance (cyclic) code in which consecutive code words differ by strictly a single bit, preventing race conditions in rotary encoders and K-maps.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q45",
+    "question": "What is the 4-bit Gray Code equivalent of the binary number (1011)_2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1110"
+      },
+      {
+        "id": "B",
+        "text": "1101"
+      },
+      {
+        "id": "C",
+        "text": "1010"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Binary to Gray conversion: MSB stays same (1); G2 = 1 XOR 0 = 1; G1 = 0 XOR 1 = 1; G0 = 1 XOR 1 = 0 -> 1110.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q46",
+    "question": "What is the binary equivalent of the 4-bit Gray Code (1101)_Gray?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1010"
+      },
+      {
+        "id": "B",
+        "text": "1001"
+      },
+      {
+        "id": "C",
+        "text": "1110"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Gray to Binary conversion: B3 = G3 = 1; B2 = B3 XOR G2 = 1 XOR 1 = 0; B1 = B2 XOR G1 = 0 XOR 0 = 0; B0 = B1 XOR G0 = 0 XOR 1 = 1 -> 1001.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q47",
+    "question": "Where is Gray Code most famously applied in Digital Electronics simplification and hardware?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Labeling rows and columns of Karnaugh Maps (K-Maps)"
+      },
+      {
+        "id": "B",
+        "text": "Shaft position rotary encoders to prevent glitches"
+      },
+      {
+        "id": "C",
+        "text": "Asynchronous state assignment to avoid critical races"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—K-Map cell ordering, optical/mechanical rotary encoders, and race-free state transitions—are classic applications of Gray code.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q48",
+    "question": "What is the 'Hamming Distance' between the two 8-bit binary code words 10110010 and 11100110?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Comparing bit-by-bit (10110010 XOR 11100110 = 01010100), the two words differ at bit positions 6, 4, and 2, giving a Hamming distance of 3.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q49",
+    "question": "What minimum Hamming distance (d_min) is required in a block code to DETECT up to 's' single-bit errors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "d_min >= s"
+      },
+      {
+        "id": "B",
+        "text": "d_min >= 2s + 1"
+      },
+      {
+        "id": "C",
+        "text": "d_min >= s + 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "To guarantee detection of up to s bit errors, the minimum Hamming distance between any two valid code words must satisfy d_min >= s + 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q50",
+    "question": "What minimum Hamming distance (d_min) is required in a block code to CORRECT up to 't' single-bit errors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "d_min >= 2t"
+      },
+      {
+        "id": "B",
+        "text": "d_min >= 2t + 1"
+      },
+      {
+        "id": "C",
+        "text": "d_min >= t + 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "To correct up to t bit errors, the minimum Hamming distance must satisfy d_min >= 2t + 1 (so single-bit error correction requires d_min = 3).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q51",
+    "question": "In Hamming Error-Correcting Code, what inequality relates the number of data bits (m) and redundant parity bits (r)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^r >= m + r + 1"
+      },
+      {
+        "id": "B",
+        "text": "2^m >= m + r + 1"
+      },
+      {
+        "id": "C",
+        "text": "2^r >= m + r"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hamming's bound requires 2^r >= m + r + 1 so that r parity bits can uniquely identify all m + r bit positions plus the 'no error' state.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q52",
+    "question": "How many redundant parity bits (r) are required to construct a single-error-correcting Hamming code for a 4-bit data word (such as the standard Hamming(7,4) code)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 parity bits"
+      },
+      {
+        "id": "B",
+        "text": "2 parity bits"
+      },
+      {
+        "id": "C",
+        "text": "3 parity bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Testing 2^r >= m + r + 1 for m = 4: for r = 3, 2^3 = 8 >= 4 + 3 + 1 = 8 (satisfied), yielding 4 + 3 = 7 total bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q53",
+    "question": "At which bit positions (1-indexed) are the redundant parity bits placed in a standard Hamming Code word?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Odd bit positions (positions 1, 3, 5, 7, ...)"
+      },
+      {
+        "id": "B",
+        "text": "At the very end after all data bits"
+      },
+      {
+        "id": "C",
+        "text": "Powers of 2 (positions 1, 2, 4, 8, ...)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Hamming code, parity bits occupy bit positions that are powers of 2 (1, 2, 4, 8, ...), while data bits fill the remaining positions (3, 5, 6, 7, ...).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q54",
+    "question": "What is the primary limitation of a simple single-bit 'Parity Check' code in digital communication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It cannot detect an even number of bit errors"
+      },
+      {
+        "id": "B",
+        "text": "It cannot locate which bit position is erroneous"
+      },
+      {
+        "id": "C",
+        "text": "It cannot correct any detected single-bit error"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements are true limitations of a single parity bit: it only detects odd numbers of bit flips and provides neither error localization nor error correction.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C01_Q55",
+    "question": "If a received 7-bit even-parity Hamming code word produces a non-zero syndrome (C4 C2 C1) = (101)_2, what does this indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No error occurred during transmission"
+      },
+      {
+        "id": "B",
+        "text": "A single-bit error occurred at bit position 5"
+      },
+      {
+        "id": "C",
+        "text": "A single-bit error occurred at bit position 3"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The binary syndrome word (101)_2 equals decimal 5, directly pointing to bit position 5 as the corrupted bit that needs to be inverted for correction.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

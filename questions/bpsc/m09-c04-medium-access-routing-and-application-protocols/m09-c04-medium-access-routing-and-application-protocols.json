@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M09_C04_Q01",
+    "question": "What are the three broad categories of 'Multiple Access Protocols' used on shared broadcast links?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Random Access, Controlled Access, and Channelization"
+      },
+      {
+        "id": "B",
+        "text": "Circuit Switching, Packet Switching, and Message Switching"
+      },
+      {
+        "id": "C",
+        "text": "Simplex, Half-Duplex, and Full-Duplex"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Multiple access protocols divide into Random Access (ALOHA, CSMA/CD, CSMA/CA), Controlled Access (Polling, Token Passing), and Channelization (FDMA, TDMA, CDMA).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q02",
+    "question": "What are the maximum channel efficiencies of 'Pure ALOHA' and 'Slotted ALOHA' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "18.4% (1/2e) for Pure ALOHA and 36.8% (1/e) for Slotted ALOHA"
+      },
+      {
+        "id": "B",
+        "text": "50% for Pure ALOHA and 100% for Slotted ALOHA"
+      },
+      {
+        "id": "C",
+        "text": "36.8% (1/e) for Pure ALOHA and 18.4% (1/2e) for Slotted ALOHA"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Slotted ALOHA doubles Pure ALOHA's vulnerable period efficiency from 1/(2e) ≈ 18.4% to 1/e ≈ 36.8%.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q03",
+    "question": "What does 'CSMA/CD' stand for, and in which standard network technology is it used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carrier Sense Multiple Access with Collision Avoidance; wireless Wi-Fi (IEEE 802.11)"
+      },
+      {
+        "id": "B",
+        "text": "Carrier Sense Multiple Access with Collision Detection; wired Ethernet (IEEE 802.3)"
+      },
+      {
+        "id": "C",
+        "text": "Channel Switching Multiple Access with Control Data; Bluetooth WPAN (IEEE 802.15)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "CSMA/CD is used in half-duplex wired Ethernet LANs, whereas wireless Wi-Fi uses CSMA/CA because radios cannot simultaneously transmit and detect collisions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q04",
+    "question": "What minimum frame transmission time (`T_fr`) condition must hold for 'Collision Detection (CSMA/CD)' across propagation delay `T_p`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "T_fr >= 2 * T_p"
+      },
+      {
+        "id": "B",
+        "text": "T_fr == T_p"
+      },
+      {
+        "id": "C",
+        "text": "T_fr <= 0.5 * T_p"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A sender must still be transmitting when a collision signal from the farthest end returns (`2 * T_p`), setting Ethernet's 64-byte minimum frame size.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q05",
+    "question": "What action does a station take immediately after detecting a collision in 'CSMA/CD'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continues sending the rest of the frame and broadcasts an ICMP Echo Reply"
+      },
+      {
+        "id": "B",
+        "text": "Aborts transmission, sends a 32-bit Jam Signal, and runs Binary Exponential Backoff"
+      },
+      {
+        "id": "C",
+        "text": "Permanently disables its Ethernet network interface card until system reboot"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Sending a jam signal ensures all stations detect the collision, and Binary Exponential Backoff waits `k * slot_time` for random `k` in `[0, 2^c - 1]`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q06",
+    "question": "What are the 'Minimum Payload Size', 'Maximum Payload Size (MTU)', and 'Minimum Total Frame Size' of IEEE 802.3 Ethernet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 bytes min payload, 65535 bytes max payload, and 40 bytes min total frame"
+      },
+      {
+        "id": "B",
+        "text": "46 bytes min payload, 1500 bytes max payload, and 64 bytes min total frame"
+      },
+      {
+        "id": "C",
+        "text": "64 bytes min payload, 1024 bytes max payload, and 128 bytes min total frame"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Standard Ethernet has a 14-byte header + 4-byte CRC trailer (18 bytes overhead) + 46–1500 bytes payload, yielding 64–1518 byte frames.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q07",
+    "question": "How are 'Unicast', 'Multicast', and 'Broadcast' Ethernet MAC addresses distinguished in the first byte?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Last byte equals `0x80` for Unicast, `0x40` for Multicast, and `0x01` for Broadcast"
+      },
+      {
+        "id": "B",
+        "text": "LSB of first byte is 0 for Unicast, 1 for Multicast; Broadcast is `FF:FF:FF:FF:FF:FF`"
+      },
+      {
+        "id": "C",
+        "text": "MSB of first byte is 1 for Unicast, 0 for Multicast; Broadcast is `00:00:00:00:00:00`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a 48-bit MAC address, the I/G bit (LSB of first octet) is 0 for unicast and 1 for multicast, with `FF:FF:FF:FF:FF:FF` as broadcast.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q08",
+    "question": "Why is 'CSMA/CD' no longer required in modern 'Full-Duplex Switched Ethernet'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Full-duplex Ethernet limits all network cables to a maximum length of 1 meter"
+      },
+      {
+        "id": "B",
+        "text": "Dedicated point-to-point switch links eliminate shared medium contention and collisions"
+      },
+      {
+        "id": "C",
+        "text": "Switches replace Ethernet MAC addresses with 128-bit IPv6 addresses automatically"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each switch port forms a private dedicated collision domain with separate transmit/receive pairs, making collisions impossible.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q09",
+    "question": "Which device operates purely at the 'Physical Layer (Layer 1)' to regenerate weakened signals without inspecting addresses?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeater (and Hub)"
+      },
+      {
+        "id": "B",
+        "text": "Router"
+      },
+      {
+        "id": "C",
+        "text": "Layer-2 Switch"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Repeater regenerates clean bit signals at Layer 1 to extend cable distance; a Hub is a multiport repeater.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q10",
+    "question": "How do a 'Hub' and a 'Layer-2 Switch' differ in handling Collision Domains and Broadcast Domains?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hub has 1 shared collision domain; Switch creates 1 collision domain per port (both share 1 broadcast domain)"
+      },
+      {
+        "id": "B",
+        "text": "Both Hub and Switch operate at Network Layer 3 using IPv4 routing tables and subnet masks"
+      },
+      {
+        "id": "C",
+        "text": "Hub isolates every port into separate broadcast domains; Switch broadcasts every frame to all ports"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A hub floods incoming bits to all ports (single collision domain), whereas a switch learns MAC addresses to isolate per-port collision domains.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q11",
+    "question": "How does a 'Transparent Bridge / Layer-2 Switch' build its MAC forwarding table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Running Dijkstra's Shortest Path First algorithm on IPv4 subnet masks every second"
+      },
+      {
+        "id": "B",
+        "text": "Backward learning from Source MAC addresses of incoming frames, flooding unknown Destinations"
+      },
+      {
+        "id": "C",
+        "text": "Querying external root DNS servers for every Ethernet frame arriving on a switch port"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Switches inspect Source MAC + incoming port to populate their MAC table dynamically, flooding only unknown unicast or broadcast frames.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q12",
+    "question": "Which protocol prevents infinite broadcast loops in redundant Layer-2 switched/bridged topologies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spanning Tree Protocol (STP — IEEE 802.1D)"
+      },
+      {
+        "id": "B",
+        "text": "Simple Mail Transfer Protocol (SMTP — RFC 5321)"
+      },
+      {
+        "id": "C",
+        "text": "Border Gateway Protocol (BGP — RFC 4271)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "STP elects a Root Bridge and blocks redundant switch ports to form a loop-free logical spanning tree.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q13",
+    "question": "Which connecting device operates at the 'Network Layer (Layer 3)', separates BOTH Collision and Broadcast Domains, and links distinct IP subnets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeater"
+      },
+      {
+        "id": "B",
+        "text": "Bridge"
+      },
+      {
+        "id": "C",
+        "text": "Router"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Routers inspect Layer-3 IP headers, forward packets across distinct subnets/networks, and block Layer-2 broadcasts by default.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q14",
+    "question": "What is a 'Gateway' in computer networking?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A simple two-port Layer-1 amplifier used to extend coaxial cable segments"
+      },
+      {
+        "id": "B",
+        "text": "A device/software operating across all 7 OSI layers to translate incompatible protocols"
+      },
+      {
+        "id": "C",
+        "text": "A local MAC-address lookup table stored inside an unpowered RJ-45 coupler"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A gateway acts as a protocol converter interconnecting networks with completely different protocol stacks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q15",
+    "question": "How do 'Non-Adaptive (Static) Routing' and 'Adaptive (Dynamic) Routing' algorithms differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static broadcasts link-state packets every millisecond; Dynamic prohibits router tables"
+      },
+      {
+        "id": "B",
+        "text": "Static works only on wireless Wi-Fi; Dynamic works only on analog dial-up modems"
+      },
+      {
+        "id": "C",
+        "text": "Static uses manually fixed routes; Dynamic updates routes automatically on topology changes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Static routes are precomputed and fixed, whereas dynamic routing protocols (RIP, OSPF, BGP) adapt automatically to link failures and traffic.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q16",
+    "question": "How do 'Distance Vector Routing (RIP)' and 'Link State Routing (OSPF)' differ fundamentally?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distance Vector floods global topology maps to every host; Link State shares hops with neighbors"
+      },
+      {
+        "id": "B",
+        "text": "Distance Vector uses Dijkstra's algorithm; Link State uses Floyd-Warshall's algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Distance Vector shares tables with neighbors (Bellman-Ford); Link State floods topology (Dijkstra)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Distance Vector exchanges neighbor distance vectors via Bellman-Ford, whereas Link State builds a complete topology graph and runs Dijkstra's SPF.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q17",
+    "question": "What is the 'Count-to-Infinity Problem' in Distance Vector Routing (RIP), and which techniques mitigate it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rapid router memory overflow caused by IPv6 addresses; mitigated by disabling subnet masks"
+      },
+      {
+        "id": "B",
+        "text": "Infinite Ethernet frame looping; mitigated by reducing MTU frame size to 64 bytes"
+      },
+      {
+        "id": "C",
+        "text": "Slow convergence on link failure incrementing hop counts endlessly; mitigated by Split Horizon"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In RIP (infinity = 16 hops), routing loops increment hop counts slowly; Split Horizon (with Poison Reverse) prevents advertising routes back to their source neighbor.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q18",
+    "question": "How do 'Interior Gateway Protocols (IGPs: RIP, OSPF)' and 'Exterior Gateway Protocols (EGPs: BGP)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IGPs connect continents over undersea fiber; BGP connects devices inside one home LAN"
+      },
+      {
+        "id": "B",
+        "text": "IGPs route within one Autonomous System (AS); BGP routes between different Autonomous Systems"
+      },
+      {
+        "id": "C",
+        "text": "IGPs run over UDP port 80; BGP runs purely inside Layer-2 Ethernet switches"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "RIP and OSPF are intra-AS routing protocols, whereas BGP (Path-Vector protocol over TCP port 179) is the inter-AS routing protocol of the Internet.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q19",
+    "question": "In Classful IPv4 Addressing, what are the leading bits and default subnet masks for 'Class A', 'Class B', and 'Class C'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Class A: `110...` (`/24`); Class B: `10...` (`/16`); Class C: `0...` (`/8`)"
+      },
+      {
+        "id": "B",
+        "text": "Class A: `0...` (`/8`); Class B: `10...` (`/16`); Class C: `110...` (`/24`)"
+      },
+      {
+        "id": "C",
+        "text": "Class A: `1110...` (`/4`); Class B: `1111...` (`/32`); Class C: `00...` (`/12`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Class A starts with 0 (1–126, /8), Class B starts with 10 (128–191, /16), and Class C starts with 110 (192–223, /24).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q20",
+    "question": "Given a `/26` IPv4 subnet (`255.255.255.192`), how many usable host IP addresses are available per subnet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "62 usable hosts"
+      },
+      {
+        "id": "B",
+        "text": "64 usable hosts"
+      },
+      {
+        "id": "C",
+        "text": "30 usable hosts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A `/26` mask leaves 32 - 26 = 6 host bits, yielding 2^6 - 2 = 64 - 2 = 62 usable host addresses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q21",
+    "question": "What is 'CIDR (Classless Inter-Domain Routing)' and what is the 'Longest Prefix Match' rule?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uses variable-length `/prefix` masks; routers forward packets using the most specific route"
+      },
+      {
+        "id": "B",
+        "text": "Eliminates IPv4 subnet masks completely in favor of 48-bit hardware MAC routing"
+      },
+      {
+        "id": "C",
+        "text": "Restricts all IPv4 networks strictly to `/8` Class A blocks; routers pick shortest prefix"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "CIDR (`a.b.c.d/x`) eliminates classful address wastage and enables supernetting, while routers pick the longest matching prefix.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q22",
+    "question": "What is the purpose of the 'TTL (Time-to-Live)' field in an IPv4 packet header (called 'Hop Limit' in IPv6)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Specifies the exact battery percentage remaining on a wireless client laptop"
+      },
+      {
+        "id": "B",
+        "text": "Counts the total number of TCP segments acknowledged by the destination host"
+      },
+      {
+        "id": "C",
+        "text": "Decremented by 1 at each router so packets caught in routing loops expire when TTL hits 0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Each router decrements TTL by 1; if TTL reaches 0, the router drops the packet and returns an ICMP Time Exceeded message.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q23",
+    "question": "What are the minimum header lengths of an 'IPv4 Header' and an 'IPv6 Header' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 bytes for IPv4 and 40 bytes for IPv6"
+      },
+      {
+        "id": "B",
+        "text": "8 bytes for IPv4 and 16 bytes for IPv6"
+      },
+      {
+        "id": "C",
+        "text": "40 bytes for IPv4 and 20 bytes for IPv6"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "IPv4 has a variable 20–60 byte header, whereas IPv6 uses a streamlined fixed 40-byte base header.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q24",
+    "question": "In IPv6-to-IPv4 Header Translation, which statement regarding IPv6 header fields is FALSE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The IPv6 flow label is preserved and copied directly into the IPv4 header"
+      },
+      {
+        "id": "B",
+        "text": "The IPv6 priority/traffic class field is discarded during basic header translation"
+      },
+      {
+        "id": "C",
+        "text": "An IPv4-mapped IPv6 address converts to IPv4 by extracting the rightmost 32 bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "IPv4 has no Flow Label field, so the IPv6 Flow Label is discarded during translation, whereas IPv4-mapped addresses extract the rightmost 32 bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q25",
+    "question": "What is the primary role of 'ICMP (Internet Control Message Protocol)' at the Network Layer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reports network-layer errors (Destination Unreachable, Time Exceeded) and runs diagnostics"
+      },
+      {
+        "id": "B",
+        "text": "Translates domain names like `www.example.com` into 128-bit IPv6 addresses"
+      },
+      {
+        "id": "C",
+        "text": "Guarantees reliable, ordered in-sequence byte delivery for web file downloads"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because IP is best-effort and connectionless, ICMP (encapsulated inside IP datagrams) provides error reporting and diagnostic echo/TTL probes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q26",
+    "question": "How does the `traceroute` / `tracert` diagnostic utility discover every intermediate router along a path?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Queries the destination web server's SQL routing table directly over HTTP"
+      },
+      {
+        "id": "B",
+        "text": "Broadcasts an ARP request across the entire global Internet simultaneously"
+      },
+      {
+        "id": "C",
+        "text": "Sends packets with increasing TTLs (1, 2, 3...) and logs routers returning ICMP Time Exceeded"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Setting TTL = 1 causes the 1st router to drop the packet and reply with ICMP Time Exceeded, TTL = 2 discovers the 2nd router, and so on.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q27",
+    "question": "What is the fundamental distinction between 'Network Layer (IP)' and 'Transport Layer (TCP/UDP)' delivery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Network Layer provides host-to-host delivery; Transport Layer provides process-to-process delivery"
+      },
+      {
+        "id": "B",
+        "text": "Network Layer provides process-to-process delivery; Transport Layer provides physical bit coding"
+      },
+      {
+        "id": "C",
+        "text": "Network Layer guarantees ordered delivery; Transport Layer routes packets across autonomous systems"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "IP delivers packets between end hosts, while the Transport Layer demultiplexes segments to specific application processes using 16-bit port numbers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q28",
+    "question": "What are the three steps of 'TCP Connection Establishment (Three-Way Handshake)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Client sends `ACK`, Server replies with `UDP`, Client sends `HTTP`"
+      },
+      {
+        "id": "B",
+        "text": "Client sends `SYN`, Server replies with `SYN + ACK`, Client sends `ACK`"
+      },
+      {
+        "id": "C",
+        "text": "Client sends `FIN`, Server replies with `RST`, Client sends `SYN`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The 3-way handshake synchronizes Initial Sequence Numbers (ISNs) and allocates buffers: `SYN -> SYN-ACK -> ACK`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q29",
+    "question": "Why does 'TCP Connection Termination (Release)' typically require a 'Four-Way Handshake' (`FIN -> ACK -> FIN -> ACK`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because UDP requires four acknowledgments before closing a network socket"
+      },
+      {
+        "id": "B",
+        "text": "Because TCP is full-duplex and each direction closes its data stream independently"
+      },
+      {
+        "id": "C",
+        "text": "Because IPv4 routers drop every second FIN packet automatically on all links"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When one side sends `FIN`, it closes its outgoing stream (half-close) while still able to receive data until the peer sends its own `FIN`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q30",
+    "question": "How do 'Flow Control' and 'Congestion Control' differ in TCP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flow control protects the receiver's buffer (`rwnd`); Congestion control protects the network (`cwnd`)"
+      },
+      {
+        "id": "B",
+        "text": "Flow control uses UDP headers; Congestion control uses 48-bit Ethernet MAC addresses"
+      },
+      {
+        "id": "C",
+        "text": "Flow control slows down intermediate routers; Congestion control resizes the user's screen"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "TCP limits unacknowledged bytes in flight to `min(rwnd, cwnd)`, balancing receiver buffer space (`rwnd`) and network path capacity (`cwnd`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q31",
+    "question": "How do 'Slow Start' and 'Congestion Avoidance (AIMD)' grow TCP's Congestion Window (`cwnd`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both Slow Start and Congestion Avoidance keep `cwnd` permanently fixed at 1 byte"
+      },
+      {
+        "id": "B",
+        "text": "Slow Start shrinks `cwnd` to zero; Congestion Avoidance doubles `cwnd` every microsecond"
+      },
+      {
+        "id": "C",
+        "text": "Slow Start grows `cwnd` exponentially up to `ssthresh`; Congestion Avoidance grows linearly"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "TCP uses AIMD: exponential ramp-up below `ssthresh`, linear growth (+1 MSS/RTT) above `ssthresh`, and multiplicative cut on loss.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q32",
+    "question": "What triggers 'TCP Fast Retransmit' before the retransmission timeout expires?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Receiving a single ICMP Echo Reply from the default gateway"
+      },
+      {
+        "id": "B",
+        "text": "Receiving an HTTP 404 Not Found status header from a web server"
+      },
+      {
+        "id": "C",
+        "text": "Receiving 3 Duplicate ACKs for the same sequence number"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Receiving 3 duplicate ACKs signals an isolated packet loss while subsequent packets still arrive, triggering immediate retransmission.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q33",
+    "question": "What is the fixed header size of a 'UDP Datagram' versus the minimum header size of a 'TCP Segment'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 bytes for UDP and 8 bytes for TCP"
+      },
+      {
+        "id": "B",
+        "text": "16 bytes for UDP and 64 bytes for TCP"
+      },
+      {
+        "id": "C",
+        "text": "8 bytes for UDP and 20 bytes for TCP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "UDP has a minimal 8-byte header, whereas TCP requires at least 20 bytes (up to 60 bytes with options).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q34",
+    "question": "Which applications typically prefer 'UDP' over 'TCP' at the Transport Layer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNS queries, DHCP, SNMP, and real-time VoIP/live video streaming"
+      },
+      {
+        "id": "B",
+        "text": "FTP control file transfers and BGP inter-domain internet routing"
+      },
+      {
+        "id": "C",
+        "text": "HTTPS web banking, SSH remote terminal, and SMTP email delivery"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "UDP is chosen when low latency, stateless request-reply speed, or real-time timeliness outweighs retransmission of late packets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q35",
+    "question": "What is 'SCTP (Stream Control Transmission Protocol)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A physical-layer optical modulation scheme used in undersea submarine cables"
+      },
+      {
+        "id": "B",
+        "text": "An HTML tag used to embed cascading style sheets into browser web pages"
+      },
+      {
+        "id": "C",
+        "text": "A reliable message-oriented transport protocol supporting multi-streaming and multi-homing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "SCTP (RFC 4960) combines UDP message boundaries with TCP reliability, avoiding head-of-line blocking via multi-streaming.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q36",
+    "question": "What is the primary function of 'DNS (Domain Name System)' on the Internet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assigns 48-bit physical MAC addresses to newly manufactured Ethernet cards"
+      },
+      {
+        "id": "B",
+        "text": "Translates human-readable domain names into IPv4/IPv6 addresses via a hierarchical database"
+      },
+      {
+        "id": "C",
+        "text": "Encrypts HTML web pages using asymmetric RSA public-key digital certificates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "DNS is the Internet's distributed hierarchical directory mapping hostnames to IP addresses over UDP/TCP port 53.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q37",
+    "question": "What is the top-to-bottom hierarchy of 'DNS Name Servers' traversed when resolving an uncached domain name?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Root DNS Servers -> Top-Level Domain (TLD) Servers -> Authoritative Name Servers"
+      },
+      {
+        "id": "B",
+        "text": "Authoritative Servers -> Local Browser Cache -> Root DNS Servers"
+      },
+      {
+        "id": "C",
+        "text": "DHCP Servers -> ARP Broadcast Tables -> Layer-2 Ethernet Switches"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A recursive resolver queries Root servers (`.`), then TLD servers (`.com`, `.org`, `.in`), and finally the Authoritative DNS server.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q38",
+    "question": "What do the DNS Resource Record types `A`, `AAAA`, `CNAME`, `MX`, and `PTR` map respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`A`: IPv4; `AAAA`: IPv6; `CNAME`: alias; `MX`: mail server; `PTR`: reverse IP-to-name"
+      },
+      {
+        "id": "B",
+        "text": "`A`: MAC; `AAAA`: Port; `CNAME`: subnet mask; `MX`: firewall; `PTR`: TTL timer"
+      },
+      {
+        "id": "C",
+        "text": "`A`: HTML; `AAAA`: CSS; `CNAME`: SQL table; `MX`: CPU register; `PTR`: disk sector"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "DNS records store `A` (IPv4), `AAAA` (IPv6), `CNAME` (canonical alias), `MX` (mail exchange), and `PTR` (reverse lookup).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q39",
+    "question": "Why does DNS primarily use 'UDP Port 53' for standard queries, and when does it switch to 'TCP Port 53'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "UDP encrypts all DNS queries automatically; TCP works only on local loopback interfaces"
+      },
+      {
+        "id": "B",
+        "text": "UDP is required for IPv6 addresses; TCP is required for IPv4 addresses exclusively"
+      },
+      {
+        "id": "C",
+        "text": "UDP avoids handshake latency for small queries; TCP handles zone transfers and large replies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Single-packet UDP queries are fast and stateless, while TCP handles bulk zone transfers (AXFR) and large responses (> 512 bytes).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q40",
+    "question": "Who invented the 'World Wide Web (WWW)', HTTP, and HTML at CERN in 1989?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vint Cerf and Bob Kahn"
+      },
+      {
+        "id": "B",
+        "text": "Tim Berners-Lee"
+      },
+      {
+        "id": "C",
+        "text": "Linus Torvalds"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tim Berners-Lee invented the World Wide Web along with URLs, HTTP, and HTML in 1989.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q41",
+    "question": "What are the three foundational technologies that enable the 'World Wide Web (WWW)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SMTP (email), FTP (file transfer), and Telnet (remote terminal login)"
+      },
+      {
+        "id": "B",
+        "text": "TCP (transport), IP (routing), and Ethernet (local area network framing)"
+      },
+      {
+        "id": "C",
+        "text": "URL/URI (addressing), HTTP/HTTPS (transfer protocol), and HTML (markup language)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Web rests on Uniform Resource Locators (URLs), Hypertext Transfer Protocol (HTTP), and Hypertext Markup Language (HTML).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q42",
+    "question": "Why is 'HTTP' called a 'Stateless Protocol', and how do web applications maintain login sessions across requests?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Servers retain no memory of past requests; state is maintained using HTTP Cookies/sessions"
+      },
+      {
+        "id": "B",
+        "text": "HTTP drops every TCP connection after 1 byte; state is maintained using ARP tables"
+      },
+      {
+        "id": "C",
+        "text": "HTTP prohibits sending headers; state is maintained by modifying router TTL counters"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Each HTTP request is independent (stateless); `Set-Cookie` / `Cookie` headers allow browsers and servers to track sessions across requests.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q43",
+    "question": "How do 'Non-Persistent HTTP (HTTP/1.0)' and 'Persistent HTTP (HTTP/1.1+)' differ in using TCP connections?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Non-persistent opens a new TCP connection per object; Persistent reuses one TCP connection"
+      },
+      {
+        "id": "B",
+        "text": "Non-persistent uses UDP port 53; Persistent uses ICMP echo request packets"
+      },
+      {
+        "id": "C",
+        "text": "Non-persistent works only with HTTPS; Persistent works only with local HTML files"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "HTTP/1.1 defaults to persistent (`keep-alive`) TCP connections, eliminating repeated 3-way handshakes for embedded web objects.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q44",
+    "question": "How do the HTTP request methods `GET`, `POST`, `PUT`, and `DELETE` differ in semantics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`GET` retrieves data; `POST` submits data; `PUT` replaces/updates; `DELETE` removes"
+      },
+      {
+        "id": "B",
+        "text": "`GET` deletes tables; `POST` compiles C++ code; `PUT` resets routers; `DELETE` sends mail"
+      },
+      {
+        "id": "C",
+        "text": "`GET` encrypts passwords; `POST` resolves DNS; `PUT` assigns IPs; `DELETE` closes ports"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "RESTful HTTP methods map to CRUD operations: `GET` (Read), `POST` (Create/Submit), `PUT` (Update/Replace), and `DELETE` (Remove).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q45",
+    "question": "What do the HTTP status code categories `2xx`, `3xx`, `4xx`, and `5xx` represent respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Success, Redirection, Client Error, and Server Error"
+      },
+      {
+        "id": "B",
+        "text": "Syntax Error, Linker Error, Runtime Error, and Hardware Fault"
+      },
+      {
+        "id": "C",
+        "text": "Informational, Authentication, Encryption, and Compression"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "HTTP status codes group into 1xx (Informational), 2xx (Success, e.g., 200), 3xx (Redirection, e.g., 301), 4xx (Client Error, e.g., 404), and 5xx (Server Error, e.g., 500).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q46",
+    "question": "How does 'HTTPS' secure standard 'HTTP' web communication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Runs HTTP over TLS/SSL (Port 443) for encryption, authentication, and integrity"
+      },
+      {
+        "id": "B",
+        "text": "Disables browser cookies and blocks all JavaScript execution on web pages"
+      },
+      {
+        "id": "C",
+        "text": "Replaces TCP with UDP port 80 and compresses HTML tags into binary opcodes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "HTTPS wraps HTTP traffic inside Transport Layer Security (TLS) using X.509 certificates to prevent eavesdropping and tampering.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q47",
+    "question": "What key improvements were introduced in 'HTTP/2' and 'HTTP/3' over HTTP/1.1?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HTTP/2 restricted pages to plain ASCII text; HTTP/3 prohibited mobile smartphones"
+      },
+      {
+        "id": "B",
+        "text": "HTTP/2 switched back to non-persistent connections; HTTP/3 removed TLS encryption"
+      },
+      {
+        "id": "C",
+        "text": "HTTP/2 adds binary framing & multiplexing over TCP; HTTP/3 runs over QUIC (UDP)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "HTTP/2 multiplexes streams over one TCP connection with HPACK compression, while HTTP/3 moves to QUIC over UDP to eliminate TCP head-of-line blocking.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q48",
+    "question": "What is a 'Web Proxy Server (Web Cache)' in HTTP networks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A physical Layer-1 repeater that amplifies analog voltage on coaxial cables"
+      },
+      {
+        "id": "B",
+        "text": "A database trigger that deletes uncommitted SQL transactions every second"
+      },
+      {
+        "id": "C",
+        "text": "An intermediary server serving cached web objects to reduce origin load and latency"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A web proxy/CDN caches popular web objects closer to clients, cutting access latency and external ISP bandwidth usage.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q49",
+    "question": "When a mail server sends outgoing email messages to another mail server over the Internet, what role does it act in?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SMTP Client"
+      },
+      {
+        "id": "B",
+        "text": "SMTP Server"
+      },
+      {
+        "id": "C",
+        "text": "POP3 Daemon"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In SMTP, the sending mail server acts as an SMTP client initiating a TCP port 25 connection to the receiving SMTP server.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C04_Q50",
+    "question": "Which components make up a standard 'URL' such as `https://www.example.com:443/docs/index.html?id=5`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Opcode, Register, Addressing Mode, Immediate Operand, and Flag Bit"
+      },
+      {
+        "id": "B",
+        "text": "MAC Address, Subnet Mask, TTL, Checksum, and Sequence Number"
+      },
+      {
+        "id": "C",
+        "text": "Scheme (`https`), Host (`www.example.com`), Port (`443`), Path (`/docs/index.html`), Query (`id=5`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A URL specifies the access protocol scheme, host domain/IP, optional port, resource path, and optional query parameters.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

@@ -1,0 +1,2032 @@
+[
+  {
+    "id": "M04_C04_Q01",
+    "question": "In a general rooted tree having N nodes, how many total edges are present?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2N - 1 edges"
+      },
+      {
+        "id": "B",
+        "text": "N edges"
+      },
+      {
+        "id": "C",
+        "text": "N - 1 edges"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Every node in a rooted tree except the single root node has exactly one incoming edge from its parent, giving N - 1 edges.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q02",
+    "question": "What are the 'Height' and 'Depth' of a single-node tree (containing only the root node, using standard edge-count definition)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Height = 1 and Depth = 1"
+      },
+      {
+        "id": "B",
+        "text": "Height = 0 and Depth = 1"
+      },
+      {
+        "id": "C",
+        "text": "Height = 0 and Depth = 0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Under standard edge-based definitions, the root node has depth 0 (edges from root) and a leaf/single-node tree has height 0 (edges on longest path to a leaf).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q03",
+    "question": "What is the maximum number of nodes possible at level 'i' (where root is at level 0) and in a Binary Tree of height 'h' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^(i - 1) nodes at level i; 2^h - 1 total nodes"
+      },
+      {
+        "id": "B",
+        "text": "2^i nodes at level i; 2^(h + 1) - 1 total nodes"
+      },
+      {
+        "id": "C",
+        "text": "2 * i nodes at level i; 2 * h + 1 total nodes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "At level i (0-indexed), a binary tree can have at most 2^i nodes, and summing from i = 0 to h gives at most 2^(h + 1) - 1 total nodes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q04",
+    "question": "What are the minimum and maximum possible heights of a Binary Tree containing N nodes (with root height = 0)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minimum height = log2(N) and Maximum height = N / 2"
+      },
+      {
+        "id": "B",
+        "text": "Minimum height = floor(log2(N)) and Maximum height = N - 1"
+      },
+      {
+        "id": "C",
+        "text": "Minimum height = N - 1 and Maximum height = floor(log2(N))"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A perfectly balanced binary tree packs N nodes into height floor(log2(N)), whereas a skewed/degenerate tree stretches N nodes into a chain of height N - 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q05",
+    "question": "In a 'Strict (Full / Proper) Binary Tree' where every internal node has either 0 or 2 children, if there are 'L' leaf nodes, how many internal nodes (I) exist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "I = 2L - 1"
+      },
+      {
+        "id": "B",
+        "text": "I = L - 1"
+      },
+      {
+        "id": "C",
+        "text": "I = L + 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In any non-empty full binary tree, the number of leaf nodes always exceeds the number of degree-2 internal nodes by 1 (L = I + 1, so I = L - 1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q06",
+    "question": "What defines a 'Perfect Binary Tree'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All levels are completely filled except possibly the last level filled from right to left"
+      },
+      {
+        "id": "B",
+        "text": "Every node has at most one child forming a single linear path"
+      },
+      {
+        "id": "C",
+        "text": "Every internal node has exactly two children and all leaf nodes lie at the exact same level"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Perfect Binary Tree is both full and complete: every internal node has 2 children and every leaf resides at the maximum depth h (total nodes = 2^(h+1) - 1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q07",
+    "question": "What defines an 'Almost Complete Binary Tree (ACBT)' (commonly called a Complete Binary Tree in array/heap contexts)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every internal node has two children even if leaves sit at different levels"
+      },
+      {
+        "id": "B",
+        "text": "All internal nodes have only a left child and zero right children"
+      },
+      {
+        "id": "C",
+        "text": "All levels are completely filled except possibly the last level, whose nodes are filled strictly from left to right"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An Almost Complete Binary Tree fills every level completely from top to bottom and fills the bottom-most level contiguously from left to right without gaps.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q08",
+    "question": "In a 0-indexed array representation of a Complete / Almost Complete Binary Tree (such as a Binary Heap), what are the indices of the Parent, Left Child, and Right Child of a node at index 'i'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parent = floor(i / 2), Left = 2i, Right = 2i + 1"
+      },
+      {
+        "id": "B",
+        "text": "Parent = i - 1, Left = i + 1, Right = i + 2"
+      },
+      {
+        "id": "C",
+        "text": "Parent = floor((i - 1) / 2), Left = 2i + 1, Right = 2i + 2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For 0-based indexing: Left child is 2i + 1, Right child is 2i + 2, and Parent is floor((i - 1)/2) (for 1-based indexing: Left = 2i, Right = 2i + 1, Parent = floor(i/2)).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q09",
+    "question": "In a Binary Tree containing N nodes represented using standard left and right pointers, how many total NULL pointers exist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "N - 1 NULL pointers"
+      },
+      {
+        "id": "B",
+        "text": "2N NULL pointers"
+      },
+      {
+        "id": "C",
+        "text": "N + 1 NULL pointers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "N nodes have 2N total pointer fields, and N - 1 of them point to the N - 1 non-root nodes, leaving 2N - (N - 1) = N + 1 NULL pointers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q10",
+    "question": "How many structurally distinct unlabeled Binary Trees can be constructed using 'n' nodes (given by the Catalan Number C_n)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^n - 1"
+      },
+      {
+        "id": "B",
+        "text": "(1 / (n + 1)) * (2n choose n)"
+      },
+      {
+        "id": "C",
+        "text": "n!"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The number of structurally distinct binary trees with n nodes is the n-th Catalan number C_n = (2n)! / ((n + 1)! * n!). For n = 3, C_3 = 5; for n = 4, C_4 = 14.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q11",
+    "question": "How many distinct Binary Search Trees (BSTs) can be created out of 4 distinct keys?",
+    "options": [
+      {
+        "id": "A",
+        "text": "14"
+      },
+      {
+        "id": "B",
+        "text": "8"
+      },
+      {
+        "id": "C",
+        "text": "24"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Using Catalan number C_4 = (8!) / (5! * 4!) = (8 * 7 * 6) / (3 * 2 * 1) = 336 / 24 = 14 distinct BSTs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q12",
+    "question": "In an 'AVL Tree' (height-balanced binary search tree), what is the allowed range of the Balance Factor (Height(Left Subtree) - Height(Right Subtree)) for every node?",
+    "options": [
+      {
+        "id": "A",
+        "text": "{-1, 0, +1}"
+      },
+      {
+        "id": "B",
+        "text": "{0, +1}"
+      },
+      {
+        "id": "C",
+        "text": "{-2, -1, 0, +1, +2}"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An AVL tree enforces that the height difference between the left and right subtrees of every node cannot exceed 1, keeping balance factors in {-1, 0, +1}.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q13",
+    "question": "Which four rotations are used to rebalance an AVL Tree after insertion or deletion violates the balance factor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "BFS, DFS, Level-Order, and Spiral rotations"
+      },
+      {
+        "id": "B",
+        "text": "LL (Single Right), RR (Single Left), LR (Left-Right Double), and RL (Right-Left Double)"
+      },
+      {
+        "id": "C",
+        "text": "Preorder, Inorder, Postorder, and Morris rotations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "AVL trees restore O(log n) height balance via single rotations (LL, RR) and double rotations (LR, RL).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q14",
+    "question": "What is a 'Skewed (Degenerate) Binary Tree'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A binary tree in which every internal node has only one child, degenerating into a linked list"
+      },
+      {
+        "id": "B",
+        "text": "A binary tree whose root node holds the median value of all keys"
+      },
+      {
+        "id": "C",
+        "text": "A binary tree where every leaf node has exactly two sibling leaves"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In a left-skewed or right-skewed binary tree, each parent has only one child, giving height N - 1 and O(N) search time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q15",
+    "question": "In a Complete Binary Tree with 15 nodes (indexed 0 to 14), how many leaf nodes and how many internal nodes are present?",
+    "options": [
+      {
+        "id": "A",
+        "text": "7 leaf nodes and 8 internal nodes"
+      },
+      {
+        "id": "B",
+        "text": "8 leaf nodes and 7 internal nodes"
+      },
+      {
+        "id": "C",
+        "text": "9 leaf nodes and 6 internal nodes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A 15-node complete binary tree is a Perfect Binary Tree of height 3: level 3 holds 2^3 = 8 leaves, and levels 0–2 hold 1 + 2 + 4 = 7 internal nodes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q16",
+    "question": "Which tree data structure stores a complete binary tree inside a flat array such that every parent key is greater than or equal to its children's keys?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Min-Heap"
+      },
+      {
+        "id": "B",
+        "text": "Threaded Binary Search Tree"
+      },
+      {
+        "id": "C",
+        "text": "Max-Heap"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Max-Heap is an Almost Complete Binary Tree satisfying the heap-order property Parent >= Children, enabling O(1) max lookup and O(log n) insert/extract-max.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q17",
+    "question": "What is the time complexity of building a Binary Heap from an unsorted array of N elements using Floyd's bottom-up heapify algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(N^2)"
+      },
+      {
+        "id": "B",
+        "text": "O(N)"
+      },
+      {
+        "id": "C",
+        "text": "O(N log N)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Although inserting N elements one-by-one takes O(N log N), bottom-up heap construction runs in tight linear O(N) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q18",
+    "question": "What does the 'Degree of a Node' versus the 'Degree of a Tree' signify?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Node degree is its number of children; Tree degree is the maximum node degree in the tree"
+      },
+      {
+        "id": "B",
+        "text": "Node degree is its key value; Tree degree is the sum of all keys"
+      },
+      {
+        "id": "C",
+        "text": "Node degree is its distance from root; Tree degree is total number of leaf nodes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The degree of a node equals its count of subtrees (children), and the degree of a tree is the highest degree among all its nodes (at most 2 for a binary tree).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q19",
+    "question": "What is the defining ordering property of a 'Binary Search Tree (BST)' for every node X?",
+    "options": [
+      {
+        "id": "A",
+        "text": "X's key is always strictly greater than both its left and right children"
+      },
+      {
+        "id": "B",
+        "text": "All keys in X's left subtree are smaller than X, and all keys in X's right subtree are greater than X"
+      },
+      {
+        "id": "C",
+        "text": "All keys in X's left subtree are greater than X, and all keys in X's right subtree are smaller than X"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The BST invariant requires Left Subtree Keys < Node Key < Right Subtree Keys recursively for every node.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q20",
+    "question": "Which tree traversal algorithm visits the nodes of a Binary Search Tree (BST) in strictly sorted ascending order?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inorder Traversal (Left - Root - Right)"
+      },
+      {
+        "id": "B",
+        "text": "Preorder Traversal (Root - Left - Right)"
+      },
+      {
+        "id": "C",
+        "text": "Postorder Traversal (Left - Right - Root)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because Inorder traversal visits the left subtree (smaller keys), then the root, then the right subtree (larger keys), it outputs BST keys in sorted ascending order.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q21",
+    "question": "What are the average-case and worst-case time complexities for Search, Insertion, and Deletion in an unbalanced Binary Search Tree of N nodes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1) average-case and O(log N) worst-case"
+      },
+      {
+        "id": "B",
+        "text": "O(N) average-case and O(N log N) worst-case"
+      },
+      {
+        "id": "C",
+        "text": "O(log N) average-case and O(N) worst-case"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "On random insertions, BST height is O(log N), but inserting sorted/reverse-sorted keys creates a skewed tree of height N - 1 with O(N) operations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q22",
+    "question": "Where is a newly inserted key ALWAYS placed initially in a standard (unbalanced) Binary Search Tree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As a new Leaf Node at the appropriate NULL link"
+      },
+      {
+        "id": "B",
+        "text": "At the Root position by shifting existing nodes downward"
+      },
+      {
+        "id": "C",
+        "text": "Always as the immediate left child of the minimum element"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Standard BST insertion searches downward until reaching a NULL child pointer and attaches the new key there as a leaf node.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q23",
+    "question": "When deleting a node X that has TWO non-empty children from a Binary Search Tree, which node's value replaces X to preserve the BST property?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The root node of the entire Binary Search Tree"
+      },
+      {
+        "id": "B",
+        "text": "X's immediate parent node regardless of subtree values"
+      },
+      {
+        "id": "C",
+        "text": "X's Inorder Successor (minimum in right subtree) or Inorder Predecessor (maximum in left subtree)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Replacing a two-child node with its Inorder Successor (leftmost node in right subtree) or Inorder Predecessor (rightmost node in left subtree) maintains sorted order and reduces deletion to a 0- or 1-child case.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q24",
+    "question": "How are the minimum key and maximum key located in a Binary Search Tree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Follow leftmost pointers from root for minimum; follow rightmost pointers from root for maximum"
+      },
+      {
+        "id": "B",
+        "text": "Perform a full postorder traversal comparing every leaf node"
+      },
+      {
+        "id": "C",
+        "text": "Follow rightmost pointers from root for minimum; follow leftmost pointers from root for maximum"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Moving continuously left reaches the smallest key, while moving continuously right reaches the largest key in O(h) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q25",
+    "question": "The Preorder traversal of a Binary Search Tree is: 15, 10, 12, 11, 20, 18, 16, 19. What is its Postorder traversal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20, 19, 18, 16, 15, 12, 11, 10"
+      },
+      {
+        "id": "B",
+        "text": "11, 12, 10, 16, 19, 18, 20, 15"
+      },
+      {
+        "id": "C",
+        "text": "19, 16, 18, 20, 11, 12, 10, 15"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Root is 15. Left subtree (<15): Preorder [10, 12, 11] -> 10 has right child 12, which has left child 11 -> Postorder [11, 12, 10]. Right subtree (>15): Preorder [20, 18, 16, 19] -> 20 has left child 18 (children 16, 19) -> Postorder [16, 19, 18, 20]. Combined Postorder: 11, 12, 10, 16, 19, 18, 20, 15.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q26",
+    "question": "Which pair of traversal sequences is sufficient to uniquely reconstruct a general Binary Tree (with distinct node keys)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Level-order and Reverse-Preorder only"
+      },
+      {
+        "id": "B",
+        "text": "Inorder and Preorder (or Inorder and Postorder)"
+      },
+      {
+        "id": "C",
+        "text": "Preorder and Postorder only"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Preorder/Postorder identifies the root, while Inorder splits the remaining nodes into left and right subtrees; without Inorder, general binary trees cannot be uniquely reconstructed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q27",
+    "question": "Why is ONLY the Preorder (or ONLY the Postorder) traversal sufficient to uniquely reconstruct a Binary Search Tree (BST) with distinct keys?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preorder and Postorder sequences of a BST are always identical"
+      },
+      {
+        "id": "B",
+        "text": "Sorting the Preorder/Postorder sequence automatically yields the unique Inorder traversal of a BST"
+      },
+      {
+        "id": "C",
+        "text": "A BST never contains any right subtrees or leaf nodes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because a BST's Inorder traversal is always the sorted order of its keys, given Preorder (or Postorder) alone we can sort it to obtain Inorder and reconstruct the unique BST.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q28",
+    "question": "Which tree traversal algorithm visits nodes level-by-level from top to bottom and left to right, and which data structure does it use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Level-Order Traversal (Breadth-First), implemented using a FIFO Queue"
+      },
+      {
+        "id": "B",
+        "text": "Postorder Traversal (Depth-First), implemented using a Priority Heap"
+      },
+      {
+        "id": "C",
+        "text": "Inorder Traversal (Depth-First), implemented using a LIFO Stack"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Level-order traversal explores all nodes at depth d before depth d + 1 using a FIFO Queue.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q29",
+    "question": "Which binary tree traversal is directly used to delete/free all nodes of a dynamic tree in memory from leaves upward to the root?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Postorder Traversal (Left - Right - Root)"
+      },
+      {
+        "id": "B",
+        "text": "Inorder Traversal (Left - Root - Right)"
+      },
+      {
+        "id": "C",
+        "text": "Preorder Traversal (Root - Left - Right)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Postorder traversal processes and frees both left and right children before freeing the parent node, avoiding dangling pointers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q30",
+    "question": "Which binary tree traversal is directly used to create an exact structural clone (copy) of a tree or serialize its prefix structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Postorder Traversal (Left - Right - Root)"
+      },
+      {
+        "id": "B",
+        "text": "Inorder Traversal (Left - Root - Right)"
+      },
+      {
+        "id": "C",
+        "text": "Preorder Traversal (Root - Left - Right)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Preorder traversal creates the parent/root node first before recursively creating its left and right subtrees.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q31",
+    "question": "What is the time complexity and auxiliary space complexity of recursive Depth-First Traversals (Preorder, Inorder, Postorder) on a binary tree of N nodes and height h?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(N^2) time and O(N) auxiliary stack space"
+      },
+      {
+        "id": "B",
+        "text": "O(log N) time and O(1) auxiliary stack space"
+      },
+      {
+        "id": "C",
+        "text": "O(N) time and O(h) auxiliary stack space"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Every node is visited once in O(N) time, and the recursion stack depth equals tree height h (O(log N) balanced, O(N) skewed).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q32",
+    "question": "Suppose keys 50, 30, 70, 20, 40, 60, 80 are inserted sequentially into an initially empty BST. What is the Postorder traversal of the resulting BST?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20, 30, 40, 50, 60, 70, 80"
+      },
+      {
+        "id": "B",
+        "text": "50, 30, 20, 40, 70, 60, 80"
+      },
+      {
+        "id": "C",
+        "text": "20, 40, 30, 60, 80, 70, 50"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Root 50 has left subtree (root 30, children 20, 40 -> postorder 20, 40, 30) and right subtree (root 70, children 60, 80 -> postorder 60, 80, 70), ending with root 50.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q33",
+    "question": "In a Binary Search Tree, if a node X has a non-empty right subtree, where is its 'Inorder Successor' located?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The immediate right child of X regardless of its left children"
+      },
+      {
+        "id": "B",
+        "text": "The rightmost node in X's left subtree"
+      },
+      {
+        "id": "C",
+        "text": "The leftmost node in X's right subtree"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The smallest key larger than X is found by stepping once to X->right and then following left pointers as far as possible.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q34",
+    "question": "Which traversal algorithm is NOT a valid binary tree traversal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Postorder Traversal"
+      },
+      {
+        "id": "B",
+        "text": "Randomized Traversal"
+      },
+      {
+        "id": "C",
+        "text": "Preorder Traversal"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Preorder, Inorder, Postorder, and Level-Order are standard binary tree traversals; Randomized traversal is not a standard tree traversal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q35",
+    "question": "In a 'Red-Black Tree' (a self-balancing BST), what color is the root node always required to be, and can two red nodes be adjacent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Root can be either color; all leaf NIL nodes are Red"
+      },
+      {
+        "id": "B",
+        "text": "Root is always Red; every Black node must have two Red children"
+      },
+      {
+        "id": "C",
+        "text": "Root is always Black; no Red node can have a Red child"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Red-Black tree invariants require the root and NIL leaves to be Black, no two consecutive Red nodes on any path, and equal black-height on all root-to-leaf paths, ensuring O(log N) height.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q36",
+    "question": "If keys 10, 20, 30, 40, 50 are inserted in strictly ascending order into an initially empty standard BST, what is the height of the tree (root height = 0)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Inserting sorted keys creates a right-skewed chain of 5 nodes (10 -> 20 -> 30 -> 40 -> 50) of height N - 1 = 4.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q37",
+    "question": "Which traversal technique performs Inorder traversal of a binary tree in O(N) time and O(1) extra space WITHOUT using recursion or an explicit stack?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Morris Traversal (using temporary right-child threads)"
+      },
+      {
+        "id": "B",
+        "text": "Dijkstra Shortest-Path Traversal"
+      },
+      {
+        "id": "C",
+        "text": "Bellman-Ford Relaxation Traversal"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Morris Traversal temporarily links each node's inorder predecessor's right pointer to the current node and restores it afterward, achieving O(1) space.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q38",
+    "question": "Which binary tree property holds for a 'Cartesian Tree' / 'Treap'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Keys follow BST order while priorities follow Heap order"
+      },
+      {
+        "id": "B",
+        "text": "All keys are stored exclusively inside leaf nodes"
+      },
+      {
+        "id": "C",
+        "text": "Every node stores exactly 4 child pointers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Treap (Tree + Heap) combines BST key ordering with randomized Heap priorities to achieve O(log N) expected height without complex rotations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q39",
+    "question": "What is the total number of distinct binary trees with 3 nodes that yield the exact same Inorder traversal sequence (A, B, C)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 trees"
+      },
+      {
+        "id": "B",
+        "text": "3 trees"
+      },
+      {
+        "id": "C",
+        "text": "6 trees"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Fixing the Inorder sequence (A, B, C) leaves C_3 = 5 structurally distinct binary trees.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q40",
+    "question": "When searching for key 45 in a BST, which of the following node sequences could NOT be a valid search path?",
+    "options": [
+      {
+        "id": "A",
+        "text": "80, 20, 60, 40, 45"
+      },
+      {
+        "id": "B",
+        "text": "10, 50, 30, 60, 45"
+      },
+      {
+        "id": "C",
+        "text": "10, 50, 30, 40, 45"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "After visiting 50 and going left to 30, every subsequent node in the search path must remain < 50; visiting 60 (> 50) violates the BST property.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q41",
+    "question": "What is the primary motivation behind designing a 'Threaded Binary Tree'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminate the root node so traversal can begin from any random leaf"
+      },
+      {
+        "id": "B",
+        "text": "Utilize wasted NULL child pointers to store inorder predecessor/successor links for fast stackless traversal"
+      },
+      {
+        "id": "C",
+        "text": "Double the total memory capacity of each node to store floating-point arrays"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a standard binary tree of N nodes, N + 1 pointers are NULL. Threaded binary trees replace these NULL pointers with 'threads' pointing to inorder predecessors/successors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q42",
+    "question": "In a 'Right-Threaded (Single-Threaded) Binary Tree', what does a NULL right pointer of a node X point to instead?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Inorder Predecessor of node X"
+      },
+      {
+        "id": "B",
+        "text": "The Inorder Successor of node X"
+      },
+      {
+        "id": "C",
+        "text": "The Root node of the tree"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a single right-threaded tree, every empty right child link is replaced by a thread pointing to the node's Inorder Successor (except the rightmost node, which remains NULL).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q43",
+    "question": "In a 'Double-Threaded (Two-Way Threaded) Binary Tree', what do an empty left pointer and an empty right pointer point to respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inorder Successor and Inorder Predecessor"
+      },
+      {
+        "id": "B",
+        "text": "Inorder Predecessor and Inorder Successor"
+      },
+      {
+        "id": "C",
+        "text": "Parent node and Grandparent node"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a fully threaded (two-way) binary tree, NULL left pointers point to the Inorder Predecessor and NULL right pointers point to the Inorder Successor.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q44",
+    "question": "Why does each node in a Threaded Binary Tree require boolean flag fields (`lthread` and `rthread`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To store whether the node's integer key is even or odd"
+      },
+      {
+        "id": "B",
+        "text": "To distinguish whether left/right pointers point to actual child subtrees or to inorder threads"
+      },
+      {
+        "id": "C",
+        "text": "To indicate whether the node resides in RAM or secondary disk"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because both child links and threads use the same pointer fields, boolean tag bits (`lthread`, `rthread`) tell traversal algorithms whether a pointer is a real child link or a thread.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q45",
+    "question": "What is the primary advantage of non-recursive Inorder traversal in a Threaded Binary Tree compared to standard non-recursive Inorder traversal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Requires O(1) auxiliary space (no explicit stack or recursion needed)"
+      },
+      {
+        "id": "B",
+        "text": "Eliminates the need to compare keys during BST search"
+      },
+      {
+        "id": "C",
+        "text": "Reduces traversal time complexity from O(N) to O(1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By following right threads directly to inorder successors, non-recursive inorder traversal runs in O(N) time and O(1) extra space without any stack.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q46",
+    "question": "In a non-recursive Inorder traversal of a Right-Threaded Binary Tree, where does traversal start and how does it advance from node 'curr'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Starts at the rightmost node; follow curr->left threads backward"
+      },
+      {
+        "id": "B",
+        "text": "Starts at the root node; always follow curr->left until reaching NULL"
+      },
+      {
+        "id": "C",
+        "text": "Starts at the leftmost node; if rthread is true, follow curr->right directly, else move to leftmost node of curr->right"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Traversal begins at the leftmost node (smallest key). If `curr->rthread == true`, `curr->right` is immediately the inorder successor; otherwise, advance to `curr->right` and slide all the way left.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q47",
+    "question": "When implementing a Threaded Binary Tree with a 'Dummy Header Node', what do the header node's left and right pointers typically point to in an empty threaded tree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Left points to the largest key and Right points to the smallest key"
+      },
+      {
+        "id": "B",
+        "text": "Both Left and Right point to NULL permanently"
+      },
+      {
+        "id": "C",
+        "text": "Left points to the header itself (with lthread = true), and Right points to the header itself"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Using a circular dummy header node eliminates dangling NULL threads on the leftmost and rightmost nodes, pointing both back to the dummy header.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q48",
+    "question": "What is the main trade-off/disadvantage of maintaining a Threaded Binary Tree during frequent updates?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inorder traversal becomes slower than O(N^2)"
+      },
+      {
+        "id": "B",
+        "text": "Threaded trees cannot store negative integer keys"
+      },
+      {
+        "id": "C",
+        "text": "Insertion and deletion become more complex because thread pointers and flags must be updated"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "While traversal is fast and stackless, inserting or deleting nodes requires extra pointer and boolean flag adjustments to keep predecessor/successor threads accurate.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q49",
+    "question": "In a Double-Threaded Binary Tree of N nodes (without a dummy header), how many total threads are created out of the N + 1 originally NULL pointers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2N threads"
+      },
+      {
+        "id": "B",
+        "text": "N + 1 threads (zero NULL pointers remain)"
+      },
+      {
+        "id": "C",
+        "text": "N - 1 threads (leaving 2 NULL pointers: left of leftmost node and right of rightmost node)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The leftmost node has no inorder predecessor and the rightmost node has no inorder successor (2 NULLs remain), so (N + 1) - 2 = N - 1 threads are formed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q50",
+    "question": "In an 'Expression Tree' representing an arithmetic expression, which nodes store operands and which nodes store operators?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Leaf nodes store operators; Internal nodes store operands"
+      },
+      {
+        "id": "B",
+        "text": "Leaf nodes store operands; Internal nodes store operators"
+      },
+      {
+        "id": "C",
+        "text": "Root node always stores an operand; all other nodes store operators"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In an expression tree, variables/constants (operands) occupy the leaves, while binary/unary operators occupy the internal nodes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q51",
+    "question": "Which tree traversals of an Expression Tree directly produce Prefix, Infix, and Postfix notations respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preorder -> Prefix, Inorder -> Infix, Postorder -> Postfix"
+      },
+      {
+        "id": "B",
+        "text": "Postorder -> Prefix, Inorder -> Infix, Preorder -> Postfix"
+      },
+      {
+        "id": "C",
+        "text": "Inorder -> Prefix, Preorder -> Infix, Postorder -> Postfix"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Preorder (Root-Left-Right) yields Prefix, Inorder (Left-Root-Right) yields Infix, and Postorder (Left-Right-Root) yields Postfix.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q52",
+    "question": "Which tree-based greedy algorithm constructs optimal variable-length prefix-free binary codes for lossless data compression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary Search Tree"
+      },
+      {
+        "id": "B",
+        "text": "Huffman Coding Tree"
+      },
+      {
+        "id": "C",
+        "text": "Spanning Tree"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Huffman coding builds a full binary tree from character frequencies, assigning shorter bit codes to frequent symbols without prefix ambiguity.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q53",
+    "question": "Which specialized tree structure (Prefix Tree) is widely used for autocomplete dictionaries, spell-checkers, and IP routing longest-prefix matching?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Expression Parse Tree"
+      },
+      {
+        "id": "B",
+        "text": "Trie (Digital Prefix Tree)"
+      },
+      {
+        "id": "C",
+        "text": "Binary Max-Heap"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Trie stores strings character-by-character along edges from the root, allowing O(L) lookup/prefix search for a word of length L.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q54",
+    "question": "Which applications rely fundamentally on Tree data structures in Computer Science?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compiler Syntax/Abstract Syntax Trees (AST) for parsing source code"
+      },
+      {
+        "id": "B",
+        "text": "Hierarchical File Systems and HTML/XML DOM trees"
+      },
+      {
+        "id": "C",
+        "text": "Database indexing (B/B+ Trees) and Decision Trees in Machine Learning"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—compiler ASTs, hierarchical file directories/DOM, and DB indexing/ML decision trees—are classic applications of trees.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q55",
+    "question": "Which tree data structure is used in Game AI (such as Chess or Tic-Tac-Toe) to evaluate future moves using Minimax and Alpha-Beta pruning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Huffman Compression Tree"
+      },
+      {
+        "id": "B",
+        "text": "Threaded Inorder Tree"
+      },
+      {
+        "id": "C",
+        "text": "Game Tree (State-Space Search Tree)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Game Tree represents board states as nodes and legal moves as edges, searched via Minimax and Alpha-Beta pruning.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q56",
+    "question": "Which spatial partitioning tree data structure is commonly used in 2D/3D Computer Graphics, collision detection, and GIS mapping?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Singly Threaded Linked List"
+      },
+      {
+        "id": "B",
+        "text": "Huffman Binary Tree"
+      },
+      {
+        "id": "C",
+        "text": "Quadtree and Octree (or K-d Tree)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Quadtrees (2D), Octrees (3D), and K-d trees recursively partition multi-dimensional space for fast spatial queries and rendering.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q57",
+    "question": "In an Expression Tree with 'k' binary operators and no unary operators, how many total nodes does the tree contain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "k + 1 nodes"
+      },
+      {
+        "id": "B",
+        "text": "2k nodes"
+      },
+      {
+        "id": "C",
+        "text": "2k + 1 nodes (k internal operator nodes and k + 1 leaf operand nodes)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Each binary operator has 2 children (a full binary tree), so k internal operator nodes imply k + 1 leaf operand nodes, totaling 2k + 1 nodes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q58",
+    "question": "Why are multiway search trees like 'B-Trees' and 'B+ Trees' preferred over Binary Search Trees (AVL/Red-Black) for disk-based Database Management Systems and File Systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "B-Trees require zero pointer comparisons during search"
+      },
+      {
+        "id": "B",
+        "text": "B-Trees store all database records inside CPU Level-1 registers"
+      },
+      {
+        "id": "C",
+        "text": "High branching factor minimizes tree height and reduces expensive disk I/O block reads"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Disk I/O is orders of magnitude slower than RAM; a B-Tree node matches a disk block/page size with hundreds of keys, keeping tree height tiny (typically 3–4 levels) so searches need very few disk reads.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q59",
+    "question": "In a B-Tree of order 'm' (where m is the maximum number of children per node), what are the minimum and maximum number of keys allowed in a non-root internal node?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minimum 1 key and Maximum m keys"
+      },
+      {
+        "id": "B",
+        "text": "Minimum ceil(m / 2) - 1 keys and Maximum m - 1 keys"
+      },
+      {
+        "id": "C",
+        "text": "Minimum floor(m / 2) keys and Maximum 2m keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A B-Tree node of order m has at most m children (m - 1 keys) and every non-root internal node must have at least ceil(m/2) children (ceil(m/2) - 1 keys).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q60",
+    "question": "What is the minimum number of children and minimum number of keys required for a non-empty ROOT node in a B-Tree of order m (when the root is not a leaf)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At least 2 children and at least 1 key"
+      },
+      {
+        "id": "B",
+        "text": "At least ceil(m / 2) children and ceil(m / 2) - 1 keys"
+      },
+      {
+        "id": "C",
+        "text": "At least m children and m - 1 keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unlike other internal nodes, the root node of a B-Tree is permitted to have as few as 1 key and 2 children (or 0 children if it is the sole leaf node).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q61",
+    "question": "Which structural invariant guarantees that a B-Tree is ALWAYS perfectly height-balanced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All leaf nodes appear at the exact same depth (level)"
+      },
+      {
+        "id": "B",
+        "text": "Every internal node contains an odd number of keys"
+      },
+      {
+        "id": "C",
+        "text": "Left subtrees always contain twice as many nodes as right subtrees"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In both B-Trees and B+ Trees, every leaf node lies at the identical distance from the root, guaranteeing O(log_m N) worst-case search, insertion, and deletion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q62",
+    "question": "How does a B-Tree grow in height during insertion when a node overflows (exceeds m - 1 keys)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The full node splits into two nodes and the median key is promoted upward toward the root"
+      },
+      {
+        "id": "B",
+        "text": "The entire B-Tree is discarded and rebuilt from scratch"
+      },
+      {
+        "id": "C",
+        "text": "New leaf levels are appended downward at the bottom of the overflowing branch"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unlike BSTs that grow downward at leaves, B-Trees grow UPWARD from the root when splitting propagates up and creates a new root node.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q63",
+    "question": "What is the key architectural difference between a 'B-Tree' and a 'B+ Tree' regarding where actual data records (or record pointers) are stored?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both B-Tree and B+ Tree store data records exclusively inside the root node"
+      },
+      {
+        "id": "B",
+        "text": "In a B+ Tree, data pointers reside strictly in internal nodes and leaves hold only keys"
+      },
+      {
+        "id": "C",
+        "text": "In a B-Tree, data pointers reside in both internal and leaf nodes; in a B+ Tree, all data pointers reside strictly in leaf nodes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a B+ Tree, internal nodes hold ONLY routing keys (no data record pointers), while all actual data pointers/records live in the leaf nodes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q64",
+    "question": "How are the leaf nodes of a 'B+ Tree' connected to each other, and what major database operation does this accelerate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linked together sequentially as a doubly/singly linked list, accelerating range queries and sequential scans"
+      },
+      {
+        "id": "B",
+        "text": "Not connected at all, requiring full top-down traversal for every sequential key"
+      },
+      {
+        "id": "C",
+        "text": "Connected in a star topology to the root, accelerating single-key deletion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "B+ Tree leaves form a linked list in sorted key order, allowing range queries (`WHERE id BETWEEN 100 AND 500`) to scan leaves horizontally without traversing back up the tree.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q65",
+    "question": "Why does a B+ Tree achieve an even higher branching factor (fan-out) and smaller height than a B-Tree of the same disk block size?",
+    "options": [
+      {
+        "id": "A",
+        "text": "B+ Trees allow leaf nodes to sit at varying uneven depths"
+      },
+      {
+        "id": "B",
+        "text": "Internal nodes omit data record pointers, packing more search keys per disk block"
+      },
+      {
+        "id": "C",
+        "text": "B+ Tree keys are compressed using lossy JPEG encoding"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because internal nodes of a B+ Tree store only keys and child pointers (no record pointers), more keys fit per disk page, increasing fan-out and lowering tree height.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q66",
+    "question": "In a B+ Tree, when a leaf node overflows and splits during insertion, what happens to the middle (split) key?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A copy of the split key is promoted to the parent internal node while the key ALSO remains in the right leaf node"
+      },
+      {
+        "id": "B",
+        "text": "The split key is discarded permanently from the index"
+      },
+      {
+        "id": "C",
+        "text": "The split key is moved completely to the parent and deleted from the leaf level"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because B+ Tree leaves must contain every search key, splitting a leaf copies the separating key upward into the parent while keeping it at the leaf level (unlike B-Trees, which move the median key out).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q67",
+    "question": "What is a '2-3 Tree' (or '2-3-4 Tree') in multiway search trees?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A graph containing cycles of length 2, 3, and 4"
+      },
+      {
+        "id": "B",
+        "text": "A special case of a B-Tree of order m = 3 (or order m = 4)"
+      },
+      {
+        "id": "C",
+        "text": "A binary search tree whose keys can only be digits 2, 3, or 4"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A 2-3 tree is a B-Tree of order 3 (nodes have 2 or 3 children, 1 or 2 keys), and a 2-3-4 tree is a B-Tree of order 4 (isomorphic to Red-Black Trees).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q68",
+    "question": "In a B-Tree of order m = 5, what are the minimum and maximum number of keys a non-root internal node can contain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minimum 1 key and Maximum 4 keys"
+      },
+      {
+        "id": "B",
+        "text": "Minimum 3 keys and Maximum 5 keys"
+      },
+      {
+        "id": "C",
+        "text": "Minimum 2 keys and Maximum 4 keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For order m = 5: max keys = m - 1 = 4; min children = ceil(5/2) = 3, so min keys = 3 - 1 = 2.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q69",
+    "question": "In a B+ Tree, what is the worst-case search path length for ANY key lookup compared to a B-Tree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In a B+ Tree every search must reach a leaf node (uniform search time), whereas a B-Tree may find a key early at an internal node"
+      },
+      {
+        "id": "B",
+        "text": "In a B+ Tree every search terminates immediately at the root node"
+      },
+      {
+        "id": "C",
+        "text": "In a B-Tree searches always take O(N) linear time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In a B+ Tree, every search traverses all the way from the root to a leaf node (giving uniform predictable I/O), whereas a B-Tree can terminate early if the key sits in an internal node.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C04_Q70",
+    "question": "Which real-world systems rely heavily on B-Trees or B+ Trees for primary/secondary indexing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Relational Database Management Systems (MySQL InnoDB, PostgreSQL, Oracle)"
+      },
+      {
+        "id": "B",
+        "text": "Modern File Systems (NTFS, ext4, HFS+, Btrfs)"
+      },
+      {
+        "id": "C",
+        "text": "Key-Value storage engines and disk-based block indexes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—RDBMS index engines, modern file systems, and disk-based storage engines—use B-Tree/B+ Tree variants as their core indexing structure.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M02_C03_Q01",
+    "question": "According to the Handshaking Lemma in an undirected graph G = (V, E), what is the sum of degrees of all vertices equal to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equal to the number of edges (|E|)"
+      },
+      {
+        "id": "B",
+        "text": "Square of the number of vertices (|V|^2)"
+      },
+      {
+        "id": "C",
+        "text": "Twice the number of edges (2|E|)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By the Handshaking Lemma, each edge contributes 2 to the total degree sum, so ∑ deg(v) = 2|E|.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q02",
+    "question": "In any undirected graph, what is always true about the number of vertices having an odd degree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is always equal to zero"
+      },
+      {
+        "id": "B",
+        "text": "It is always an even number"
+      },
+      {
+        "id": "C",
+        "text": "It is always an odd number"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because the sum of all vertex degrees is 2|E| (always even), the count of vertices with odd degree must be even.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q03",
+    "question": "How many edges are present in a simple Complete Graph K_n having n vertices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^2 - n"
+      },
+      {
+        "id": "B",
+        "text": "n(n + 1) / 2"
+      },
+      {
+        "id": "C",
+        "text": "n(n - 1) / 2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a simple complete graph K_n, every pair of distinct vertices is connected by one edge, giving C(n, 2) = n(n - 1)/2 edges.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q04",
+    "question": "What distinguishes a 'Multigraph' from a 'Simple Graph'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A multigraph forbids all cycles and closed walks"
+      },
+      {
+        "id": "B",
+        "text": "A multigraph permits multiple parallel edges between two vertices"
+      },
+      {
+        "id": "C",
+        "text": "A multigraph requires every edge to have a negative weight"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A simple graph allows at most one edge between two vertices and no self-loops, whereas a multigraph allows multiple (parallel) edges between the same pair of vertices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q05",
+    "question": "What is a 'Pseudograph' in Graph Theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A graph with zero edges and isolated vertices only"
+      },
+      {
+        "id": "B",
+        "text": "A graph that allows both self-loops and parallel edges"
+      },
+      {
+        "id": "C",
+        "text": "A directed graph with no cycles or backward edges"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A pseudograph generalizes a multigraph by permitting both multiple edges between the same vertices and self-loops (an edge connecting a vertex to itself).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q06",
+    "question": "In a directed graph (digraph), what is the relationship between the sum of in-degrees and the sum of out-degrees of all vertices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sum of out-degrees exceeds sum of in-degrees by |V|"
+      },
+      {
+        "id": "B",
+        "text": "Sum of in-degrees is twice the sum of out-degrees"
+      },
+      {
+        "id": "C",
+        "text": "Sum of in-degrees equals sum of out-degrees equals |E|"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Every directed edge has one tail (contributing 1 to out-degree) and one head (contributing 1 to in-degree), so ∑ deg-(v) = ∑ deg+(v) = |E|.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q07",
+    "question": "What defines a 'Bipartite Graph' G = (V, E)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every vertex in the graph has a uniform degree of exactly 2"
+      },
+      {
+        "id": "B",
+        "text": "Vertices split into two disjoint sets with edges only between them"
+      },
+      {
+        "id": "C",
+        "text": "The graph contains exactly two disconnected spanning trees"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A graph is bipartite if its vertex set V can be partitioned into two disjoint subsets U and W such that every edge connects a vertex in U to a vertex in W.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q08",
+    "question": "How many edges does a Complete Bipartite Graph K_{m,n} have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "m + n"
+      },
+      {
+        "id": "B",
+        "text": "m * n"
+      },
+      {
+        "id": "C",
+        "text": "(m + n)(m + n - 1) / 2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In K_{m,n}, each of the m vertices in the first partition is connected to all n vertices in the second partition, yielding m * n edges.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q09",
+    "question": "What is a 'Regular Graph' of degree k (k-regular graph)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A graph where total number of edges equals k times vertices"
+      },
+      {
+        "id": "B",
+        "text": "A graph containing k disjoint Hamiltonian circuits"
+      },
+      {
+        "id": "C",
+        "text": "A graph where every vertex has the exact same degree k"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A graph is k-regular if every vertex v ∈ V has degree deg(v) = k (for example, K_n is (n-1)-regular).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q10",
+    "question": "In a 'Weighted Graph', what is associated with every edge of the graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A numerical value representing cost, distance, or capacity"
+      },
+      {
+        "id": "B",
+        "text": "A unique boolean flag indicating vertex color"
+      },
+      {
+        "id": "C",
+        "text": "A pointer referencing the root of a binary heap"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A weighted graph assigns a numerical weight/cost to each edge, commonly used in shortest-path and minimum spanning tree problems.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q11",
+    "question": "What is a vertex with degree zero (no incident edges) called in a graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isolated vertex"
+      },
+      {
+        "id": "B",
+        "text": "Pendant vertex"
+      },
+      {
+        "id": "C",
+        "text": "Cut vertex"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A vertex with degree 0 is called an isolated vertex, whereas a vertex with degree 1 is called a pendant (leaf) vertex.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q12",
+    "question": "What is a 'Null Graph' (Empty Graph) N_n on n vertices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A graph with n vertices and zero edges"
+      },
+      {
+        "id": "B",
+        "text": "A graph with zero vertices and zero edges"
+      },
+      {
+        "id": "C",
+        "text": "A graph where every vertex has degree n"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A null graph N_n consists of n isolated vertices with an empty edge set (|E| = 0).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q13",
+    "question": "How much memory space is required to store an Adjacency Matrix of a graph with V vertices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(E log V)"
+      },
+      {
+        "id": "B",
+        "text": "O(V^2)"
+      },
+      {
+        "id": "C",
+        "text": "O(V + E)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An adjacency matrix uses a 2D array of size |V| x |V|, requiring O(V^2) space regardless of how sparse the graph is.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q14",
+    "question": "Why is an Adjacency List representation preferred over an Adjacency Matrix for Sparse Graphs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It eliminates the need for pointers or dynamic arrays"
+      },
+      {
+        "id": "B",
+        "text": "It uses O(V + E) space and faster neighbor traversal"
+      },
+      {
+        "id": "C",
+        "text": "It checks edge existence between two vertices in O(1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For sparse graphs where |E| << |V|^2, an adjacency list consumes only O(V + E) memory and iterates over adjacent neighbors efficiently.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q15",
+    "question": "What is the dimension of an Incidence Matrix for an undirected graph having V vertices and E edges?",
+    "options": [
+      {
+        "id": "A",
+        "text": "|E| x |E|"
+      },
+      {
+        "id": "B",
+        "text": "|V| x |E|"
+      },
+      {
+        "id": "C",
+        "text": "|V| x |V|"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An incidence matrix maps vertices (rows) to edges (columns), giving a matrix of dimensions |V| x |E|.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q16",
+    "question": "For a simple undirected graph with no self-loops, what is always true about its Adjacency Matrix?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is symmetric with all main diagonal entries equal to 0"
+      },
+      {
+        "id": "B",
+        "text": "Every row sum equals the total number of graph edges"
+      },
+      {
+        "id": "C",
+        "text": "It is upper triangular with all diagonal entries equal to 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In an undirected simple graph, edge (u, v) implies (v, u) (making A = A^T symmetric), and absence of self-loops sets all diagonal elements A[i][i] = 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q17",
+    "question": "Which of the following is a necessary invariant condition for two graphs G1 and G2 to be 'Isomorphic'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equal number of vertices and edges"
+      },
+      {
+        "id": "B",
+        "text": "Identical degree sequence of vertices"
+      },
+      {
+        "id": "C",
+        "text": "Same number of cycles of each length"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—equal |V| and |E|, identical sorted degree sequence, and matching cycle counts—are necessary invariants for graph isomorphism (though not sufficient alone).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q18",
+    "question": "What is an 'Articulation Point' (Cut Vertex) in a connected undirected graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A vertex having degree equal to exactly one"
+      },
+      {
+        "id": "B",
+        "text": "A vertex whose removal disconnects the graph"
+      },
+      {
+        "id": "C",
+        "text": "A vertex connected to every other vertex in the graph"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Removing a cut vertex (articulation point) and its incident edges increases the number of connected components in the graph.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q19",
+    "question": "What is a 'Bridge' (Cut Edge) in a connected undirected graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An edge that forms part of every simple cycle"
+      },
+      {
+        "id": "B",
+        "text": "A self-loop attached to a degree-two vertex"
+      },
+      {
+        "id": "C",
+        "text": "An edge whose removal increases connected components"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A bridge is an edge whose deletion disconnects the graph; an edge is a bridge if and only if it is not contained in any cycle.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q20",
+    "question": "When is a directed graph (digraph) said to be 'Strongly Connected'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every vertex has an in-degree equal to zero"
+      },
+      {
+        "id": "B",
+        "text": "There is a directed path between every ordered pair of vertices"
+      },
+      {
+        "id": "C",
+        "text": "Replacing directed edges with undirected edges connects it"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A digraph is strongly connected if for every pair of vertices u and v, there is a directed path from u to v and a directed path from v to u.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q21",
+    "question": "Which standard graph traversal algorithms are used to test connectivity and find connected components in O(V + E) time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Breadth-First Search (BFS) and Depth-First Search (DFS)"
+      },
+      {
+        "id": "B",
+        "text": "Kruskal's and Prim's Algorithms"
+      },
+      {
+        "id": "C",
+        "text": "Dijkstra's and Floyd-Warshall Algorithms"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Both BFS (using a queue) and DFS (using a stack/recursion) visit all reachable vertices from a source in O(V + E) time to identify connected components.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q22",
+    "question": "What is the minimum number of edges required for an undirected graph with n vertices to be connected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n(n - 1) / 2"
+      },
+      {
+        "id": "B",
+        "text": "n"
+      },
+      {
+        "id": "C",
+        "text": "n - 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A connected graph on n vertices must have at least n - 1 edges (achieved when the graph is a tree).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q23",
+    "question": "If a simple graph on n vertices has more than (n - 1)(n - 2) / 2 edges, what is guaranteed about the graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The graph is guaranteed to be connected"
+      },
+      {
+        "id": "B",
+        "text": "The graph is guaranteed to be planar"
+      },
+      {
+        "id": "C",
+        "text": "The graph is guaranteed to be bipartite"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The maximum edges in a disconnected graph on n vertices occurs when it splits into K_{n-1} and K_1, having (n-1)(n-2)/2 edges; adding one more edge guarantees connectivity.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q24",
+    "question": "What defines an 'Euler Circuit' (Eulerian Cycle) in a graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A closed walk that visits every edge of the graph exactly once"
+      },
+      {
+        "id": "B",
+        "text": "A shortest path connecting two odd-degree vertices"
+      },
+      {
+        "id": "C",
+        "text": "A closed cycle that visits every vertex of the graph exactly once"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An Euler circuit traverses every EDGE of the graph exactly once and starts and ends at the same vertex.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q25",
+    "question": "What is the necessary and sufficient condition for a connected undirected graph to contain an 'Euler Circuit'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exactly two vertices in the graph have odd degrees"
+      },
+      {
+        "id": "B",
+        "text": "Every vertex in the graph has an odd degree"
+      },
+      {
+        "id": "C",
+        "text": "Every vertex in the graph has an even degree"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By Euler's theorem, a connected multigraph has an Euler circuit if and only if every vertex has even degree.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q26",
+    "question": "When does a connected undirected graph possess an open 'Euler Path' (Euler trail) but NOT an Euler Circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When all vertices have strictly even degrees"
+      },
+      {
+        "id": "B",
+        "text": "When it has four or more vertices of odd degree"
+      },
+      {
+        "id": "C",
+        "text": "When it has exactly two vertices of odd degree"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A connected undirected graph has an open Euler path if and only if it has exactly two odd-degree vertices (which serve as the start and end vertices).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q27",
+    "question": "What defines a 'Hamiltonian Cycle' (Hamiltonian Circuit) in a graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A closed trail that traverses every edge of the graph once"
+      },
+      {
+        "id": "B",
+        "text": "A simple cycle that visits every vertex of the graph once"
+      },
+      {
+        "id": "C",
+        "text": "A spanning tree with minimum total edge weight"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Hamiltonian cycle visits every VERTEX (except the starting/ending vertex) exactly once without repeating vertices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q28",
+    "question": "According to Dirac's Theorem, a simple graph with n vertices (n >= 3) is guaranteed to have a Hamiltonian cycle if every vertex has degree at least:",
+    "options": [
+      {
+        "id": "A",
+        "text": "n - 1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "n / 2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Dirac's Theorem states that a simple graph with n >= 3 vertices is Hamiltonian if deg(v) >= n/2 for every vertex v.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q29",
+    "question": "Which famous historical graph problem led Leonhard Euler to lay the foundations of Graph Theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Four Color Map theorem problem"
+      },
+      {
+        "id": "B",
+        "text": "Traveling Salesman optimization problem"
+      },
+      {
+        "id": "C",
+        "text": "Seven Bridges of Konigsberg problem"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In 1736, Leonhard Euler proved that walking across all seven bridges of Konigsberg once was impossible because four land masses had odd degrees.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q30",
+    "question": "For which values of n does the Complete Graph K_n (n >= 3) always contain an Euler Circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "For all integers n >= 3"
+      },
+      {
+        "id": "B",
+        "text": "Whenever n is an even integer"
+      },
+      {
+        "id": "C",
+        "text": "Whenever n is an odd integer"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In K_n, every vertex has degree n - 1. For every vertex to have even degree, n - 1 must be even, which means n must be odd (e.g., K_3, K_5).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q31",
+    "question": "What is the computational complexity status of determining whether an arbitrary graph contains a Hamiltonian Cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NP-Complete"
+      },
+      {
+        "id": "B",
+        "text": "Constant time O(1)"
+      },
+      {
+        "id": "C",
+        "text": "Polynomial time O(V + E)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unlike finding an Euler circuit (which takes linear O(V + E) time), deciding whether a graph has a Hamiltonian cycle is a classic NP-Complete problem.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q32",
+    "question": "When does a strongly connected directed graph contain a directed Euler Circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the graph contains no directed cycles"
+      },
+      {
+        "id": "B",
+        "text": "When in-degree equals out-degree for every vertex"
+      },
+      {
+        "id": "C",
+        "text": "When every vertex has an odd total degree"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A strongly connected digraph has a directed Euler circuit if and only if deg-(v) = deg+(v) for every vertex v.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q33",
+    "question": "According to Euler's Formula for a connected Planar Graph with V vertices, E edges, and R regions (faces), what is V - E + R equal to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "0"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Euler's planar graph formula states that for any connected planar embedding, V - E + R = 2 (including the unbounded outer region).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q34",
+    "question": "Which two fundamental non-planar graphs characterize all non-planar graphs according to Kuratowski's Theorem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "K_3 and C_4"
+      },
+      {
+        "id": "B",
+        "text": "K_5 and K_{3,3}"
+      },
+      {
+        "id": "C",
+        "text": "K_4 and K_{2,2}"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Kuratowski's Theorem proves that a finite graph is planar if and only if it does not contain a subgraph that is a subdivision of K_5 (complete graph on 5 vertices) or K_{3,3} (utility graph).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q35",
+    "question": "For a simple connected planar graph with V >= 3 vertices and E edges, what is the maximum possible number of edges?",
+    "options": [
+      {
+        "id": "A",
+        "text": "V(V - 1) / 2"
+      },
+      {
+        "id": "B",
+        "text": "3V - 6"
+      },
+      {
+        "id": "C",
+        "text": "2V - 4"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In any simple planar graph with V >= 3, E <= 3V - 6 (and if the graph is triangle-free/bipartite, E <= 2V - 4).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q36",
+    "question": "What does the 'Chromatic Number' χ(G) of a graph G represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minimum edges needed to connect all graph components"
+      },
+      {
+        "id": "B",
+        "text": "Minimum colors needed so adjacent vertices differ in color"
+      },
+      {
+        "id": "C",
+        "text": "Maximum number of edges incident to a single vertex"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The chromatic number χ(G) is the smallest number of colors required to color the vertices of G such that no two adjacent vertices share the same color.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q37",
+    "question": "What is the Chromatic Number of any non-empty Bipartite Graph (having at least one edge)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A graph is bipartite if and only if it is 2-colorable (χ(G) <= 2), meaning it contains no odd-length cycles.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q38",
+    "question": "What is the Chromatic Number of a Complete Graph K_n with n vertices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n - 1"
+      },
+      {
+        "id": "B",
+        "text": "n"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because every vertex in K_n is adjacent to all other n - 1 vertices, every vertex requires a distinct color, so χ(K_n) = n.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q39",
+    "question": "What is the Chromatic Number of a simple Cycle Graph C_n when n is odd versus when n is even?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 for odd n; 3 for even n"
+      },
+      {
+        "id": "B",
+        "text": "3 for odd n; 2 for even n"
+      },
+      {
+        "id": "C",
+        "text": "n for both odd and even n"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An even cycle C_{2k} is bipartite and needs 2 colors, whereas an odd cycle C_{2k+1} requires 3 colors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q40",
+    "question": "According to the Four Color Theorem, what is the maximum number of colors required to properly color any Planar Graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 colors"
+      },
+      {
+        "id": "B",
+        "text": "4 colors"
+      },
+      {
+        "id": "C",
+        "text": "3 colors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Four Color Theorem proves that every loopless planar graph is 4-colorable (χ(G) <= 4).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q41",
+    "question": "Which practical computer science problem is directly modeled using Graph Vertex Coloring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compiler register allocation and exam timetabling"
+      },
+      {
+        "id": "B",
+        "text": "File compression using Huffman prefix codes"
+      },
+      {
+        "id": "C",
+        "text": "Binary search in a sorted linear array"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Register allocation in compilers (interference graphs), frequency assignment, and exam scheduling are classic applications of graph coloring.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q42",
+    "question": "Which of the following properties uniquely characterizes a Tree T with n vertices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Connected and acyclic with n - 1 edges"
+      },
+      {
+        "id": "B",
+        "text": "Unique simple path between every pair of vertices"
+      },
+      {
+        "id": "C",
+        "text": "Adding any new edge creates a unique cycle"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements (A, B, and C) are equivalent fundamental characterizations of a Tree on n vertices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q43",
+    "question": "If a forest (an acyclic undirected graph) has n vertices and k connected components, how many edges does it contain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n + k - 1"
+      },
+      {
+        "id": "B",
+        "text": "n - k"
+      },
+      {
+        "id": "C",
+        "text": "n - 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each of the k tree components on n_i vertices has n_i - 1 edges, summing to ∑(n_i - 1) = n - k edges.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q44",
+    "question": "What is a 'Spanning Tree' of a connected undirected graph G = (V, E)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A subgraph that is a tree containing all vertices of G"
+      },
+      {
+        "id": "B",
+        "text": "A complete subgraph containing all cycles of G"
+      },
+      {
+        "id": "C",
+        "text": "A disconnected forest containing half the vertices of G"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A spanning tree of G is a connected, acyclic subgraph that includes every vertex v ∈ V and exactly |V| - 1 edges.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q45",
+    "question": "According to Cayley's Formula, how many distinct labeled Spanning Trees can be formed from a Complete Graph K_n?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^(n - 1)"
+      },
+      {
+        "id": "B",
+        "text": "n!"
+      },
+      {
+        "id": "C",
+        "text": "n^(n - 2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Cayley's formula states that the number of spanning trees in K_n is n^(n - 2) (for example, K_4 has 4^2 = 16 spanning trees).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q46",
+    "question": "Which greedy algorithms are standardly used to find a Minimum Spanning Tree (MST) of a connected weighted graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kruskal's Algorithm and Prim's Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Dijkstra's Algorithm and Bellman-Ford Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Warshall's Algorithm and Floyd's Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Kruskal's algorithm (edge-based using Union-Find) and Prim's algorithm (vertex-based using priority queue) both find a Minimum Spanning Tree.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q47",
+    "question": "When is the Minimum Spanning Tree (MST) of a connected weighted undirected graph guaranteed to be unique?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When all edge weights in the graph are identical"
+      },
+      {
+        "id": "B",
+        "text": "When all edge weights in the graph are distinct"
+      },
+      {
+        "id": "C",
+        "text": "When the graph contains at least one negative cycle"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If every edge in a connected graph has a distinct weight, the Minimum Spanning Tree is guaranteed to be unique.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q48",
+    "question": "In a non-trivial Tree (with n >= 2 vertices), what is the minimum number of leaf (pendant) vertices it must have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At least 3 leaf vertices"
+      },
+      {
+        "id": "B",
+        "text": "At least 2 leaf vertices"
+      },
+      {
+        "id": "C",
+        "text": "Exactly 1 leaf vertex"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every finite tree with two or more vertices has at least two vertices of degree 1 (leaf/pendant vertices), located at the endpoints of its longest path.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q49",
+    "question": "In a full m-ary tree with i internal vertices, how many total vertices n and leaves l are present?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n = 2*i + 1 and l = i - 1"
+      },
+      {
+        "id": "B",
+        "text": "n = m*i + 1 and l = (m - 1)*i + 1"
+      },
+      {
+        "id": "C",
+        "text": "n = m*i - 1 and l = (m + 1)*i - 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a full m-ary tree where every internal node has m children, total nodes n = m*i + 1 and leaf nodes l = (m - 1)*i + 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C03_Q50",
+    "question": "How many fundamental cycles are formed when adding the remaining edges of a connected graph G(V, E) back to one of its Spanning Trees?",
+    "options": [
+      {
+        "id": "A",
+        "text": "|V| - |E| + 1"
+      },
+      {
+        "id": "B",
+        "text": "|E| - |V| - 1"
+      },
+      {
+        "id": "C",
+        "text": "|E| - |V| + 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A spanning tree uses |V| - 1 edges; each of the remaining |E| - (|V| - 1) = |E| - |V| + 1 non-tree edges creates one fundamental cycle.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

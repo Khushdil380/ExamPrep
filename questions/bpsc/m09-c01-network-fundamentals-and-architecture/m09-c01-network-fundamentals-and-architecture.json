@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "M09_C01_Q01",
+    "question": "What are the five essential components of any Data Communication System?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Message, Sender, Receiver, Transmission Medium, and Protocol"
+      },
+      {
+        "id": "B",
+        "text": "Compiler, Linker, Loader, Kernel, and Command Shell"
+      },
+      {
+        "id": "C",
+        "text": "Router, Switch, Firewall, Gateway, and Optical Fiber"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Every data communication system requires a Message, a Sender, a Receiver, a Transmission Medium, and a governing Protocol.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q02",
+    "question": "How do 'Simplex', 'Half-Duplex', and 'Full-Duplex' transmission modes differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simplex is wireless; Half-Duplex uses coaxial cable; Full-Duplex uses optical fiber only"
+      },
+      {
+        "id": "B",
+        "text": "Simplex links two LANs; Half-Duplex links MANs; Full-Duplex links deep-space satellites"
+      },
+      {
+        "id": "C",
+        "text": "Simplex is one-way; Half-Duplex is two-way alternately; Full-Duplex is two-way simultaneously"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Simplex (keyboard/monitor) is unidirectional, Half-Duplex (walkie-talkie) alternates directions, and Full-Duplex (switched Ethernet) transmits simultaneously in both directions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q03",
+    "question": "What are the three fundamental elements that define a 'Network Protocol'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Syntax, Semantics, and Timing"
+      },
+      {
+        "id": "B",
+        "text": "Bandwidth, Latency, and Jitter"
+      },
+      {
+        "id": "C",
+        "text": "Encryption, Compression, and Routing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A protocol specifies Syntax (data format), Semantics (meaning of each field), and Timing (when and how fast data is sent).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q04",
+    "question": "How do 'Point-to-Point' and 'Multipoint (Multidrop)' line configurations differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Point-to-Point dedicates a link to two devices; Multipoint shares one link among several devices"
+      },
+      {
+        "id": "B",
+        "text": "Point-to-Point requires a central switch; Multipoint prohibits more than two computers"
+      },
+      {
+        "id": "C",
+        "text": "Point-to-Point broadcasts to all nodes globally; Multipoint connects only Bluetooth earbuds"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Point-to-point provides a dedicated link between two endpoints, whereas multipoint shares channel capacity among multiple devices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q05",
+    "question": "Which physical network topology provides the highest fault tolerance and reliability against single link failures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mesh Topology"
+      },
+      {
+        "id": "B",
+        "text": "Bus Topology"
+      },
+      {
+        "id": "C",
+        "text": "Ring Topology"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In a full Mesh topology, dedicated point-to-point links connect every pair of nodes, so a single link failure never disrupts communication between other nodes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q06",
+    "question": "In a 'Fully Connected Mesh Topology' with `n` devices, how many physical duplex links and I/O ports per device are required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n(n - 1)/2 links and (n - 1) I/O ports per device"
+      },
+      {
+        "id": "B",
+        "text": "(n - 1) links and 2 I/O ports per device"
+      },
+      {
+        "id": "C",
+        "text": "n(n + 1)/2 links and n I/O ports per device"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Each of the n devices connects to n - 1 peers, requiring n(n - 1)/2 bidirectional cables and n - 1 ports per device.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q07",
+    "question": "Which network topology connects all devices to a central hub/switch, isolating single-cable failures while creating a central point of failure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ring Topology"
+      },
+      {
+        "id": "B",
+        "text": "Star Topology"
+      },
+      {
+        "id": "C",
+        "text": "Bus Topology"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a Star topology, every node connects directly to a central hub/switch; a broken drop cable affects only one node, though hub failure brings down the network.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q08",
+    "question": "Which network topology uses a single shared backbone cable with terminators at both ends, where a main cable break halts all transmission?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mesh Topology"
+      },
+      {
+        "id": "B",
+        "text": "Bus Topology"
+      },
+      {
+        "id": "C",
+        "text": "Star Topology"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Bus topology uses one multipoint backbone cable with drop lines and taps; end terminators prevent signal reflection, and a backbone break disables the entire bus.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q09",
+    "question": "How does data circulate in a unidirectional 'Ring Topology', and what happens if one link fails without dual-ring bypass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Signal passes bit-by-bit through repeaters around the loop; a single break halts the ring"
+      },
+      {
+        "id": "B",
+        "text": "Packets route dynamically via shortest path; a single break doubles network throughput"
+      },
+      {
+        "id": "C",
+        "text": "Signals broadcast simultaneously to all nodes; a single break isolates only one station"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In a simple Ring topology, each device incorporates a repeater passing tokens/frames around the loop, so an unbypassed break disables the ring.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q10",
+    "question": "Which of the following is a logical communication model rather than a physical network topology?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Star"
+      },
+      {
+        "id": "B",
+        "text": "Peer-to-Peer (P2P)"
+      },
+      {
+        "id": "C",
+        "text": "Mesh"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Star, Mesh, Bus, Ring, Tree, and Hybrid are physical topologies, whereas Peer-to-Peer and Client-Server are logical communication architectures.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q11",
+    "question": "What characterizes a 'Tree (Hierarchical) Topology'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A variation of Star topology where secondary hubs connect to a central root hub"
+      },
+      {
+        "id": "B",
+        "text": "A circular loop where every node connects directly to exactly two neighbors"
+      },
+      {
+        "id": "C",
+        "text": "A wireless ad-hoc network operating without central switches or repeaters"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Tree topology links multiple Star subnetworks onto a central root hub/backbone, extending distance and isolating network segments.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q12",
+    "question": "Which network classification covers a small private geographic area such as an office floor, building, or campus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wide Area Network (WAN)"
+      },
+      {
+        "id": "B",
+        "text": "Local Area Network (LAN)"
+      },
+      {
+        "id": "C",
+        "text": "Metropolitan Area Network (MAN)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A LAN is privately owned and interconnects devices within a limited geographic span (office, building, campus) at high data rates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q13",
+    "question": "How do 'PAN', 'LAN', 'MAN', and 'WAN' rank in ascending order of geographic coverage area?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LAN < PAN < WAN < MAN"
+      },
+      {
+        "id": "B",
+        "text": "PAN < LAN < MAN < WAN"
+      },
+      {
+        "id": "C",
+        "text": "PAN < MAN < LAN < WAN"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Personal Area Network (~10 m) < Local Area Network (~building/campus) < Metropolitan Area Network (~city) < Wide Area Network (~country/globe).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q14",
+    "question": "What are the IEEE 802 standards for 'Ethernet (Wired LAN)', 'Wi-Fi (Wireless LAN)', and 'Bluetooth (WPAN)' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IEEE 802.3, IEEE 802.11, and IEEE 802.15"
+      },
+      {
+        "id": "B",
+        "text": "IEEE 802.5, IEEE 802.15, and IEEE 802.3"
+      },
+      {
+        "id": "C",
+        "text": "IEEE 802.11, IEEE 802.3, and IEEE 802.16"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "IEEE 802.3 standardizes Ethernet, IEEE 802.11 standardizes Wireless LAN (Wi-Fi), and IEEE 802.15 standardizes WPAN (Bluetooth/ZigBee).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q15",
+    "question": "How do 'Intranet', 'Extranet', and 'Internet' differ in access scope?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intranet is internal to an organization; Extranet includes external partners; Internet is public"
+      },
+      {
+        "id": "B",
+        "text": "Intranet is public worldwide; Extranet is restricted to one laptop; Internet uses analog phone lines"
+      },
+      {
+        "id": "C",
+        "text": "Intranet uses TCP/IP; Extranet uses UDP only; Internet prohibits HTTP web traffic"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An Intranet is private to employees, an Extranet securely extends selected resources to external partners, and the Internet is the global public network.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q16",
+    "question": "Which technique marks the historical transition from standalone batch computers to interactive multi-user computer communications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Time Sharing"
+      },
+      {
+        "id": "B",
+        "text": "Punch-Card Batch Processing"
+      },
+      {
+        "id": "C",
+        "text": "Magnetic Tape Archiving"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Time-sharing systems allowed multiple remote terminals to interact concurrently with a central computer, initiating modern computer communications.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q17",
+    "question": "How do 'Client-Server' and 'Peer-to-Peer (P2P)' network architectures differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Client-Server uses dedicated central servers; P2P lets every node act as client and server"
+      },
+      {
+        "id": "B",
+        "text": "Client-Server prohibits database queries; P2P prohibits peer-to-peer file sharing"
+      },
+      {
+        "id": "C",
+        "text": "Client-Server requires Bluetooth links; P2P requires dedicated mainframe fiber backbones"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Client-Server centralizes services on dedicated server hosts, whereas P2P distributes workload directly among equal peer hosts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q18",
+    "question": "Which organization publishes official Internet technical standards through 'RFC (Request for Comments)' documents?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ISO (International Organization for Standardization)"
+      },
+      {
+        "id": "B",
+        "text": "IETF (Internet Engineering Task Force)"
+      },
+      {
+        "id": "C",
+        "text": "IEEE (Institute of Electrical and Electronics Engineers)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The IETF develops and maintains Internet standards (TCP, IP, HTTP, DNS, SMTP) published as numbered RFCs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q19",
+    "question": "Which network performance metrics measure 'end-to-end packet delay' and 'variation in packet arrival delay' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Attenuation and Crosstalk"
+      },
+      {
+        "id": "B",
+        "text": "Bandwidth and Throughput"
+      },
+      {
+        "id": "C",
+        "text": "Latency and Jitter"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Latency measures total end-to-end delay for a message to arrive, while Jitter measures variation in packet inter-arrival times.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q20",
+    "question": "What does the 'Bandwidth-Delay Product' of a network link represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The total number of packets dropped by routers when network congestion occurs"
+      },
+      {
+        "id": "B",
+        "text": "The maximum number of bits that can fill the physical link in transit at any instant"
+      },
+      {
+        "id": "C",
+        "text": "The ratio of wireless signal strength to thermal background noise on copper cables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Bandwidth (bits/s) * Propagation Delay (s) equals the bit capacity of the communication pipe currently in flight.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q21",
+    "question": "Why are modern computer networks structured using a 'Layered Protocol Architecture'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decomposes communication into modular layers with clean interfaces, easing design and interoperability"
+      },
+      {
+        "id": "B",
+        "text": "Forces every network cable to carry exactly seven distinct voltage levels simultaneously"
+      },
+      {
+        "id": "C",
+        "text": "Eliminates the need for logical IP addresses, MAC addresses, and transport port numbers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Layering separates concerns so each layer uses services from the layer below and provides services to the layer above.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q22",
+    "question": "How do 'Encapsulation' and 'Decapsulation' work in a layered protocol stack?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encapsulation compresses files into ZIP archives; Decapsulation deletes expired DNS records"
+      },
+      {
+        "id": "B",
+        "text": "Encapsulation adds headers/trailers moving down the stack; Decapsulation strips them moving up"
+      },
+      {
+        "id": "C",
+        "text": "Encapsulation converts optical light into copper voltage; Decapsulation formats hard disk drives"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "At the sender, each layer prepends its control header (and trailer at Data Link); at the receiver, each peer layer reads and removes its header.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q23",
+    "question": "What are the seven layers of the 'ISO-OSI Reference Model' in exact order from Layer 1 (bottom) to Layer 7 (top)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Application, Presentation, Session, Transport, Network, Data Link, Physical"
+      },
+      {
+        "id": "B",
+        "text": "Physical, Network, Data Link, Transport, Presentation, Session, Application"
+      },
+      {
+        "id": "C",
+        "text": "Physical, Data Link, Network, Transport, Session, Presentation, Application"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "From bottom (Layer 1) to top (Layer 7): Physical, Data Link, Network, Transport, Session, Presentation, Application.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q24",
+    "question": "What are the Protocol Data Units (PDUs) at Layers 1, 2, 3, and 4 of the OSI model respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bits, Frames, Packets, and Segments"
+      },
+      {
+        "id": "B",
+        "text": "Packets, Segments, Frames, and Bits"
+      },
+      {
+        "id": "C",
+        "text": "Segments, Bits, Frames, and Packets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Layer 1 transmits Bits, Layer 2 transmits Frames, Layer 3 transmits Packets (Datagrams), and Layer 4 transmits Segments.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q25",
+    "question": "Which OSI layer transmits raw unstructured bit streams over a physical medium and defines electrical/mechanical specifications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transport Layer (Layer 4)"
+      },
+      {
+        "id": "B",
+        "text": "Data Link Layer (Layer 2)"
+      },
+      {
+        "id": "C",
+        "text": "Physical Layer (Layer 1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Physical Layer handles mechanical, electrical, timing, bit synchronization, line coding, and physical topology interfaces.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q26",
+    "question": "Which OSI layer handles hop-to-hop frame delivery, physical MAC addressing, framing, and link-level error/flow control?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data Link Layer (Layer 2)"
+      },
+      {
+        "id": "B",
+        "text": "Network Layer (Layer 3)"
+      },
+      {
+        "id": "C",
+        "text": "Session Layer (Layer 5)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Data Link Layer transforms a raw physical link into a reliable node-to-node link using MAC addresses, framing, and CRC error detection.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q27",
+    "question": "What are the two sublayers of the IEEE 802 'Data Link Layer', and which sublayer handles medium-dependent channel access?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Logical Link Control (LLC) and Media Access Control (MAC); MAC handles medium-dependent access"
+      },
+      {
+        "id": "B",
+        "text": "Session Control (SC) and Presentation Formatting (PF); PF handles medium-dependent access"
+      },
+      {
+        "id": "C",
+        "text": "Transport Control (TC) and Internet Protocol (IP); IP handles medium-dependent access"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "IEEE 802 splits Data Link into LLC (upper, medium-independent) and MAC (lower, medium-dependent framing and physical addressing).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q28",
+    "question": "Which OSI layer is responsible for logical IP addressing, routing, and forwarding packets across multiple interconnected networks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transport Layer (Layer 4)"
+      },
+      {
+        "id": "B",
+        "text": "Network Layer (Layer 3)"
+      },
+      {
+        "id": "C",
+        "text": "Data Link Layer (Layer 2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Network Layer handles source-to-destination routing across heterogeneous networks using logical IP addresses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q29",
+    "question": "Which OSI layer provides end-to-end process-to-process message delivery, port addressing, and segmentation/reassembly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transport Layer (Layer 4)"
+      },
+      {
+        "id": "B",
+        "text": "Network Layer (Layer 3)"
+      },
+      {
+        "id": "C",
+        "text": "Session Layer (Layer 5)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Transport Layer delivers complete messages between specific application processes on source and destination hosts using port numbers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q30",
+    "question": "Which OSI layer manages dialog control (half/full-duplex turn-taking) and inserts synchronization checkpoints into data streams?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Session Layer (Layer 5)"
+      },
+      {
+        "id": "B",
+        "text": "Data Link Layer (Layer 2)"
+      },
+      {
+        "id": "C",
+        "text": "Presentation Layer (Layer 6)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Session Layer establishes, maintains, synchronizes (via checkpoints), and terminates communication sessions between applications.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q31",
+    "question": "Which OSI layer is responsible for data syntax translation (ASCII/EBCDIC), encryption/decryption, and data compression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Session Layer (Layer 5)"
+      },
+      {
+        "id": "B",
+        "text": "Presentation Layer (Layer 6)"
+      },
+      {
+        "id": "C",
+        "text": "Application Layer (Layer 7)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Presentation Layer ensures data sent by one system's application layer is readable by another's through translation, encryption, and compression.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q32",
+    "question": "Which OSI layer provides network services directly to end-user software applications (such as web browsing, email, and file transfer)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Application Layer (Layer 7)"
+      },
+      {
+        "id": "B",
+        "text": "Presentation Layer (Layer 6)"
+      },
+      {
+        "id": "C",
+        "text": "Transport Layer (Layer 4)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Application Layer provides protocols (HTTP, SMTP, FTP, DNS) enabling users and programs to access network services.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q33",
+    "question": "In the OSI model, which layers are classified as 'Host (End-to-End) Layers' versus 'Media (Lower) Layers'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Layers 1–4 are Host (End-to-End) layers; Layers 5–7 are Media (Lower) layers"
+      },
+      {
+        "id": "B",
+        "text": "Layers 1, 3, 5, 7 are Host layers; Layers 2, 4, 6 are Media layers"
+      },
+      {
+        "id": "C",
+        "text": "Layers 4–7 are Host (End-to-End) layers; Layers 1–3 are Media (Lower) layers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Layers 1–3 handle hop-by-hop forwarding across intermediate routers/switches, while Layers 4–7 operate end-to-end on the communicating hosts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q34",
+    "question": "Which OSI layer is the ONLY layer that adds BOTH a Header AND a Trailer to its Protocol Data Unit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transport Layer (Layer 4)"
+      },
+      {
+        "id": "B",
+        "text": "Network Layer (Layer 3)"
+      },
+      {
+        "id": "C",
+        "text": "Data Link Layer (Layer 2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Data Link Layer adds both a frame header (MAC addresses) and a frame trailer (FCS/CRC error-detection checksum).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q35",
+    "question": "At which OSI layers do 'Repeater/Hub', 'Bridge/Switch', and 'Router' primarily operate respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical Layer (L1), Transport Layer (L4), and Application Layer (L7)"
+      },
+      {
+        "id": "B",
+        "text": "Data Link Layer (L2), Network Layer (L3), and Transport Layer (L4)"
+      },
+      {
+        "id": "C",
+        "text": "Physical Layer (L1), Data Link Layer (L2), and Network Layer (L3)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Repeaters/Hubs operate at Layer 1, Bridges/Switches forward frames via MAC addresses at Layer 2, and Routers route packets via IP addresses at Layer 3.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q36",
+    "question": "What are the four layers of the classic 'TCP/IP (DoD) Protocol Suite' from bottom to top?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Internet, Session, Presentation, and Application"
+      },
+      {
+        "id": "B",
+        "text": "Physical, Data Link, Network, and Transport"
+      },
+      {
+        "id": "C",
+        "text": "Network Interface (Link), Internet, Transport (Host-to-Host), and Application"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The classic 4-layer TCP/IP model consists of Network Interface, Internet, Transport (Host-to-Host), and Application layers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q37",
+    "question": "Which three OSI layers are merged together into the single 'Application Layer' of the TCP/IP model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical, Data Link, and Network Layers"
+      },
+      {
+        "id": "B",
+        "text": "Session, Presentation, and Application Layers"
+      },
+      {
+        "id": "C",
+        "text": "Network, Transport, and Session Layers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "TCP/IP omits separate Session and Presentation layers, placing their functionality inside the Application Layer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q38",
+    "question": "Which layer of the classic 4-layer TCP/IP stack corresponds directly to the OSI 'Transport Layer'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Network Interface Layer"
+      },
+      {
+        "id": "B",
+        "text": "Host-to-Host Layer"
+      },
+      {
+        "id": "C",
+        "text": "Internet Layer"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In the 4-layer TCP/IP model, the Host-to-Host layer (TCP, UDP, SCTP) maps directly to OSI Layer 4 (Transport Layer).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q39",
+    "question": "Which protocols operate at the 'Internet Layer' of the TCP/IP Protocol Suite?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ARP and IGMP"
+      },
+      {
+        "id": "B",
+        "text": "TCP and UDP"
+      },
+      {
+        "id": "C",
+        "text": "IP (IPv4/IPv6) and ICMP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "IP, ICMP, ARP, and IGMP belong to the TCP/IP Internet Layer, whereas TCP and UDP operate at the Transport Layer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q40",
+    "question": "How do 'TCP' and 'UDP' differ at the TCP/IP Transport Layer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP is connectionless and unreliable; UDP is connection-oriented with 3-way handshake"
+      },
+      {
+        "id": "B",
+        "text": "TCP uses 32-bit IP addresses; UDP uses 48-bit hardware MAC addresses"
+      },
+      {
+        "id": "C",
+        "text": "TCP is connection-oriented and reliable; UDP is connectionless, fast, and unreliable"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "TCP guarantees reliable, ordered byte-stream delivery via handshakes, ACKs, and flow/congestion control; UDP sends independent datagrams with minimal overhead.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q41",
+    "question": "What are the four levels of addresses used across the TCP/IP protocol suite?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical (MAC), Logical (IP), Port, and Application-specific addresses"
+      },
+      {
+        "id": "B",
+        "text": "Cylinder, Track, Sector, and Disk Partition addresses"
+      },
+      {
+        "id": "C",
+        "text": "BIOS, Register, Stack, and Heap memory addresses"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "TCP/IP uses Physical/MAC addresses (Link), Logical/IP addresses (Internet), Port numbers (Transport), and URLs/Email IDs (Application).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q42",
+    "question": "What are the standard bit lengths of an 'Ethernet MAC Address', an 'IPv4 Address', a 'Transport Port Number', and an 'IPv6 Address' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "64 bits, 32 bits, 32 bits, and 256 bits"
+      },
+      {
+        "id": "B",
+        "text": "32 bits, 48 bits, 8 bits, and 64 bits"
+      },
+      {
+        "id": "C",
+        "text": "48 bits, 32 bits, 16 bits, and 128 bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "MAC = 48 bits, IPv4 = 32 bits, TCP/UDP Port = 16 bits, and IPv6 = 128 bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q43",
+    "question": "What is the primary purpose of a 'Subnet Mask' in TCP/IP networking?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Separates the Network ID portion from the Host ID portion of an IPv4 address"
+      },
+      {
+        "id": "B",
+        "text": "Encrypts plain HTTP web traffic into HTTPS TLS packets automatically"
+      },
+      {
+        "id": "C",
+        "text": "Translates human-readable domain names into 48-bit hardware MAC addresses"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Performing a bitwise AND between an IPv4 address and its subnet mask extracts the network prefix.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q44",
+    "question": "Which protocols are used for 'Sending Email', 'Retrieving Email', and 'Resolving Domain Names to IP Addresses' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ICMP, DHCP, and SNMP"
+      },
+      {
+        "id": "B",
+        "text": "SMTP, POP3/IMAP, and DNS"
+      },
+      {
+        "id": "C",
+        "text": "FTP, HTTP, and ARP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "SMTP pushes/sends emails, POP3/IMAP retrieves emails from mail servers, and DNS resolves domain names to IP addresses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q45",
+    "question": "What are the well-known TCP/UDP port numbers for `FTP (Control)`, `SSH`, `Telnet`, `SMTP`, `DNS`, `HTTP`, and `HTTPS` respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "21, 22, 23, 25, 53, 80, and 443"
+      },
+      {
+        "id": "B",
+        "text": "20, 23, 22, 53, 25, 443, and 80"
+      },
+      {
+        "id": "C",
+        "text": "25, 21, 80, 110, 443, 22, and 53"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Standard well-known ports: FTP=21 (data=20), SSH=22, Telnet=23, SMTP=25, DNS=53, HTTP=80, HTTPS=443.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q46",
+    "question": "What are the functions of 'ARP (Address Resolution Protocol)' and 'DHCP (Dynamic Host Configuration Protocol)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ARP maps an IPv4 address to a MAC address; DHCP dynamically assigns IP configuration"
+      },
+      {
+        "id": "B",
+        "text": "ARP translates domain names to IPv6 addresses; DHCP encrypts wireless Wi-Fi passwords"
+      },
+      {
+        "id": "C",
+        "text": "ARP routes packets across autonomous systems; DHCP compresses email file attachments"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ARP resolves IP-to-MAC on a local LAN via broadcast, while DHCP automatically leases IP address, subnet mask, gateway, and DNS server.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q47",
+    "question": "Which diagnostic command uses 'ICMP Echo Request and Echo Reply' messages to test IP reachability and round-trip delay?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ping"
+      },
+      {
+        "id": "B",
+        "text": "netstat"
+      },
+      {
+        "id": "C",
+        "text": "nslookup"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`ping` sends ICMP Echo Request packets and summarizes packet loss and round-trip delay from ICMP Echo Replies.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q48",
+    "question": "What defines a 'Socket Address' in TCP/IP communication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The combination of an IP Address and a 16-bit Port Number identifying an endpoint"
+      },
+      {
+        "id": "B",
+        "text": "The physical RJ-45 plastic connector crimped onto a Cat-6 Ethernet cable"
+      },
+      {
+        "id": "C",
+        "text": "The 48-bit manufacturer serial number burned into a motherboard BIOS chip"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A socket address `(IP_Address : Port_Number)` uniquely identifies a specific application process on a specific host.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q49",
+    "question": "How do 'Connection-Oriented' and 'Connectionless' services differ in network architectures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Connection-oriented broadcasts every packet to all hosts; Connectionless requires dedicated wires"
+      },
+      {
+        "id": "B",
+        "text": "Connection-oriented establishes a path before transfer; Connectionless sends packets independently"
+      },
+      {
+        "id": "C",
+        "text": "Connection-oriented uses UDP and IP; Connectionless uses TCP and FTP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Connection-oriented services (like TCP) follow setup -> transfer -> teardown phases, whereas connectionless services (like IP and UDP) treat each packet independently.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q50",
+    "question": "How do the 'OSI Reference Model' and 'TCP/IP Model' differ historically and structurally?",
+    "options": [
+      {
+        "id": "A",
+        "text": "OSI prohibits connectionless communication; TCP/IP prohibits connection-oriented communication"
+      },
+      {
+        "id": "B",
+        "text": "OSI has 4 layers and runs the modern Internet; TCP/IP has 7 layers and was never implemented"
+      },
+      {
+        "id": "C",
+        "text": "OSI defined a 7-layer standard before protocols; TCP/IP built 4-layer protocols before its model"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The OSI model defined a general 7-layer framework prior to protocol implementations, whereas TCP/IP protocols were built first and codified into a 4-layer model afterward.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q51",
+    "question": "Which IPv4 address block is reserved as the 'Loopback Address' for testing local TCP/IP software on the same host?",
+    "options": [
+      {
+        "id": "A",
+        "text": "192.168.1.1 (192.168.0.0/16 block)"
+      },
+      {
+        "id": "B",
+        "text": "255.255.255.255 (broadcast address)"
+      },
+      {
+        "id": "C",
+        "text": "127.0.0.1 (127.0.0.0/8 block)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The `127.0.0.0/8` block (commonly `127.0.0.1`, `localhost`) loops packets back inside the local OS network stack.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q52",
+    "question": "What is 'NAT (Network Address Translation)' used for in TCP/IP networks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replaces all TCP segment headers with Ethernet MAC trailers inside local switches"
+      },
+      {
+        "id": "B",
+        "text": "Converts analog audio signals from microphones into compressed digital MP3 files"
+      },
+      {
+        "id": "C",
+        "text": "Translates private internal LAN IPv4 addresses into public IPv4 addresses at a border router"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "NAT allows multiple devices using private RFC 1918 IPs (`10.x.x.x`, `172.16–31.x.x`, `192.168.x.x`) to share public IPv4 addresses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q53",
+    "question": "Which protocols operate at the 'Application Layer' of the TCP/IP Protocol Suite?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HTTP, HTTPS, and FTP"
+      },
+      {
+        "id": "B",
+        "text": "SMTP, POP3, and IMAP"
+      },
+      {
+        "id": "C",
+        "text": "DNS, DHCP, and SNMP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three groups—HTTP/HTTPS/FTP, SMTP/POP3/IMAP, and DNS/DHCP/SNMP—operate at the TCP/IP Application Layer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q54",
+    "question": "What happens to hop-by-hop 'MAC Addresses' versus end-to-end 'IP Addresses' as a packet traverses multiple routers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MAC addresses change at every router hop, while IP addresses remain unchanged (barring NAT)"
+      },
+      {
+        "id": "B",
+        "text": "IP addresses change at every router hop, while MAC addresses remain unchanged end-to-end"
+      },
+      {
+        "id": "C",
+        "text": "Both MAC and IP addresses are stripped off permanently at the first local switch"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Data Link MAC addresses have local link scope (updated per hop), whereas Network Layer IP addresses identify end-to-end source and destination hosts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C01_Q55",
+    "question": "What is the total range of 'Transport Layer Port Numbers', and which range represents 'Well-Known Ports'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0 to 4095 total; 1024 to 4095 are Well-Known Ports"
+      },
+      {
+        "id": "B",
+        "text": "1 to 1024 total; 1 to 255 are Well-Known Ports"
+      },
+      {
+        "id": "C",
+        "text": "0 to 65535 total; 0 to 1023 are Well-Known Ports"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "16-bit port numbers span 0–65535: 0–1023 (Well-Known), 1024–49151 (Registered), and 49152–65535 (Dynamic/Ephemeral).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

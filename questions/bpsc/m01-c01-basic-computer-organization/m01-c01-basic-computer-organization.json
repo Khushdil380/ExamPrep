@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M01_C01_Q01",
+    "question": "Which functional unit of a computer is responsible for coordinating and directing the operations of all other hardware units?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arithmetic Logic Unit"
+      },
+      {
+        "id": "B",
+        "text": "Control Unit"
+      },
+      {
+        "id": "C",
+        "text": "Memory Address Register"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Control Unit (CU) acts as the central nervous system of the CPU, generating control and timing signals to direct and coordinate all other units.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q02",
+    "question": "Which of the following operations is directly performed by the Arithmetic Logic Unit (ALU) inside a CPU?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bitwise logical shifting"
+      },
+      {
+        "id": "B",
+        "text": "Signed integer addition"
+      },
+      {
+        "id": "C",
+        "text": "Instruction opcode decoding"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The ALU performs both arithmetic operations (such as signed integer addition) and logic/shift operations (such as bitwise logical shifting), whereas instruction decoding is performed by the Control Unit.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q03",
+    "question": "In the Von Neumann architecture, what is the primary characteristic that distinguishes it from the Harvard architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Separate buses for data and code"
+      },
+      {
+        "id": "B",
+        "text": "Shared memory for data and code"
+      },
+      {
+        "id": "C",
+        "text": "Dedicated registers for I/O ports"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Von Neumann architecture stores both program instructions (code) and data in the same shared primary memory space using a single common bus system, whereas Harvard architecture uses separate memory and buses.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q04",
+    "question": "Which of the following pairs consists exclusively of optical storage devices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blu-ray Disc and Magnetic Tape"
+      },
+      {
+        "id": "B",
+        "text": "Compact Disc and Floppy Disk"
+      },
+      {
+        "id": "C",
+        "text": "Digital Versatile Disc and Blu-ray Disc"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Both DVD (Digital Versatile Disc) and Blu-ray Disc use laser beams to read and write data optically, while Magnetic Tape and Floppy Disk are magnetic storage media.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q05",
+    "question": "Which of the following storage technologies is non-volatile and retains data without continuous power supply?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static Random Access Memory"
+      },
+      {
+        "id": "B",
+        "text": "Dynamic Random Access Memory"
+      },
+      {
+        "id": "C",
+        "text": "Processor Instruction Register"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "SRAM, DRAM, and CPU registers are all volatile memories that lose their stored contents when power is turned off. Non-volatile memories include ROM, Flash, and HDD/SSD.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q06",
+    "question": "What is the correct sequence of memory types arranged from fastest access speed to slowest access speed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Registers, Cache, Main Memory, Secondary Storage"
+      },
+      {
+        "id": "B",
+        "text": "Cache, Registers, Main Memory, Secondary Storage"
+      },
+      {
+        "id": "C",
+        "text": "Registers, Main Memory, Cache, Secondary Storage"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In the memory hierarchy, CPU registers are the fastest, followed by Cache memory, Main Memory (RAM), and finally Secondary Storage (SSD/HDD).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q07",
+    "question": "Which of the following devices functions simultaneously as both an input and an output peripheral?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capacitive Touchscreen Display"
+      },
+      {
+        "id": "B",
+        "text": "Optical Mark Reader"
+      },
+      {
+        "id": "C",
+        "text": "Thermal Dot-Matrix Printer"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A touchscreen display outputs visual graphics to the user while simultaneously accepting touch coordinates as input. OMR is strictly input and a printer is strictly output.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q08",
+    "question": "Which of the following is classified as a direct-access (random-access) secondary storage device?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Magnetic Hard Disk Drive"
+      },
+      {
+        "id": "B",
+        "text": "Solid State Flash Drive"
+      },
+      {
+        "id": "C",
+        "text": "Magnetic Cartridge Tape"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Both Magnetic Hard Disk Drives (HDD) and Solid State Drives (SSD) support direct/random access to data blocks, whereas Magnetic Tape is strictly a sequential-access storage medium.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q09",
+    "question": "Why does Dynamic RAM (DRAM) require periodic refreshing compared to Static RAM (SRAM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It stores bits using flip-flops"
+      },
+      {
+        "id": "B",
+        "text": "It stores bits using capacitors"
+      },
+      {
+        "id": "C",
+        "text": "It stores bits using magnetic cores"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "DRAM stores each bit as an electrical charge in a tiny capacitor that leaks over time, requiring periodic refresh cycles. SRAM uses bistable flip-flops and does not need refreshing.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q10",
+    "question": "Which of the following input devices is specifically used to read pre-printed characters written with magnetic ink on bank cheques?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Optical Character Reader"
+      },
+      {
+        "id": "B",
+        "text": "Magnetic Ink Character Reader"
+      },
+      {
+        "id": "C",
+        "text": "Barcode Laser Scanner"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MICR (Magnetic Ink Character Reader) detects specialized fonts printed with iron-oxide magnetic ink at the bottom of bank cheques for secure processing.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q11",
+    "question": "What is the exact binary equivalent of 1 Gibibyte (GiB) in terms of bytes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^20 bytes"
+      },
+      {
+        "id": "B",
+        "text": "2^30 bytes"
+      },
+      {
+        "id": "C",
+        "text": "2^40 bytes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "1 Kibibyte (KiB) = 2^10 bytes, 1 Mebibyte (MiB) = 2^20 bytes, 1 Gibibyte (GiB) = 2^30 bytes (1,073,741,824 bytes), and 1 Tebibyte (TiB) = 2^40 bytes.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q12",
+    "question": "Which type of Read-Only Memory (ROM) can be erased and reprogrammed electrically at the byte level without removing it from the circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Masked ROM"
+      },
+      {
+        "id": "B",
+        "text": "Programmable ROM"
+      },
+      {
+        "id": "C",
+        "text": "Ultraviolet EPROM"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "EEPROM (Electrically Erasable Programmable Read-Only Memory) allows electrical byte-level erasure and reprogramming in-circuit. UV-EPROM requires ultraviolet light, PROM is write-once, and MROM is factory-programmed.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q13",
+    "question": "What is the primary role of the system bus inside a basic computer organization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transmitting data signals between components"
+      },
+      {
+        "id": "B",
+        "text": "Carrying memory address locations"
+      },
+      {
+        "id": "C",
+        "text": "Conveying control and timing signals"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The system bus consists of three functional sub-buses: the Data Bus (transmits data), the Address Bus (carries memory/I/O addresses), and the Control Bus (conveys control and timing signals).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q14",
+    "question": "Which of the following statements accurately describes Cache Memory in a computer system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is typically built using SRAM cells"
+      },
+      {
+        "id": "B",
+        "text": "It bridges speed gap between CPU and RAM"
+      },
+      {
+        "id": "C",
+        "text": "It has larger capacity than main memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Statements A and B are both correct: Cache memory uses high-speed SRAM technology to bridge the speed gap between the fast CPU and slower DRAM main memory, though its capacity is much smaller than RAM.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q15",
+    "question": "What is the range of signed integers that can be represented using n bits in 2's complement representation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "-2^(n-1) to +2^(n-1)"
+      },
+      {
+        "id": "B",
+        "text": "-2^(n-1) to +2^(n-1) - 1"
+      },
+      {
+        "id": "C",
+        "text": "-(2^(n-1) - 1) to +2^(n-1) - 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In n-bit 2's complement representation, there is only one representation for zero, giving an asymmetric range from -2^(n-1) to +(2^(n-1) - 1). For example, 8-bit 2's complement spans -128 to +127.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q16",
+    "question": "Which signed integer representation format has two distinct bit patterns (+0 and -0) for the value zero?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sign-Magnitude representation"
+      },
+      {
+        "id": "B",
+        "text": "1's Complement representation"
+      },
+      {
+        "id": "C",
+        "text": "2's Complement representation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Both Sign-Magnitude (e.g., 00000000 and 10000000) and 1's Complement (e.g., 00000000 and 11111111) have two representations for zero, whereas 2's complement has a unique representation for zero.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q17",
+    "question": "What is the 8-bit 2's complement representation of the negative decimal integer -25?",
+    "options": [
+      {
+        "id": "A",
+        "text": "11100111"
+      },
+      {
+        "id": "B",
+        "text": "11100110"
+      },
+      {
+        "id": "C",
+        "text": "10011001"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "+25 in 8-bit binary is 00011001. Taking 1's complement gives 11100110, and adding 1 yields the 2's complement: 11100111.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q18",
+    "question": "Why is 2's complement preferred over sign-magnitude and 1's complement in modern computer arithmetic units?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Addition and subtraction use identical hardware"
+      },
+      {
+        "id": "B",
+        "text": "Zero has a single unique binary encoding"
+      },
+      {
+        "id": "C",
+        "text": "No end-around carry adjustment is required"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements (A, B, and C) are key advantages of 2's complement: it eliminates dual zero, avoids end-around carry (unlike 1's complement), and allows the same adder circuit to perform both addition and subtraction.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q19",
+    "question": "What is the decimal equivalent of the unsigned binary fraction 0.1011?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.625"
+      },
+      {
+        "id": "B",
+        "text": "0.6875"
+      },
+      {
+        "id": "C",
+        "text": "0.750"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "0.1011 in binary = 1*(2^-1) + 0*(2^-2) + 1*(2^-3) + 1*(2^-4) = 0.5 + 0 + 0.125 + 0.0625 = 0.6875.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q20",
+    "question": "In IEEE 754 single-precision (32-bit) floating-point format, how many bits are allocated respectively to Sign, Exponent, and Mantissa (Fraction)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 bit Sign, 8 bits Exponent, 23 bits Mantissa"
+      },
+      {
+        "id": "B",
+        "text": "1 bit Sign, 11 bits Exponent, 20 bits Mantissa"
+      },
+      {
+        "id": "C",
+        "text": "1 bit Sign, 7 bits Exponent, 24 bits Mantissa"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "IEEE 754 32-bit single-precision floating-point representation uses 1 sign bit, 8 biased exponent bits (bias = 127), and 23 explicit mantissa/fraction bits.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q21",
+    "question": "What is the exponent bias value used in IEEE 754 double-precision (64-bit) floating-point representation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "127"
+      },
+      {
+        "id": "B",
+        "text": "511"
+      },
+      {
+        "id": "C",
+        "text": "1023"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "IEEE 754 64-bit double-precision uses an 11-bit exponent field. The exponent bias is 2^(11-1) - 1 = 2^10 - 1 = 1023 (whereas 32-bit single-precision uses a bias of 127).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q22",
+    "question": "In IEEE 754 single-precision floating-point format, how many bits are allocated to the exponent and fraction fields in a 64-bit double-precision format instead?",
+    "options": [
+      {
+        "id": "A",
+        "text": "11 bits Exponent and 52 bits Fraction"
+      },
+      {
+        "id": "B",
+        "text": "10 bits Exponent and 53 bits Fraction"
+      },
+      {
+        "id": "C",
+        "text": "12 bits Exponent and 51 bits Fraction"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "IEEE 754 double-precision (64-bit) allocates 1 bit for Sign, 11 bits for Exponent, and 52 bits for the Fraction/Mantissa.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q23",
+    "question": "What is the key limitation of Fixed-Point real number representation compared to Floating-Point representation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slower hardware arithmetic execution"
+      },
+      {
+        "id": "B",
+        "text": "Very limited dynamic range of values"
+      },
+      {
+        "id": "C",
+        "text": "Higher memory storage requirement"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because the radix point is fixed at a predetermined position, fixed-point representation cannot simultaneously represent extremely large numbers and very small fractional numbers, severely limiting its dynamic range.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q24",
+    "question": "In a normalized binary floating-point number representation, what is the purpose of the 'hidden bit' (implicit leading bit)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To store the sign of the exponent"
+      },
+      {
+        "id": "B",
+        "text": "To gain one extra bit of precision"
+      },
+      {
+        "id": "C",
+        "text": "To indicate arithmetic overflow errors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In normalized binary scientific notation (1.xxxx * 2^e), the leading bit before the binary point is always 1. Omitting it from explicit storage gives 1 extra bit of mantissa precision (24-bit effective precision in 23 bits).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q25",
+    "question": "In IEEE 754 floating-point standard, what does an exponent field containing all 1s and a non-zero fraction field represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Positive or Negative Infinity"
+      },
+      {
+        "id": "B",
+        "text": "Denormalized subnormal number"
+      },
+      {
+        "id": "C",
+        "text": "Not a Number (NaN)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In IEEE 754, an exponent of all 1s with a zero fraction represents +/- Infinity, whereas an exponent of all 1s with a non-zero fraction represents NaN (Not a Number, e.g., result of 0/0 or sqrt(-1)).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q26",
+    "question": "Which condition indicates an arithmetic overflow when adding two signed integers in 2's complement representation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adding two numbers of opposite signs"
+      },
+      {
+        "id": "B",
+        "text": "Adding two positives gives a negative"
+      },
+      {
+        "id": "C",
+        "text": "Adding two negatives gives a positive"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Both B and C are correct: overflow in 2's complement addition occurs only when two numbers with the same sign produce a result with the opposite sign (two positives yielding negative, or two negatives yielding positive).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q27",
+    "question": "What is the 32-bit IEEE 754 single-precision hexadecimal representation of the decimal number -5.0?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0xC0A00000"
+      },
+      {
+        "id": "B",
+        "text": "0x40A00000"
+      },
+      {
+        "id": "C",
+        "text": "0xC0800000"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "-5.0 = -1.01 * 2^2. Sign = 1; Biased exponent = 127 + 2 = 129 (10000001); Fraction = 0100...0. Combining gives 1 10000001 01000000000000000000000 = 1100 0000 1010 0000 0000 0000 0000 0000 = 0xC0A00000.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q28",
+    "question": "What does 'underflow' refer to in floating-point number representation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exponent exceeds maximum positive limit"
+      },
+      {
+        "id": "B",
+        "text": "Magnitude is too small to represent"
+      },
+      {
+        "id": "C",
+        "text": "Sign bit flips during subtraction"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Floating-point underflow occurs when the magnitude of a non-zero result is smaller than the smallest representable positive/negative number near zero, causing it to round to zero.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q29",
+    "question": "How many bits are used by the standard ASCII character encoding scheme, and how many unique characters can it represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "7 bits, 128 characters"
+      },
+      {
+        "id": "B",
+        "text": "8 bits, 256 characters"
+      },
+      {
+        "id": "C",
+        "text": "6 bits, 64 characters"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Standard ASCII is a 7-bit character encoding standard capable of representing 2^7 = 128 characters (codes 0 to 127), whereas Extended ASCII uses 8 bits for 256 characters.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q30",
+    "question": "What are the decimal ASCII values for uppercase 'A', lowercase 'a', and digit '0' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "65, 97, 48"
+      },
+      {
+        "id": "B",
+        "text": "64, 96, 48"
+      },
+      {
+        "id": "C",
+        "text": "65, 91, 49"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In standard ASCII, digit '0' starts at decimal 48 (0x30), uppercase 'A' starts at decimal 65 (0x41), and lowercase 'a' starts at decimal 97 (0x61).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q31",
+    "question": "What is the exact numerical difference between the ASCII code of any lowercase English letter and its corresponding uppercase letter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "26"
+      },
+      {
+        "id": "B",
+        "text": "32"
+      },
+      {
+        "id": "C",
+        "text": "64"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Lowercase letters ('a' = 97 to 'z' = 122) differ from uppercase letters ('A' = 65 to 'Z' = 90) by 97 - 65 = 32 (2^5), which corresponds to flipping the 6th bit (bit index 5).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q32",
+    "question": "How many printable characters and non-printable control characters are defined in the 7-bit standard ASCII table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "95 printable and 33 control characters"
+      },
+      {
+        "id": "B",
+        "text": "96 printable and 32 control characters"
+      },
+      {
+        "id": "C",
+        "text": "100 printable and 28 control characters"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Out of 128 ASCII codes (0–127), codes 0–31 and code 127 (DEL) are 33 non-printable control characters, while codes 32–126 are 95 printable characters (including space).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q33",
+    "question": "Why was the Unicode standard developed to supersede ASCII for global computing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To support multilingual scripts worldwide"
+      },
+      {
+        "id": "B",
+        "text": "To provide a universal character set"
+      },
+      {
+        "id": "C",
+        "text": "To compress binary executable files"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Statements A and B are both true: ASCII was limited to 128 English-centric characters, so Unicode was created to provide a single universal character set covering all world scripts (such as Devanagari, Arabic, CJK, and emojis).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q34",
+    "question": "Which Unicode Transformation Format uses a variable width of 1 to 4 bytes and is completely backward-compatible with 7-bit ASCII?",
+    "options": [
+      {
+        "id": "A",
+        "text": "UTF-8"
+      },
+      {
+        "id": "B",
+        "text": "UTF-16"
+      },
+      {
+        "id": "C",
+        "text": "UTF-32"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "UTF-8 encodes characters using 1 to 4 bytes; the first 128 Unicode code points (U+0000 to U+007F) map one-to-one to identical single-byte 7-bit ASCII values.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q35",
+    "question": "Which statement correctly distinguishes UTF-8, UTF-16, and UTF-32 character encodings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "UTF-32 is a fixed-width 4-byte encoding"
+      },
+      {
+        "id": "B",
+        "text": "UTF-16 uses 2 or 4 bytes per character"
+      },
+      {
+        "id": "C",
+        "text": "UTF-8 uses 1 to 4 bytes per character"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements (A, B, and C) are accurate: UTF-8 is variable-width (1–4 bytes), UTF-16 is variable-width (2 or 4 bytes), and UTF-32 is fixed-width (always 4 bytes per code point).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q36",
+    "question": "What is the hexadecimal ASCII code for the character 'D' if 'A' has the decimal ASCII code 65?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0x43"
+      },
+      {
+        "id": "B",
+        "text": "0x44"
+      },
+      {
+        "id": "C",
+        "text": "0x45"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "'A' = 65, so 'D' = 65 + 3 = 68 in decimal. Converting 68 to hexadecimal: 68 = 4 * 16 + 4 = 0x44.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q37",
+    "question": "How is a Unicode code point conventionally written in technical documentation and standards?",
+    "options": [
+      {
+        "id": "A",
+        "text": "U+ followed by hexadecimal digits"
+      },
+      {
+        "id": "B",
+        "text": "0x followed by octal digits"
+      },
+      {
+        "id": "C",
+        "text": "ASCII+ followed by decimal digits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unicode code points are written using the prefix 'U+' followed by at least four hexadecimal digits (e.g., U+0041 for 'A' and U+0905 for Devanagari 'अ').",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q38",
+    "question": "Which Indian script encoding standard (ISCII) influenced the Devanagari block layout in the Unicode standard?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Indian Script Code for Information Interchange"
+      },
+      {
+        "id": "B",
+        "text": "International Standard Code for Indian Input"
+      },
+      {
+        "id": "C",
+        "text": "Integrated System Code for Indic Indexing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ISCII stands for Indian Script Code for Information Interchange (8-bit encoding developed by BIS), whose character ordering was directly adopted for Indic blocks in Unicode.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q39",
+    "question": "In UTF-16 and UTF-32 multi-byte text files, what is the purpose of the Byte Order Mark (BOM) placed at the beginning of a stream?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To specify Big-Endian or Little-Endian order"
+      },
+      {
+        "id": "B",
+        "text": "To encrypt characters during transmission"
+      },
+      {
+        "id": "C",
+        "text": "To compress repeated whitespace characters"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Byte Order Mark (U+FEFF) indicates whether multi-byte code units are stored in Big-Endian (UTF-16BE) or Little-Endian (UTF-16LE) byte order.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q40",
+    "question": "What is the correct sequence of stages in the standard C/C++ program build and execution pipeline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preprocessor, Compiler, Assembler, Linker, Loader"
+      },
+      {
+        "id": "B",
+        "text": "Compiler, Preprocessor, Linker, Assembler, Loader"
+      },
+      {
+        "id": "C",
+        "text": "Preprocessor, Assembler, Compiler, Loader, Linker"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Source code first passes through the Preprocessor (expands macros/headers), then Compiler (produces assembly code), Assembler (produces object code), Linker (resolves external libraries into an executable), and Loader (loads executable into RAM).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q41",
+    "question": "Which system software tool is responsible for combining multiple object files and resolving external library function references into a single executable file?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assembler"
+      },
+      {
+        "id": "B",
+        "text": "Linker"
+      },
+      {
+        "id": "C",
+        "text": "Preprocessor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Linker merges separate compiled object modules (.obj/.o) and links standard library routines (such as printf or cout) to create a complete executable program.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q42",
+    "question": "What is the primary function of the Loader in the execution environment of a programming system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Translating assembly mnemonics into binary"
+      },
+      {
+        "id": "B",
+        "text": "Placing executable code into main memory"
+      },
+      {
+        "id": "C",
+        "text": "Expanding #include header directives"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Loader is an OS utility that reads the executable file from secondary storage, allocates address space in main memory (RAM), adjusts relocatable addresses, and initiates program execution.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q43",
+    "question": "How does a Compiler fundamentally differ from an Interpreter during program translation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compiler translates entire source code at once"
+      },
+      {
+        "id": "B",
+        "text": "Interpreter executes code line by line"
+      },
+      {
+        "id": "C",
+        "text": "Compiler generates standalone object code"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements (A, B, and C) accurately describe the distinction: a compiler translates the entire program into standalone object/machine code before execution, whereas an interpreter translates and executes statements line-by-line without producing a separate object file.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q44",
+    "question": "What is the exact sequence of steps in a single CPU Instruction Cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fetch, Decode, Execute"
+      },
+      {
+        "id": "B",
+        "text": "Decode, Fetch, Execute"
+      },
+      {
+        "id": "C",
+        "text": "Execute, Fetch, Decode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "During every instruction cycle, the CPU first Fetches the instruction from memory using the Program Counter, Decodes the opcode in the Instruction Register, and then Executes the operation.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q45",
+    "question": "Which region of a running program's memory layout stores local variables, function parameters, and return addresses during function calls?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heap segment"
+      },
+      {
+        "id": "B",
+        "text": "Call Stack segment"
+      },
+      {
+        "id": "C",
+        "text": "Code (Text) segment"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Call Stack (runtime stack) operates in LIFO order to manage stack frames containing local variables, function arguments, and return addresses, whereas the Heap is used for dynamic memory allocation.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q46",
+    "question": "Where are dynamically allocated memory blocks (created via malloc or new) stored in the runtime memory layout of a program?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heap segment"
+      },
+      {
+        "id": "B",
+        "text": "Stack segment"
+      },
+      {
+        "id": "C",
+        "text": "Read-Only Data segment"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dynamic memory allocated at runtime using functions like malloc()/calloc() in C or the new operator in C++ is managed inside the Heap segment.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q47",
+    "question": "What does the BSS (Block Started by Symbol) segment in a program's memory layout store?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uninitialized global and static variables"
+      },
+      {
+        "id": "B",
+        "text": "Compiled machine code instructions"
+      },
+      {
+        "id": "C",
+        "text": "Dynamically allocated heap objects"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The BSS segment holds uninitialized global and static variables (which are automatically initialized to zero by the OS before main() starts), whereas initialized globals/statics reside in the Data segment.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q48",
+    "question": "Which operation is performed by the Preprocessor before actual compilation begins in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Macro substitution and expansion"
+      },
+      {
+        "id": "B",
+        "text": "Header file text inclusion"
+      },
+      {
+        "id": "C",
+        "text": "Conditional compilation processing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three tasks (A, B, and C) are handled by the Preprocessor via directives such as #define (macro expansion), #include (header file inclusion), and #ifdef/#endif (conditional compilation).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q49",
+    "question": "How does a hybrid programming environment such as Java execute source code across different hardware platforms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compiles source into platform-neutral bytecode"
+      },
+      {
+        "id": "B",
+        "text": "Executes bytecode via a Virtual Machine"
+      },
+      {
+        "id": "C",
+        "text": "Eliminates need for an operating system"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Statements A and B are both correct: Java compiles source code (.java) into intermediate platform-independent bytecode (.class), which is then interpreted/JIT-compiled by the Java Virtual Machine (JVM).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C01_Q50",
+    "question": "Which type of programming error is detected by the linker rather than the compiler?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Missing semicolon at statement end"
+      },
+      {
+        "id": "B",
+        "text": "Undefined reference to external function"
+      },
+      {
+        "id": "C",
+        "text": "Division by zero during execution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A missing semicolon is a syntax error caught by the compiler, and division by zero is a runtime error. An 'undefined reference' (e.g., declaring a function prototype without providing its body or library) is caught by the linker.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  }
+]

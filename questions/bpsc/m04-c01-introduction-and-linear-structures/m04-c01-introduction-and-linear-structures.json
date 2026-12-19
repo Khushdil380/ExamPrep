@@ -1,0 +1,2032 @@
+[
+  {
+    "id": "M04_C01_Q01",
+    "question": "What defines an 'Abstract Data Type (ADT)' in Data Structures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A hardware register bank dedicated to storing floating-point arrays"
+      },
+      {
+        "id": "B",
+        "text": "A logical specification of data values and valid operations independent of implementation"
+      },
+      {
+        "id": "C",
+        "text": "A physical memory layout describing exact pointer sizes and byte alignment"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An ADT specifies WHAT operations are performed on a data model (its logical interface) without specifying HOW they are implemented in memory.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q02",
+    "question": "Which of the following data structures is classified as a 'Non-Linear' data structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary Search Tree"
+      },
+      {
+        "id": "B",
+        "text": "Undirected Graph"
+      },
+      {
+        "id": "C",
+        "text": "Priority Binary Heap"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Trees, Graphs, and Heaps—organize elements hierarchically or in networks rather than sequentially, making all of them non-linear data structures.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q03",
+    "question": "What is the primary advantage of using a one-dimensional Array data structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1) constant-time random access to any element using its index"
+      },
+      {
+        "id": "B",
+        "text": "Dynamic automatic resizing without allocating a new contiguous block"
+      },
+      {
+        "id": "C",
+        "text": "O(1) constant-time insertion and deletion at arbitrary middle positions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Arrays store elements in contiguous memory locations, allowing direct O(1) address calculation and random access via index.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q04",
+    "question": "In a 0-indexed 1D array A starting at base address B = 2000 with each element occupying w = 4 bytes, what is the memory address of element A[15]?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2060"
+      },
+      {
+        "id": "B",
+        "text": "2056"
+      },
+      {
+        "id": "C",
+        "text": "2064"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Address(A[i]) = Base + i * w = 2000 + 15 * 4 = 2000 + 60 = 2060.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q05",
+    "question": "What is the worst-case time complexity of inserting or deleting an element at the beginning (index 0) of an unsorted array of size n?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Inserting or deleting at index 0 requires shifting all n existing elements by one position, taking O(n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q06",
+    "question": "In a 2D array A[M][N] (0-indexed, M rows, N columns) stored in 'Row-Major Order' with base address B and element size w, what is the address formula for A[i][j]?",
+    "options": [
+      {
+        "id": "A",
+        "text": "B + w * (i * M + j)"
+      },
+      {
+        "id": "B",
+        "text": "B + w * (j * M + i)"
+      },
+      {
+        "id": "C",
+        "text": "B + w * (i * N + j)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Row-Major order (used by C, C++, Java), rows are stored contiguously one after another, so A[i][j] skips i full rows of N elements plus j elements: B + w * (i * N + j).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q07",
+    "question": "In a 2D array A[M][N] (0-indexed, M rows, N columns) stored in 'Column-Major Order' (as in Fortran/MATLAB) with base address B and element size w, what is the address of A[i][j]?",
+    "options": [
+      {
+        "id": "A",
+        "text": "B + w * (j * M + i)"
+      },
+      {
+        "id": "B",
+        "text": "B + w * (i * N + j)"
+      },
+      {
+        "id": "C",
+        "text": "B + w * (j * N + i)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Column-Major order, columns are stored contiguously, so A[i][j] skips j full columns of M elements plus i elements: B + w * (j * M + i).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q08",
+    "question": "A 2D integer array int arr[10][20] (0-indexed) is stored in Row-Major order starting at address 1000, with each integer taking 4 bytes. What is the address of arr[3][5]?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1212"
+      },
+      {
+        "id": "B",
+        "text": "1140"
+      },
+      {
+        "id": "C",
+        "text": "1260"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Address = 1000 + 4 * (3 * 20 + 5) = 1000 + 4 * 65 = 1000 + 260 = 1260.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q09",
+    "question": "When is a matrix of dimensions m x n classified as a 'Sparse Matrix'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When all diagonal elements are zero and off-diagonal elements are one"
+      },
+      {
+        "id": "B",
+        "text": "When the majority of its elements (typically > (m * n) / 2) are zero"
+      },
+      {
+        "id": "C",
+        "text": "When the number of rows equals the number of columns (m = n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A sparse matrix is a matrix populated predominantly with zeros (number of zero elements > (m * n) / 2), making standard 2D array storage wasteful.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q10",
+    "question": "In the standard 3-Tuple (Coordinate / Triplet) representation of a Sparse Matrix having 'k' non-zero elements, how many rows and columns does the triplet table require (including the header row)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 rows and (k + 1) columns"
+      },
+      {
+        "id": "B",
+        "text": "(k + 1) rows and 3 columns"
+      },
+      {
+        "id": "C",
+        "text": "k rows and 3 columns"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The 3-tuple table stores (Row, Column, Value) for each of the k non-zero entries plus 1 header row storing (Total_Rows, Total_Cols, k), giving (k + 1) x 3.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q11",
+    "question": "For a 10 x 10 sparse matrix containing 12 non-zero elements, when does the 3-tuple representation save memory compared to a full 2D array (assuming all entries have equal size)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only when the number of non-zero elements k is strictly zero"
+      },
+      {
+        "id": "B",
+        "text": "When 3 * (k + 1) < m * n (here 39 < 100, saving 61 storage units)"
+      },
+      {
+        "id": "C",
+        "text": "Never, because 3-tuple representation always requires 2 * m * n space"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Full 2D matrix uses 10 * 10 = 100 cells, whereas the 3-tuple array uses 3 * (12 + 1) = 39 cells, saving memory whenever 3(k + 1) < m * n.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q12",
+    "question": "Which specialized representations are commonly used in scientific computing to compress Sparse Matrices efficiently?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3-Tuple (COO) Array representation"
+      },
+      {
+        "id": "B",
+        "text": "Compressed Sparse Row (CSR) format"
+      },
+      {
+        "id": "C",
+        "text": "Multi-linked Orthogonal List representation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—3-Tuple (Coordinate format), Compressed Sparse Row (CSR), and Linked-List representations—are standard ways to store sparse matrices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q13",
+    "question": "In a Lower Triangular Matrix of order n x n (where A[i][j] = 0 for all i < j, 1-indexed), what is the maximum number of non-zero elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n(n + 1) / 2"
+      },
+      {
+        "id": "B",
+        "text": "n(n - 1) / 2"
+      },
+      {
+        "id": "C",
+        "text": "n^2 / 2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A lower triangular matrix has 1 + 2 + 3 + ... + n = n(n + 1)/2 elements on and below the main diagonal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q14",
+    "question": "How many non-zero elements can exist at most in a Tridiagonal Matrix of size n x n (for n >= 2)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2n - 1"
+      },
+      {
+        "id": "B",
+        "text": "3n - 2"
+      },
+      {
+        "id": "C",
+        "text": "3n"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A tridiagonal matrix stores entries only on the main diagonal (n), sub-diagonal (n - 1), and super-diagonal (n - 1), totaling n + (n - 1) + (n - 1) = 3n - 2 elements.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q15",
+    "question": "Which of the following is NOT a basic data structure operation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insertion and Deletion"
+      },
+      {
+        "id": "B",
+        "text": "Encryption"
+      },
+      {
+        "id": "C",
+        "text": "Traversal"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Traversal, Searching, Insertion, Deletion, Sorting, and Merging are core data structure operations, whereas Encryption belongs to cryptography/security.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q16",
+    "question": "What is a 'Jagged Array' (Ragged Array) in programming languages like Java and C#?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single-dimensional array sorted in strictly descending order"
+      },
+      {
+        "id": "B",
+        "text": "An array of arrays where member sub-arrays can have different lengths"
+      },
+      {
+        "id": "C",
+        "text": "A circular array whose last index wraps automatically to index 0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A jagged array is a multidimensional array in which each row is an independent array capable of holding a different number of columns.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q17",
+    "question": "Why can an Array NOT store heterogeneous elements (e.g., an int, a float, and a string together) directly in strongly-typed languages like C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "C/C++ compilers forbid using pointers with contiguous blocks"
+      },
+      {
+        "id": "B",
+        "text": "Arrays are stored inside read-only instruction cache memory"
+      },
+      {
+        "id": "C",
+        "text": "Address arithmetic relies on every element having a fixed uniform byte size"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Random access formula Base + i * sizeof(element) requires all elements in an array to belong to the same homogeneous data type of identical byte width.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q18",
+    "question": "What is the time complexity of finding the Transpose of a Sparse Matrix stored in 3-tuple format with 't' non-zero elements and 'n' columns using the Fast Transpose algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n * t)"
+      },
+      {
+        "id": "B",
+        "text": "O(n + t)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Simple transpose takes O(n * t) time, whereas Fast Transpose precomputes column counts and starting positions to transpose in O(n + t) linear time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q19",
+    "question": "Which data structure is best suited for implementing a 'Dynamic Array' (such as C++ std::vector or Java ArrayList) with amortized O(1) append time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contiguous array that doubles its capacity upon overflow"
+      },
+      {
+        "id": "B",
+        "text": "Singly linked list with a single head pointer only"
+      },
+      {
+        "id": "C",
+        "text": "Fixed-size circular queue without reallocation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Doubling the underlying array capacity whenever it fills up ensures that the amortized cost of inserting n elements at the end is O(1) per insertion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q20",
+    "question": "In C/C++, when a 1D array name is passed as an argument to a function, what is actually passed to the function parameter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The total byte size of the entire array"
+      },
+      {
+        "id": "B",
+        "text": "A complete deep copy of all array elements"
+      },
+      {
+        "id": "C",
+        "text": "A pointer to the first element (&arr[0])"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In C/C++, an array decays to a pointer to its base element (&arr[0]) when passed to a function, which is why array modifications inside the function affect the original array.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q21",
+    "question": "What is 'Cache Locality (Spatial Locality)' and why do Arrays outperform Linked Lists during sequential traversal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contiguous array elements load together into CPU cache lines"
+      },
+      {
+        "id": "B",
+        "text": "Arrays skip ALU address calculation during iteration"
+      },
+      {
+        "id": "C",
+        "text": "Linked list nodes are stored inside CPU hardware registers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because array elements sit side-by-side in memory, fetching one element brings adjacent elements into the CPU cache line, maximizing cache hits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q22",
+    "question": "How many total elements can a 3D array declared as int A[3][4][5] store?",
+    "options": [
+      {
+        "id": "A",
+        "text": "60"
+      },
+      {
+        "id": "B",
+        "text": "12"
+      },
+      {
+        "id": "C",
+        "text": "20"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Total elements = product of all dimension sizes = 3 * 4 * 5 = 60 elements.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q23",
+    "question": "Which condition causes an 'Array Index Out of Bounds' error?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Initializing all elements of a numeric array to zero"
+      },
+      {
+        "id": "B",
+        "text": "Storing duplicate integer values at two distinct valid indices"
+      },
+      {
+        "id": "C",
+        "text": "Accessing an index less than 0 or greater than or equal to array size n"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For a 0-indexed array of length n, valid indices are 0 through n - 1; accessing outside [0, n - 1] causes out-of-bounds access.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q24",
+    "question": "Which access discipline does a 'Stack' data structure enforce?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Random Priority Access"
+      },
+      {
+        "id": "B",
+        "text": "FIFO (First-In, First-Out)"
+      },
+      {
+        "id": "C",
+        "text": "LIFO (Last-In, First-Out)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A stack inserts (PUSH) and removes (POP) elements strictly from one end called the TOP, following Last-In, First-Out (LIFO).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q25",
+    "question": "What condition indicates 'Stack Overflow' and 'Stack Underflow' respectively in a 0-indexed array-based Stack of capacity MAX_SIZE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TOP == MAX_SIZE for Overflow; TOP == 0 for Underflow"
+      },
+      {
+        "id": "B",
+        "text": "TOP == 0 for Overflow; TOP == MAX_SIZE - 1 for Underflow"
+      },
+      {
+        "id": "C",
+        "text": "TOP == MAX_SIZE - 1 for Overflow; TOP == -1 for Underflow"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An empty 0-indexed stack has TOP = -1 (attempting POP causes Underflow), and a full stack has TOP = MAX_SIZE - 1 (attempting PUSH causes Overflow).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q26",
+    "question": "What is the time complexity of PUSH, POP, and PEEK (TOP) operations on a properly implemented Stack?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n) for all three operations"
+      },
+      {
+        "id": "B",
+        "text": "O(1) for all three operations"
+      },
+      {
+        "id": "C",
+        "text": "O(n) for PUSH and O(1) for POP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "PUSH, POP, and PEEK only access or update the single TOP pointer/index, taking O(1) constant time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q27",
+    "question": "Which of the following is a classic application of the Stack data structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Function call management and recursion stack"
+      },
+      {
+        "id": "B",
+        "text": "Infix-to-Postfix conversion and Postfix evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Balanced parentheses checking and Undo/Redo operations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—recursion/call stack management, expression conversion/evaluation, and balanced symbol checking/undo—are core applications of Stacks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q28",
+    "question": "What is the Postfix (Reverse Polish Notation) equivalent of the Infix expression: A + B * C - D / E?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A B C * + D E / -"
+      },
+      {
+        "id": "B",
+        "text": "A B C * D E / + -"
+      },
+      {
+        "id": "C",
+        "text": "A B + C * D - E /"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Respecting precedence (* and / before + and -) and left-to-right associativity: A + (B*C) - (D/E) -> (A (BC*) +) (DE/) - -> A B C * + D E / -.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q29",
+    "question": "What is the Prefix (Polish Notation) equivalent of the Infix expression: (A + B) * (C - D)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "* + A B - C D"
+      },
+      {
+        "id": "B",
+        "text": "* + A B C - D"
+      },
+      {
+        "id": "C",
+        "text": "+ * A B - C D"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "(A + B) becomes (+ A B), (C - D) becomes (- C D), and multiplying them yields * + A B - C D.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q30",
+    "question": "Evaluate the Postfix expression: 10 5 + 60 6 / * 8 -",
+    "options": [
+      {
+        "id": "A",
+        "text": "142"
+      },
+      {
+        "id": "B",
+        "text": "213"
+      },
+      {
+        "id": "C",
+        "text": "158"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "10 5 + => 15; 60 6 / => 10; 15 * 10 => 150; 150 - 8 => 142.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q31",
+    "question": "Evaluate the Prefix expression: + * 2 3 - 8 4",
+    "options": [
+      {
+        "id": "A",
+        "text": "10"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "14"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Scanning right-to-left: (- 8 4) = 8 - 4 = 4; (* 2 3) = 2 * 3 = 6; (+ 6 4) = 6 + 4 = 10.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q32",
+    "question": "What is the worst-case time complexity of converting an Infix expression of length N into a Postfix expression using a Stack?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(N log N)"
+      },
+      {
+        "id": "B",
+        "text": "O(N)"
+      },
+      {
+        "id": "C",
+        "text": "O(N^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each token in the infix expression is scanned once and pushed/popped onto the operator stack at most once, giving O(N) linear time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q33",
+    "question": "Why are Postfix and Prefix expressions preferred over Infix expressions for compiler expression evaluation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They eliminate parentheses and operator precedence ambiguity"
+      },
+      {
+        "id": "B",
+        "text": "They require zero memory stack during runtime execution"
+      },
+      {
+        "id": "C",
+        "text": "They reduce the total number of operands by half"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Postfix/Prefix notation, operator position uniquely determines evaluation order without parentheses or precedence tables.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q34",
+    "question": "If elements 1, 2, 3 are pushed onto an empty stack in that order, which of the following output sequences CANNOT be generated by any valid sequence of PUSH and POP operations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3, 2, 1"
+      },
+      {
+        "id": "B",
+        "text": "2, 3, 1"
+      },
+      {
+        "id": "C",
+        "text": "3, 1, 2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "To pop 3 first, 1 and 2 must already be on the stack with 2 above 1; therefore 2 must be popped before 1, making 3, 1, 2 impossible.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q35",
+    "question": "Which access discipline does a standard 'Queue' data structure follow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FIFO (First-In, First-Out)"
+      },
+      {
+        "id": "B",
+        "text": "LIFO (Last-In, First-Out)"
+      },
+      {
+        "id": "C",
+        "text": "FILO (First-In, Last-Out)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In a Queue, insertions (Enqueue) occur at the REAR end and deletions (Dequeue) occur at the FRONT end, implementing FIFO.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q36",
+    "question": "What is the major drawback of a simple Linear Array implementation of a Queue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Elements cannot be inserted in ascending numerical order"
+      },
+      {
+        "id": "B",
+        "text": "Deletion from the FRONT always requires O(n) element shifting"
+      },
+      {
+        "id": "C",
+        "text": "False overflow occurs when REAR reaches MAX_SIZE - 1 even if FRONT has moved forward leaving empty slots"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a non-circular linear array queue, once REAR hits MAX_SIZE - 1, no new items can be inserted even after earlier dequeues free space at the front.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q37",
+    "question": "How does a 'Circular Queue' implemented in a 0-indexed array of size N advance its FRONT and REAR indices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FRONT = (FRONT + 1) % N and REAR = (REAR + 1) % N"
+      },
+      {
+        "id": "B",
+        "text": "FRONT = (FRONT - 1) % N and REAR = (REAR - 1) % N"
+      },
+      {
+        "id": "C",
+        "text": "FRONT = FRONT + N and REAR = REAR + N"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Modulo arithmetic (% N) wraps indices from N - 1 back to 0, reusing vacated slots at the beginning of the array.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q38",
+    "question": "In a 0-indexed Circular Queue of capacity MAX_SIZE (without a separate count variable, sacrificing one slot to distinguish full from empty), what is the 'Queue Full' condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FRONT == REAR == -1"
+      },
+      {
+        "id": "B",
+        "text": "(REAR + 1) % MAX_SIZE == FRONT"
+      },
+      {
+        "id": "C",
+        "text": "REAR == MAX_SIZE - 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When the next circular position after REAR equals FRONT, i.e., (REAR + 1) % MAX_SIZE == FRONT, the circular queue is full (and FRONT == -1 indicates empty).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q39",
+    "question": "What is a 'Deque' (Double-Ended Queue)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A queue that automatically sorts all elements by priority key"
+      },
+      {
+        "id": "B",
+        "text": "A linear list where insertion and deletion can occur at both FRONT and REAR ends"
+      },
+      {
+        "id": "C",
+        "text": "A stack that allows reading only the bottom-most element"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Deque (double-ended queue) generalizes both stacks and queues by permitting insertions and deletions at both ends (input-restricted and output-restricted variants exist).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q40",
+    "question": "What is the minimum number of Stacks required to implement a functional Queue (FIFO) using only stack operations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 Stacks"
+      },
+      {
+        "id": "B",
+        "text": "1 Stack"
+      },
+      {
+        "id": "C",
+        "text": "3 Stacks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Two stacks (an inbox stack for enqueue and an outbox stack for dequeue) simulate FIFO queue behavior in amortized O(1) time per operation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q41",
+    "question": "What is the minimum number of Queues required to implement a Stack (LIFO) using only standard queue operations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 Queues minimum"
+      },
+      {
+        "id": "B",
+        "text": "2 Queues (or 1 Queue with rotation)"
+      },
+      {
+        "id": "C",
+        "text": "3 Queues minimum"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A stack can be implemented using 2 standard queues (making either push or pop O(n)), or even 1 queue by rotating n - 1 elements after each enqueue.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q42",
+    "question": "Which data structure is used internally by Breadth-First Search (BFS) graph traversal, CPU Round-Robin scheduling, and print spooling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stack"
+      },
+      {
+        "id": "B",
+        "text": "Queue"
+      },
+      {
+        "id": "C",
+        "text": "Binary Search Tree"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "BFS level-order traversal, Round-Robin time-slice scheduling, and I/O print buffers all rely on FIFO Queues.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q43",
+    "question": "In a 'Priority Queue', how is the order of element deletion determined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Elements are removed randomly using a uniform hash function"
+      },
+      {
+        "id": "B",
+        "text": "The element with the highest (or lowest) priority key is removed first regardless of arrival time"
+      },
+      {
+        "id": "C",
+        "text": "Elements are strictly removed in exact chronological arrival order"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Priority Queue dequeues items according to their priority value rather than FIFO order, typically implemented efficiently using a Binary Heap in O(log n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q44",
+    "question": "A linear queue initially contains elements (a, b, c, d) with 'a' at FRONT and 'd' at REAR. If you can only delete from FRONT and insert at REAR, what is the minimum number of deletions and additions needed to reverse it to (d, c, b, a)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 deletions and 3 additions"
+      },
+      {
+        "id": "B",
+        "text": "Cannot be reversed using only queue operations without auxiliary storage"
+      },
+      {
+        "id": "C",
+        "text": "4 deletions and 4 additions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A pure FIFO queue preserves relative order under dequeue-and-re-enqueue rotations (producing only cyclic shifts like b,c,d,a); reversing requires an auxiliary stack or recursion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q45",
+    "question": "After performing the following operations on an initially empty Deque: InsertFront(10), InsertFront(20), InsertRear(30), DeleteFront(), InsertRear(40), DeleteRear(), what elements remain from front to rear?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20, 30, 40"
+      },
+      {
+        "id": "B",
+        "text": "10, 30, 40"
+      },
+      {
+        "id": "C",
+        "text": "10, 30"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Trace: [10] -> [20, 10] -> [20, 10, 30] -> DeleteFront -> [10, 30] -> [10, 30, 40] -> DeleteRear -> [10, 30].",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q46",
+    "question": "How can two Stacks be efficiently implemented inside a single 1D array of size N without wasting space?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start Stack 1 from index 0 growing right, and Stack 2 from index N - 1 growing left"
+      },
+      {
+        "id": "B",
+        "text": "Store Stack 1 at even indices and Stack 2 at odd indices"
+      },
+      {
+        "id": "C",
+        "text": "Divide the array rigidly into two equal halves of size N/2 each"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Growing the two stacks from opposite ends toward the middle avoids premature overflow until the entire array of N slots is full (TOP1 + 1 == TOP2).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q47",
+    "question": "What is the formula for the current number of elements stored in a 0-indexed Circular Queue of size N when FRONT != -1?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(REAR - FRONT + N) % N + 1"
+      },
+      {
+        "id": "B",
+        "text": "(REAR - FRONT) % N"
+      },
+      {
+        "id": "C",
+        "text": "FRONT + REAR - N"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If REAR >= FRONT, count is REAR - FRONT + 1; if REAR < FRONT (wrapped around), count is (N - FRONT) + (REAR + 1) = (REAR - FRONT + N) % N + 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q48",
+    "question": "Which data structure is used to convert a recursive algorithm into an equivalent iterative algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Explicit Stack"
+      },
+      {
+        "id": "B",
+        "text": "Circular Queue"
+      },
+      {
+        "id": "C",
+        "text": "Singly Linked List"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Recursion implicitly uses the system call stack; replacing recursion with iteration uses an explicit Stack to save local state and return points.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q49",
+    "question": "What condition must always be checked BEFORE performing a Dequeue (deletion) operation on any Queue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Queue Overflow (isFull)"
+      },
+      {
+        "id": "B",
+        "text": "Sorted key ordering"
+      },
+      {
+        "id": "C",
+        "text": "Queue Underflow (isEmpty)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Attempting to delete from an empty queue causes a Queue Underflow error, so emptiness must be verified first.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q50",
+    "question": "In an 'Input-Restricted Deque', which operations are permitted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insertion at both ends, but deletion at one end only"
+      },
+      {
+        "id": "B",
+        "text": "Both insertion and deletion at both ends"
+      },
+      {
+        "id": "C",
+        "text": "Insertion at one end only, but deletion at both ends"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An input-restricted deque restricts insertions to a single end while allowing deletions from both front and rear ends.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q51",
+    "question": "What are the two fundamental fields contained inside each node of a standard 'Singly Linked List'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Previous pointer and Next pointer without any data payload"
+      },
+      {
+        "id": "B",
+        "text": "Data field and an integer index storing its contiguous array offset"
+      },
+      {
+        "id": "C",
+        "text": "Data field and a Next pointer storing the address of the subsequent node"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Each node in a singly linked list stores its data value and a single link (pointer/reference) pointing to the next node in sequence (or NULL for the last node).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q52",
+    "question": "What is the key advantage of a Linked List over a static Array?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1) constant-time random access to the k-th element by index"
+      },
+      {
+        "id": "B",
+        "text": "Dynamic memory allocation and O(1) insertion/deletion given a node pointer"
+      },
+      {
+        "id": "C",
+        "text": "Zero extra memory overhead per stored data element"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Linked lists grow and shrink dynamically at runtime without contiguous memory blocks and insert/delete nodes in O(1) time once the target position pointer is known.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q53",
+    "question": "What is the time complexity of inserting a new node at the BEGINNING (Head) of a Singly Linked List?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Inserting at the head only creates a new node, sets newNode->next = head, and updates head = newNode, taking O(1) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q54",
+    "question": "What is the worst-case time complexity of deleting the LAST node of a Singly Linked List if only the 'HEAD' pointer is maintained?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(n)"
+      },
+      {
+        "id": "C",
+        "text": "O(log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "With only a HEAD pointer, we must traverse all n nodes to reach the second-to-last node so its next pointer can be set to NULL, taking O(n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q55",
+    "question": "What is the time complexity of searching for a given key in an unsorted Singly Linked List of n nodes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(n)"
+      },
+      {
+        "id": "C",
+        "text": "O(log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because linked lists do not support O(1) random indexing, binary search cannot achieve O(log n); linear traversal takes O(n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q56",
+    "question": "How does a 'Doubly Linked List' node differ structurally from a Singly Linked List node?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The last node points back to the head node instead of storing NULL"
+      },
+      {
+        "id": "B",
+        "text": "Each node contains two pointers (prev and next) alongside the data field"
+      },
+      {
+        "id": "C",
+        "text": "Nodes are stored in contiguous memory without any pointer fields"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A doubly linked list node stores both a 'prev' pointer (to the preceding node) and a 'next' pointer (to the succeeding node), enabling bidirectional traversal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q57",
+    "question": "Given a direct pointer 'ptr' to a specific node inside a Doubly Linked List (with head and tail pointers), what is the time complexity to delete that node?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because 'ptr' provides direct access to both ptr->prev and ptr->next, updating their links deletes the node in O(1) time without traversing from head.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q58",
+    "question": "Which statement is NOT true regarding a Doubly Linked List compared to a Singly Linked List?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It allows traversal in both forward and backward directions"
+      },
+      {
+        "id": "B",
+        "text": "Deletion of a given node pointer takes O(1) time without predecessor search"
+      },
+      {
+        "id": "C",
+        "text": "Implementation is simpler and requires less memory per node than a singly linked list"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A doubly linked list requires EXTRA memory for the second pointer and more pointer updates during insertion/deletion, making it slightly more complex than a singly linked list.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q59",
+    "question": "What defines a 'Circular Singly Linked List'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The list contains no head pointer and cannot be traversed"
+      },
+      {
+        "id": "B",
+        "text": "The next pointer of the last node points back to the first (head) node instead of NULL"
+      },
+      {
+        "id": "C",
+        "text": "Every node contains three pointers pointing to head, middle, and tail"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a circular linked list, the last node's next link points back to the first node, forming a closed ring with no NULL terminator.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q60",
+    "question": "In a Circular Singly Linked List, if we maintain a single external pointer to the LAST (tail) node instead of the first node, what is the time complexity to insert at BOTH the beginning and the end?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1) for beginning and O(n) for end"
+      },
+      {
+        "id": "B",
+        "text": "O(n) for both beginning and end"
+      },
+      {
+        "id": "C",
+        "text": "O(1) for both beginning and end"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "With a tail pointer, tail->next is the head; thus inserting after tail (end) or before tail->next (beginning) both take O(1) pointer updates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q61",
+    "question": "How many pointer fields must be updated when inserting a new node in the middle of a Doubly Linked List (between nodes A and B)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 pointers"
+      },
+      {
+        "id": "B",
+        "text": "6 pointers"
+      },
+      {
+        "id": "C",
+        "text": "4 pointers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Four links are updated: newNode->prev = A, newNode->next = B, A->next = newNode, and B->prev = newNode.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q62",
+    "question": "Which standard algorithm detects a cycle (loop) in a Singly Linked List in O(n) time and O(1) auxiliary space?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary Search Partitioning Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Floyd's Cycle-Finding (Tortoise and Hare slow/fast pointers) Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Kruskal's Minimum Spanning Tree Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Floyd's algorithm uses a slow pointer (1 step) and a fast pointer (2 steps); if a loop exists, the fast pointer will inevitably meet the slow pointer inside the cycle.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q63",
+    "question": "Which real-world software feature is best implemented using a Doubly Linked List?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static lookup table of ASCII character codes"
+      },
+      {
+        "id": "B",
+        "text": "Browser Back/Forward navigation history and LRU Cache"
+      },
+      {
+        "id": "C",
+        "text": "CPU Round-Robin process time-slice ring"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Browser Back/Forward navigation and Least Recently Used (LRU) caches require O(1) bidirectional movement and O(1) node removal, which Doubly Linked Lists provide.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q64",
+    "question": "Which operating system scheduling mechanism naturally uses a Circular Linked List?",
+    "options": [
+      {
+        "id": "A",
+        "text": "First-Come First-Served batch tape spooler"
+      },
+      {
+        "id": "B",
+        "text": "Static ROM interrupt vector table"
+      },
+      {
+        "id": "C",
+        "text": "Round-Robin CPU time-sharing scheduler"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Round-Robin scheduling cycles repeatedly through active processes in a ring, making a Circular Linked List an ideal representation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q65",
+    "question": "When implementing a Queue using a Singly Linked List, where should Enqueue and Dequeue be performed to achieve O(1) time for both operations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enqueue at TAIL and Dequeue at HEAD (maintaining both head and tail pointers)"
+      },
+      {
+        "id": "B",
+        "text": "Enqueue at TAIL and Dequeue at TAIL"
+      },
+      {
+        "id": "C",
+        "text": "Enqueue at HEAD and Dequeue at TAIL (with head pointer only)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Inserting at tail (tail->next = node; tail = node) and removing from head (head = head->next) both execute in O(1) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q66",
+    "question": "When implementing a Stack using a Singly Linked List, which end of the list should serve as the TOP of the stack for O(1) PUSH and POP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The TAIL (end) of the linked list"
+      },
+      {
+        "id": "B",
+        "text": "The middle node of the linked list"
+      },
+      {
+        "id": "C",
+        "text": "The HEAD (beginning) of the linked list"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Both insertion and deletion at the HEAD of a singly linked list take O(1) time, whereas deleting at the tail requires O(n) predecessor traversal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q67",
+    "question": "What is a 'Header Linked List'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A linked list containing a special dummy node at the beginning holding metadata or simplifying edge cases"
+      },
+      {
+        "id": "B",
+        "text": "A linked list whose nodes contain no data fields at all"
+      },
+      {
+        "id": "C",
+        "text": "A linked list sorted in alphabetical order of C++ header filenames"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A header linked list starts with a sentinel/header node that simplifies insertion/deletion logic by eliminating empty-list NULL edge cases.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q68",
+    "question": "Which symbolic polynomial representation makes addition and multiplication of sparse polynomials most flexible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Singly Linked List where each node stores (Coefficient, Exponent, Next)"
+      },
+      {
+        "id": "B",
+        "text": "Fixed 1D array indexed strictly by dense exponents"
+      },
+      {
+        "id": "C",
+        "text": "LIFO Stack storing only constant coefficients"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A linked list storing (coeff, exp, next) nodes handles arbitrary high degrees and sparse terms without wasting zero-coefficient slots.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q69",
+    "question": "What is the time complexity of reversing an n-node Singly Linked List iteratively in-place?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n^2) time and O(n) auxiliary space"
+      },
+      {
+        "id": "B",
+        "text": "O(log n) time and O(1) auxiliary space"
+      },
+      {
+        "id": "C",
+        "text": "O(n) time and O(1) auxiliary space"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Using three pointers (prev, curr, next), a singly linked list can be reversed in a single pass in O(n) time and O(1) extra space.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C01_Q70",
+    "question": "In a non-empty Circular Doubly Linked List, what do head->prev and tail->next point to respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NULL and NULL"
+      },
+      {
+        "id": "B",
+        "text": "tail and head"
+      },
+      {
+        "id": "C",
+        "text": "head and tail"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a circular doubly linked list, head->prev points to tail and tail->next points back to head, forming a bidirectional ring.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

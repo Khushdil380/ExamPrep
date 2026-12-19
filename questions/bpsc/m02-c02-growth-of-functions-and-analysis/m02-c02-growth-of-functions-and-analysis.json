@@ -1,0 +1,872 @@
+[
+  {
+    "id": "M02_C02_Q01",
+    "question": "Which asymptotic notation represents the asymptotic upper bound (worst-case growth rate) of an algorithm's running time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Big-O notation (O)"
+      },
+      {
+        "id": "B",
+        "text": "Big-Theta notation (Θ)"
+      },
+      {
+        "id": "C",
+        "text": "Big-Omega notation (Ω)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Big-O notation f(n) = O(g(n)) provides an asymptotic upper bound on the growth rate of a function, commonly used to describe worst-case time complexity.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q02",
+    "question": "Which asymptotic notation specifies the asymptotic lower bound (best-case minimum growth rate) of an algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Little-o notation (o)"
+      },
+      {
+        "id": "B",
+        "text": "Big-Omega notation (Ω)"
+      },
+      {
+        "id": "C",
+        "text": "Big-O notation (O)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Big-Omega f(n) = Ω(g(n)) defines an asymptotic lower bound, indicating that the function grows at least as fast as g(n) for sufficiently large n.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q03",
+    "question": "When is a function f(n) formally denoted as Θ(g(n)) (Big-Theta)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When f(n) is bounded only from above by g(n)"
+      },
+      {
+        "id": "B",
+        "text": "When f(n) grows strictly faster than g(n)"
+      },
+      {
+        "id": "C",
+        "text": "When f(n) is both O(g(n)) and Ω(g(n))"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Big-Theta f(n) = Θ(g(n)) represents an asymptotically tight bound, holding if and only if f(n) = O(g(n)) and f(n) = Ω(g(n)) simultaneously.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q04",
+    "question": "What is the formal mathematical definition of f(n) = O(g(n)) for positive constants c and n0?",
+    "options": [
+      {
+        "id": "A",
+        "text": "c1 * g(n) <= f(n) <= c2 * g(n) for all n >= n0"
+      },
+      {
+        "id": "B",
+        "text": "0 <= c * g(n) <= f(n) for all n >= n0"
+      },
+      {
+        "id": "C",
+        "text": "0 <= f(n) <= c * g(n) for all n >= n0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By definition, f(n) = O(g(n)) if there exist positive constants c and n0 such that 0 <= f(n) <= c * g(n) for all n >= n0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q05",
+    "question": "What is the tight Big-Theta (Θ) complexity of the polynomial function f(n) = 7n^3 + 12n^2 + 45n + 90?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n^3)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(n^6)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In asymptotic analysis, lower-order terms and constant leading coefficients are dropped, leaving the highest-degree term Θ(n^3).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q06",
+    "question": "Which of the following asymptotic bounds is mathematically valid for the linear function f(n) = 4n + 10?",
+    "options": [
+      {
+        "id": "A",
+        "text": "f(n) = O(n)"
+      },
+      {
+        "id": "B",
+        "text": "f(n) = O(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "f(n) = Ω(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements are mathematically valid: 4n + 10 is tightly Θ(n), which implies it is both Ω(n) (lower bound) and O(n), as well as O(n^2) (a looser upper bound).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q07",
+    "question": "What is the correct ascending order of standard asymptotic growth rates from slowest-growing to fastest-growing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n) < O(1) < O(n) < O(n^2) < O(n log n) < O(2^n)"
+      },
+      {
+        "id": "B",
+        "text": "O(1) < O(n) < O(log n) < O(n log n) < O(n^2) < O(2^n)"
+      },
+      {
+        "id": "C",
+        "text": "O(1) < O(log n) < O(n) < O(n log n) < O(n^2) < O(2^n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Standard complexity hierarchy from fastest/smallest growth to slowest/largest growth is: Constant < Logarithmic < Linear < Linearithmic < Quadratic < Exponential.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q08",
+    "question": "Which function grows asymptotically faster as n approaches infinity: f(n) = n^100 or g(n) = 2^n?",
+    "options": [
+      {
+        "id": "A",
+        "text": "f(n) = n^100 grows faster"
+      },
+      {
+        "id": "B",
+        "text": "Both have identical Θ growth"
+      },
+      {
+        "id": "C",
+        "text": "g(n) = 2^n grows faster"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Any exponential function a^n (with a > 1) asymptotically dominates any polynomial function n^k for sufficiently large n.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q09",
+    "question": "How does Little-o notation f(n) = o(g(n)) differ from Big-O notation f(n) = O(g(n))?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Little-o allows f(n) and g(n) to be equal"
+      },
+      {
+        "id": "B",
+        "text": "Little-o denotes a non-tight upper bound"
+      },
+      {
+        "id": "C",
+        "text": "Little-o denotes a tight lower bound"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Little-o f(n) = o(g(n)) means f(n) grows strictly slower than g(n) (lim_{n->∞} f(n)/g(n) = 0), so the upper bound is not asymptotically tight.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q10",
+    "question": "What is the asymptotic time complexity of the following nested loop fragment?\nfor(int i = 1; i <= n; i *= 2)\n  for(int j = 1; j <= n; j++)\n    count++;",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n log n)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(log n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The outer loop runs log2(n) times (doubling i each step) and the inner loop runs n times per outer iteration, yielding Θ(n log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q11",
+    "question": "What is the time complexity of a loop that divides the problem variable n by 3 in every iteration until n <= 1?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(sqrt(n))"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n / 3)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Repeatedly dividing n by a constant factor (3) takes log3(n) steps, which is asymptotically O(log n) regardless of logarithm base.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q12",
+    "question": "Why is the base of the logarithm omitted in asymptotic notation such as O(log n)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Logarithms of different bases differ by a constant factor"
+      },
+      {
+        "id": "B",
+        "text": "Logarithmic functions always evaluate to integers"
+      },
+      {
+        "id": "C",
+        "text": "All computer hardware operates strictly in base 10"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By the change-of-base formula log_a(n) = log_b(n) / log_b(a), different bases differ only by a constant multiplier, which is ignored in Big-O/Theta.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q13",
+    "question": "According to the Transpose Symmetry property of asymptotic notations, f(n) = O(g(n)) is logically equivalent to which statement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "g(n) = O(f(n))"
+      },
+      {
+        "id": "B",
+        "text": "g(n) = Ω(f(n))"
+      },
+      {
+        "id": "C",
+        "text": "g(n) = Θ(f(n))"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By transpose symmetry, f(n) is bounded above by g(n) (f(n) = O(g(n))) if and only if g(n) is bounded below by f(n) (g(n) = Ω(f(n))).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q14",
+    "question": "If f1(n) = O(g1(n)) and f2(n) = O(g2(n)), what is the asymptotic upper bound of their sum f1(n) + f2(n)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(g1(n) * g2(n))"
+      },
+      {
+        "id": "B",
+        "text": "O(max(g1(n), g2(n)))"
+      },
+      {
+        "id": "C",
+        "text": "O(min(g1(n), g2(n)))"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By the sum rule of asymptotic analysis, the complexity of two sequential steps is governed by the dominant (maximum) growth rate: O(max(g1(n), g2(n))).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q15",
+    "question": "Which relational properties are satisfied by Big-O, Big-Omega, and Big-Theta notations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reflexivity"
+      },
+      {
+        "id": "B",
+        "text": "Transitivity"
+      },
+      {
+        "id": "C",
+        "text": "Symmetry for Big-Theta only"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three properties hold: O, Ω, and Θ are all reflexive and transitive, while only Θ is symmetric (f(n) = Θ(g(n)) iff g(n) = Θ(f(n))).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q16",
+    "question": "What is the Big-O complexity of Stirling's approximation for log(n!)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n log n)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(log n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By Stirling's approximation, n! ≈ sqrt(2πn)(n/e)^n, so taking logarithms gives log(n!) = Θ(n log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q17",
+    "question": "What is the closed-form formula and asymptotic bound for the arithmetic series sum_{k=1}^{n} k = 1 + 2 + 3 + ... + n?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n(n + 1) / 2, which is Θ(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "n^2(n + 1) / 2, which is Θ(n^3)"
+      },
+      {
+        "id": "C",
+        "text": "n(n - 1) / 2, which is Θ(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The sum of the first n natural numbers is n(n + 1)/2 = (n^2 + n)/2, whose asymptotic tight bound is Θ(n^2).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q18",
+    "question": "What is the closed-form sum of the squares of the first n positive integers: sum_{k=1}^{n} k^2 = 1^2 + 2^2 + ... + n^2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n(n + 1) / 2"
+      },
+      {
+        "id": "B",
+        "text": "n(n + 1)(2n + 1) / 6"
+      },
+      {
+        "id": "C",
+        "text": "n^2(n + 1)^2 / 4"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The sum of squares of the first n positive integers equals n(n + 1)(2n + 1)/6, which grows asymptotically as Θ(n^3).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q19",
+    "question": "What is the asymptotic growth rate of the sum of cubes sum_{k=1}^{n} k^3 = 1^3 + 2^3 + ... + n^3?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n^3)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(2^n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^4)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Since sum_{k=1}^{n} k^3 = [n(n + 1)/2]^2 = (n^4 + 2n^3 + n^2)/4, its tight asymptotic bound is Θ(n^4).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q20",
+    "question": "What is the closed-form value of the finite geometric series sum_{k=0}^{n} 2^k = 1 + 2 + 4 + ... + 2^n?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^(n+1) + 1"
+      },
+      {
+        "id": "B",
+        "text": "2^n - 1"
+      },
+      {
+        "id": "C",
+        "text": "2^(n+1) - 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For a geometric series sum_{k=0}^{n} r^k = (r^(n+1) - 1)/(r - 1); substituting r = 2 gives 2^(n+1) - 1 = Θ(2^n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q21",
+    "question": "What does an infinite geometric series sum_{k=0}^{∞} x^k converge to when |x| < 1?",
+    "options": [
+      {
+        "id": "A",
+        "text": "x / (1 - x)"
+      },
+      {
+        "id": "B",
+        "text": "1 / (1 - x)"
+      },
+      {
+        "id": "C",
+        "text": "1 / (1 + x)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For |x| < 1, the infinite geometric series 1 + x + x^2 + x^3 + ... converges to the constant 1 / (1 - x) = Θ(1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q22",
+    "question": "What is the tight asymptotic bound of the n-th Harmonic Number H_n = sum_{k=1}^{n} (1 / k) = 1 + 1/2 + 1/3 + ... + 1/n?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(1)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The harmonic series H_n = ln(n) + γ + O(1/n) (where γ is Euler's constant), giving an asymptotic growth rate of Θ(log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q23",
+    "question": "Which linearity property holds true for any finite summation sum_{k=1}^{n} (c * a_k + b_k) where c is a constant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "c * sum(a_k) * sum(b_k)"
+      },
+      {
+        "id": "B",
+        "text": "sum(a_k) + sum(b_k) + c"
+      },
+      {
+        "id": "C",
+        "text": "c * sum(a_k) + sum(b_k)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Summations obey linearity: constant factors can be factored outside the summation, and the sum of two terms splits into the sum of two separate summations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q24",
+    "question": "What is the total number of times the inner statement executes in the triangular loop: for(i=1 to n) for(j=1 to i)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^n - 1, which is Θ(2^n)"
+      },
+      {
+        "id": "B",
+        "text": "n(n + 1) / 2, which is Θ(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "n * log(n), which is Θ(n log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The iterations equal 1 + 2 + 3 + ... + n = n(n + 1)/2, which is Θ(n^2).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q25",
+    "question": "When bounding a monotonically increasing function f(k) using integral approximation, which inequality holds for sum_{k=m}^{n} f(k)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "∫_{m}^{n+1} f(x) dx <= sum_{k=m}^{n} f(k) <= ∫_{m-1}^{n} f(x) dx"
+      },
+      {
+        "id": "B",
+        "text": "∫_{0}^{m} f(x) dx <= sum_{k=m}^{n} f(k) <= ∫_{0}^{n} f(x) dx"
+      },
+      {
+        "id": "C",
+        "text": "∫_{m-1}^{n} f(x) dx <= sum_{k=m}^{n} f(k) <= ∫_{m}^{n+1} f(x) dx"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For a monotonically increasing function f(x), comparing unit-width rectangles under and over the curve gives ∫_{m-1}^{n} f(x) dx <= sum_{k=m}^{n} f(k) <= ∫_{m}^{n+1} f(x) dx.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q26",
+    "question": "When f(k) is a monotonically decreasing function, what are the correct lower and upper integral bounds for sum_{k=m}^{n} f(k)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "∫_{m}^{n} f(x) dx <= sum_{k=m}^{n} f(k) <= ∫_{m-1}^{n+1} f(x) dx"
+      },
+      {
+        "id": "B",
+        "text": "∫_{m}^{n+1} f(x) dx <= sum_{k=m}^{n} f(k) <= ∫_{m-1}^{n} f(x) dx"
+      },
+      {
+        "id": "C",
+        "text": "∫_{m-1}^{n} f(x) dx <= sum_{k=m}^{n} f(k) <= ∫_{m}^{n+1} f(x) dx"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For a monotonically decreasing function (such as f(x) = 1/x), the inequality reverses: ∫_{m}^{n+1} f(x) dx <= sum_{k=m}^{n} f(k) <= ∫_{m-1}^{n} f(x) dx.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q27",
+    "question": "Using integral approximation ∫_{1}^{n} x^p dx for any fixed constant p > 0, what is the asymptotic bound of sum_{k=1}^{n} k^p?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n^(p+1))"
+      },
+      {
+        "id": "B",
+        "text": "Θ(n^(p-1))"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^p)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Integrating x^p from 1 to n gives [x^(p+1)/(p+1)]_1^n = (n^(p+1) - 1)/(p+1), which is asymptotically Θ(n^(p+1)).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q28",
+    "question": "How is the logarithmic bound Θ(log n) of the Harmonic series sum_{k=1}^{n} (1/k) derived using integral approximation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By evaluating ∫_{1}^{n} e^x dx = e^n"
+      },
+      {
+        "id": "B",
+        "text": "By evaluating ∫_{1}^{n} x dx = n^2 / 2"
+      },
+      {
+        "id": "C",
+        "text": "By evaluating ∫_{1}^{n} (1/x) dx = ln(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Since f(x) = 1/x is monotonically decreasing, bounding sum_{k=2}^{n} (1/k) with ∫_{1}^{n} (1/x) dx = ln(n) directly proves H_n = Θ(log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q29",
+    "question": "Using integral approximation ∫_{1}^{n} ln(x) dx = n ln(n) - n + 1, what is the tight asymptotic bound of sum_{k=1}^{n} ln(k)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n log n)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(log^2 n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since sum_{k=1}^{n} ln(k) = ln(n!) and ∫_{1}^{n} ln(x) dx = n ln(n) - n + 1, integral bounding yields Θ(n log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C02_Q30",
+    "question": "Why is integral approximation particularly useful in algorithm analysis when evaluating complex summations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It eliminates the need for base cases in recursion"
+      },
+      {
+        "id": "B",
+        "text": "It provides tight asymptotic bounds when closed forms are hard"
+      },
+      {
+        "id": "C",
+        "text": "It converts exponential algorithms into constant time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When a summation lacks a simple algebraic closed form, bounding it from above and below with definite integrals quickly yields its exact Big-Theta growth rate.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

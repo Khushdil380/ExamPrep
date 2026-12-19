@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "M02_C01_Q01",
+    "question": "If a finite set A contains n distinct elements, how many subsets are present in the Power Set P(A)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2n - 1"
+      },
+      {
+        "id": "B",
+        "text": "n^2"
+      },
+      {
+        "id": "C",
+        "text": "2^n"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For a finite set with n elements, the total number of subsets (cardinality of its power set) is 2^n, including the empty set and the set itself.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q02",
+    "question": "How many proper subsets does a finite set containing 5 distinct elements have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "32"
+      },
+      {
+        "id": "B",
+        "text": "30"
+      },
+      {
+        "id": "C",
+        "text": "31"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Total subsets = 2^5 = 32. Excluding the set itself gives 2^5 - 1 = 31 proper subsets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q03",
+    "question": "Which of the following sets is classified as a 'Countably Infinite' set?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Set of all natural numbers N"
+      },
+      {
+        "id": "B",
+        "text": "Set of all integers Z"
+      },
+      {
+        "id": "C",
+        "text": "Set of all rational numbers Q"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three sets—Natural numbers (N), Integers (Z), and Rational numbers (Q)—can be placed in a one-to-one correspondence with N, making all of them countably infinite.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q04",
+    "question": "Which of the following is a classic example of an 'Uncountably Infinite' set?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Set of all real numbers R"
+      },
+      {
+        "id": "B",
+        "text": "Set of all irrational numbers"
+      },
+      {
+        "id": "C",
+        "text": "Open interval (0, 1) of real numbers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three sets—real numbers R, irrational numbers, and any non-empty open interval (0, 1)—cannot be listed in a sequence with N (proven via Cantor's diagonal argument).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q05",
+    "question": "Who proved using the Diagonalization Argument that the set of real numbers R is uncountably infinite?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Georg Cantor"
+      },
+      {
+        "id": "B",
+        "text": "Leonhard Euler"
+      },
+      {
+        "id": "C",
+        "text": "George Boole"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Georg Cantor introduced set cardinality and proved via Cantor's diagonal argument that the set of real numbers has a strictly larger cardinality than natural numbers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q06",
+    "question": "What is the cardinality of the Power Set P(S) when S is the empty set (S = {})?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "0"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The empty set has 0 elements, so its power set P({}) contains 2^0 = 1 element, namely the empty set itself: {{}}.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q07",
+    "question": "According to De Morgan's Law in Set Theory, what is the complement of the union of two sets (A U B)' equal to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A' union B'"
+      },
+      {
+        "id": "B",
+        "text": "A' intersection B'"
+      },
+      {
+        "id": "C",
+        "text": "A difference B'"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By De Morgan's law for sets, (A U B)' = A' ∩ B', and (A ∩ B)' = A' U B'.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q08",
+    "question": "When are two sets A and B called 'Disjoint Sets'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When their union equals the universal set"
+      },
+      {
+        "id": "B",
+        "text": "When their intersection is the empty set"
+      },
+      {
+        "id": "C",
+        "text": "When both sets contain identical elements"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Two sets A and B are disjoint if they have no elements in common, meaning A ∩ B = ∅.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q09",
+    "question": "If set A has 3 elements and set B has 4 elements, how many ordered pairs are in the Cartesian Product A x B?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12"
+      },
+      {
+        "id": "B",
+        "text": "7"
+      },
+      {
+        "id": "C",
+        "text": "64"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The cardinality of the Cartesian product |A x B| = |A| * |B| = 3 * 4 = 12 ordered pairs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q10",
+    "question": "What does the symmetric difference (A Δ B) between two sets A and B represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Elements outside both sets A and B"
+      },
+      {
+        "id": "B",
+        "text": "Elements in A or B but not in both"
+      },
+      {
+        "id": "C",
+        "text": "Elements common to both sets A and B"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Symmetric difference A Δ B = (A - B) U (B - A) = (A U B) - (A ∩ B), containing elements belonging to exactly one of the sets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q11",
+    "question": "Which statement is true about the union of two countably infinite sets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is always uncountably infinite"
+      },
+      {
+        "id": "B",
+        "text": "It is always countably infinite"
+      },
+      {
+        "id": "C",
+        "text": "It always becomes a finite set"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The union of two (or any countable collection of) countably infinite sets remains countably infinite.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q12",
+    "question": "A binary relation R on a set A is defined as a subset of which set?",
+    "options": [
+      {
+        "id": "A",
+        "text": "P(A)"
+      },
+      {
+        "id": "B",
+        "text": "A U A"
+      },
+      {
+        "id": "C",
+        "text": "A x A"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A binary relation R on a set A is any subset of the Cartesian product A x A.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q13",
+    "question": "If a finite set A has n elements, how many distinct binary relations can be defined on set A?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^n"
+      },
+      {
+        "id": "B",
+        "text": "2^(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "n^2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Since |A x A| = n^2, the number of subsets of A x A (total binary relations on A) is 2^(n^2).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q14",
+    "question": "Which condition defines a 'Reflexive' binary relation R on a set A?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(a, a) belongs to R for every a in A"
+      },
+      {
+        "id": "B",
+        "text": "(a, b) in R implies (b, a) is in R"
+      },
+      {
+        "id": "C",
+        "text": "(a, b) in R and (b, c) in R implies (a, c) in R"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A relation R on set A is reflexive if every element is related to itself, i.e., ∀a ∈ A, (a, a) ∈ R.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q15",
+    "question": "Which three properties must a binary relation R satisfy to be called an 'Equivalence Relation'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reflexive, Antisymmetric, and Transitive"
+      },
+      {
+        "id": "B",
+        "text": "Reflexive, Symmetric, and Transitive"
+      },
+      {
+        "id": "C",
+        "text": "Irreflexive, Symmetric, and Transitive"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An equivalence relation must simultaneously be Reflexive, Symmetric, and Transitive (e.g., equality '=' or congruence modulo m).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q16",
+    "question": "What is the 'Symmetric Closure' of a binary relation R on a set A?",
+    "options": [
+      {
+        "id": "A",
+        "text": "R intersection R^(-1)"
+      },
+      {
+        "id": "B",
+        "text": "R union R^(-1)"
+      },
+      {
+        "id": "C",
+        "text": "R union {(a, a) : a in A}"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The symmetric closure of R is obtained by adding (b, a) for every (a, b) in R, which equals R U R^(-1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q17",
+    "question": "Which standard algorithm is widely used to compute the 'Transitive Closure' of a directed graph or binary relation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Warshall's Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Euclid's Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Kruskal's Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Warshall's algorithm computes the transitive closure matrix of a binary relation in O(n^3) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q18",
+    "question": "When is a function f: A -> B called 'Injective' (One-to-One)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distinct inputs always map to distinct outputs"
+      },
+      {
+        "id": "B",
+        "text": "Every element in codomain B has a pre-image"
+      },
+      {
+        "id": "C",
+        "text": "Range of f is strictly smaller than domain A"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A function is injective (one-to-one) if f(x1) = f(x2) implies x1 = x2, meaning no two different domain elements share the same image.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q19",
+    "question": "When is a function f: A -> B called 'Surjective' (Onto)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every element in B is mapped by at most one input"
+      },
+      {
+        "id": "B",
+        "text": "Its range is equal to its entire codomain B"
+      },
+      {
+        "id": "C",
+        "text": "Domain A and codomain B are disjoint sets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A function is surjective (onto) if for every y ∈ B, there exists at least one x ∈ A such that f(x) = y (Range = Codomain).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q20",
+    "question": "Which property must a function f: A -> B possess in order to have a valid inverse function f^(-1): B -> A?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Injective (one-to-one) only"
+      },
+      {
+        "id": "B",
+        "text": "Surjective (onto) only"
+      },
+      {
+        "id": "C",
+        "text": "Bijective (both one-to-one and onto)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A function is invertible if and only if it is bijective (both injective and surjective).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q21",
+    "question": "If finite set A has 3 elements and finite set B has 4 elements, how many total functions can be defined from A to B?",
+    "options": [
+      {
+        "id": "A",
+        "text": "64"
+      },
+      {
+        "id": "B",
+        "text": "12"
+      },
+      {
+        "id": "C",
+        "text": "81"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For each of the 3 elements in domain A, there are 4 choices in codomain B, giving |B|^|A| = 4^3 = 64 functions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q22",
+    "question": "If finite set A has 4 elements and finite set B has 4 elements, how many bijective (one-to-one and onto) functions exist from A to B?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16"
+      },
+      {
+        "id": "B",
+        "text": "24"
+      },
+      {
+        "id": "C",
+        "text": "256"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The number of bijections between two sets of size n is n! = 4! = 24.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q23",
+    "question": "Let R = {(1, 2), (2, 3), (1, 3)} on set A = {1, 2, 3}. Which property does relation R satisfy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transitive"
+      },
+      {
+        "id": "B",
+        "text": "Reflexive"
+      },
+      {
+        "id": "C",
+        "text": "Symmetric"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "R is transitive because (1, 2) and (2, 3) are in R and (1, 3) is also in R. It is neither reflexive nor symmetric.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q24",
+    "question": "How many reflexive relations can be defined on a finite set A containing 3 elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "64"
+      },
+      {
+        "id": "B",
+        "text": "512"
+      },
+      {
+        "id": "C",
+        "text": "8"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Out of n^2 = 9 pairs, the n = 3 diagonal pairs (a, a) must be included, leaving 9 - 3 = 6 free pairs, so 2^6 = 64 reflexive relations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q25",
+    "question": "What does a partition of a non-empty set A induced by an equivalence relation R consist of?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the empty set and universal set"
+      },
+      {
+        "id": "B",
+        "text": "Mutually disjoint non-empty equivalence classes"
+      },
+      {
+        "id": "C",
+        "text": "Overlapping subsets with identical elements"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An equivalence relation partitions a set into pairwise disjoint, non-empty subsets called equivalence classes whose union equals the entire set.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q26",
+    "question": "Which three properties define a 'Partial Ordering Relation' on a set S?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Irreflexive, Antisymmetric, and Symmetric"
+      },
+      {
+        "id": "B",
+        "text": "Reflexive, Symmetric, and Transitive"
+      },
+      {
+        "id": "C",
+        "text": "Reflexive, Antisymmetric, and Transitive"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A partial order is Reflexive, Antisymmetric, and Transitive (as opposed to an equivalence relation, which is symmetric).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q27",
+    "question": "What does the acronym 'POSET' stand for in Discrete Mathematics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pairwise Ordered Subset"
+      },
+      {
+        "id": "B",
+        "text": "Polynomial Ordered Sequence"
+      },
+      {
+        "id": "C",
+        "text": "Partially Ordered Set"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A POSET (Partially Ordered Set) is a pair (S, <=) consisting of a set S together with a partial ordering relation <= on S.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q28",
+    "question": "Which of the following is a standard example of a Partially Ordered Set (Poset)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(Z+, |) where | denotes divisibility"
+      },
+      {
+        "id": "B",
+        "text": "(P(S), subset) on a power set"
+      },
+      {
+        "id": "C",
+        "text": "(R, <=) on real numbers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—divisibility on positive integers, subset inclusion on a power set, and <= on real numbers—are reflexive, antisymmetric, and transitive, hence all are Posets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q29",
+    "question": "When is a Partially Ordered Set (S, <=) called a 'Totally Ordered Set' (or Chain)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No two distinct elements in S are comparable"
+      },
+      {
+        "id": "B",
+        "text": "Every pair of elements in S is comparable"
+      },
+      {
+        "id": "C",
+        "text": "Every element in S has two upper bounds"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a Total Order (Linear Order), for every a, b ∈ S, either a <= b or b <= a holds (all pairs are comparable).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q30",
+    "question": "What is a 'Hasse Diagram' used to represent in Discrete Mathematics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A finite partially ordered set (Poset)"
+      },
+      {
+        "id": "B",
+        "text": "A deterministic finite state automaton"
+      },
+      {
+        "id": "C",
+        "text": "A recursive binary search tree traversal"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Hasse diagram is a simplified directed graph representation of a finite Poset where self-loops (reflexivity) and transitive edges are omitted, and edges point upward.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q31",
+    "question": "Why are self-loops and transitive edges omitted when drawing a Hasse Diagram of a Poset?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hasse diagrams represent symmetric relations only"
+      },
+      {
+        "id": "B",
+        "text": "Reflexivity and transitivity are implicitly assumed"
+      },
+      {
+        "id": "C",
+        "text": "Posets never contain reflexive or transitive pairs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because every partial order is guaranteed to be reflexive and transitive, omitting self-loops and implied transitive edges keeps the Hasse diagram clean.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q32",
+    "question": "In a Poset (S, <=), what is an element 'm' called if there is no element 'x' in S such that m < x?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maximal element"
+      },
+      {
+        "id": "B",
+        "text": "Minimal element"
+      },
+      {
+        "id": "C",
+        "text": "Least element"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An element m is maximal if no element in the poset is strictly greater than m (in a Hasse diagram, maximal elements sit at the top with no upward edges).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q33",
+    "question": "In the Poset ({2, 3, 4, 6, 8, 12}, |) ordered by divisibility, which elements are 'Minimal Elements'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 and 3"
+      },
+      {
+        "id": "B",
+        "text": "8 and 12"
+      },
+      {
+        "id": "C",
+        "text": "4 and 6"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Neither 2 nor 3 is divisible by any other element in the set {2, 3, 4, 6, 8, 12}; hence both 2 and 3 are minimal elements.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q34",
+    "question": "What is a 'Lattice' in the context of Partially Ordered Sets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A poset where every pair has a join and meet"
+      },
+      {
+        "id": "B",
+        "text": "A poset with an infinite number of elements"
+      },
+      {
+        "id": "C",
+        "text": "A poset having no maximal or minimal elements"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Lattice is a Poset in which every pair of elements (a, b) has both a Least Upper Bound (Join / supremum) and a Greatest Lower Bound (Meet / infimum).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q35",
+    "question": "What does 'Antisymmetry' of a relation R on set S formally state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If (a, b) in R and (b, a) in R, then a = b"
+      },
+      {
+        "id": "B",
+        "text": "If (a, b) in R, then (b, a) is never in R"
+      },
+      {
+        "id": "C",
+        "text": "For every element a in S, (a, a) is not in R"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Antisymmetry means two distinct elements cannot be mutually related in both directions: (a, b) ∈ R and (b, a) ∈ R implies a = b.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q36",
+    "question": "According to the basic Pigeonhole Principle, if k + 1 or more objects are placed into k boxes, what must be true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every box contains at least two objects"
+      },
+      {
+        "id": "B",
+        "text": "At least one box contains two or more objects"
+      },
+      {
+        "id": "C",
+        "text": "Exactly one box remains completely empty"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If n > k objects are distributed into k boxes, at least one box must hold ceiling(n/k) >= 2 objects.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q37",
+    "question": "What is the minimum number of students required in a class to guarantee that at least two students were born in the same month?",
+    "options": [
+      {
+        "id": "A",
+        "text": "24"
+      },
+      {
+        "id": "B",
+        "text": "13"
+      },
+      {
+        "id": "C",
+        "text": "12"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "There are 12 months (pigeonholes). By the Pigeonhole Principle, 12 + 1 = 13 students guarantee at least two share the same birth month.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q38",
+    "question": "By the Generalized Pigeonhole Principle, if N objects are placed into k boxes, at least one box contains at least how many objects?",
+    "options": [
+      {
+        "id": "A",
+        "text": "floor(N / k)"
+      },
+      {
+        "id": "B",
+        "text": "ceil(N / k)"
+      },
+      {
+        "id": "C",
+        "text": "N - k + 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Generalized Pigeonhole Principle guarantees at least one box contains at least ⌈N / k⌉ (ceiling of N/k) objects.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q39",
+    "question": "A bag contains red, blue, and green balls. What is the minimum number of balls you must draw blindly to guarantee at least 4 balls of the same color?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9"
+      },
+      {
+        "id": "B",
+        "text": "10"
+      },
+      {
+        "id": "C",
+        "text": "12"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Using Generalized Pigeonhole Principle with k = 3 colors: worst case is 3 of each color (3 * 3 = 9), so drawing 9 + 1 = 10 balls guarantees 4 of one color.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q40",
+    "question": "What is the key conceptual difference between a Permutation and a Combination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order matters in permutation; not in combination"
+      },
+      {
+        "id": "B",
+        "text": "Order matters in combination; not in permutation"
+      },
+      {
+        "id": "C",
+        "text": "Repetition is allowed only in combinations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A permutation counts ordered arrangements of objects, whereas a combination counts unordered selections (subsets) of objects.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q41",
+    "question": "How many distinct 3-letter words (with or without meaning) can be formed from the letters of the word 'COMPUTER' without repetition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "56"
+      },
+      {
+        "id": "B",
+        "text": "336"
+      },
+      {
+        "id": "C",
+        "text": "512"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "'COMPUTER' has 8 distinct letters. Number of ordered arrangements of 3 letters = P(8, 3) = 8 * 7 * 6 = 336.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q42",
+    "question": "In how many ways can a committee of 3 members be selected from a group of 7 people?",
+    "options": [
+      {
+        "id": "A",
+        "text": "21"
+      },
+      {
+        "id": "B",
+        "text": "35"
+      },
+      {
+        "id": "C",
+        "text": "210"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Since order of selection does not matter, number of ways = C(7, 3) = (7 * 6 * 5) / (3 * 2 * 1) = 35.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q43",
+    "question": "How many distinct permutations can be formed using all the letters of the word 'MISSISSIPPI'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "11!"
+      },
+      {
+        "id": "B",
+        "text": "11! / (4! * 4! * 2!)"
+      },
+      {
+        "id": "C",
+        "text": "11! / (4! * 2!)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "'MISSISSIPPI' has 11 letters: four I's, four S's, two P's, and one M. Distinct permutations = 11! / (4! * 4! * 2! * 1!).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q44",
+    "question": "In how many distinct ways can 6 people be seated around a circular dining table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "60"
+      },
+      {
+        "id": "B",
+        "text": "120"
+      },
+      {
+        "id": "C",
+        "text": "720"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The number of circular permutations of n distinct objects is (n - 1)! = (6 - 1)! = 5! = 120.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q45",
+    "question": "Which combinatorial identity holds true for all integers n and r (with 0 <= r <= n)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "C(n, r) = C(n, n - r)"
+      },
+      {
+        "id": "B",
+        "text": "P(n, r) = r! * C(n, r)"
+      },
+      {
+        "id": "C",
+        "text": "C(n, r) + C(n, r - 1) = C(n + 1, r)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three identities—symmetry rule, relation between permutation and combination, and Pascal's identity—are fundamental combinatorial truths.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q46",
+    "question": "How many bit strings of length 8 either start with '1' or end with '00'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "160"
+      },
+      {
+        "id": "B",
+        "text": "192"
+      },
+      {
+        "id": "C",
+        "text": "128"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Strings starting with '1' = 2^7 = 128; strings ending with '00' = 2^6 = 64; both = 2^5 = 32. Total = 128 + 64 - 32 = 160.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q47",
+    "question": "What are the two mandatory steps required to prove a statement P(n) for all positive integers n >= 1 using Mathematical Induction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Basis Step and Inductive Step"
+      },
+      {
+        "id": "B",
+        "text": "Direct Step and Contradiction Step"
+      },
+      {
+        "id": "C",
+        "text": "Recursive Step and Termination Step"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Mathematical induction requires: (1) Basis Step: verifying P(1) is true, and (2) Inductive Step: proving P(k) -> P(k + 1) for any k >= 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q48",
+    "question": "In a proof by Mathematical Induction, what is the 'Inductive Hypothesis'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assuming P(k + 1) is false to derive contradiction"
+      },
+      {
+        "id": "B",
+        "text": "Assuming P(k) holds true for an arbitrary integer k"
+      },
+      {
+        "id": "C",
+        "text": "Proving P(1) holds true for the smallest base value"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The inductive hypothesis is the assumption that the proposition P(k) is true for some arbitrary positive integer k, used to prove P(k + 1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q49",
+    "question": "How does 'Strong Induction' differ from ordinary (weak) Mathematical Induction in its inductive step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It proves the statement only for even integers"
+      },
+      {
+        "id": "B",
+        "text": "It skips verifying the initial base case completely"
+      },
+      {
+        "id": "C",
+        "text": "It assumes P(1), P(2), ..., P(k) are all true"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Strong Induction, to prove P(k + 1), we assume that P(j) holds true for ALL integers j from the base case up to k.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q50",
+    "question": "Using Mathematical Induction, what does the sum of the first n odd positive integers 1 + 3 + 5 + ... + (2n - 1) evaluate to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^n - 1"
+      },
+      {
+        "id": "B",
+        "text": "n^2"
+      },
+      {
+        "id": "C",
+        "text": "n(n + 1) / 2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The sum of the first n odd natural numbers is always equal to n^2 (e.g., for n = 3: 1 + 3 + 5 = 9 = 3^2).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q51",
+    "question": "According to the Principle of Inclusion and Exclusion, what is |A U B U C| for three finite sets A, B, and C?",
+    "options": [
+      {
+        "id": "A",
+        "text": "|A|+|B|+|C| - |A∩B|-|B∩C|-|A∩C| - |A∩B∩C|"
+      },
+      {
+        "id": "B",
+        "text": "|A|+|B|+|C| - |A∩B|-|B∩C|-|A∩C| + |A∩B∩C|"
+      },
+      {
+        "id": "C",
+        "text": "|A|+|B|+|C| + |A∩B|+|B∩C|+|A∩C| - |A∩B∩C|"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For three sets, Inclusion-Exclusion adds singletons, subtracts pairwise intersections, and adds back the triple intersection: |A|+|B|+|C| - |A∩B|-|B∩C|-|A∩C| + |A∩B∩C|.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q52",
+    "question": "In a group of 100 students, 60 study C++, 50 study Python, and 20 study both languages. How many students study neither language?",
+    "options": [
+      {
+        "id": "A",
+        "text": "30"
+      },
+      {
+        "id": "B",
+        "text": "20"
+      },
+      {
+        "id": "C",
+        "text": "10"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Students studying at least one language = |C U P| = 60 + 50 - 20 = 90. Students studying neither = 100 - 90 = 10.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q53",
+    "question": "How many positive integers between 1 and 100 (inclusive) are divisible by either 2 or 5?",
+    "options": [
+      {
+        "id": "A",
+        "text": "70"
+      },
+      {
+        "id": "B",
+        "text": "50"
+      },
+      {
+        "id": "C",
+        "text": "60"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Divisible by 2 = floor(100/2) = 50; divisible by 5 = floor(100/5) = 20; divisible by 10 (both) = floor(100/10) = 10. Total = 50 + 20 - 10 = 60.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q54",
+    "question": "What is a 'Derangement' (D_n) in combinatorics, which is derived using the Principle of Inclusion and Exclusion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A permutation where no element stays in its original position"
+      },
+      {
+        "id": "B",
+        "text": "A subset containing only prime-indexed elements"
+      },
+      {
+        "id": "C",
+        "text": "A relation that is both symmetric and antisymmetric"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A derangement is a permutation of n elements such that none of the elements appears in its original position (e.g., D_3 = 2, D_4 = 9).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C01_Q55",
+    "question": "Which Mathematical Induction principle states that every non-empty subset of non-negative integers contains a least element?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pigeonhole Principle"
+      },
+      {
+        "id": "B",
+        "text": "Well-Ordering Principle"
+      },
+      {
+        "id": "C",
+        "text": "Principle of Duality"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Well-Ordering Principle states that every non-empty subset of non-negative integers has a smallest element, and it is logically equivalent to Mathematical Induction.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

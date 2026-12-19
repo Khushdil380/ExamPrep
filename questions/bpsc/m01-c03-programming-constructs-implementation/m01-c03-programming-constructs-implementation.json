@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "M01_C03_Q01",
+    "question": "Which of the following is a valid identifier name in standard C and C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "_total_1"
+      },
+      {
+        "id": "B",
+        "text": "1st_total"
+      },
+      {
+        "id": "C",
+        "text": "total-1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Identifiers must begin with a letter or underscore (_) and cannot contain hyphens or start with a digit.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q02",
+    "question": "What is the default storage class for local variables declared inside a function in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "static"
+      },
+      {
+        "id": "B",
+        "text": "auto"
+      },
+      {
+        "id": "C",
+        "text": "extern"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Local variables inside a block/function have automatic storage duration (auto) by default unless specified otherwise.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q03",
+    "question": "Which statement accurately describes a symbolic constant defined using #define in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It occupies dedicated RAM space"
+      },
+      {
+        "id": "B",
+        "text": "It enforces strict data type checks"
+      },
+      {
+        "id": "C",
+        "text": "It is replaced before compilation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "#define is a preprocessor directive that performs text substitution before compilation without allocating memory or checking data types.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q04",
+    "question": "What is the guaranteed size relationship among fundamental integer types in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "sizeof(short) <= sizeof(int)"
+      },
+      {
+        "id": "B",
+        "text": "sizeof(int) <= sizeof(long)"
+      },
+      {
+        "id": "C",
+        "text": "sizeof(char) == 1 byte"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three are guaranteed by the C/C++ standard: sizeof(char) is always 1 byte, and sizeof(short) <= sizeof(int) <= sizeof(long).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q05",
+    "question": "Which of the following is classified as a derived data type rather than a primitive data type in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pointer"
+      },
+      {
+        "id": "B",
+        "text": "Array"
+      },
+      {
+        "id": "C",
+        "text": "Reference"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Pointers, arrays, functions, and references are all derived data types built from fundamental types.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q06",
+    "question": "What is the default initial value of an uninitialized static or global variable in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero"
+      },
+      {
+        "id": "B",
+        "text": "Garbage value"
+      },
+      {
+        "id": "C",
+        "text": "Null pointer error"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Static and global variables are stored in the BSS/Data segment and are automatically initialized to zero.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q07",
+    "question": "Which type qualifier prevents a variable's value from being modified after initialization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "volatile"
+      },
+      {
+        "id": "B",
+        "text": "const"
+      },
+      {
+        "id": "C",
+        "text": "mutable"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The const qualifier marks a variable as read-only after initialization.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q08",
+    "question": "Which of the following literals represents an octal integer constant in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0x25"
+      },
+      {
+        "id": "B",
+        "text": "25u"
+      },
+      {
+        "id": "C",
+        "text": "025"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Integer literals starting with a leading 0 (like 025) are interpreted in base-8 (octal), while 0x indicates hexadecimal.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q09",
+    "question": "When a float value is implicitly converted to an int in an assignment statement, what happens to the fractional part?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Truncated toward zero"
+      },
+      {
+        "id": "B",
+        "text": "Rounded to nearest integer"
+      },
+      {
+        "id": "C",
+        "text": "Raises a runtime exception"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Implicit floating-to-integer conversion discards (truncates) the fractional part toward zero without rounding.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q10",
+    "question": "Which keyword in C++ allows a variable's type to be automatically deduced from its initializer expression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "typeof"
+      },
+      {
+        "id": "B",
+        "text": "var"
+      },
+      {
+        "id": "C",
+        "text": "let"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "Modern C++ uses the 'auto' keyword for automatic type deduction; typeof, var, and let are not standard C++ type-deduction keywords.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q11",
+    "question": "What is the output of the integer division expression -17 / 5 in modern C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "-4"
+      },
+      {
+        "id": "B",
+        "text": "-3"
+      },
+      {
+        "id": "C",
+        "text": "-2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In C99/C++11 and later, integer division truncates toward zero, so -17 / 5 evaluates to -3 (with remainder -2).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q12",
+    "question": "Which operator cannot be applied to floating-point (float or double) operands in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Division (/)"
+      },
+      {
+        "id": "B",
+        "text": "Unary minus (-)"
+      },
+      {
+        "id": "C",
+        "text": "Modulus (%)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The remainder/modulus operator (%) works strictly on integer types; applying it to float/double causes a compile-time error.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q13",
+    "question": "What is the final value of y after executing: int x = 5, y; y = ++x + x++; in standard C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Undefined behavior"
+      },
+      {
+        "id": "B",
+        "text": "12"
+      },
+      {
+        "id": "C",
+        "text": "11"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Modifying the same scalar variable x multiple times without an intervening sequence point results in undefined behavior.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q14",
+    "question": "How does short-circuit evaluation work for the logical expression (A && B) in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "B is skipped if A is true"
+      },
+      {
+        "id": "B",
+        "text": "B is skipped if A is false"
+      },
+      {
+        "id": "C",
+        "text": "Both A and B always evaluate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In logical AND (&&), if the left operand A evaluates to false, the overall result is guaranteed false, so B is not evaluated.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q15",
+    "question": "Which operator group has right-to-left associativity in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assignment operators (=, +=)"
+      },
+      {
+        "id": "B",
+        "text": "Unary prefix operators (!, ~)"
+      },
+      {
+        "id": "C",
+        "text": "Conditional ternary operator (?:)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three groups—unary prefix operators, conditional ternary (?:), and assignment operators—associate from right to left.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q16",
+    "question": "What is the result of the bitwise expression (12 ^ 10) where 12 is 1100 and 10 is 1010 in binary?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8"
+      },
+      {
+        "id": "B",
+        "text": "14"
+      },
+      {
+        "id": "C",
+        "text": "6"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "1100 XOR 1010 = 0110 in binary, which equals 6 in decimal.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q17",
+    "question": "What does the expression (n & (n - 1)) == 0 check for a positive integer n > 0?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Whether n is a power of two"
+      },
+      {
+        "id": "B",
+        "text": "Whether n is an even number"
+      },
+      {
+        "id": "C",
+        "text": "Whether n is a prime number"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A positive power of two has exactly one set bit; subtracting 1 flips all trailing zeros, making n & (n - 1) equal to 0.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q18",
+    "question": "What is the value of x after executing: int x = 10; x += x -= 4;",
+    "options": [
+      {
+        "id": "A",
+        "text": "6"
+      },
+      {
+        "id": "B",
+        "text": "12"
+      },
+      {
+        "id": "C",
+        "text": "16"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Compound assignment associates right-to-left: x -= 4 sets x = 6, and then x += 6 adds 6 to x, resulting in 12.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q19",
+    "question": "Which operator has the lowest precedence among all operators in C and C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assignment operator (=)"
+      },
+      {
+        "id": "B",
+        "text": "Logical OR operator (||)"
+      },
+      {
+        "id": "C",
+        "text": "Comma operator (,)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The comma operator (,) has the lowest precedence of all C/C++ operators and evaluates left-to-right, returning the rightmost operand.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q20",
+    "question": "What is the output of: int a = 1, b = 2, c; c = (a > b) ? a : b;",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since a > b (1 > 2) is false, the ternary conditional operator selects and returns the third operand b, which is 2.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q21",
+    "question": "What does the standard C library function printf() return upon successful execution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Number of arguments passed"
+      },
+      {
+        "id": "B",
+        "text": "Number of characters printed"
+      },
+      {
+        "id": "C",
+        "text": "Zero indicating success"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "printf() returns the total count of characters successfully written to stdout, or a negative value if an output error occurs.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q22",
+    "question": "What does the standard C library function scanf() return when it reads inputs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Total number of bytes read"
+      },
+      {
+        "id": "B",
+        "text": "Address of first variable"
+      },
+      {
+        "id": "C",
+        "text": "Count of items matched"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "scanf() returns the number of input items successfully matched and assigned, or EOF if end-of-file/error occurs before matching.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q23",
+    "question": "Why does cin >> str stop reading input when entering a multi-word sentence in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "cin treats whitespace as delimiter"
+      },
+      {
+        "id": "B",
+        "text": "cin buffer holds only one word"
+      },
+      {
+        "id": "C",
+        "text": "cin ignores newline characters"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The stream extraction operator (>>) uses any whitespace (space, tab, newline) as a delimiter; getline() is used for full lines.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q24",
+    "question": "Which standard stream object in C++ is unbuffered by default so error messages appear immediately?",
+    "options": [
+      {
+        "id": "A",
+        "text": "cout"
+      },
+      {
+        "id": "B",
+        "text": "cerr"
+      },
+      {
+        "id": "C",
+        "text": "clog"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "cerr is tied to standard error (stderr) and is unbuffered by default, whereas cout and clog are buffered.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q25",
+    "question": "Which format specifier in C printf() is used to print a memory address stored in a pointer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "%x"
+      },
+      {
+        "id": "B",
+        "text": "%u"
+      },
+      {
+        "id": "C",
+        "text": "%p"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "%p is the standard format specifier designed specifically to output pointer addresses in implementation-defined hexadecimal form.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q26",
+    "question": "What is the difference between '\\n' and std::endl when used with std::cout in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "endl also flushes output buffer"
+      },
+      {
+        "id": "B",
+        "text": "'\\n' is faster for frequent prints"
+      },
+      {
+        "id": "C",
+        "text": "Both insert a newline character"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements are true: both insert a newline, but std::endl additionally forces an immediate buffer flush, making '\\n' faster.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q27",
+    "question": "Which header file is required in C++ to use stream manipulators like setw() and setprecision()?",
+    "options": [
+      {
+        "id": "A",
+        "text": "<iomanip>"
+      },
+      {
+        "id": "B",
+        "text": "<iostream>"
+      },
+      {
+        "id": "C",
+        "text": "<fstream>"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Parameterized stream manipulators such as setw(), setprecision(), and setfill() are declared in the <iomanip> header.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q28",
+    "question": "Which C++ header file must be included to use the std::ifstream and std::ofstream file stream classes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "<iostream>"
+      },
+      {
+        "id": "B",
+        "text": "<iomanip>"
+      },
+      {
+        "id": "C",
+        "text": "<cstdio>"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "File stream classes (ifstream, ofstream, fstream) are defined in the <fstream> header, which is not listed among A, B, or C.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q29",
+    "question": "Which data types are valid for the controlling expression of a switch statement in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Integer types (int, char)"
+      },
+      {
+        "id": "B",
+        "text": "Enumeration types (enum)"
+      },
+      {
+        "id": "C",
+        "text": "Floating-point types (float)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Both integer types (int, char, short, long) and enum types are valid in switch expressions; floating-point and string types are invalid.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q30",
+    "question": "What happens when a matching case label in a switch block does not end with a break statement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compilation fails with error"
+      },
+      {
+        "id": "B",
+        "text": "Execution falls through next case"
+      },
+      {
+        "id": "C",
+        "text": "Control jumps to default block"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Without a break statement, execution sequentially 'falls through' into subsequent case statements until a break or closing brace is reached.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q31",
+    "question": "How many times is the body of a do-while loop guaranteed to execute if its condition is initially false?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero times"
+      },
+      {
+        "id": "B",
+        "text": "Infinitely"
+      },
+      {
+        "id": "C",
+        "text": "Once"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A do-while loop is an exit-controlled loop that checks its condition after executing the loop body, guaranteeing at least one execution.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q32",
+    "question": "What is the effect of executing a continue statement inside a for loop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skips to update expression"
+      },
+      {
+        "id": "B",
+        "text": "Terminates the loop immediately"
+      },
+      {
+        "id": "C",
+        "text": "Exits the enclosing function"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In a for loop, continue skips the remaining statements of the current iteration and jumps directly to the loop's update/increment step.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q33",
+    "question": "In nested if-else statements without braces, how is a 'dangling else' matched in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "With the outermost unmatched if"
+      },
+      {
+        "id": "B",
+        "text": "With the nearest preceding if"
+      },
+      {
+        "id": "C",
+        "text": "Causes an ambiguity syntax error"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By language rule, an else clause always binds to the nearest preceding unmatched if statement in the same block.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q34",
+    "question": "Which loop construct is header-less in terms of initialization and update, checking its condition before every iteration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "for loop"
+      },
+      {
+        "id": "B",
+        "text": "do-while loop"
+      },
+      {
+        "id": "C",
+        "text": "while loop"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The while loop is an entry-controlled loop containing only the test condition in its header, evaluated before each iteration.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q35",
+    "question": "Which loop statement in standard C and C++ executes its body until a specified termination condition becomes true (repeat-until syntax)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "repeat-until loop"
+      },
+      {
+        "id": "B",
+        "text": "foreach-in loop"
+      },
+      {
+        "id": "C",
+        "text": "loop-when block"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "Standard C and C++ provide only three loop constructs: for, while, and do-while; repeat-until belongs to Pascal, not C/C++.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q36",
+    "question": "How can control exit directly from the innermost loop of a deeply nested loop structure in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using a single break statement"
+      },
+      {
+        "id": "B",
+        "text": "Using a goto statement to label"
+      },
+      {
+        "id": "C",
+        "text": "Using a return statement"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A single break exits only one enclosing loop; to exit multiple nested loops at once, either goto (to an outer label) or return can be used.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q37",
+    "question": "What is the output of: int i = 0; while (i++ < 3) { printf(\"%d \", i); }",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 2 3"
+      },
+      {
+        "id": "B",
+        "text": "0 1 2"
+      },
+      {
+        "id": "C",
+        "text": "1 2 3 4"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "i++ checks 0<3 (prints 1), 1<3 (prints 2), 2<3 (prints 3), then 3<3 is false and loop ends; output is 1 2 3.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q38",
+    "question": "Which statement about the default label inside a switch statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It must appear at the very end"
+      },
+      {
+        "id": "B",
+        "text": "It is optional in a switch block"
+      },
+      {
+        "id": "C",
+        "text": "Only one default label is allowed"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Both B and C are true: the default label is optional, at most one default is allowed per switch, and it can be placed anywhere inside the switch.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q39",
+    "question": "How are multidimensional arrays stored in memory in C and C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Column-major order"
+      },
+      {
+        "id": "B",
+        "text": "Row-major order"
+      },
+      {
+        "id": "C",
+        "text": "Diagonal-major order"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "C and C++ store multidimensional arrays in contiguous memory in row-major order (elements of each row stored consecutively).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q40",
+    "question": "What happens when an array name is passed as an argument to a function in C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Entire array is copied by value"
+      },
+      {
+        "id": "B",
+        "text": "Array size is passed automatically"
+      },
+      {
+        "id": "C",
+        "text": "Array decays to pointer to first element"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "When passed to a function, an array decays into a pointer to its first element (&arr[0]), so sizeof(arr) inside the function gives pointer size.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q41",
+    "question": "What is the minimum character array size required to store the string literal \"BPSC\" in C?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 bytes"
+      },
+      {
+        "id": "B",
+        "text": "4 bytes"
+      },
+      {
+        "id": "C",
+        "text": "6 bytes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "C-style strings require 1 extra byte for the null terminator ('\\0'), so \"BPSC\" needs 4 + 1 = 5 bytes.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q42",
+    "question": "What is the difference between strlen(s) and sizeof(s) for char s[] = \"Hello\"; in C?",
+    "options": [
+      {
+        "id": "A",
+        "text": "strlen gives 6, sizeof gives 5"
+      },
+      {
+        "id": "B",
+        "text": "strlen gives 5, sizeof gives 6"
+      },
+      {
+        "id": "C",
+        "text": "Both return 5"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "strlen() counts characters up to excluding '\\0' (5), while sizeof() returns the total allocated array size including '\\0' (6).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q43",
+    "question": "What does the C library function strcmp(s1, s2) return when strings s1 and s2 are identical?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "-1"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "strcmp() compares two strings lexicographically and returns 0 when both strings are completely equal.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q44",
+    "question": "In C++, what is the key difference between call-by-value and call-by-reference parameter passing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Call-by-reference modifies caller variable"
+      },
+      {
+        "id": "B",
+        "text": "Call-by-value creates a local copy"
+      },
+      {
+        "id": "C",
+        "text": "Call-by-reference avoids copying large data"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements accurately distinguish call-by-value (copies argument) from call-by-reference (aliases original argument without copying).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q45",
+    "question": "Which statement is true regarding default arguments in C++ functions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They must be rightmost parameters"
+      },
+      {
+        "id": "B",
+        "text": "They can be specified in prototype"
+      },
+      {
+        "id": "C",
+        "text": "They cannot follow non-default ones"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three statements are rules of C++ default arguments: they must be assigned from right to left and are normally placed in the function declaration.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q46",
+    "question": "What differentiates function overloading in C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Number of parameters"
+      },
+      {
+        "id": "B",
+        "text": "Data types of parameters"
+      },
+      {
+        "id": "C",
+        "text": "Return type alone"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Overloaded functions in C++ can differ in the number, type, or sequence of parameters, but cannot differ solely by return type.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q47",
+    "question": "What happens if fewer initializers than the array size are provided in: int arr[5] = {10, 20};?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remaining elements become zero"
+      },
+      {
+        "id": "B",
+        "text": "Remaining elements hold garbage"
+      },
+      {
+        "id": "C",
+        "text": "Compiler throws size mismatch error"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In C/C++, partial array initialization automatically zero-initializes all remaining unspecified elements.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q48",
+    "question": "What is a 'dangling pointer' in C/C++ procedural programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A pointer initialized to nullptr"
+      },
+      {
+        "id": "B",
+        "text": "A pointer referencing freed memory"
+      },
+      {
+        "id": "C",
+        "text": "A pointer without a data type"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A dangling pointer points to a memory location that has already been deallocated (freed) or gone out of scope.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q49",
+    "question": "Why is strcpy() considered unsafe compared to strncpy() in C string handling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "strcpy skips null termination"
+      },
+      {
+        "id": "B",
+        "text": "strcpy fails on empty strings"
+      },
+      {
+        "id": "C",
+        "text": "strcpy does not check buffer bounds"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "strcpy() copies until it finds '\\0' without checking destination buffer capacity, risking buffer overflow vulnerabilities.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q50",
+    "question": "Which standard C library function is used to dynamically reallocate an already allocated heap memory block to a new size?",
+    "options": [
+      {
+        "id": "A",
+        "text": "malloc()"
+      },
+      {
+        "id": "B",
+        "text": "calloc()"
+      },
+      {
+        "id": "C",
+        "text": "free()"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "realloc() resizes a previously allocated heap block; malloc() and calloc() allocate new blocks, and free() deallocates memory.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q51",
+    "question": "In int main(int argc, char *argv[]), what does argv[0] typically hold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The name/path of the executable"
+      },
+      {
+        "id": "B",
+        "text": "The first user-supplied argument"
+      },
+      {
+        "id": "C",
+        "text": "The total count of arguments"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "argc stores the argument count (at least 1), and argv[0] holds the program's invocation name/path, while argv[argc] is NULL.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q52",
+    "question": "If a program is executed from terminal as: ./app input.txt output.txt, what is the value of argc?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "argc counts the program name itself plus all passed arguments: './app' (1), 'input.txt' (2), and 'output.txt' (3), so argc = 3.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q53",
+    "question": "What is the purpose of the file opening mode \"a\" in C fopen() (or ios::app in C++)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Truncates existing file to zero"
+      },
+      {
+        "id": "B",
+        "text": "Opens file strictly for reading"
+      },
+      {
+        "id": "C",
+        "text": "Appends data at the end of file"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Append mode preserves existing file contents and writes all new output at the end of the file (creating the file if it does not exist).",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q54",
+    "question": "What does fopen(\"data.txt\", \"r\") return if \"data.txt\" does not exist on disk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Returns NULL pointer"
+      },
+      {
+        "id": "B",
+        "text": "Creates a new empty file"
+      },
+      {
+        "id": "C",
+        "text": "Terminates program immediately"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Opening a non-existent file in read mode (\"r\") fails and returns NULL without creating a new file.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q55",
+    "question": "Which function in C file handling moves the file position indicator to a specified byte offset?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ftell()"
+      },
+      {
+        "id": "B",
+        "text": "fseek()"
+      },
+      {
+        "id": "C",
+        "text": "rewind()"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "fseek(fp, offset, origin) repositions the file pointer to a specific offset; ftell() returns current position, and rewind() resets to start.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q56",
+    "question": "Which C++ file stream class supports simultaneous input (reading) and output (writing) operations on a file?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ifstream"
+      },
+      {
+        "id": "B",
+        "text": "ofstream"
+      },
+      {
+        "id": "C",
+        "text": "fstream"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ifstream is for input only, ofstream is for output only, and fstream inherits from both to support simultaneous read and write.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q57",
+    "question": "How does a binary file differ from a text file in file handling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary files avoid newline translation"
+      },
+      {
+        "id": "B",
+        "text": "Binary files store raw memory bytes"
+      },
+      {
+        "id": "C",
+        "text": "Binary files are more compact for numbers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three are true: binary mode stores exact bit representations without character encoding or OS-specific newline (\\n to \\r\\n) translations.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q58",
+    "question": "In C++ exception handling, which block catches any type of exception thrown if no specific catch block matches?",
+    "options": [
+      {
+        "id": "A",
+        "text": "catch(...)"
+      },
+      {
+        "id": "B",
+        "text": "catch(void)"
+      },
+      {
+        "id": "C",
+        "text": "catch(default)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The ellipsis catch handler catch(...) acts as a catch-all block in C++ that intercepts exceptions of any data type.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q59",
+    "question": "What happens in C++ if an exception is thrown inside a try block and no matching catch handler is found anywhere in the call stack?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exception is silently ignored"
+      },
+      {
+        "id": "B",
+        "text": "std::terminate() aborts program"
+      },
+      {
+        "id": "C",
+        "text": "Program restarts from main()"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If an exception remains uncaught, the C++ runtime invokes std::terminate(), which by default calls abort() to end the program.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  },
+  {
+    "id": "M01_C03_Q60",
+    "question": "Which header file in C defines the global integer variable errno and standard error codes for system/library calls?",
+    "options": [
+      {
+        "id": "A",
+        "text": "<assert.h>"
+      },
+      {
+        "id": "B",
+        "text": "<signal.h>"
+      },
+      {
+        "id": "C",
+        "text": "<errno.h>"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The <errno.h> header declares the global error indicator errno along with standard error macros like EDOM and ERANGE.",
+    "source": "BPSC TRE 4.0 Computer Science (PGT)"
+  }
+]

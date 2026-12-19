@@ -1,0 +1,1887 @@
+[
+  {
+    "id": "M08_C02_Q01",
+    "question": "How does a 'Process' differ from a 'Program' in an Operating System?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A program runs inside CPU registers; a process sits permanently on optical media"
+      },
+      {
+        "id": "B",
+        "text": "A program is a passive executable file on disk; a process is an active running instance"
+      },
+      {
+        "id": "C",
+        "text": "A program owns open network sockets; a process consists solely of uncompiled text"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A program is passive code stored on disk, whereas a process is an active execution entity with a Program Counter, stack, heap, and OS resources.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q02",
+    "question": "What are the five standard states in a classic 'Process State Transition Diagram'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "New, Ready, Running, Waiting (Blocked), and Terminated"
+      },
+      {
+        "id": "B",
+        "text": "Created, Compiled, Linked, Loaded, and Swapped"
+      },
+      {
+        "id": "C",
+        "text": "Active, Partially Committed, Committed, Failed, and Aborted"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A process is created in New, waits for CPU in Ready, executes in Running, blocks on I/O in Waiting, and finishes in Terminated.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q03",
+    "question": "Which process state transition is IMPOSSIBLE in a standard Operating System?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Waiting (Blocked) directly to Running without passing through Ready"
+      },
+      {
+        "id": "B",
+        "text": "Running to Waiting when requesting a synchronous disk read"
+      },
+      {
+        "id": "C",
+        "text": "Running to Ready when a preemptive timer slice expires"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When an I/O event completes, a Waiting process always enters the Ready queue first rather than jumping directly onto the CPU.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q04",
+    "question": "Which information fields are stored inside a 'Process Control Block (PCB)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Process state, Program Counter, and CPU registers"
+      },
+      {
+        "id": "B",
+        "text": "CPU scheduling priority and memory-management page/base tables"
+      },
+      {
+        "id": "C",
+        "text": "Accounting limits and lists of open file descriptors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three groups—state/PC/registers, scheduling/memory info, and accounting/open files—are stored inside the PCB.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q05",
+    "question": "How do Long-Term (Job), Medium-Term, and Short-Term (CPU) Schedulers differ in their functions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medium-term compiles source code; Short-term formats secondary hard disk partitions"
+      },
+      {
+        "id": "B",
+        "text": "Long-term dispatches CPU every millisecond; Short-term admits jobs from disk once per hour"
+      },
+      {
+        "id": "C",
+        "text": "Long-term admits jobs to Ready queue; Medium-term swaps processes; Short-term dispatches CPU"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Long-term controls degree of multiprogramming, Medium-term performs swapping (suspend/resume), and Short-term selects the next Ready process for the CPU.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q06",
+    "question": "What happens during a 'Context Switch' between two processes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Saves the old process's CPU state into its PCB and loads the new process's state from its PCB"
+      },
+      {
+        "id": "B",
+        "text": "Formats the user's heap segment and recompiles the binary executable from source"
+      },
+      {
+        "id": "C",
+        "text": "Transfers all open network sockets permanently to the BIOS firmware chip"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Context switching saves registers/PC of the preempted process into its PCB and restores the next process's PCB context (pure overhead).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q07",
+    "question": "In Unix/Linux process hierarchy, what are a 'Zombie Process' and an 'Orphan Process' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both Zombie and Orphan are hardware interrupts trapped inside kernel BIOS memory"
+      },
+      {
+        "id": "B",
+        "text": "Zombie has terminated but awaits parent `wait()`; Orphan is still running after its parent terminated"
+      },
+      {
+        "id": "C",
+        "text": "Zombie is still running without a parent; Orphan has terminated and awaits `fork()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Zombie remains in the process table until its parent reads its exit status via `wait()`, whereas an Orphan is adopted by `init`/`systemd` (PID 1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q08",
+    "question": "If a program executes `fork()` three times sequentially (`fork(); fork(); fork();`), how many total processes (including the original parent) exist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 processes"
+      },
+      {
+        "id": "B",
+        "text": "6 processes"
+      },
+      {
+        "id": "C",
+        "text": "3 processes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Each `fork()` doubles the number of active processes: 2^3 = 8 total processes (7 newly created children plus 1 original parent).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q09",
+    "question": "Which resources do 'Threads' belonging to the same process SHARE, and which resources are PRIVATE to each thread?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Share stack, registers, and Program Counter; each thread has its own private code and heap"
+      },
+      {
+        "id": "B",
+        "text": "Share code, data, heap, and open files; each thread has its own PC, registers, and stack"
+      },
+      {
+        "id": "C",
+        "text": "Share CPU registers only; each thread has an isolated virtual address space and file table"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Threads within a process share address space (code, data, heap) and OS files, while maintaining private Thread ID, PC, registers, and execution stack.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q10",
+    "question": "What is the primary advantage of switching between two threads of the same process compared to switching between two separate processes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates the need to save or restore the Program Counter and stack pointer"
+      },
+      {
+        "id": "B",
+        "text": "Avoids changing memory address spaces and flushing TLB/cache mappings"
+      },
+      {
+        "id": "C",
+        "text": "Allows threads to bypass all kernel security checks on external disk drives"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because sibling threads share the same virtual page tables, thread switching avoids expensive address-space/TLB flushes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q11",
+    "question": "How do 'User-Level Threads (ULTs)' and 'Kernel-Level Threads (KLTs)' differ when one thread makes a blocking system call?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In pure ULTs, blocking one thread blocks the entire process; in KLTs, other threads keep running"
+      },
+      {
+        "id": "B",
+        "text": "ULTs require hardware traps for creation; KLTs require zero kernel memory structures"
+      },
+      {
+        "id": "C",
+        "text": "In pure ULTs, other threads run across multiple CPU cores; in KLTs, all threads freeze"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The kernel is unaware of pure User-Level Threads (Many-to-One), so a blocking call suspends the whole process, whereas KLTs are scheduled independently.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q12",
+    "question": "Which multithreading model maps each user-level thread to a dedicated kernel thread, allowing true multicore parallelism (used in Linux and Windows)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Many-to-One Model"
+      },
+      {
+        "id": "B",
+        "text": "One-to-One Model"
+      },
+      {
+        "id": "C",
+        "text": "One-to-Many Model"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The One-to-One model maps every user thread to a separate kernel thread, enabling true multicore concurrency and non-blocking I/O.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q13",
+    "question": "What are the three primary 'Thread Libraries' widely used in modern operating systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ODBC, JDBC, and ADO.NET"
+      },
+      {
+        "id": "B",
+        "text": "POSIX Pthreads, Windows Threads, and Java Threads"
+      },
+      {
+        "id": "C",
+        "text": "DirectX, OpenGL, and Vulkan"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "POSIX Pthreads (user or kernel level on Unix/Linux), Win32/Windows Threads (kernel level), and Java Threads (JVM-managed) are the three standard thread libraries.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q14",
+    "question": "What is 'Thread-Local Storage (TLS)' in multithreaded programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A hardware cache dedicated exclusively to storing operating system kernel code"
+      },
+      {
+        "id": "B",
+        "text": "A mechanism giving each thread its own private copy of static/global-like data"
+      },
+      {
+        "id": "C",
+        "text": "A shared heap buffer accessible without synchronization locks by all threads"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "TLS allows threads to maintain per-thread persistent state without colliding with sibling threads.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q15",
+    "question": "How do 'Asynchronous Cancellation' and 'Deferred Cancellation' differ when terminating a target thread?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Asynchronous waits until system shutdown; Deferred kills the entire OS kernel instantly"
+      },
+      {
+        "id": "B",
+        "text": "Asynchronous terminates immediately; Deferred lets the target check cancellation points safely"
+      },
+      {
+        "id": "C",
+        "text": "Asynchronous works only in Java; Deferred works only in single-threaded MS-DOS"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Deferred cancellation allows a thread to reach a safe cancellation point so it can release locks and resources cleanly before exiting.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q16",
+    "question": "What is a 'Thread Pool' and why do web servers use it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pre-created worker threads awaiting tasks, bounding thread count and avoiding creation overhead"
+      },
+      {
+        "id": "B",
+        "text": "A single-threaded queue that rejects all concurrent client network connections"
+      },
+      {
+        "id": "C",
+        "text": "A dynamic array storing retired PCB structures on secondary magnetic tape"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Thread pools reuse existing threads to eliminate repeated creation/destruction latency and prevent resource exhaustion under heavy load.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q17",
+    "question": "How do 'Non-Preemptive' and 'Preemptive' CPU scheduling algorithms differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Non-preemptive requires multi-core CPUs; Preemptive runs only on batch card readers"
+      },
+      {
+        "id": "B",
+        "text": "Non-preemptive switches processes every 1 ms; Preemptive never switches until shutdown"
+      },
+      {
+        "id": "C",
+        "text": "Non-preemptive holds CPU until termination/I/O wait; Preemptive can interrupt running processes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In non-preemptive scheduling, a running process keeps the CPU voluntarily until it finishes or blocks; in preemptive scheduling, the OS can forcibly reclaim the CPU.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q18",
+    "question": "What are the standard definitions of 'Turnaround Time', 'Waiting Time', and 'Response Time' in CPU scheduling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Turnaround = First Run - Arrival; Waiting = Arrival - Completion; Response = Burst - Waiting"
+      },
+      {
+        "id": "B",
+        "text": "Turnaround = Burst - Arrival; Waiting = Completion + Burst; Response = Completion - Burst"
+      },
+      {
+        "id": "C",
+        "text": "Turnaround = Completion - Arrival; Waiting = Turnaround - Burst; Response = First Run - Arrival"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Turnaround time is total time in system (CT - AT), Waiting time is time spent in Ready queue (TAT - BT), and Response time is delay until first CPU execution.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q19",
+    "question": "Which scheduling metrics should a CPU scheduler aim to MAXIMIZE versus MINIMIZE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maximize waiting and turnaround times; Minimize CPU utilization and throughput"
+      },
+      {
+        "id": "B",
+        "text": "Maximize context switch count; Minimize system throughput and fairness"
+      },
+      {
+        "id": "C",
+        "text": "Maximize CPU utilization and throughput; Minimize turnaround, waiting, and response times"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An effective scheduler maximizes CPU utilization and throughput while minimizing turnaround, waiting, and response times.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q20",
+    "question": "What is the 'Convoy Effect' in First-Come, First-Served (FCFS) CPU scheduling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Short I/O-bound processes wait behind one long CPU-bound process, lowering utilization"
+      },
+      {
+        "id": "B",
+        "text": "All processes execute simultaneously in parallel on a single arithmetic logic unit"
+      },
+      {
+        "id": "C",
+        "text": "Long CPU-bound processes starve indefinitely because short jobs arrive continuously"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In non-preemptive FCFS, one CPU-heavy process holds the processor while many quick I/O-bound processes sit idle behind it.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q21",
+    "question": "Which CPU scheduling algorithm is mathematically provably optimal for achieving the minimum average waiting time for a given set of processes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shortest Job First (SJF) / Shortest Remaining Time First (SRTF)"
+      },
+      {
+        "id": "B",
+        "text": "Round Robin (RR) with time quantum q = 1 ms"
+      },
+      {
+        "id": "C",
+        "text": "First-Come, First-Served (FCFS)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Moving a short job ahead of a long job decreases the waiting time of the short job more than it increases the long job's wait, making SJF/SRTF optimal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q22",
+    "question": "What is the main practical difficulty in implementing exact 'Shortest Job First (SJF)' scheduling in a real OS?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SJF requires at least 16 physical processor cores to sort the ready queue"
+      },
+      {
+        "id": "B",
+        "text": "Exact length of the next CPU burst cannot be known in advance and must be predicted"
+      },
+      {
+        "id": "C",
+        "text": "SJF violates mutual exclusion whenever two processes have equal arrival times"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Future CPU burst lengths are unknown, so OSs approximate them using exponential averaging of past bursts: tau_{n+1} = alpha * t_n + (1 - alpha) * tau_n.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q23",
+    "question": "What is 'Shortest Remaining Time First (SRTF)' scheduling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The non-preemptive version of Round Robin scheduling"
+      },
+      {
+        "id": "B",
+        "text": "The preemptive version of Shortest Job First (SJF)"
+      },
+      {
+        "id": "C",
+        "text": "A disk head scheduling algorithm that sweeps outward to the last cylinder"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "SRTF preempts the currently running process whenever a newly arriving process has a shorter remaining CPU burst than the running process's remaining time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q24",
+    "question": "What is 'Starvation (Indefinite Blocking)' in Priority or SJF/SRTF scheduling, and how does 'Aging' solve it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High-priority processes crash the kernel; Aging deletes old processes after 10 seconds"
+      },
+      {
+        "id": "B",
+        "text": "Low-priority/long processes wait indefinitely; Aging gradually increases priority over time"
+      },
+      {
+        "id": "C",
+        "text": "CPU stays idle forever; Aging forces random disk reads to wake the processor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Aging prevents starvation by incrementally raising the priority of processes that wait in the Ready queue for extended periods.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q25",
+    "question": "How does 'Round Robin (RR)' scheduling behave when the time quantum `q` becomes extremely large versus extremely small?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both very large and very small `q` guarantee zero waiting time for all processes"
+      },
+      {
+        "id": "B",
+        "text": "Very large `q` causes infinite context switches; very small `q` degenerates into SJF"
+      },
+      {
+        "id": "C",
+        "text": "Very large `q` degenerates into FCFS; very small `q` causes excessive context-switch overhead"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "If `q` exceeds the longest CPU burst, RR behaves like FCFS; if `q` is tiny, the CPU spends most of its time context switching.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q26",
+    "question": "Three processes P1, P2, P3 arrive at time 0 with CPU bursts 24, 3, and 3 ms respectively. What is the average waiting time under FCFS (order P1, P2, P3) versus SJF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 ms under FCFS and 10 ms under SJF"
+      },
+      {
+        "id": "B",
+        "text": "17 ms under FCFS and 3 ms under SJF"
+      },
+      {
+        "id": "C",
+        "text": "3 ms under FCFS and 17 ms under SJF"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "FCFS waiting times: P1=0, P2=24, P3=27 -> avg = 51/3 = 17 ms. SJF (order P2, P3, P1): P2=0, P3=3, P1=6 -> avg = 9/3 = 3 ms.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q27",
+    "question": "How do 'Multilevel Queue (MLQ)' and 'Multilevel Feedback Queue (MLFQ)' scheduling differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MLQ runs only on real-time microcontrollers; MLFQ runs only on single-user MS-DOS"
+      },
+      {
+        "id": "B",
+        "text": "MLQ permanently assigns processes to fixed queues; MLFQ allows processes to move between queues"
+      },
+      {
+        "id": "C",
+        "text": "MLQ moves processes dynamically across queues; MLFQ forbids priority levels completely"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MLFQ dynamically promotes/demotes processes based on CPU burst behavior (rewarding I/O-bound jobs and preventing starvation via aging).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q28",
+    "question": "Which CPU scheduling algorithms are inherently 'Preemptive'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Round Robin (RR) and Shortest Remaining Time First (SRTF)"
+      },
+      {
+        "id": "B",
+        "text": "Multilevel Feedback Queue (MLFQ) and Preemptive Priority"
+      },
+      {
+        "id": "C",
+        "text": "First-Come, First-Served (FCFS) and Non-Preemptive SJF"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Round Robin, SRTF, MLFQ, and Preemptive Priority are preemptive scheduling algorithms (whereas FCFS and standard SJF are non-preemptive).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q29",
+    "question": "What is 'Processor Affinity (Soft vs Hard Affinity)' in multiprocessor scheduling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tendency or binding of a process to keep running on the same CPU core to preserve warm cache state"
+      },
+      {
+        "id": "B",
+        "text": "Automatic migration of processes to the slowest core to save battery voltage"
+      },
+      {
+        "id": "C",
+        "text": "Equal division of main memory capacity across all installed PCIe graphics cards"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Keeping a process on the same processor avoids invalidating and repopulating its L1/L2 cache lines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q30",
+    "question": "What are 'Rate-Monotonic Scheduling (RMS)' and 'Earliest-Deadline-First (EDF)' in Real-Time CPU scheduling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RMS is non-preemptive batch scheduling; EDF is disk cylinder seek optimization"
+      },
+      {
+        "id": "B",
+        "text": "RMS assigns static priorities inversely to period; EDF assigns dynamic priorities by closest deadline"
+      },
+      {
+        "id": "C",
+        "text": "RMS sorts jobs by alphabetical filename; EDF executes jobs in reverse arrival order"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "RMS is an optimal static-priority real-time scheduler (shorter period = higher priority), while EDF is an optimal dynamic-priority scheduler achieving up to 100% CPU utilization.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q31",
+    "question": "What is a 'Race Condition' in concurrent programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When a single-threaded loop runs faster than the monitor's vertical refresh rate"
+      },
+      {
+        "id": "B",
+        "text": "When multiple processes access shared data concurrently and the final outcome depends on execution order"
+      },
+      {
+        "id": "C",
+        "text": "When two CPU cores compete to execute BIOS POST routines during cold boot"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A race condition occurs when unsynchronized concurrent read/write operations on shared state produce nondeterministic, corrupted results.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q32",
+    "question": "What are the three mandatory requirements that any valid solution to the 'Critical Section Problem' must satisfy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atomicity, Consistency, and Durability"
+      },
+      {
+        "id": "B",
+        "text": "Mutual Exclusion, Progress, and Bounded Waiting"
+      },
+      {
+        "id": "C",
+        "text": "Initialization, Maintenance, and Termination"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A valid critical-section solution requires Mutual Exclusion (at most one process inside), Progress (no deadlock when CS is free), and Bounded Waiting (no starvation).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q33",
+    "question": "What is 'Peterson's Solution' to the Critical Section Problem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A classic software-based two-process synchronization algorithm using shared `flag[2]` and `turn` variables"
+      },
+      {
+        "id": "B",
+        "text": "A hardware memory controller that locks the system bus during DMA transfers"
+      },
+      {
+        "id": "C",
+        "text": "A relational database algorithm for eliminating transitive functional dependencies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Peterson's algorithm guarantees Mutual Exclusion, Progress, and Bounded Waiting for two processes in software (assuming atomic loads/stores).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q34",
+    "question": "Which atomic hardware instructions are used by OS kernels to build locks and semaphores on multiprocessors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`test_and_set()` and `compare_and_swap()` (CAS)"
+      },
+      {
+        "id": "B",
+        "text": "`malloc()` and `free()`"
+      },
+      {
+        "id": "C",
+        "text": "`fork()` and `exec()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hardware-atomic `test_and_set` and `compare_and_swap` execute uninterruptibly in a single memory cycle even across multiple CPU cores.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q35",
+    "question": "What are the two atomic operations defined on a 'Semaphore' `S` (introduced by Edsger Dijkstra)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`wait(S)` (or `P()`) which decrements S, and `signal(S)` (or `V()`) which increments S"
+      },
+      {
+        "id": "B",
+        "text": "`push(S)` which adds to a stack, and `pop(S)` which removes from a stack"
+      },
+      {
+        "id": "C",
+        "text": "`open(S)` which creates a file, and `close(S)` which deletes the file"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`P` (proberen/test -> `wait`) decrements S and blocks if S <= 0; `V` (verhogen/increment -> `signal`) increments S and wakes a waiting process.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q36",
+    "question": "How do a 'Binary Semaphore (Mutex)' and a 'Counting Semaphore' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary semaphore causes deadlocks always; Counting semaphore prevents all race conditions automatically"
+      },
+      {
+        "id": "B",
+        "text": "Binary semaphore works only on 2-core CPUs; Counting semaphore works only on 64-core CPUs"
+      },
+      {
+        "id": "C",
+        "text": "Binary semaphore takes values 0 or 1 (mutual exclusion); Counting semaphore ranges over unrestricted integers (resource pool)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A binary semaphore (0/1) enforces mutual exclusion like a mutex, whereas a counting semaphore initialized to N controls access to N identical resource instances.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q37",
+    "question": "A Counting Semaphore `S` is initialized to `10`. After `6 P (wait)` operations and `4 V (signal)` operations complete, what is the final value of `S`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12"
+      },
+      {
+        "id": "B",
+        "text": "8"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each `P` decrements S by 1 and each `V` increments S by 1: 10 - 6 + 4 = 8.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q38",
+    "question": "What is 'Busy Waiting (Spinlock)' in synchronization, and when is a Spinlock actually advantageous?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Process sleeps on a disk queue for hours; advantageous on single-core batch mainframes"
+      },
+      {
+        "id": "B",
+        "text": "Process loops continuously checking a lock; advantageous on multicore systems when lock hold times are very short"
+      },
+      {
+        "id": "C",
+        "text": "Process terminates immediately on lock contention; advantageous when memory is full"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Spinlocks waste CPU cycles if held long or on single-core CPUs, but on multicore systems they avoid two expensive context switches when locks are held briefly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q39",
+    "question": "What is 'Priority Inversion' in real-time synchronization, and how does 'Priority Inheritance' fix it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High-priority task waits on a lock held by a low-priority task preempted by a medium task; low task temporarily inherits high priority"
+      },
+      {
+        "id": "B",
+        "text": "Low-priority task deletes the kernel scheduler; high-priority task converts into a background daemon"
+      },
+      {
+        "id": "C",
+        "text": "All tasks run at priority zero until the hardware timer overflows"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Priority inheritance temporarily boosts the lock-holding low-priority process to the waiting high-priority process's level so it finishes quickly and releases the lock.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q40",
+    "question": "What is a 'Monitor' in high-level concurrent programming (such as Java `synchronized` methods)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An abstract synchronization construct encapsulating shared data and procedures where only one thread executes inside at a time"
+      },
+      {
+        "id": "B",
+        "text": "An unbuffered network socket that drops packets during congestion"
+      },
+      {
+        "id": "C",
+        "text": "A hardware CRT display adapter connected via an HDMI cable"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Monitors provide compiler-enforced mutual exclusion automatically alongside Condition Variables (`wait()` and `signal()`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q41",
+    "question": "In the classic 'Bounded-Buffer (Producer-Consumer) Problem' solved with semaphores, what roles do `mutex`, `empty`, and `full` play?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`mutex` (init 1) protects buffer access; `empty` (init N) counts free slots; `full` (init 0) counts filled items"
+      },
+      {
+        "id": "B",
+        "text": "`mutex` (init 0) blocks all consumers; `empty` (init 1) deletes buffer items; `full` (init N) halts CPU"
+      },
+      {
+        "id": "C",
+        "text": "`mutex` (init N) counts free slots; `empty` (init 0) protects buffer access; `full` (init 1) counts producers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`empty` blocks producers when the buffer is full (0 empty slots), `full` blocks consumers when empty (0 full slots), and `mutex` ensures mutual exclusion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q42",
+    "question": "What are the two fundamental models of 'Inter-Process Communication (IPC)' in Operating Systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shared Memory and Message Passing"
+      },
+      {
+        "id": "B",
+        "text": "Bubble Sorting and Binary Searching"
+      },
+      {
+        "id": "C",
+        "text": "Static Linking and Dynamic Loading"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Processes communicate either by reading/writing a shared region of memory (fast after setup) or exchanging messages via kernel primitives (`send`/`receive`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q43",
+    "question": "How do 'Shared Memory IPC' and 'Message Passing IPC' compare in speed and kernel involvement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both Shared memory and Message passing work only between processes on separate continents"
+      },
+      {
+        "id": "B",
+        "text": "Message passing is faster (zero system calls); Shared memory requires a kernel trap on every byte read"
+      },
+      {
+        "id": "C",
+        "text": "Shared memory is faster (kernel needed only to establish region); Message passing invokes system calls per message"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Once shared pages are mapped, processes communicate at memory speed without kernel intervention, whereas message passing copies data via kernel calls.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q44",
+    "question": "How do 'Ordinary (Anonymous) Pipes' and 'Named Pipes (FIFOs)' differ in Unix/Linux IPC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ordinary pipes require a parent-child relationship; Named pipes persist in the file system for unrelated processes"
+      },
+      {
+        "id": "B",
+        "text": "Ordinary pipes work over the Internet; Named pipes work only inside CPU L1 cache"
+      },
+      {
+        "id": "C",
+        "text": "Ordinary pipes are bidirectional full-duplex; Named pipes can only transfer audio streams"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Anonymous pipes (`pipe()`) are unidirectional and restricted to related processes, whereas FIFOs (`mkfifo`) have a filesystem path usable by any process.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q45",
+    "question": "Which IPC mechanisms allow communication between processes running on DIFFERENT machines over a network?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sockets and Remote Procedure Calls (RPC)"
+      },
+      {
+        "id": "B",
+        "text": "Anonymous Pipes and CPU Registers"
+      },
+      {
+        "id": "C",
+        "text": "Local Stack Frames and BIOS Interrupt Vectors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Sockets (IP + Port endpoints) and RPC enable inter-process communication across networked hosts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q46",
+    "question": "What is a 'Deadlock' in a multiprogramming Operating System?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A permanent state where a set of blocked processes each holds a resource and waits for another held within the set"
+      },
+      {
+        "id": "B",
+        "text": "A high-speed parallel state where all CPU cores execute at 100% utilization"
+      },
+      {
+        "id": "C",
+        "text": "A temporary delay where one process waits 5 milliseconds for a fast NVMe disk read"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In a deadlock, every process in a cycle is waiting for an event/resource that can only be released by another blocked process in that same cycle.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q47",
+    "question": "What are the four 'Coffman Conditions' that must hold SIMULTANEOUSLY for a deadlock to occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atomicity, Consistency, Isolation, and Durability"
+      },
+      {
+        "id": "B",
+        "text": "Input, Output, Definiteness, and Finiteness"
+      },
+      {
+        "id": "C",
+        "text": "Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "All four Coffman conditions—Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait—are necessary for a deadlock.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q48",
+    "question": "In a 'Resource-Allocation Graph (RAG)', what do a directed edge `P_i -> R_j` (Request Edge) and `R_j -> P_i` (Assignment Edge) represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`P_i -> R_j` means P_i has released R_j; `R_j -> P_i` means R_j has deleted P_i"
+      },
+      {
+        "id": "B",
+        "text": "`P_i -> R_j` means P_i is a child of R_j; `R_j -> P_i` means R_j is a parent of P_i"
+      },
+      {
+        "id": "C",
+        "text": "`P_i -> R_j` means process P_i is waiting for resource R_j; `R_j -> P_i` means R_j is allocated to P_i"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An edge from process to resource indicates a pending request; an edge from resource instance to process indicates active allocation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q49",
+    "question": "What is the exact relationship between cycles in a 'Resource-Allocation Graph (RAG)' and Deadlock?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A Resource-Allocation Graph with zero cycles always indicates a guaranteed deadlock"
+      },
+      {
+        "id": "B",
+        "text": "Every cycle in any Resource-Allocation Graph always guarantees a deadlock without exception"
+      },
+      {
+        "id": "C",
+        "text": "No cycle means NO deadlock; a cycle with single-instance resources guarantees deadlock; a cycle with multi-instance resources means deadlock is possible"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A cycle is a necessary condition for deadlock, and a sufficient condition ONLY when every resource type in the cycle has a single instance.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q50",
+    "question": "What are the four general strategies an Operating System can use to handle Deadlocks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevention, Avoidance, Detection & Recovery, and Ignorance (Ostrich Algorithm)"
+      },
+      {
+        "id": "B",
+        "text": "Compilation, Linking, Loading, and Swapping"
+      },
+      {
+        "id": "C",
+        "text": "Encryption, Compression, Hashing, and Indexing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "OSs handle deadlocks via Prevention (breaking a Coffman condition), Avoidance (Banker's algorithm), Detection & Recovery, or Ignoring them (used by Linux/Windows).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q51",
+    "question": "What is the 'Ostrich Algorithm' in Deadlock handling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rolling back every transaction automatically every 10 milliseconds"
+      },
+      {
+        "id": "B",
+        "text": "Sorting all resource IDs alphabetically before acquiring any semaphore lock"
+      },
+      {
+        "id": "C",
+        "text": "Ignoring rare deadlocks completely on the assumption that prevention/detection overhead exceeds occasional reboot cost"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Most general-purpose OSs (Linux, Windows, macOS) use the Ostrich approach because deadlocks are rare and continuous avoidance overhead is costly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q52",
+    "question": "How does 'Deadlock Prevention' guarantee that deadlocks can never occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uses dynamic Banker's safety checks before every resource allocation request"
+      },
+      {
+        "id": "B",
+        "text": "Periodically kills the oldest running user process every sixty seconds"
+      },
+      {
+        "id": "C",
+        "text": "Structurally negates at least one of the four necessary Coffman conditions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By ensuring at least one Coffman condition (e.g., Circular Wait) can never hold, deadlock becomes structurally impossible.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q53",
+    "question": "Which Coffman condition is most practically broken in real-world systems for 'Deadlock Prevention', and how?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No Preemption, by forcibly ripping printers away mid-page from running jobs"
+      },
+      {
+        "id": "B",
+        "text": "Mutual Exclusion, by allowing multiple processes to write to a physical printer simultaneously"
+      },
+      {
+        "id": "C",
+        "text": "Circular Wait, by imposing a strict total ordering on all resource types and requiring increasing acquisition order"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Assigning unique integer ranks `F(R_i)` to resources and requiring requests in strictly increasing order prevents any circular wait cycle.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q54",
+    "question": "How can the 'Hold and Wait' Coffman condition be prevented?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allow every process to hold unlimited resources while waiting indefinitely for new ones"
+      },
+      {
+        "id": "B",
+        "text": "Require a process to request and receive all needed resources before execution (or release all held resources before requesting new ones)"
+      },
+      {
+        "id": "C",
+        "text": "Run all processes inside a single shared user-level thread stack"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "All-or-nothing upfront allocation (or releasing all current locks before acquiring more) prevents Hold and Wait, though it lowers resource utilization.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q55",
+    "question": "What advance information does 'Deadlock Avoidance' require from every process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The physical MAC address of the client's Ethernet network interface card"
+      },
+      {
+        "id": "B",
+        "text": "The maximum number of resources of each type that the process may ever request"
+      },
+      {
+        "id": "C",
+        "text": "The exact source code line numbers where `printf()` statements appear"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Deadlock avoidance requires a priori knowledge of maximum resource claims so the OS can test whether granting a request leaves a Safe State.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q56",
+    "question": "What is the exact relationship between a 'Safe State', an 'Unsafe State', and a 'Deadlocked State'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No Safe state is deadlocked; all Deadlocked states are Unsafe, but an Unsafe state is NOT necessarily deadlocked"
+      },
+      {
+        "id": "B",
+        "text": "A Safe state can still enter deadlock even when no processes exceed their maximum claim"
+      },
+      {
+        "id": "C",
+        "text": "Every Unsafe state is immediately deadlocked without exception"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An unsafe state merely lacks a guaranteed safe execution sequence (it *may* lead to deadlock if processes request their full maximum claims).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q57",
+    "question": "Who developed the 'Banker's Algorithm' for Deadlock Avoidance in multiple-instance resource systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Donald E. Knuth"
+      },
+      {
+        "id": "B",
+        "text": "Edsger W. Dijkstra"
+      },
+      {
+        "id": "C",
+        "text": "Alan M. Turing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Edsger Dijkstra designed the Banker's Algorithm (modeling a banker lending cash safely) to test resource allocation safety.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q58",
+    "question": "In the Banker's Algorithm, how is the `Need` matrix computed from the `Max` and `Allocation` matrices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Need[i][j] = Allocation[i][j] - Available[j]"
+      },
+      {
+        "id": "B",
+        "text": "Need[i][j] = Max[i][j] + Allocation[i][j]"
+      },
+      {
+        "id": "C",
+        "text": "Need[i][j] = Max[i][j] - Allocation[i][j]"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`Need` represents the remaining resources process `i` may still request to complete its task: `Max - Allocation`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q59",
+    "question": "What is the time complexity of the Safety Algorithm in Banker's Algorithm for `n` processes and `m` resource types?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(m * n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(m * n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Finding an unfinished process whose `Need <= Work` (comparing `m` vector elements) across up to `n` rounds takes O(m * n^2) operations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q60",
+    "question": "Consider 3 processes sharing 10 identical tape drives, where each process has a maximum requirement of 4 drives. Is the system guaranteed to be deadlock-free?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No, because 10 is an even number of resource instances"
+      },
+      {
+        "id": "B",
+        "text": "Yes, because minimum drives needed to prevent deadlock is 3 * (4 - 1) + 1 = 10"
+      },
+      {
+        "id": "C",
+        "text": "No, because 3 * 4 = 12 exceeds 10 available drives"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In the worst case, each of the 3 processes holds 3 drives (9 total); 1 extra drive (10 total) lets one process reach 4, finish, and release all its drives.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q61",
+    "question": "What is the general formula for the minimum number of identical resource instances `R` required so that `n` processes, each needing at most `M` instances, can NEVER deadlock?",
+    "options": [
+      {
+        "id": "A",
+        "text": "R >= n + M - 1"
+      },
+      {
+        "id": "B",
+        "text": "R >= n * M"
+      },
+      {
+        "id": "C",
+        "text": "R >= n * (M - 1) + 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "If every process holds `M - 1` instances (`n(M - 1)` total), having at least 1 additional instance (`+ 1`) guarantees at least one process can finish.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q62",
+    "question": "What is a 'Wait-For Graph' used for in Deadlock Detection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A tree structure used by compilers to optimize nested `if-else` branches"
+      },
+      {
+        "id": "B",
+        "text": "A network topology diagram showing Ethernet switch port connections"
+      },
+      {
+        "id": "C",
+        "text": "A collapsed graph of processes only (removing single-instance resource nodes) where a cycle indicates deadlock"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For single-instance resources, collapsing `P_i -> R_k -> P_j` into `P_i -> P_j` creates a Wait-For Graph; a cycle proves deadlock in O(n^2) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q63",
+    "question": "Once a Deadlock Detection algorithm confirms a deadlock exists, what are the two standard ways to recover from it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increasing CPU clock speed and disabling virtual memory page tables"
+      },
+      {
+        "id": "B",
+        "text": "Process Termination (aborting all or one victim at a time) and Resource Preemption (with rollback)"
+      },
+      {
+        "id": "C",
+        "text": "Converting all blocked processes into user-level threads automatically"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Recovery either aborts deadlocked processes (all at once or incrementally) or preempts resources from a chosen victim and rolls it back.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q64",
+    "question": "What danger arises during 'Deadlock Recovery via Resource Preemption' if the same low-cost process is repeatedly selected as the victim?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Permanent hardware damage to RAM modules"
+      },
+      {
+        "id": "B",
+        "text": "Starvation of that victim process"
+      },
+      {
+        "id": "C",
+        "text": "Automatic conversion of the OS into a batch card system"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If victim selection relies purely on static cost factors, one process may be rolled back repeatedly unless rollback count is factored into cost.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M08_C02_Q65",
+    "question": "How do 'Deadlock' and 'Livelock' differ in concurrent systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In Deadlock, processes finish rapidly; in Livelock, all processes sleep permanently on disk queues"
+      },
+      {
+        "id": "B",
+        "text": "In Deadlock, processes are blocked waiting passively; in Livelock, processes actively change state without making progress"
+      },
+      {
+        "id": "C",
+        "text": "Deadlock occurs only in hardware; Livelock occurs only in relational SQL databases"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a livelock (like two people politely stepping side-to-side in a hallway), processes remain active and consume CPU cycles while continually undoing progress.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

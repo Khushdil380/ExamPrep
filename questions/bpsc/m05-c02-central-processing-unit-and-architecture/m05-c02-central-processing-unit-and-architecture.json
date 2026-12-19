@@ -1,0 +1,2177 @@
+[
+  {
+    "id": "M05_C02_Q01",
+    "question": "What are the two main categories of registers inside a modern Central Processing Unit (CPU)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "User-Visible (General Purpose, Data, Address, Condition Code) Registers and Control/Status Registers"
+      },
+      {
+        "id": "B",
+        "text": "Primary Optical Registers and Secondary Magnetic Registers"
+      },
+      {
+        "id": "C",
+        "text": "External Cache Registers and Peripheral BIOS Registers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "CPU registers divide into User-Visible registers (accessible by machine/assembly instructions) and Control/Status registers (PC, IR, MAR, MDR, PSW used by the control unit).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q02",
+    "question": "In a General-Purpose Register (GPR) CPU organization having 8 registers (R0 to R7), how many select lines are needed for MUX A, MUX B, and the Destination Decoder respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 select lines for MUXes and 8 for Decoder"
+      },
+      {
+        "id": "B",
+        "text": "8 select lines each"
+      },
+      {
+        "id": "C",
+        "text": "3 select lines each (3 for MUX A, 3 for MUX B, and 3 for Decoder)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Selecting 1 out of 8 registers requires log2(8) = 3 selection bits for each input multiplexer and the destination decoder.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q03",
+    "question": "Which basic circuit performs both binary addition and 2's complement subtraction (A + B and A - B) in an Arithmetic Micro-operation unit using a single Mode control input M?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n-bit Shift Register with serial-in parallel-out feedback"
+      },
+      {
+        "id": "B",
+        "text": "n-bit Parallel Full Adder with XOR gates on the B inputs and M connected to C_in"
+      },
+      {
+        "id": "C",
+        "text": "n-to-2^n Line Decoder with active-LOW enable"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When M = 0, B_i XOR 0 = B_i and C_in = 0 (computes A + B); when M = 1, B_i XOR 1 = B_i' and C_in = 1 (computes A + B' + 1 = A - B).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q04",
+    "question": "How many distinct Boolean logic micro-operations can be generated on two binary registers A and B of n bits each?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 logic micro-operations"
+      },
+      {
+        "id": "B",
+        "text": "16 logic micro-operations"
+      },
+      {
+        "id": "C",
+        "text": "4 logic micro-operations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For two binary variables, there are 2^(2^2) = 2^4 = 16 possible truth tables, corresponding to 16 bitwise logic micro-operations (AND, OR, XOR, NOT, NAND, NOR, etc.).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q05",
+    "question": "Which logic micro-operation is used to selectively CLEAR (mask out) specific bits of register A to 0 wherever register B has 1s (`A <- A AND B'`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Selective-Clear micro-operation"
+      },
+      {
+        "id": "B",
+        "text": "Selective-Set micro-operation"
+      },
+      {
+        "id": "C",
+        "text": "Selective-Complement micro-operation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Selective-Clear (`A <- A AND B'`) clears bits in A to 0 at positions where B has 1, leaving other bits unchanged; Selective-Set uses OR (`A <- A OR B`), and Selective-Complement uses XOR (`A <- A XOR B`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q06",
+    "question": "What is the key difference between a 'Logical Shift' and an 'Arithmetic Shift' on signed 2's complement binary numbers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Logical right shift preserves the sign bit, whereas Arithmetic right shift inserts 1 into MSB"
+      },
+      {
+        "id": "B",
+        "text": "Arithmetic right shift preserves the sign bit (MSB) by duplicating it, whereas Logical right shift inserts 0 into MSB"
+      },
+      {
+        "id": "C",
+        "text": "Arithmetic shift rotates bits circularly through the Carry flag"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An arithmetic right shift (`ashr`) replicates the MSB sign bit so negative numbers remain negative when divided by 2, while logical right shift (`shr`) shifts in 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q07",
+    "question": "What happens to an 8-bit signed 2's complement number during an 'Arithmetic Left Shift (`ashl`)' if the sign bit changes after shifting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Carry flag is permanently locked to 0"
+      },
+      {
+        "id": "B",
+        "text": "The number has been accurately divided by 2"
+      },
+      {
+        "id": "C",
+        "text": "Signed Arithmetic Overflow has occurred"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In an arithmetic left shift (multiplying by 2), if the new MSB differs from the original sign bit, the result exceeds the representable signed range (Overflow).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q08",
+    "question": "How does a 'Circular Shift (Rotate)' micro-operation differ from a Logical Shift?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bits shifted out are discarded and replaced with random parity bits"
+      },
+      {
+        "id": "B",
+        "text": "Only the middle 4 bits of the register are shifted while ends stay fixed"
+      },
+      {
+        "id": "C",
+        "text": "Bits shifted out of one end of the register are fed back into the opposite end with no bit loss"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Circular shift (`cil` / `cir`) rotates bits around the register boundaries so zero information is lost.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q09",
+    "question": "How is Signed Addition Overflow detected in hardware when adding two n-bit 2's complement numbers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "XOR of the carry-in to the sign bit (C_{n-1}) and the carry-out from the sign bit (C_n) equals 1"
+      },
+      {
+        "id": "B",
+        "text": "Carry-out from the LSB (C_1) equals 1"
+      },
+      {
+        "id": "C",
+        "text": "Both input numbers have opposite signs (one positive and one negative)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Overflow in 2's complement addition occurs if and only if C_{n-1} XOR C_n = 1 (which happens when two same-sign numbers produce a result of the opposite sign).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q10",
+    "question": "What is a 'Barrel Shifter' inside modern high-speed CPUs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A sequential shift register that takes n clock cycles to shift by n bits"
+      },
+      {
+        "id": "B",
+        "text": "A combinational logic circuit that shifts or rotates an n-bit word by any specified number of bit positions in a single clock cycle"
+      },
+      {
+        "id": "C",
+        "text": "A magnetic storage drum used for virtual memory paging"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A barrel shifter uses multiplexers to perform arbitrary multi-bit shifts/rotates in O(1) combinational delay (1 clock cycle).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q11",
+    "question": "Which status flags are typically part of a CPU's Condition Code / Flag Register (PSW)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero (Z), Carry (C), Sign/Negative (S/N), and Overflow (V)"
+      },
+      {
+        "id": "B",
+        "text": "Parity (P) and Auxiliary Carry (AC)"
+      },
+      {
+        "id": "C",
+        "text": "Interrupt Enable (IF) and Trap Flag (TF)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three groups—Z/C/S/V arithmetic flags, P/AC flags, and IF/TF control flags—are standard components of CPU status/flag registers (e.g., x86 EFLAGS).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q12",
+    "question": "What is the RTL symbolic representation for a conditional micro-operation: 'If control variable P = 1, transfer contents of R1 into R2'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "R1 : P <- R2"
+      },
+      {
+        "id": "B",
+        "text": "P : R2 <- R1"
+      },
+      {
+        "id": "C",
+        "text": "R2 = P + R1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In Register Transfer Language (RTL), a colon separates the Boolean control condition `P` from the micro-operation `R2 <- R1`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q13",
+    "question": "What is the result of performing an 8-bit Circular Left Shift (`cil`) once on the binary register value `10110010`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "01100100"
+      },
+      {
+        "id": "B",
+        "text": "01100101"
+      },
+      {
+        "id": "C",
+        "text": "11011001"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Shifting left by 1 moves MSB `1` around to the LSB position, yielding `01100101`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q14",
+    "question": "Which logic micro-operation is used to compare two registers A and B for bit-by-bit inequality (`A <- A XOR B`), setting A to all 0s if A == B?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inclusive-OR (OR) micro-operation"
+      },
+      {
+        "id": "B",
+        "text": "Exclusive-OR (XOR) micro-operation"
+      },
+      {
+        "id": "C",
+        "text": "Logical AND micro-operation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A XOR B outputs 0 at every bit position where A and B match, so A XOR B == 0 iff A == B.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q15",
+    "question": "What is the purpose of 'Register Renaming' in modern out-of-order superscalar CPUs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converts 64-bit integer registers into 8-bit ASCII character buffers"
+      },
+      {
+        "id": "B",
+        "text": "Encrypts register names so assembly programmers cannot debug code"
+      },
+      {
+        "id": "C",
+        "text": "Eliminates false data dependencies (WAR and WAW hazards) by mapping architectural registers to a larger pool of physical registers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Register renaming removes Write-After-Read (WAR) and Write-After-Write (WAW) name dependencies to unlock instruction-level parallelism.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q16",
+    "question": "In a Memory Stack that grows downward from higher memory addresses toward lower memory addresses (as in x86), how does the Stack Pointer (SP) update during PUSH and POP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SP is incremented before PUSH, and decremented after POP"
+      },
+      {
+        "id": "B",
+        "text": "SP is decremented before PUSH, and incremented after POP"
+      },
+      {
+        "id": "C",
+        "text": "SP remains constant during both PUSH and POP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a downward-growing stack, pushing an item decrements SP (`SP <- SP - 1; M[SP] <- DR`), and popping reads `M[SP]` and increments SP (`SP <- SP + 1`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q17",
+    "question": "What is the primary advantage of evaluating arithmetic expressions using a 'Stack-Organized CPU' (Zero-Address Architecture)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stack CPUs require zero ALU circuits to perform floating-point math"
+      },
+      {
+        "id": "B",
+        "text": "Stack CPUs execute all loops in O(1) constant time regardless of size"
+      },
+      {
+        "id": "C",
+        "text": "Arithmetic instructions (ADD, MUL) need no explicit operand addresses since operands sit implicitly on top of the stack"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a stack machine, Reverse Polish Notation (Postfix) instructions pop the top two operands implicitly and push the result, making instructions compact.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q18",
+    "question": "In a 64-word Register Stack with 1-bit flags FULL and EMTY, how many bits wide is the Stack Pointer (SP) register?",
+    "options": [
+      {
+        "id": "A",
+        "text": "64 bits"
+      },
+      {
+        "id": "B",
+        "text": "6 bits"
+      },
+      {
+        "id": "C",
+        "text": "8 bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Addressing 64 = 2^6 stack words requires a 6-bit Stack Pointer (0 to 63).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q19",
+    "question": "In a Microprogrammed Control Unit, where are the microinstructions (microprograms) stored?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inside user-level dynamic heap variables"
+      },
+      {
+        "id": "B",
+        "text": "Inside a fast internal ROM/PROM/Writable store called Control Memory (Control Store)"
+      },
+      {
+        "id": "C",
+        "text": "Inside external magnetic hard disk sectors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Microprograms reside in a dedicated high-speed Control Memory inside the Control Unit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q20",
+    "question": "What is the difference between a 'Machine Instruction' (Macro-instruction) and a 'Microinstruction'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A machine instruction is 1 bit wide; a microinstruction is 64 KB wide"
+      },
+      {
+        "id": "B",
+        "text": "Machine instructions exist only in RISC CPUs; microinstructions exist only in keyboards"
+      },
+      {
+        "id": "C",
+        "text": "A machine instruction is an ISA-level command fetched from RAM; a microinstruction is a low-level control word inside Control Memory that executes one step of it"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Each machine instruction is implemented by a sequence of microinstructions (a microroutine) stored in Control Memory.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q21",
+    "question": "What is the role of the 'Control Address Register (CAR)' and 'Control Data Register (CDR)' in a Microprogrammed Control Unit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CAR holds the user program's RAM address; CDR holds the disk sector number"
+      },
+      {
+        "id": "B",
+        "text": "CAR holds the address of the next microinstruction in Control Memory; CDR holds the fetched microinstruction word"
+      },
+      {
+        "id": "C",
+        "text": "CAR counts CPU temperature ticks; CDR controls monitor brightness"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "CAR acts like a PC for Control Memory, while CDR buffers the microinstruction currently being executed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q22",
+    "question": "What is 'Address Sequencing (Microprogram Sequencer)' in a Microprogrammed Control Unit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The OS scheduler that assigns IP addresses to network cards"
+      },
+      {
+        "id": "B",
+        "text": "The BIOS routine that formats secondary solid-state drives"
+      },
+      {
+        "id": "C",
+        "text": "The logic that determines the next Control Memory address (increment CAR, conditional branch, subroutine call, or mapping from instruction opcode)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A microprogram sequencer selects the next microinstruction address via incrementing, branching on status flags, or opcode mapping.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q23",
+    "question": "What is 'Instruction Opcode Mapping' in a Microprogrammed Control Unit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Translating C++ source code into HTML tags"
+      },
+      {
+        "id": "B",
+        "text": "Mapping virtual disk sectors onto physical RAM frames"
+      },
+      {
+        "id": "C",
+        "text": "Transforming the instruction's binary opcode bits directly into the starting address of its microroutine in Control Memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Mapping converts the opcode bits from IR into the entry address in Control Memory where that instruction's microroutine begins.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q24",
+    "question": "What is 'Writable Control Store (WCS)' (Dynamic Microprogramming)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Control memory built with fast RAM/EEPROM instead of fixed ROM, allowing CPU microcode updates and instruction set emulation"
+      },
+      {
+        "id": "B",
+        "text": "A read-only optical disc that cannot be modified after manufacture"
+      },
+      {
+        "id": "C",
+        "text": "A magnetic tape backup drive attached to the Southbridge"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Writable Control Store allows microcode patches (e.g., Intel/AMD CPU microcode updates) or emulating different instruction sets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q25",
+    "question": "Which control unit design approach allows maximum parallelism of micro-operations with minimal decoding delay, at the cost of wider control words?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vertical Microprogramming"
+      },
+      {
+        "id": "B",
+        "text": "Horizontal Microprogramming"
+      },
+      {
+        "id": "C",
+        "text": "Serial Bit-Stream Microprogramming"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Horizontal microinstructions assign individual bits directly to control lines, enabling simultaneous control signals without intermediate decoders.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q26",
+    "question": "In Vertical Microprogramming, if a microinstruction has a 4-bit encoded control field connected to a decoder, how many mutually exclusive control signals can that field specify?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16 signals (2^4)"
+      },
+      {
+        "id": "B",
+        "text": "8 signals"
+      },
+      {
+        "id": "C",
+        "text": "4 signals"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A k-bit encoded field in a vertical microinstruction decodes into up to 2^k mutually exclusive control signals (2^4 = 16).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q27",
+    "question": "Which of the following is a valid sequence of Stack-CPU (Zero-Address) instructions to evaluate `X = (A + B) * (C + D)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PUSH A; PUSH B; ADD; PUSH C; PUSH D; ADD; MUL; POP X"
+      },
+      {
+        "id": "B",
+        "text": "ADD A, B; MUL C, D; POP X"
+      },
+      {
+        "id": "C",
+        "text": "PUSH A; ADD B; PUSH C; MUL D; POP X"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Postfix `A B + C D + *` translates directly into PUSH A, PUSH B, ADD, PUSH C, PUSH D, ADD, MUL, POP X.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q28",
+    "question": "Why is a 'Subroutine Register (SBR)' included inside a Microprogram Sequencer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stores floating-point trigonometric constants for user programs"
+      },
+      {
+        "id": "B",
+        "text": "Saves the return address in Control Memory when one microroutine calls a shared sub-microroutine (such as Effective Address calculation)"
+      },
+      {
+        "id": "C",
+        "text": "Holds the MAC address of the Ethernet controller"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "SBR stores the return Control Memory address during micro-subroutine calls (e.g., a common indirect-address fetch microroutine).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q29",
+    "question": "What is 'Nanoprogramming' (Two-Level Control Store) in microprogrammed processor design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Executing instructions on quantum optical processors at zero Kelvin"
+      },
+      {
+        "id": "B",
+        "text": "Replacing all CPU registers with single-bit shift registers"
+      },
+      {
+        "id": "C",
+        "text": "Using a vertical microprogram whose words point to wide horizontal nanoinstructions in a second small Nanomemory to save control store bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Nanoprogramming (used in Motorola 68000) eliminates duplicate wide control words by storing unique horizontal patterns once in a compact nanomemory.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q30",
+    "question": "Which statement accurately compares Hardwired Control and Microprogrammed Control regarding VLSI design and error correction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both approaches use identical ROM tables and execute at the exact same gate delay"
+      },
+      {
+        "id": "B",
+        "text": "Hardwired control can be patched by software updates; Microprogrammed control requires replacing silicon masks"
+      },
+      {
+        "id": "C",
+        "text": "Microprogrammed control is structured, easier to debug, and can fix control bugs via microcode updates; Hardwired control requires hardware redesign"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Microprogrammed control organizes control logic systematically like software in Control Memory, simplifying complex CISC designs and post-silicon bug fixes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q31",
+    "question": "What are the four classic CPU Instruction Formats classified by the number of explicit address fields?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fetch, Decode, Execute, and Store instructions"
+      },
+      {
+        "id": "B",
+        "text": "Three-Address, Two-Address, One-Address, and Zero-Address instructions"
+      },
+      {
+        "id": "C",
+        "text": "Direct, Indirect, Indexed, and Relative instructions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Depending on CPU register/stack organization, instructions contain 3, 2, 1, or 0 explicit address fields.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q32",
+    "question": "Which CPU architecture type typically uses 'One-Address Instructions' (e.g., `LOAD A`, `ADD B`, `STORE T`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pure Stack Architecture"
+      },
+      {
+        "id": "B",
+        "text": "Three-Operand Vector Architecture"
+      },
+      {
+        "id": "C",
+        "text": "Single-Accumulator Architecture"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Single-Accumulator CPU implicitly uses the Accumulator (AC) as one source and destination, requiring only 1 explicit memory address.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q33",
+    "question": "In which Addressing Mode is the actual operand value specified directly inside the instruction word itself (e.g., `MOV R1, #25`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediate Addressing Mode"
+      },
+      {
+        "id": "B",
+        "text": "Register Indirect Addressing Mode"
+      },
+      {
+        "id": "C",
+        "text": "Direct (Absolute) Addressing Mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Immediate Addressing, the operand is a constant embedded in the instruction, requiring zero extra memory fetches for the operand.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q34",
+    "question": "In 'Direct (Absolute) Addressing Mode' (e.g., `ADD 500`), what is the Effective Address (EA) of the operand?",
+    "options": [
+      {
+        "id": "A",
+        "text": "EA = PC + 500"
+      },
+      {
+        "id": "B",
+        "text": "EA = M[500] (contents stored at memory location 500)"
+      },
+      {
+        "id": "C",
+        "text": "EA = Address field A (500) directly"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Direct Addressing, the instruction's address field directly specifies the Effective Address of the operand in memory.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q35",
+    "question": "How many memory accesses (including instruction fetch) are needed to fetch the operand in 'Memory Indirect Addressing Mode' (`ADD (500)`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 memory accesses"
+      },
+      {
+        "id": "B",
+        "text": "3 memory accesses (1 for instruction fetch, 1 to read pointer at 500, 1 to read actual operand)"
+      },
+      {
+        "id": "C",
+        "text": "1 memory access"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Indirect addressing fetches the instruction (1), reads the effective address from M[A] (2), and then fetches the operand from M[M[A]] (3).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q36",
+    "question": "In 'Register Addressing Mode' (`ADD R1, R2`), where are the operands located, and why is it fast?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inside ROM lookup tables; bypasses the ALU completely"
+      },
+      {
+        "id": "B",
+        "text": "Inside secondary SSD blocks; uses DMA burst transfers"
+      },
+      {
+        "id": "C",
+        "text": "Inside CPU registers; requires zero main memory accesses to fetch operands"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Register addressing accesses internal CPU registers directly in a single cycle without touching slower main RAM.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q37",
+    "question": "In 'Register Indirect Addressing Mode' (`LOAD R1, (R2)`), where is the Effective Address (EA) of the operand stored?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inside the instruction's immediate constant field"
+      },
+      {
+        "id": "B",
+        "text": "Inside the Program Counter (PC)"
+      },
+      {
+        "id": "C",
+        "text": "Inside CPU register R2 (EA = [R2])"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Register indirect mode holds the memory pointer inside a CPU register, requiring one fewer memory read than memory indirect addressing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q38",
+    "question": "Which Addressing Mode computes the Effective Address as `EA = PC + Displacement (Offset)` and is widely used for branch instructions and position-independent code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediate Addressing Mode"
+      },
+      {
+        "id": "B",
+        "text": "Auto-Decrement Addressing Mode"
+      },
+      {
+        "id": "C",
+        "text": "PC-Relative Addressing Mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "PC-Relative addressing adds a signed offset to the current Program Counter, keeping branch targets compact and relocatable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q39",
+    "question": "Which Addressing Mode computes `EA = Index Register (XR) + Base Address (A)` and is specifically designed for accessing consecutive elements of an Array?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Implied (Implicit) Addressing Mode"
+      },
+      {
+        "id": "B",
+        "text": "Indexed Addressing Mode"
+      },
+      {
+        "id": "C",
+        "text": "Immediate Addressing Mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Indexed addressing adds an index register offset to a base address, making it ideal for iterating over array elements.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q40",
+    "question": "Which Addressing Mode is used for program relocation (loading an entire program at a different starting address in RAM without modifying internal addresses)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stack Implied Addressing Mode"
+      },
+      {
+        "id": "B",
+        "text": "Base-Register Addressing Mode (EA = Base Register + Displacement)"
+      },
+      {
+        "id": "C",
+        "text": "Immediate Addressing Mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Base-register addressing adds a base register holding the program's starting load address to relative displacements, enabling dynamic relocation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q41",
+    "question": "What are 'Auto-Increment' and 'Auto-Decrement' Addressing Modes primarily used for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypting memory addresses to prevent buffer overflows"
+      },
+      {
+        "id": "B",
+        "text": "Dividing floating-point numbers by powers of ten"
+      },
+      {
+        "id": "C",
+        "text": "Stepping sequentially through tables/arrays and implementing stack PUSH/POP operations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Auto-increment/auto-decrement automatically adjust the pointer register by the operand size before or after memory access, ideal for loops and stacks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q42",
+    "question": "Which Addressing Mode is used by instructions such as `CLA` (Clear Accumulator), `CMA` (Complement Accumulator), or `HLT` (Halt) that specify no explicit operand field?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Double-Indirect Addressing Mode"
+      },
+      {
+        "id": "B",
+        "text": "Indexed Addressing Mode"
+      },
+      {
+        "id": "C",
+        "text": "Implied (Implicit / Inherent) Addressing Mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Implied addressing, the operand (such as AC or the top of stack) is implicitly defined by the opcode itself.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q43",
+    "question": "A computer has 32-bit instructions and 12-bit addresses. If there are 250 Two-Address instructions, how many One-Address instructions can be formulated using 'Expanding Opcode' technique?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4,096 One-Address instructions"
+      },
+      {
+        "id": "B",
+        "text": "24,576 One-Address instructions"
+      },
+      {
+        "id": "C",
+        "text": "6 One-Address instructions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Two-address instructions use 32 - 24 = 8 opcode bits (2^8 = 256 combinations). 250 are used, leaving 6 free prefixes; each prefix combined with a 12-bit address field gives 6 * 2^12 = 6 * 4096 = 24,576 one-address instructions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q44",
+    "question": "What is the purpose of 'Expanding Opcodes' in instruction set design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Forces every instruction to carry exactly three 32-bit memory addresses"
+      },
+      {
+        "id": "B",
+        "text": "Allows variable-length opcodes so instructions with fewer address fields can have longer opcodes and encode more operations"
+      },
+      {
+        "id": "C",
+        "text": "Compresses all instructions to 4 bits regardless of operand count"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Expanding opcodes maximize instruction encoding efficiency by using free opcode prefixes from multi-address formats to expand the opcode bits of shorter-address formats.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q45",
+    "question": "In an instruction of the form `ADD X, Y` where X and Y are direct memory addresses, which addressing mode is being used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Direct (Absolute) Addressing Mode"
+      },
+      {
+        "id": "B",
+        "text": "Indexed Addressing Mode"
+      },
+      {
+        "id": "C",
+        "text": "Immediate Addressing Mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When operand names X and Y directly specify memory locations without indirection symbols or index registers, it is Direct (Absolute) addressing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q46",
+    "question": "Which three broad functional categories classify all CPU machine instructions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data Transfer, Data Manipulation (Arithmetic/Logic/Shift), and Program Control (Branch/Jump/Call) instructions"
+      },
+      {
+        "id": "B",
+        "text": "HTML, CSS, and JavaScript instructions"
+      },
+      {
+        "id": "C",
+        "text": "Formatting, Partitioning, and Defragmenting instructions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ISA instructions group into Data Transfer (`MOV`, `LOAD`, `STORE`), Data Manipulation (`ADD`, `AND`, `SHL`), and Program Control (`JMP`, `CALL`, `RET`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q47",
+    "question": "How do 'Machine Language' and 'Assembly Language' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Machine language is hardware-independent; Assembly runs identically on ARM, x86, and RISC-V"
+      },
+      {
+        "id": "B",
+        "text": "Machine language requires an interpreter at runtime; Assembly runs natively without translation"
+      },
+      {
+        "id": "C",
+        "text": "Machine language uses raw binary/hex bit patterns directly executed by CPU; Assembly uses human-readable symbolic mnemonics and labels"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Machine language consists of binary opcodes/addresses, whereas Assembly uses mnemonics (`ADD`, `MOV`) translated 1-to-1 by an Assembler.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q48",
+    "question": "What is the role of an 'Assembler' and why does a standard Assembler typically make 'Two Passes' over assembly source code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Translates assembly to machine code; Pass 1 builds the Symbol Table to resolve forward label references, Pass 2 generates binary code"
+      },
+      {
+        "id": "B",
+        "text": "Compresses object files; Pass 1 encrypts strings, Pass 2 deletes comments"
+      },
+      {
+        "id": "C",
+        "text": "Executes C++ templates; Pass 1 checks SQL syntax, Pass 2 allocates heap memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Forward jumps reference labels defined later in the file; Pass 1 records all label addresses in the Symbol Table, and Pass 2 emits final machine instructions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q49",
+    "question": "What are 'Assembler Directives (Pseudo-Instructions)' such as `ORG`, `END`, `DB`/`DW`, and `EQU`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Commands to the assembler controlling memory origin, data allocation, and symbol constants without generating CPU machine opcodes"
+      },
+      {
+        "id": "B",
+        "text": "High-speed floating-point instructions executed inside the GPU"
+      },
+      {
+        "id": "C",
+        "text": "Hardware interrupts triggered by divide-by-zero exceptions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Pseudo-instructions guide the assembler during translation (e.g., `ORG 100` sets starting address) and do not translate into executable CPU instructions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q50",
+    "question": "How does a 'Macro' differ from a 'Subroutine (Procedure)' in Assembly Language programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A Macro uses the hardware stack for CALL/RET; a Subroutine expands inline before assembly"
+      },
+      {
+        "id": "B",
+        "text": "A Macro expands inline at every call site during assembly (faster, larger code); a Subroutine is stored once and invoked via CALL/RET (smaller code, call overhead)"
+      },
+      {
+        "id": "C",
+        "text": "Macros can only perform addition; Subroutines can only perform I/O"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Macro expansion replaces each macro call with its body at assembly time, whereas a subroutine branches to a single shared code block at runtime.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q51",
+    "question": "What are the respective functions of a 'Linker' and a 'Loader' in the program execution pipeline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linker formats the hard drive partition; Loader compresses RAM pages"
+      },
+      {
+        "id": "B",
+        "text": "Linker translates high-level C++ into assembly; Loader converts binary into English text"
+      },
+      {
+        "id": "C",
+        "text": "Linker combines multiple object modules and resolves external library symbols into an executable; Loader places the executable into main RAM for execution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Linker resolves cross-file references into a single executable binary, and the Loader loads it into memory and initializes PC.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q52",
+    "question": "In Assembly Input-Output Programming, which instruction sequence performs 'Programmed I/O Character Input' using flag FGI and register INPR?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LDA INPR -> STA OUTR -> CLA"
+      },
+      {
+        "id": "B",
+        "text": "Loop: SKI (Skip if FGI=1) -> BUN Loop -> INP (AC(0-7) <- INPR, FGI <- 0)"
+      },
+      {
+        "id": "C",
+        "text": "OUT -> SKO -> HLT"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The CPU loops checking `SKI` (skip next instruction if Input Flag FGI = 1); once ready, `INP` transfers INPR to AC and clears FGI.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q53",
+    "question": "What is a 'Cross-Assembler' (or Cross-Compiler)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A tool that converts binary executables back into original C++ comments"
+      },
+      {
+        "id": "B",
+        "text": "An assembler that translates Python scripts directly into SQL queries"
+      },
+      {
+        "id": "C",
+        "text": "An assembler running on one host architecture (e.g., x86 PC) that generates machine code for a different target architecture (e.g., ARM microcontroller)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Cross-assemblers/cross-compilers build binaries on a powerful development host for embedded or different target processors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q54",
+    "question": "What is 'Relocatable Object Code' produced by an assembler?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Source code encrypted with a 256-bit RSA private key"
+      },
+      {
+        "id": "B",
+        "text": "Machine code with relocation metadata allowing the loader to place it at any base memory address without recompilation"
+      },
+      {
+        "id": "C",
+        "text": "Code that can execute only if loaded strictly at physical address 0x0000"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Relocatable code uses relative addresses plus a relocation table so the linker/loader can adjust addresses for any memory region.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q55",
+    "question": "Which statement about Assembly Language is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is completely portable across all CPU architectures without modification"
+      },
+      {
+        "id": "B",
+        "text": "It is processor-specific (non-portable across different CPU ISAs) and offers direct hardware/register control"
+      },
+      {
+        "id": "C",
+        "text": "It executes slower than interpreted languages because it uses virtual bytecode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Assembly maps 1-to-1 to a specific CPU's ISA, giving maximum hardware control at the cost of hardware dependence.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q56",
+    "question": "Which set of characteristics accurately defines a 'RISC (Reduced Instruction Set Computer)' architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Variable-length complex instructions, direct memory-to-memory arithmetic, few registers, and microprogrammed control"
+      },
+      {
+        "id": "B",
+        "text": "Fixed-length instructions, Load/Store memory architecture, large register file, and hardwired control targeting 1 cycle per instruction"
+      },
+      {
+        "id": "C",
+        "text": "Zero general-purpose registers with all operands fetched directly from magnetic disk"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "RISC emphasizes simple fixed-width instructions, Load/Store memory access, many registers, hardwired control, and deep pipelining.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q57",
+    "question": "What does 'Load/Store Architecture' mean in RISC processors (such as ARM, MIPS, and RISC-V)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only explicit LOAD and STORE instructions access main memory; all arithmetic and logic operations operate strictly on CPU registers"
+      },
+      {
+        "id": "B",
+        "text": "Main memory is completely eliminated and replaced by L1 cache"
+      },
+      {
+        "id": "C",
+        "text": "Every arithmetic instruction can read and write two main memory operands directly"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In a Load/Store ISA, ALU instructions only use register operands, keeping execution latency uniform and pipeline-friendly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q58",
+    "question": "What is the classic 'Iron Law of Processor Performance' relating CPU Execution Time to Instruction Count (IC), Cycles Per Instruction (CPI), and Clock Cycle Time (T_c)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CPU Time = Clock Rate / (IC * CPI)"
+      },
+      {
+        "id": "B",
+        "text": "CPU Time = (IC + CPI) / Clock Rate"
+      },
+      {
+        "id": "C",
+        "text": "CPU Time = IC * CPI * T_c (or (IC * CPI) / Clock Rate)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Total execution time equals Instruction Count * average CPI * Clock Cycle Time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q59",
+    "question": "How does 'Instruction Pipelining' increase CPU throughput?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Overlaps the execution phases (Fetch, Decode, Execute, Memory, Write-Back) of multiple sequential instructions simultaneously"
+      },
+      {
+        "id": "B",
+        "text": "Reduces the execution latency of a single isolated instruction to zero nanoseconds"
+      },
+      {
+        "id": "C",
+        "text": "Doubles the physical RAM capacity without adding memory chips"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Pipelining works like an assembly line: while one instruction executes, the next is decoded and another is fetched, increasing instruction throughput.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q60",
+    "question": "In an ideal k-stage linear instruction pipeline processing 'n' instructions with clock cycle time 't_p', how many clock cycles are required to complete all n instructions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(n / k) clock cycles"
+      },
+      {
+        "id": "B",
+        "text": "(k + n - 1) clock cycles"
+      },
+      {
+        "id": "C",
+        "text": "k * n clock cycles"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The first instruction takes k cycles to fill the pipeline, and each of the remaining n - 1 instructions finishes 1 cycle later, totaling k + n - 1 cycles.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q61",
+    "question": "What is the maximum theoretical Speedup of a k-stage pipeline over a non-pipelined processor as the number of instructions n becomes very large (n -> infinity)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "k (equal to the number of pipeline stages)"
+      },
+      {
+        "id": "B",
+        "text": "k^2"
+      },
+      {
+        "id": "C",
+        "text": "1 (no speedup)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Speedup S = (n * k * t_p) / ((k + n - 1) * t_p) approaches k as n -> infinity (assuming balanced stage delays and no hazards).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q62",
+    "question": "If a non-pipelined processor takes 50 ns per instruction and is converted into a 5-stage pipeline with stage delays of 10 ns plus 2 ns latch overhead per stage, what is the pipeline clock cycle time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 ns"
+      },
+      {
+        "id": "B",
+        "text": "52 ns"
+      },
+      {
+        "id": "C",
+        "text": "10 ns"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Pipeline clock period = max(stage delay) + latch overhead = 10 ns + 2 ns = 12 ns.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q63",
+    "question": "What are the three major categories of 'Pipeline Hazards' that can stall an instruction pipeline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Syntax Hazards, Linker Hazards, and Compiler Hazards"
+      },
+      {
+        "id": "B",
+        "text": "Thermal Hazards, Voltage Hazards, and Ground Hazards"
+      },
+      {
+        "id": "C",
+        "text": "Structural Hazards, Data Hazards, and Control (Branch) Hazards"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Pipelines stall due to resource conflicts (Structural), operand dependencies (Data), and branch/jump uncertainties (Control).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q64",
+    "question": "When does a 'Structural Hazard' occur in an instruction pipeline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A conditional branch jumps backward to the start of a loop"
+      },
+      {
+        "id": "B",
+        "text": "An instruction reads a register before a prior instruction finishes computing it"
+      },
+      {
+        "id": "C",
+        "text": "Two instructions in different pipeline stages attempt to use the exact same hardware resource (such as a single unified memory) in the same clock cycle"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Structural hazards stem from hardware resource contention (e.g., IF and MEM stages competing for a single memory port, solved by separate I-Cache and D-Cache).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q65",
+    "question": "What are the three types of 'Data Hazards' between two instructions I1 followed by I2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fetch-Decode, Decode-Execute, and Execute-Store"
+      },
+      {
+        "id": "B",
+        "text": "RAW (Read After Write - true dependency), WAR (Write After Read - anti-dependency), and WAW (Write After Write - output dependency)"
+      },
+      {
+        "id": "C",
+        "text": "RAR (Read After Read), FIFO, and LIFO"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Data hazards are classified as RAW (true dependency), WAR (anti-dependency), and WAW (output dependency).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q66",
+    "question": "Which hardware technique resolves most RAW (Read-After-Write) Data Hazards without stalling the pipeline by routing ALU results directly from pipeline registers to the next instruction's ALU input?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Branch Target Buffer (BTB)"
+      },
+      {
+        "id": "B",
+        "text": "Virtual Memory Swapping"
+      },
+      {
+        "id": "C",
+        "text": "Operand Forwarding (Bypassing)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Forwarding/Bypassing feeds the EX/MEM or MEM/WB pipeline register output directly back to the ALU input before Write-Back completes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q67",
+    "question": "Which techniques are used to mitigate 'Control (Branch) Hazards' in pipelined processors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dynamic Branch Prediction and Branch Target Buffer (BTB)"
+      },
+      {
+        "id": "B",
+        "text": "Delayed Branching (filling branch delay slots)"
+      },
+      {
+        "id": "C",
+        "text": "Speculative Execution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Branch Prediction/BTB, Delayed Branching, and Speculative Execution—reduce branch stall penalties.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q68",
+    "question": "What is 'Flynn's Taxonomy' of Parallel Computer Architectures based on?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Operating system kernel type and file system block size"
+      },
+      {
+        "id": "B",
+        "text": "Multiplicity of Instruction Streams and Data Streams (SISD, SIMD, MISD, MIMD)"
+      },
+      {
+        "id": "C",
+        "text": "Clock frequency and transistor nanometer fabrication size"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Michael Flynn classified architectures by instruction and data stream counts: SISD, SIMD, MISD, and MIMD.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q69",
+    "question": "In Flynn's Taxonomy, which category best describes modern 'GPUs (Graphics Processing Units)' and 'Vector/Array Processors' that apply the same operation simultaneously across large arrays of data?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SISD (Single Instruction, Single Data)"
+      },
+      {
+        "id": "B",
+        "text": "MISD (Multiple Instruction, Single Data)"
+      },
+      {
+        "id": "C",
+        "text": "SIMD (Single Instruction, Multiple Data)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "GPUs and vector units execute a single instruction stream across hundreds/thousands of parallel data elements (SIMD).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q70",
+    "question": "In Flynn's Taxonomy, which category describes modern 'Multi-Core CPUs' and 'Multiprocessor Clusters' where different cores execute independent instructions on independent data?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SISD (Single Instruction, Single Data)"
+      },
+      {
+        "id": "B",
+        "text": "MIMD (Multiple Instruction, Multiple Data)"
+      },
+      {
+        "id": "C",
+        "text": "SIMD (Single Instruction, Multiple Data)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Multi-core processors and distributed clusters run multiple instruction streams on separate data streams (MIMD).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q71",
+    "question": "What does 'Amdahl's Law' state about the maximum theoretical speedup achievable by parallelizing a program where fraction 'P' is parallelizable and '(1 - P)' is strictly sequential?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Speedup grows linearly as N * P regardless of the sequential fraction"
+      },
+      {
+        "id": "B",
+        "text": "Parallelizing 50% of a program yields a 10x speedup on 10 processors"
+      },
+      {
+        "id": "C",
+        "text": "Speedup <= 1 / ((1 - P) + P / N), bounded above by 1 / (1 - P) even with infinite processors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Amdahl's Law shows that the serial portion (1 - P) caps overall speedup at 1 / (1 - P) no matter how many processors N are added.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q72",
+    "question": "What is a 'Superscalar Processor'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A processor that executes one instruction every 10 clock cycles without pipelining"
+      },
+      {
+        "id": "B",
+        "text": "A processor with multiple parallel execution units capable of issuing and completing more than one instruction per clock cycle (CPI < 1)"
+      },
+      {
+        "id": "C",
+        "text": "A single-bit serial processor used only in pocket calculators"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Superscalar CPUs dynamically schedule and dispatch multiple independent instructions per cycle across parallel ALUs/FPUs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q73",
+    "question": "How do 'SMP (Symmetric Multiprocessing)' and 'NUMA (Non-Uniform Memory Access)' differ in shared-memory multiprocessors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SMP works only on 8-bit CPUs; NUMA works only on single-core CPUs"
+      },
+      {
+        "id": "B",
+        "text": "SMP gives all processors equal uniform latency to shared RAM; NUMA gives each processor faster access to its local memory bank than to remote banks"
+      },
+      {
+        "id": "C",
+        "text": "SMP forbids processors from sharing RAM; NUMA uses magnetic tapes instead of RAM"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In SMP (UMA), memory access time is uniform for all CPUs; in NUMA, local memory access is faster than accessing memory attached to another socket.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q74",
+    "question": "What is 'Vector Processing' in high-performance scientific computing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sorting singly linked lists using recursive bubble sort"
+      },
+      {
+        "id": "B",
+        "text": "Operating on entire 1D arrays (vectors) of numbers with single vector instructions using deeply pipelined functional units"
+      },
+      {
+        "id": "C",
+        "text": "Converting bitmap images into ASCII text art"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Vector processors (e.g., Cray supercomputers, AVX-512 extensions) process entire vectors in single instructions, eliminating loop overhead.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C02_Q75",
+    "question": "Which architectural innovation in RISC processors (such as SPARC) speeds up function calls and returns by overlapping subsets of registers between caller and callee?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Virtual Memory Thrashing"
+      },
+      {
+        "id": "B",
+        "text": "Overlapping Register Windows"
+      },
+      {
+        "id": "C",
+        "text": "Daisy-Chained Interrupt Polling"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Overlapping register windows pass arguments and return values between caller and callee by shifting a hardware window pointer instead of pushing/popping RAM.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

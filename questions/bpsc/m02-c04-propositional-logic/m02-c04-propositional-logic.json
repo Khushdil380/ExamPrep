@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "M02_C04_Q01",
+    "question": "Which of the following sentences is a valid 'Proposition' (Statement) in Propositional Logic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Please submit your assignment today"
+      },
+      {
+        "id": "B",
+        "text": "Patna is the capital of Bihar"
+      },
+      {
+        "id": "C",
+        "text": "What time does the exam start?"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A proposition is a declarative sentence that is either definitively true or definitively false, whereas questions and commands have no truth value.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q02",
+    "question": "For a compound proposition built from n distinct propositional variables, how many rows are required in its complete Truth Table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 * n"
+      },
+      {
+        "id": "B",
+        "text": "2^n"
+      },
+      {
+        "id": "C",
+        "text": "n^2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each of the n propositional variables can take 2 truth values (True or False), producing 2^n possible truth assignments (rows).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q03",
+    "question": "Under what truth assignment of propositions p and q does the conditional implication (p -> q) evaluate to FALSE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When both p and q are False"
+      },
+      {
+        "id": "B",
+        "text": "When p is False and q is True"
+      },
+      {
+        "id": "C",
+        "text": "When p is True and q is False"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A conditional statement p -> q ('if p then q') is false only when the hypothesis p is True and the conclusion q is False; in all other cases it is True.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q04",
+    "question": "When does the biconditional statement (p <-> q) ('p if and only if q') evaluate to TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When p and q have identical truth values"
+      },
+      {
+        "id": "B",
+        "text": "Only when both p and q are strictly False"
+      },
+      {
+        "id": "C",
+        "text": "When p and q have opposite truth values"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The biconditional p <-> q is true precisely when p and q share the same truth value (both True or both False).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q05",
+    "question": "Which logical connective is logically equivalent to the negation of the biconditional ~(p <-> q)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inclusive OR (p OR q)"
+      },
+      {
+        "id": "B",
+        "text": "Logical NAND (p NAND q)"
+      },
+      {
+        "id": "C",
+        "text": "Exclusive OR (p XOR q)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Exclusive OR (p ⊕ q) is true when p and q have different truth values, which is the exact negation of biconditional (p <-> q).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q06",
+    "question": "Given the conditional statement 'If p, then q' (p -> q), what is its 'Contrapositive' statement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "~q -> ~p"
+      },
+      {
+        "id": "B",
+        "text": "~p -> ~q"
+      },
+      {
+        "id": "C",
+        "text": "q -> p"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For p -> q: Converse is q -> p, Inverse is ~p -> ~q, and Contrapositive is ~q -> ~p.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q07",
+    "question": "Which derived conditional statement is always logically equivalent to the original implication (p -> q)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inverse (~p -> ~q)"
+      },
+      {
+        "id": "B",
+        "text": "Converse (q -> p)"
+      },
+      {
+        "id": "C",
+        "text": "Contrapositive (~q -> ~p)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An implication p -> q and its contrapositive ~q -> ~p always have identical truth tables, whereas converse and inverse are equivalent to each other.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q08",
+    "question": "What is the standard operator precedence order (from highest to lowest) among basic logical connectives?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Implication (->), Negation (~), Conjunction (^), Disjunction (v), Biconditional (<->)"
+      },
+      {
+        "id": "B",
+        "text": "Conjunction (^), Disjunction (v), Negation (~), Implication (->), Biconditional (<->)"
+      },
+      {
+        "id": "C",
+        "text": "Negation (~), Conjunction (^), Disjunction (v), Implication (->), Biconditional (<->)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Standard precedence from highest to lowest is: ~ (NOT) > ^ (AND) > v (OR) > -> (IF-THEN) > <-> (IFF).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q09",
+    "question": "Which of the following sets of logical connectives is 'Functionally Complete' (capable of expressing every possible truth table)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "{NAND}"
+      },
+      {
+        "id": "B",
+        "text": "{NOR}"
+      },
+      {
+        "id": "C",
+        "text": "{NOT, AND}"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three sets—{NAND}, {NOR}, and {NOT, AND} (as well as {NOT, OR})—are functionally complete sets of logical connectives.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q10",
+    "question": "How is the conditional implication (p -> q) expressed using only Negation (~) and Disjunction (v)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "~p v q"
+      },
+      {
+        "id": "B",
+        "text": "p v ~q"
+      },
+      {
+        "id": "C",
+        "text": "~(p v q)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By the Conditional-Disjunction equivalence identity, p -> q is logically equivalent to ~p v q.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q11",
+    "question": "What is a 'Well-Formed Formula (WFF)' in Propositional Logic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any formula whose truth table evaluates to all True"
+      },
+      {
+        "id": "B",
+        "text": "An expression containing only binary AND operators"
+      },
+      {
+        "id": "C",
+        "text": "A syntactically valid string built using recursive grammar rules"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A WFF is a grammatically valid propositional expression constructed from atomic variables, parentheses, and logical connectives following formal syntax rules.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q12",
+    "question": "Which of the following strings is a syntactically valid Well-Formed Formula (WFF)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(p -> ) q"
+      },
+      {
+        "id": "B",
+        "text": "(p ^ v q)"
+      },
+      {
+        "id": "C",
+        "text": "((p -> q) ^ ~r)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "((p -> q) ^ ~r) properly pairs parentheses and applies binary/unary connectives to valid sub-formulas, whereas (p ^ v q) and (p -> ) q violate WFF syntax.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q13",
+    "question": "In English logic translation, how is the phrase 'p only if q' represented symbolically?",
+    "options": [
+      {
+        "id": "A",
+        "text": "q -> p"
+      },
+      {
+        "id": "B",
+        "text": "~p -> q"
+      },
+      {
+        "id": "C",
+        "text": "p -> q"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In propositional logic, 'p only if q' means p cannot be true unless q is true, which translates directly to p -> q.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q14",
+    "question": "In English logic translation, how is the phrase 'p is a sufficient condition for q' expressed symbolically?",
+    "options": [
+      {
+        "id": "A",
+        "text": "p <-> q"
+      },
+      {
+        "id": "B",
+        "text": "q -> p"
+      },
+      {
+        "id": "C",
+        "text": "p -> q"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "'p is sufficient for q' translates to p -> q, whereas 'p is necessary for q' translates to q -> p.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q15",
+    "question": "How many distinct truth functions (boolean functions) can be defined for 2 propositional variables?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "8"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For n variables, there are 2^(2^n) distinct truth functions; for n = 2, 2^(2^2) = 2^4 = 16 truth functions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q16",
+    "question": "What does the Sheffer Stroke (p | q) represent in Propositional Logic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Logical XOR ((p ^ ~q) v (~p ^ q))"
+      },
+      {
+        "id": "B",
+        "text": "Logical NOR (~(p v q))"
+      },
+      {
+        "id": "C",
+        "text": "Logical NAND (~(p ^ q))"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Sheffer stroke (|) denotes Logical NAND, while the Peirce arrow (↓) denotes Logical NOR.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q17",
+    "question": "What is a 'Tautology' in Propositional Logic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A compound proposition always True for every truth assignment"
+      },
+      {
+        "id": "B",
+        "text": "A compound proposition always False for every truth assignment"
+      },
+      {
+        "id": "C",
+        "text": "A compound proposition True for some and False for others"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A tautology is universally valid (always True in every row of its truth table), such as (p v ~p).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q18",
+    "question": "What is a 'Contradiction' (Unsatisfiable formula) in Propositional Logic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A proposition with at least one True truth-table row"
+      },
+      {
+        "id": "B",
+        "text": "A compound proposition always True for every truth assignment"
+      },
+      {
+        "id": "C",
+        "text": "A compound proposition always False for every truth assignment"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A contradiction is always False under every possible truth assignment (for example, p ^ ~p).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q19",
+    "question": "What is a 'Contingency' in Propositional Logic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A proposition whose truth value never depends on inputs"
+      },
+      {
+        "id": "B",
+        "text": "A proposition that is neither a tautology nor a contradiction"
+      },
+      {
+        "id": "C",
+        "text": "A tautology written strictly in conjunctive normal form"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A contingency evaluates to True for at least one truth assignment and False for at least one truth assignment.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q20",
+    "question": "Which of the following formulas is a classic 'Tautology'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "p v ~p (Law of Excluded Middle)"
+      },
+      {
+        "id": "B",
+        "text": "(p ^ (p -> q)) -> q"
+      },
+      {
+        "id": "C",
+        "text": "(p -> q) <-> (~q -> ~p)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three formulas—the Law of Excluded Middle, Modus Ponens implication, and Contrapositive equivalence—are tautologies.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q21",
+    "question": "According to De Morgan's Laws in Propositional Logic, what is ~(p ^ q) logically equivalent to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "p v ~q"
+      },
+      {
+        "id": "B",
+        "text": "~p ^ ~q"
+      },
+      {
+        "id": "C",
+        "text": "~p v ~q"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "De Morgan's Laws state that ~(p ^ q) ≡ (~p v ~q) and ~(p v q) ≡ (~p ^ ~q).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q22",
+    "question": "What is the logical negation of the conditional statement ~(p -> q)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "p ^ ~q"
+      },
+      {
+        "id": "B",
+        "text": "~p -> ~q"
+      },
+      {
+        "id": "C",
+        "text": "~p ^ q"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since p -> q ≡ ~p v q, negating it via De Morgan's law yields ~(~p v q) ≡ p ^ ~q.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q23",
+    "question": "According to the 'Absorption Laws' in Propositional Logic, what does p v (p ^ q) simplify to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "p ^ q"
+      },
+      {
+        "id": "B",
+        "text": "p"
+      },
+      {
+        "id": "C",
+        "text": "q"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By the Absorption Laws, both p v (p ^ q) ≡ p and p ^ (p v q) ≡ p.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q24",
+    "question": "According to the 'Idempotent Laws', what are (p v p) and (p ^ p) respectively equivalent to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "p and p"
+      },
+      {
+        "id": "B",
+        "text": "~p and ~p"
+      },
+      {
+        "id": "C",
+        "text": "True and False"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Idempotent laws state that combining a proposition with itself via OR or AND yields the same proposition: p v p ≡ p and p ^ p ≡ p.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q25",
+    "question": "Which equivalence law states that p v (q ^ r) ≡ (p v q) ^ (p v r)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Commutative Law"
+      },
+      {
+        "id": "B",
+        "text": "Distributive Law"
+      },
+      {
+        "id": "C",
+        "text": "Associative Law"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In propositional logic, disjunction distributes over conjunction and conjunction distributes over disjunction.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q26",
+    "question": "When are two compound propositions P and Q said to be 'Logically Equivalent' (P ≡ Q)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When P <-> Q is a tautology"
+      },
+      {
+        "id": "B",
+        "text": "When P -> Q is a contingency"
+      },
+      {
+        "id": "C",
+        "text": "When P ^ Q is a contradiction"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "P and Q are logically equivalent if they have identical truth values in every row of their truth tables, i.e., P <-> Q is a tautology.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q27",
+    "question": "What is 'Conjunctive Normal Form (CNF)' in Propositional Logic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A formula containing only nested implication arrows"
+      },
+      {
+        "id": "B",
+        "text": "A disjunction (OR) of one or more conjunctive (AND) terms"
+      },
+      {
+        "id": "C",
+        "text": "A conjunction (AND) of one or more disjunctive (OR) clauses"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "CNF is an AND of ORs (product of sums), such as (p v ~q) ^ (~p v r), whereas DNF is an OR of ANDs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q28",
+    "question": "When is a propositional formula said to be 'Satisfiable'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When every possible truth assignment makes it False"
+      },
+      {
+        "id": "B",
+        "text": "When there is at least one truth assignment making it True"
+      },
+      {
+        "id": "C",
+        "text": "When it contains no negation symbols anywhere"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A formula is satisfiable if at least one truth assignment evaluates it to True (both tautologies and contingencies are satisfiable; contradictions are unsatisfiable).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q29",
+    "question": "What is the logical relationship between a formula F being a Tautology and its negation ~F?",
+    "options": [
+      {
+        "id": "A",
+        "text": "F is a tautology iff ~F is unsatisfiable"
+      },
+      {
+        "id": "B",
+        "text": "F is a tautology iff ~F is a contingency"
+      },
+      {
+        "id": "C",
+        "text": "F is a tautology iff ~F is also a tautology"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If F is True for all interpretations, then ~F is False for all interpretations (a contradiction / unsatisfiable).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q30",
+    "question": "Which Rule of Inference states: From premises 'p' and 'p -> q', one can validly conclude 'q'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Modus Ponens"
+      },
+      {
+        "id": "B",
+        "text": "Modus Tollens"
+      },
+      {
+        "id": "C",
+        "text": "Hypothetical Syllogism"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Modus Ponens (Law of Detachment) derives q from p and p -> q: ((p ^ (p -> q)) -> q).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q31",
+    "question": "Which Rule of Inference states: From premises '~q' and 'p -> q', one can validly conclude '~p'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Modus Tollens"
+      },
+      {
+        "id": "B",
+        "text": "Disjunctive Syllogism"
+      },
+      {
+        "id": "C",
+        "text": "Modus Ponens"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Modus Tollens derives ~p from ~q and p -> q: ((~q ^ (p -> q)) -> ~p).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q32",
+    "question": "From the premises 'p -> q' and 'q -> r', which Rule of Inference derives the conclusion 'p -> r'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypothetical Syllogism"
+      },
+      {
+        "id": "B",
+        "text": "Disjunctive Syllogism"
+      },
+      {
+        "id": "C",
+        "text": "Constructive Dilemma"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hypothetical Syllogism (chain rule) combines p -> q and q -> r to conclude p -> r.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q33",
+    "question": "From the premises 'p v q' and '~p', which Rule of Inference validly concludes 'q'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Modus Tollens"
+      },
+      {
+        "id": "B",
+        "text": "Disjunctive Syllogism"
+      },
+      {
+        "id": "C",
+        "text": "Addition Rule"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Disjunctive Syllogism eliminates one false disjunct: ((p v q) ^ ~p) -> q.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q34",
+    "question": "Which Rule of Inference forms the basis of the 'Resolution' theorem-proving method: from (p v q) and (~p v r), conclude (q v r)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resolution Rule"
+      },
+      {
+        "id": "B",
+        "text": "Simplification Rule"
+      },
+      {
+        "id": "C",
+        "text": "Absorption Rule"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Resolution rule combines two clauses containing complementary literals (p and ~p) to produce the resolvent clause (q v r).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q35",
+    "question": "Which logical fallacy is committed by arguing: 'If p -> q is true and q is true, therefore p must be true'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fallacy of Denying the Hypothesis"
+      },
+      {
+        "id": "B",
+        "text": "Modus Ponens Valid Inference"
+      },
+      {
+        "id": "C",
+        "text": "Fallacy of Affirming the Conclusion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "((p -> q) ^ q) -> p is NOT a tautology (false when p is False and q is True); it is the Fallacy of Affirming the Conclusion (Consequent).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q36",
+    "question": "Which logical fallacy is committed by arguing: 'If p -> q is true and ~p is true, therefore ~q must be true'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Modus Tollens Valid Inference"
+      },
+      {
+        "id": "B",
+        "text": "Fallacy of Affirming the Conclusion"
+      },
+      {
+        "id": "C",
+        "text": "Fallacy of Denying the Hypothesis"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "((p -> q) ^ ~p) -> ~q is invalid (false when p is False and q is True); it is known as the Fallacy of Denying the Hypothesis (Antecedent).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q37",
+    "question": "When is a deductive argument with premises P1, P2, ..., Pn and conclusion C considered 'Valid'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Whenever all premises P1, ..., Pn are false"
+      },
+      {
+        "id": "B",
+        "text": "Whenever (P1 ^ P2 ^ ... ^ Pn) -> C is a tautology"
+      },
+      {
+        "id": "C",
+        "text": "Whenever conclusion C is a contradiction"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An argument is logically valid if and only if the truth of all premises guarantees the truth of the conclusion, making (P1 ^ ... ^ Pn) -> C a tautology.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q38",
+    "question": "What is the difference between a 'Valid' argument and a 'Sound' argument in Logic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A sound argument is valid and has all true premises"
+      },
+      {
+        "id": "B",
+        "text": "A valid argument always has factually true premises"
+      },
+      {
+        "id": "C",
+        "text": "A sound argument has false premises but true conclusion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Validity depends strictly on logical form, whereas Soundness requires both valid logical form AND factually true premises.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q39",
+    "question": "In Predicate Logic (an extension of Propositional Logic), what is the negation of the universally quantified statement ~∀x P(x)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "∃x ~P(x)"
+      },
+      {
+        "id": "B",
+        "text": "~∃x P(x)"
+      },
+      {
+        "id": "C",
+        "text": "∀x ~P(x)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By De Morgan's Law for quantifiers, ~∀x P(x) ≡ ∃x ~P(x) ('not all x satisfy P' means 'there exists at least one x that does not satisfy P').",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M02_C04_Q40",
+    "question": "Which proof technique assumes the negation of the desired conclusion (~q) and derives a contradiction (r ^ ~r) to establish that q is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proof by Exhaustion"
+      },
+      {
+        "id": "B",
+        "text": "Proof by Contradiction (Reductio ad Absurdum)"
+      },
+      {
+        "id": "C",
+        "text": "Direct Proof"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Proof by contradiction assumes ~q alongside the premises and shows it leads to an impossible contradiction, proving q must hold.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

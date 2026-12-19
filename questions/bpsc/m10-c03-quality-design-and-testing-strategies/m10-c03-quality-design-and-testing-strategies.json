@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M10_C03_Q01",
+    "question": "How does 'Software Quality' differ between 'Quality of Design' and 'Quality of Conformance'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Design covers requirements and specs; Conformance measures implementation adherence"
+      },
+      {
+        "id": "B",
+        "text": "Design applies only to hardware routers; Conformance applies only to SQL primary keys"
+      },
+      {
+        "id": "C",
+        "text": "Design counts compiler warnings; Conformance measures physical weight of user manuals"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Quality of design refers to the characteristics designers specify for an item, whereas quality of conformance is the degree to which the built product meets those specifications.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q02",
+    "question": "Which ISO standard defines the 'Software Product Quality Model' (Functionality, Reliability, Usability, Efficiency, Maintainability, Portability)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ISO 27001 (Information Security Controls)"
+      },
+      {
+        "id": "B",
+        "text": "IEEE 802.11 (Wireless Local Area Networks)"
+      },
+      {
+        "id": "C",
+        "text": "ISO/IEC 9126 (and successor ISO/IEC 25010)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ISO/IEC 9126 (evolved into ISO/IEC 25010 SQuaRE) defines standard software product quality characteristics and sub-characteristics.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q03",
+    "question": "What are the three classic quality factor categories in 'McCall's Software Quality Model'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Product Operation, Product Revision, and Product Transition"
+      },
+      {
+        "id": "B",
+        "text": "Simplex Transfer, Half-Duplex Transfer, and Full-Duplex Transfer"
+      },
+      {
+        "id": "C",
+        "text": "Input Processing, Memory Allocation, and Output Formatting"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "McCall groups 11 software quality factors into Product Operation (usability/reliability), Product Revision (maintainability/flexibility), and Product Transition (portability/reusability).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q04",
+    "question": "How do 'Quality Control (QC)' and 'Quality Assurance (QA / SQA)' differ in Software Engineering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "QC happens before requirements gathering; SQA happens only after retirement"
+      },
+      {
+        "id": "B",
+        "text": "QC inspects products to detect defects; SQA audits and improves the process"
+      },
+      {
+        "id": "C",
+        "text": "QC writes all C++ production code; SQA designs motherboard silicon circuits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "QC is product-oriented defect detection (reviews, testing), whereas SQA is process-oriented prevention ensuring standards and procedures are followed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q05",
+    "question": "What are the four 'Cost of Quality' categories in software development?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevention, Appraisal, Internal Failure, and External Failure Costs"
+      },
+      {
+        "id": "B",
+        "text": "Hardware, Electricity, Internet Bandwidth, and Office Rent Costs"
+      },
+      {
+        "id": "C",
+        "text": "Compiler, Linker, Program Loader, and Symbolic Debugger Costs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cost of quality encompasses Prevention (training/standards), Appraisal (reviews/testing), Internal Failure (pre-release rework), and External Failure (post-release support).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q06",
+    "question": "Why is early defect detection through reviews so critical in Software Engineering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compilers refuse to generate executables when comments exceed ten lines"
+      },
+      {
+        "id": "B",
+        "text": "Defects automatically disappear from source files if ignored for six months"
+      },
+      {
+        "id": "C",
+        "text": "Cost to fix a defect grows exponentially across requirements, design, and release"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Fixing a flaw in production can cost 50x–100x more than catching it during requirements or design reviews.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q07",
+    "question": "How do a 'Formal Technical Review (FTR / Inspection)' and an 'Informal Walkthrough' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FTR uses trained roles, checklists, and logs; Walkthrough is an informal author tour"
+      },
+      {
+        "id": "B",
+        "text": "FTR executes live code with test inputs; Walkthrough compiles assembly binaries"
+      },
+      {
+        "id": "C",
+        "text": "FTR involves only end customers; Walkthrough involves only database administrators"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Fagan Inspections / FTRs follow strict entry/exit criteria with Moderator, Author, Reader, and Recorder roles, whereas walkthroughs are informal peer discussions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q08",
+    "question": "What is a fundamental golden rule of conducting a 'Formal Technical Review (FTR)' (Pressman)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allow unlimited debate on fixing bugs right inside the review meeting"
+      },
+      {
+        "id": "B",
+        "text": "Review the product, NOT the producer (keep tone constructive and error-focused)"
+      },
+      {
+        "id": "C",
+        "text": "Invite at least twenty managers to evaluate each programmer's salary"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "FTRs focus strictly on uncovering product defects (not evaluating the author), limit attendees (3–5), cap duration (~2 hours), and avoid live problem-solving.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q09",
+    "question": "How is 'Software Reliability' formally defined in Quality Management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Probability of failure-free software operation for a specified time and environment"
+      },
+      {
+        "id": "B",
+        "text": "Percentage of CPU cache hits achieved during nested array sorting routines"
+      },
+      {
+        "id": "C",
+        "text": "Total number of source code lines written per programmer per working day"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unlike hardware reliability (physical wear), software reliability depends on input profile and residual design defects over time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q10",
+    "question": "What is the formula for 'Software Availability' in terms of Mean Time To Failure (MTTF) and Mean Time To Repair (MTTR)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Availability = MTTR / (MTTF - MTTR)"
+      },
+      {
+        "id": "B",
+        "text": "Availability = MTTF / (MTTF + MTTR)"
+      },
+      {
+        "id": "C",
+        "text": "Availability = MTTF * MTTR"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MTBF = MTTF + MTTR, so Availability = MTTF / MTBF = MTTF / (MTTF + MTTR).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q11",
+    "question": "How is 'Defect Removal Efficiency (DRE)' calculated for a development phase or project?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DRE = D / (E - D), where D is post-release defects and E is pre-release errors"
+      },
+      {
+        "id": "B",
+        "text": "DRE = E / (E + D), where E is pre-delivery errors and D is post-delivery defects"
+      },
+      {
+        "id": "C",
+        "text": "DRE = E * D, where E is total test cases and D is total software programmers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "DRE measures filtering effectiveness: `E / (E + D)` (ideal DRE approaches 1.0 when zero defects escape to end users).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q12",
+    "question": "How do 'Process Metrics' and 'Project Metrics' differ in software measurement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Process metrics count CPU clock cycles; Project metrics measure monitor pixel density"
+      },
+      {
+        "id": "B",
+        "text": "Process metrics improve long-term capability; Project metrics track one active project"
+      },
+      {
+        "id": "C",
+        "text": "Process metrics apply only to Agile; Project metrics apply only to Waterfall model"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Process metrics (e.g., DRE across releases) guide strategic process improvement, while project metrics (e.g., earned value, effort variance) steer an active project.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q13",
+    "question": "How do 'Direct Measures' and 'Indirect Measures' differ in software metrics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Direct measures apply only to networks; Indirect apply only to SQL databases"
+      },
+      {
+        "id": "B",
+        "text": "Direct measures are observed immediately (LOC, speed); Indirect are derived (quality)"
+      },
+      {
+        "id": "C",
+        "text": "Direct measures require customer surveys; Indirect are read from CPU registers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Direct metrics like LOC, cost, and defect counts are observed directly, whereas indirect metrics like quality or complexity are calculated from multiple attributes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q14",
+    "question": "What is 'Six Sigma' in Software Quality Assurance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Network routing protocol using six hops between autonomous internet systems"
+      },
+      {
+        "id": "B",
+        "text": "Data-driven methodology (DMAIC) aiming for <= 3.4 defects per million opportunities"
+      },
+      {
+        "id": "C",
+        "text": "Binary tree balancing rule allowing height differences up to six levels"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Six Sigma uses Define, Measure, Analyze, Improve, and Control (DMAIC) to minimize process variation and defects.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q15",
+    "question": "What are the four core elements of the 'Software Design Model' (Pressman)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Selection Design, Projection Design, Natural Join Design, and Division Design"
+      },
+      {
+        "id": "B",
+        "text": "Physical Design, Data Link Design, Network Design, and Transport Layer Design"
+      },
+      {
+        "id": "C",
+        "text": "Data/Class Design, Architectural Design, Interface Design, and Component-Level Design"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Design engineering translates the analysis model into Data/Class, Architectural, Interface, and Component-level designs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q16",
+    "question": "What combination of 'Cohesion' and 'Coupling' represents the golden rule of good modular software design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero Cohesion and Maximum Global-Variable Coupling across all modules"
+      },
+      {
+        "id": "B",
+        "text": "High Cohesion (within a module) and Low/Loose Coupling (between modules)"
+      },
+      {
+        "id": "C",
+        "text": "Low Cohesion (within a module) and High/Tight Coupling (between modules)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each module should perform one focused, cohesive task while having minimal, clean dependencies on other modules.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q17",
+    "question": "Which type of 'Cohesion' is the BEST (strongest) and which is the WORST (weakest) in modular design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coincidental Cohesion is best; Functional Cohesion is worst"
+      },
+      {
+        "id": "B",
+        "text": "Functional Cohesion is best; Coincidental Cohesion is worst"
+      },
+      {
+        "id": "C",
+        "text": "Logical Cohesion is best; Sequential Cohesion is worst"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cohesion ranks from worst to best: Coincidental < Logical < Temporal < Procedural < Communicational < Sequential < Functional.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q18",
+    "question": "Which type of 'Coupling' is the BEST (loosest) and which is the WORST (tightest) between two software modules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data Coupling is best (lowest); Content Coupling is worst (highest)"
+      },
+      {
+        "id": "B",
+        "text": "Content Coupling is best (lowest); Data Coupling is worst (highest)"
+      },
+      {
+        "id": "C",
+        "text": "Common Coupling is best; Stamp Coupling is worst"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Coupling ranks from best (loosest) to worst (tightest): Data < Stamp < Control < External < Common < Content (modifying another module's internal code/data).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q19",
+    "question": "What is 'Information Hiding' (proposed by David Parnas) in software design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypting variable names with MD5 hashes so compilers cannot read them"
+      },
+      {
+        "id": "B",
+        "text": "Deleting all comments and documentation from source files before compilation"
+      },
+      {
+        "id": "C",
+        "text": "Encapsulating internal data/logic behind a stable interface to localize changes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Information hiding shields other modules from internal implementation details, minimizing ripple effects when internals change.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q20",
+    "question": "What is 'Refactoring' in software design and maintenance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting a relational SQL database into flat comma-separated text files"
+      },
+      {
+        "id": "B",
+        "text": "Restructuring internal code design without changing external observable behavior"
+      },
+      {
+        "id": "C",
+        "text": "Adding ten new user-facing features while deleting all existing unit tests"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Martin Fowler defines refactoring as behavior-preserving internal code cleanup that reduces complexity and technical debt.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q21",
+    "question": "Which 'Software Architectural Style' passes streams of data sequentially through independent processing stages (like Unix `cat | grep | sort`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pipe-and-Filter Architecture"
+      },
+      {
+        "id": "B",
+        "text": "Model-View-Controller Architecture"
+      },
+      {
+        "id": "C",
+        "text": "Client-Server Architecture"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Pipe-and-Filter architecture, independent filter components transform input streams into output streams connected by pipes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q22",
+    "question": "How does the 'Model-View-Controller (MVC)' architectural pattern separate application concerns?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Model compiles C++ code; View formats hard disks; Controller schedules threads"
+      },
+      {
+        "id": "B",
+        "text": "Model manages data/logic; View renders UI; Controller handles user input/events"
+      },
+      {
+        "id": "C",
+        "text": "Model renders CSS graphics; View stores SQL tables; Controller routes IP packets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MVC decouples core domain state (Model) from user interface views (View) and input handling (Controller).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q23",
+    "question": "What is 'Layered Architecture' in Software Design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stores all application logic inside a single 50,000-line `main()` function"
+      },
+      {
+        "id": "B",
+        "text": "Connects every software class directly to every other class in a full mesh"
+      },
+      {
+        "id": "C",
+        "text": "Organizes components into stacked layers serving the layer above via interfaces"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Layered architecture (e.g., Presentation -> Business Logic -> Persistence -> Database) promotes portability and separation of concerns.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q24",
+    "question": "How do 'Transform Flow' and 'Transaction Flow' differ when mapping a DFD to a Software Architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transform flow applies only to compilers; Transaction flow applies only to video games"
+      },
+      {
+        "id": "B",
+        "text": "Transform flow processes data sequentially via a central transform; Transaction flow routes one input along one of many action paths"
+      },
+      {
+        "id": "C",
+        "text": "Transform flow uses relational SQL tables; Transaction flow uses optical fiber cables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Transform mapping converts linear input-process-output DFDs into a call hierarchy, whereas Transaction mapping converts dispatcher/hub DFDs into a transaction center.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q25",
+    "question": "In a 'Structure Chart' (from DFD mapping), what do 'Fan-In' and 'Fan-Out' of a module measure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fan-In is cooling airflow inside a CPU case; Fan-Out is monitor refresh rate"
+      },
+      {
+        "id": "B",
+        "text": "Fan-In is modules calling a given module; Fan-Out is modules called by it"
+      },
+      {
+        "id": "C",
+        "text": "Fan-In is count of syntax errors; Fan-Out is count of linker warning flags"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Good architectural design aims for high Fan-In (high reuse of utility modules) and moderate/low Fan-Out (avoiding overly complex control modules).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q26",
+    "question": "What are the 'SOLID Principles' of Object-Oriented Component-Level Design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Syntax, Semantics, Timing, Framing, and Network Routing"
+      },
+      {
+        "id": "B",
+        "text": "Sequential, Ordered, Linked, Indexed, and Distributed Storage"
+      },
+      {
+        "id": "C",
+        "text": "Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, Dependency Inversion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Robert C. Martin's SOLID principles guide clean, extensible, maintainable object-oriented class and component design.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q27",
+    "question": "What does the 'Open-Closed Principle (OCP)' in Component-Level Design state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Database tables should be open for public deletion, but closed for queries"
+      },
+      {
+        "id": "B",
+        "text": "Network sockets should be open for UDP traffic, but closed for TCP packets"
+      },
+      {
+        "id": "C",
+        "text": "Software entities should be open for extension, but closed for modification"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "OCP encourages adding new behavior via polymorphism/inheritance/interfaces rather than altering existing tested source code.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q28",
+    "question": "Which 'GoF (Gang of Four) Design Pattern' ensures a class has only one instance and provides a global access point to it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adapter Pattern (Structural)"
+      },
+      {
+        "id": "B",
+        "text": "Singleton Pattern (Creational)"
+      },
+      {
+        "id": "C",
+        "text": "Observer Pattern (Behavioral)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Singleton restricts instantiation to a single object (e.g., logging or configuration manager), whereas Adapter converts interfaces and Observer notifies subscribers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q29",
+    "question": "What is the primary objective of 'Software Testing' (as stated by Glenford Myers)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Executing a program with the intent of finding errors/defects"
+      },
+      {
+        "id": "B",
+        "text": "Proving mathematically that a program contains zero bugs under all inputs"
+      },
+      {
+        "id": "C",
+        "text": "Measuring the physical temperature of the server room during peak load"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A successful test is one that uncovers an as-yet-undiscovered error; testing can show the presence of bugs, never their complete absence (Dijkstra).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q30",
+    "question": "What is the core difference between 'Verification' and 'Validation' in Software Testing (Barry Boehm)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Verification checks 'building the product right' (specs); Validation checks 'building the right product' (user needs)"
+      },
+      {
+        "id": "B",
+        "text": "Verification uses only manual mouse clicks; Validation uses only C++ optimizing compilers"
+      },
+      {
+        "id": "C",
+        "text": "Verification runs after production release; Validation runs before writing any requirements"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Verification evaluates conformance against specifications (reviews, static analysis, unit/integration tests), while Validation ensures the software fulfills actual user needs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q31",
+    "question": "How do 'Static Testing' and 'Dynamic Testing' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static checks network bandwidth; Dynamic checks hard disk spindle speed"
+      },
+      {
+        "id": "B",
+        "text": "Static runs only on desktop PCs; Dynamic runs only on mobile smartphones"
+      },
+      {
+        "id": "C",
+        "text": "Static examines code/docs without running it; Dynamic executes code with test cases"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Static testing includes walkthroughs, inspections, and static analyzers; dynamic testing runs compiled code against test inputs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q32",
+    "question": "What are the four standard sequential levels of 'Conventional Software Testing' from smallest to largest scope?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regression Testing -> Smoke Testing -> Stress Testing -> Alpha Testing"
+      },
+      {
+        "id": "B",
+        "text": "Unit Testing -> Integration Testing -> System Testing -> Acceptance Testing"
+      },
+      {
+        "id": "C",
+        "text": "Acceptance Testing -> System Testing -> Integration Testing -> Unit Testing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Testing progresses outward from individual modules (Unit), to module interfaces (Integration), to the complete system (System), to end-user sign-off (Acceptance).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q33",
+    "question": "In 'Integration Testing', how do 'Drivers' and 'Stubs' differ when testing incomplete module hierarchies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Driver is a dummy callee (Top-Down); Stub is a dummy caller (Bottom-Up)"
+      },
+      {
+        "id": "B",
+        "text": "Both Drivers and Stubs are hardware USB cables connecting printers to PCs"
+      },
+      {
+        "id": "C",
+        "text": "Driver is a dummy caller (Bottom-Up); Stub is a dummy callee (Top-Down)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Top-down integration uses Stubs to simulate lower-level callees, while Bottom-up integration uses Drivers to invoke lower-level modules.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q34",
+    "question": "What is 'Regression Testing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Re-running previously passed tests after code changes to catch unintended side effects"
+      },
+      {
+        "id": "B",
+        "text": "Testing a brand-new software product for the very first time without specifications"
+      },
+      {
+        "id": "C",
+        "text": "Deleting obsolete database rows that are older than five calendar years"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Regression testing verifies that bug fixes or new features have not broken existing working functionality.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q35",
+    "question": "How do 'Smoke Testing' and 'Sanity Testing' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Smoke testing runs only after final release; Sanity testing runs before requirements exist"
+      },
+      {
+        "id": "B",
+        "text": "Smoke testing checks server room fire alarms; Sanity testing checks programmer mental health"
+      },
+      {
+        "id": "C",
+        "text": "Smoke testing is broad shallow build verification; Sanity testing is narrow deep check of specific fixes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Smoke testing ('build verification test') checks if a new build is stable enough for further testing; Sanity testing verifies targeted functionality after minor changes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q36",
+    "question": "How do 'Alpha Testing' and 'Beta Testing' differ in Validation / Acceptance Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha is done by external customers worldwide; Beta is done only by compilers"
+      },
+      {
+        "id": "B",
+        "text": "Alpha runs at developer site in controlled setup; Beta runs at real end-user sites"
+      },
+      {
+        "id": "C",
+        "text": "Alpha tests hardware chips; Beta tests Ethernet cable voltage transitions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Alpha testing happens in-house with developer observation, whereas Beta testing releases a pre-production version to real users in live environments.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q37",
+    "question": "Which tests are standard categories of 'System Testing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recovery Testing and Security Testing"
+      },
+      {
+        "id": "B",
+        "text": "Stress Testing and Performance Testing"
+      },
+      {
+        "id": "C",
+        "text": "Deployment / Configuration Testing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three groups—Recovery, Security, Stress, Performance, and Deployment testing—are key non-functional/end-to-end System Testing types.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q38",
+    "question": "How do 'Load Testing' and 'Stress Testing' differ in Performance Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Load runs with 1 single user; Stress runs with 0 active users on idle hardware"
+      },
+      {
+        "id": "B",
+        "text": "Load checks C++ syntax errors; Stress checks relational database normalization rules"
+      },
+      {
+        "id": "C",
+        "text": "Load tests expected peak normal workload; Stress pushes beyond limits to find breaking point"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Load testing verifies SLA compliance at expected capacity, whereas Stress testing overloads CPU/memory/concurrency to observe failure and recovery behavior.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q39",
+    "question": "How do 'Black-Box Testing' and 'White-Box Testing' differ fundamentally?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Black-Box tests functional behavior without viewing code; White-Box tests internal code/paths"
+      },
+      {
+        "id": "B",
+        "text": "Black-Box applies only to SQL databases; White-Box applies only to network routers"
+      },
+      {
+        "id": "C",
+        "text": "Black-Box requires reading every line of source code; White-Box ignores source code completely"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Black-Box (behavioral/specification-based) treats software as an opaque box, while White-Box (structural/glass-box) inspects internal control flow and logic.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q40",
+    "question": "Which techniques belong to 'Black-Box (Specification-Based) Testing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equivalence Partitioning and Boundary Value Analysis (BVA)"
+      },
+      {
+        "id": "B",
+        "text": "Decision Table Testing and State Transition Testing"
+      },
+      {
+        "id": "C",
+        "text": "Use Case Testing and Pairwise Testing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three pairs—Equivalence Partitioning, BVA, Decision Tables, State Transition, Use Case, and Pairwise testing—are standard Black-Box testing techniques.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q41",
+    "question": "In 'Boundary Value Analysis (BVA)' for a valid integer input range `[1, 100]`, which test values are selected using standard 2-value BVA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0, 1, 2 and 99, 100, 101"
+      },
+      {
+        "id": "B",
+        "text": "25, 50, and 75 only"
+      },
+      {
+        "id": "C",
+        "text": "-500 and +500 only"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Bugs cluster at range boundaries, so BVA tests just below, on, and just above each boundary (`min-1, min, min+1` and `max-1, max, max+1`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q42",
+    "question": "What is 'Equivalence Partitioning' in Black-Box Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dividing input domain into valid/invalid classes so one value per class tests the group"
+      },
+      {
+        "id": "B",
+        "text": "Executing every possible combination of 64-bit integer inputs exhaustively"
+      },
+      {
+        "id": "C",
+        "text": "Partitioning a physical hard drive into NTFS and FAT32 file systems"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Equivalence partitioning reduces redundant test cases by assuming all values within an equivalence class are processed identically.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q43",
+    "question": "What is 'Gray-Box Testing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Testing software exclusively on monochrome black-and-white CRT display monitors"
+      },
+      {
+        "id": "B",
+        "text": "Hybrid testing combining Black-Box functional tests with partial internal architecture knowledge"
+      },
+      {
+        "id": "C",
+        "text": "Running automated unit tests without any assertions or expected output checks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Gray-box testing (widely used in web/API/security testing) leverages internal database schemas or architecture knowledge to design sharper functional tests.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q44",
+    "question": "How do 'Statement Coverage' and 'Branch (Decision) Coverage' compare in White-Box testing strength?",
+    "options": [
+      {
+        "id": "A",
+        "text": "100% Statement Coverage guarantees 100% Branch and Path Coverage automatically"
+      },
+      {
+        "id": "B",
+        "text": "100% Branch Coverage guarantees 100% Statement Coverage, but not vice versa"
+      },
+      {
+        "id": "C",
+        "text": "Statement Coverage and Branch Coverage are identical for every `if-else` block"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An `if (x > 0)` without an `else` hits 100% statements when `x = 1`, yet misses the `false` branch; hence Branch Coverage subsumes Statement Coverage.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q45",
+    "question": "Who proposed 'Basis Path Testing' and 'Cyclomatic Complexity' in White-Box Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thomas J. McCabe"
+      },
+      {
+        "id": "B",
+        "text": "Barry Boehm"
+      },
+      {
+        "id": "C",
+        "text": "Edsger Dijkstra"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Thomas McCabe introduced Basis Path Testing (1976) using Control Flow Graphs and Cyclomatic Complexity `V(G)` to determine the upper bound on independent paths.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q46",
+    "question": "What are the three standard formulas for computing 'McCabe's Cyclomatic Complexity V(G)' of a Control Flow Graph `G`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "V(G) = E + N - 2, V(G) = P - 1, and V(G) = N * E"
+      },
+      {
+        "id": "B",
+        "text": "V(G) = 2^N, V(G) = log2(E), and V(G) = N / P"
+      },
+      {
+        "id": "C",
+        "text": "V(G) = E - N + 2, V(G) = P + 1 (predicate nodes), and V(G) = Number of Regions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For a single connected component flow graph, `V(G) = Edges - Nodes + 2 = Predicate_Nodes + 1 = Number_of_Planar_Regions`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q47",
+    "question": "A Control Flow Graph has `12` edges, `10` nodes, and `3` simple binary predicate nodes. What is its 'Cyclomatic Complexity V(G)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Using `V(G) = E - N + 2 = 12 - 10 + 2 = 4` (and equally `P + 1 = 3 + 1 = 4`), meaning 4 linearly independent basis paths.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q48",
+    "question": "What does 'Cyclomatic Complexity V(G)' tell a White-Box tester in Basis Path Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Total number of SQL tables referenced inside the database connection string"
+      },
+      {
+        "id": "B",
+        "text": "Exact number of seconds required to compile the source file on a single-core CPU"
+      },
+      {
+        "id": "C",
+        "text": "Number of linearly independent paths in the basis set (minimum tests for branch coverage)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Testing every path in the McCabe basis set guarantees every statement and every branch outcome is executed at least once.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q49",
+    "question": "What is 'Mutation Testing' in White-Box Software Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Injecting small synthetic faults (mutants) into code to evaluate test suite detection"
+      },
+      {
+        "id": "B",
+        "text": "Running software randomly on ten different operating systems simultaneously"
+      },
+      {
+        "id": "C",
+        "text": "Encrypting compiled executables so hackers cannot reverse-engineer binaries"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Mutation testing measures test-suite effectiveness via the Mutation Score (`Killed Mutants / Total Non-Equivalent Mutants`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M10_C03_Q50",
+    "question": "How do an 'Error (Mistake)', a 'Defect (Fault/Bug)', and a 'Failure' differ according to IEEE terminology?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Error is human mistake; Defect is flaw in code/docs; Failure is incorrect runtime behavior"
+      },
+      {
+        "id": "B",
+        "text": "Error is hardware power outage; Defect is fast algorithm; Failure is passed unit test"
+      },
+      {
+        "id": "C",
+        "text": "All three terms are identical synonyms for a syntax typo caught by the compiler"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A human Error introduces a static Defect/Fault into an artifact, which may cause a dynamic runtime Failure when triggered.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

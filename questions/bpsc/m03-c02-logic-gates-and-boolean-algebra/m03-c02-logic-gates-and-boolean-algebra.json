@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "M03_C02_Q01",
+    "question": "An OR gate has 4 binary inputs. How many rows (input combinations) are present in its complete truth table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16"
+      },
+      {
+        "id": "B",
+        "text": "8"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For a logic gate with n binary inputs, the truth table has 2^n rows. For n = 4 inputs, 2^4 = 16 rows.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q02",
+    "question": "For a 3-input AND gate, under how many input combinations does the output evaluate to logic HIGH (1)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 combinations (when exact single input is 1)"
+      },
+      {
+        "id": "B",
+        "text": "Only 1 combination (when all inputs are 1)"
+      },
+      {
+        "id": "C",
+        "text": "7 combinations (whenever any input is 1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An AND gate outputs 1 if and only if ALL of its inputs are simultaneously 1 (i.e., 111), which occurs in exactly 1 out of 8 rows.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q03",
+    "question": "For a 4-input OR gate, under how many input combinations does the output evaluate to logic HIGH (1)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "16"
+      },
+      {
+        "id": "C",
+        "text": "15"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A 4-input OR gate has 2^4 = 16 input combinations and outputs 0 only when all inputs are 0 (0000); thus it outputs 1 for 16 - 1 = 15 combinations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q04",
+    "question": "Which logic gate is known as an 'Inverter' and has only a single input and a single output?",
+    "options": [
+      {
+        "id": "A",
+        "text": "EX-OR gate"
+      },
+      {
+        "id": "B",
+        "text": "NOT gate"
+      },
+      {
+        "id": "C",
+        "text": "Buffer gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The NOT gate (inverter) accepts a single binary input and outputs its logical complement (0 -> 1, 1 -> 0).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q05",
+    "question": "Which logic gate is commonly referred to as an 'Inequality Detector' or 'Odd-Parity Detector'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "EX-OR (XOR) gate"
+      },
+      {
+        "id": "B",
+        "text": "EX-NOR (XNOR) gate"
+      },
+      {
+        "id": "C",
+        "text": "NAND gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A 2-input XOR gate outputs 1 when its two inputs are unequal, and a multi-input XOR gate outputs 1 whenever an odd number of inputs are 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q06",
+    "question": "Which logic gate acts as an 'Equality Detector' (Coincidence gate) for two binary inputs A and B?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NOR gate"
+      },
+      {
+        "id": "B",
+        "text": "EX-NOR (XNOR) gate"
+      },
+      {
+        "id": "C",
+        "text": "EX-OR (XOR) gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A 2-input XNOR gate outputs 1 when both inputs are identical (both 0 or both 1), making it an equality/coincidence detector.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q07",
+    "question": "What is the output of a 3-input EX-OR (XOR) gate when all three inputs are HIGH (A = 1, B = 1, C = 1)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "Undefined"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An n-input XOR gate acts as an odd-1s detector: 1 XOR 1 XOR 1 = (1 XOR 1) XOR 1 = 0 XOR 1 = 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q08",
+    "question": "What is the output of a 3-input EX-NOR (XNOR) gate when all three inputs are HIGH (A = 1, B = 1, C = 1)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "0"
+      },
+      {
+        "id": "C",
+        "text": "High impedance"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Since 3-input XNOR is the complement of 3-input XOR (or even-1s detector for 3 inputs: ~(A XOR B XOR C)), ~(1) = 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q09",
+    "question": "What happens when one input of a 2-input XOR gate is permanently tied to logic HIGH (1), i.e., what is (A XOR 1) equal to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A (Unchanged A)"
+      },
+      {
+        "id": "B",
+        "text": "A' (Complement of A)"
+      },
+      {
+        "id": "C",
+        "text": "1 (Constant HIGH)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By XOR truth table properties, A XOR 1 = A' (controlled inverter), whereas A XOR 0 = A (controlled buffer).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q10",
+    "question": "What is the result of the expression (A XOR A) and (A XOR A') respectively for any Boolean variable A?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 and 0"
+      },
+      {
+        "id": "B",
+        "text": "0 and 1"
+      },
+      {
+        "id": "C",
+        "text": "A and A'"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An XOR gate outputs 0 when inputs are equal (A XOR A = 0) and 1 when inputs are complements (A XOR A' = 1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q11",
+    "question": "Which logic gate has a truth table that outputs 0 if and only if ALL of its inputs are 1?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NOR gate"
+      },
+      {
+        "id": "B",
+        "text": "NAND gate"
+      },
+      {
+        "id": "C",
+        "text": "XOR gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "NAND (NOT-AND) is the complement of AND; since AND outputs 1 only when all inputs are 1, NAND outputs 0 only when all inputs are 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q12",
+    "question": "Which logic gate outputs 1 if and only if ALL of its inputs are 0?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NOR gate"
+      },
+      {
+        "id": "B",
+        "text": "XNOR gate"
+      },
+      {
+        "id": "C",
+        "text": "NAND gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "NOR (NOT-OR) is the complement of OR; since OR outputs 0 only when all inputs are 0, NOR outputs 1 only when all inputs are 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q13",
+    "question": "In digital logic hardware, what is the primary purpose of a non-inverting 'Buffer' gate (Y = A)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amplifying current/fan-out drive capability"
+      },
+      {
+        "id": "B",
+        "text": "Providing controlled propagation delay"
+      },
+      {
+        "id": "C",
+        "text": "Isolating high-load circuits without altering logic"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—boosting current drive (fan-out), introducing small timing delays, and signal isolation without inverting logic—are key uses of a digital buffer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q14",
+    "question": "Which standard 7400-series TTL IC package contains four 2-input NAND gates, four 2-input NOR gates, and six NOT gates respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "7400, 7402, and 7404"
+      },
+      {
+        "id": "B",
+        "text": "7404, 7400, and 7402"
+      },
+      {
+        "id": "C",
+        "text": "7408, 7432, and 7486"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Standard 74-series TTL ICs: 7400 = Quad 2-input NAND, 7402 = Quad 2-input NOR, 7404 = Hex Inverter (NOT), 7408 = Quad AND, 7432 = Quad OR, 7486 = Quad XOR.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q15",
+    "question": "In a circuit diagram, a logic gate symbol shaped like a D-shaped AND gate followed by a small inversion circle (bubble) at its output represents which gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NAND gate"
+      },
+      {
+        "id": "B",
+        "text": "NOR gate"
+      },
+      {
+        "id": "C",
+        "text": "XNOR gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The flat-back D-shape denotes an AND gate, and the output bubble denotes inversion (NOT), forming a NAND gate.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q16",
+    "question": "In a circuit diagram, a curved-input shield-shaped OR gate with an extra curved line at the input side and no output bubble represents which gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "EX-OR (XOR) gate"
+      },
+      {
+        "id": "B",
+        "text": "NOR gate"
+      },
+      {
+        "id": "C",
+        "text": "EX-NOR (XNOR) gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An OR symbol with an additional parallel curved line on the input side represents an Exclusive-OR (XOR) gate (with an output bubble, it becomes XNOR).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q17",
+    "question": "A logic circuit has inputs A and B feeding an OR gate, whose output and input C feed an AND gate, followed by a NOT gate. What is its Boolean expression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(A . B + C)'"
+      },
+      {
+        "id": "B",
+        "text": "((A + B) . C)'"
+      },
+      {
+        "id": "C",
+        "text": "(A + B . C)'"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Step-by-step: OR gate produces (A + B); AND gate combines it with C to give (A + B) . C; final NOT gate inverts it to ((A + B) . C)'.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q18",
+    "question": "If an active-HIGH AND gate is operated in a negative-logic system (where 0 V = logic 1 and +5 V = logic 0), which positive-logic gate does it behave as?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NAND gate"
+      },
+      {
+        "id": "B",
+        "text": "NOR gate"
+      },
+      {
+        "id": "C",
+        "text": "OR gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By positive-to-negative logic duality, a positive-logic AND gate functions identically to a negative-logic OR gate (and vice versa).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q19",
+    "question": "In a Tri-state (Three-state) logic gate, what are the three possible output states?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Logic 0, Logic 1, and Don't Care (X)"
+      },
+      {
+        "id": "B",
+        "text": "Logic 0, Logic 1, and High-Impedance (Hi-Z)"
+      },
+      {
+        "id": "C",
+        "text": "Logic 0, Logic 1, and Negative Voltage (-5V)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A tri-state gate outputs 0 or 1 when enabled, and enters a disconnected High-Impedance (Hi-Z) state when disabled, allowing multiple devices to share a common bus.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q20",
+    "question": "Which basic logic operations are both 'Commutative' and 'Associative'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AND and OR"
+      },
+      {
+        "id": "B",
+        "text": "XOR and XNOR"
+      },
+      {
+        "id": "C",
+        "text": "NAND and NOR"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Wait—careful! AND, OR, XOR, and XNOR are all commutative and associative, whereas NAND and NOR are commutative ONLY (NOT associative). Both A and B are correct, making D right.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q21",
+    "question": "Why are NAND and NOR operations NOT associative, i.e., why is (A NAND B) NAND C not equal to A NAND (B NAND C)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(A NAND B) NAND C = AB + C' while A NAND (B NAND C) = A' + BC"
+      },
+      {
+        "id": "B",
+        "text": "NAND truth tables depend on clock edge triggering"
+      },
+      {
+        "id": "C",
+        "text": "NAND gates cannot accept more than two binary inputs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Expanding ((AB)'C)' = AB + C', whereas (A(BC)')' = A' + BC; since AB + C' != A' + BC, NAND (and similarly NOR) is non-associative.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q22",
+    "question": "What does 'Fan-Out' of a digital logic gate specify?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Time delay between input change and output response"
+      },
+      {
+        "id": "B",
+        "text": "Maximum number of input pins available on a single gate"
+      },
+      {
+        "id": "C",
+        "text": "Maximum number of standard gate inputs one output can drive"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Fan-out is the maximum number of load gate inputs that a single logic gate output can reliably drive without degrading voltage levels.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q23",
+    "question": "Which logic gates are universally recognized as 'Universal Gates' because any Boolean function can be built using only one type of them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NAND gate and NOR gate"
+      },
+      {
+        "id": "B",
+        "text": "AND gate and OR gate"
+      },
+      {
+        "id": "C",
+        "text": "XOR gate and XNOR gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Both NAND and NOR gates are universal gates because NOT, AND, and OR (and thus any digital circuit) can be synthesized solely from NAND gates or solely from NOR gates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q24",
+    "question": "How is a single-input NOT gate (inverter) constructed using a 2-input NAND gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By connecting one input to logic 0 permanently"
+      },
+      {
+        "id": "B",
+        "text": "By tying both inputs of the NAND gate together"
+      },
+      {
+        "id": "C",
+        "text": "By cascading two NAND gates in series"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Connecting both inputs of a NAND gate to A gives (A . A)' = A' (alternatively, tying one input to 1 gives (A . 1)' = A').",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q25",
+    "question": "What is the minimum number of 2-input NAND gates required to implement a 2-input AND gate and a 2-input OR gate respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 NAND gates for AND; 2 NAND gates for OR"
+      },
+      {
+        "id": "B",
+        "text": "1 NAND gate for AND; 2 NAND gates for OR"
+      },
+      {
+        "id": "C",
+        "text": "2 NAND gates for AND; 3 NAND gates for OR"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "AND requires 2 NAND gates (NAND followed by NAND inverter: ((AB)')' = AB). OR requires 3 NAND gates (two NAND inverters on A and B feeding a third NAND: (A'B')' = A + B).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q26",
+    "question": "What is the minimum number of 2-input NOR gates required to implement a 2-input OR gate and a 2-input AND gate respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 NOR gates for OR; 2 NOR gates for AND"
+      },
+      {
+        "id": "B",
+        "text": "2 NOR gates for OR; 2 NOR gates for AND"
+      },
+      {
+        "id": "C",
+        "text": "2 NOR gates for OR; 3 NOR gates for AND"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "OR requires 2 NOR gates (NOR followed by NOR inverter: ((A+B)')' = A+B). AND requires 3 NOR gates (two NOR inverters on A and B feeding a third NOR: (A'+B')' = AB).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q27",
+    "question": "What is the minimum number of 2-input NAND gates required to implement the Boolean function f(x, y) = x'y + xy' (2-input EX-OR gate)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A 2-input XOR gate (x'y + xy') can be implemented using a minimum of 4 two-input NAND gates (and 5 two-input NOR gates).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q28",
+    "question": "What is the minimum number of 2-input NOR gates required to implement a 2-input EX-OR (XOR) gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "5"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Implementing a 2-input XOR gate requires 5 two-input NOR gates, whereas implementing a 2-input XNOR gate requires 4 two-input NOR gates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q29",
+    "question": "What is the minimum number of 2-input NAND gates required to implement a 2-input EX-NOR (XNOR) gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since 2-input XOR takes 4 NAND gates, inverting its output with a 5th NAND gate yields 2-input XNOR in 5 NAND gates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q30",
+    "question": "According to De Morgan's equivalence for logic gates, a 'Bubbled-Input OR gate' (an OR gate with inverted inputs A' and B') is identical to which gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AND gate"
+      },
+      {
+        "id": "B",
+        "text": "NOR gate"
+      },
+      {
+        "id": "C",
+        "text": "NAND gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By De Morgan's theorem, A' + B' = (A . B)', so an OR gate with inverted inputs is logically identical to a NAND gate.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q31",
+    "question": "According to De Morgan's equivalence for logic gates, a 'Bubbled-Input AND gate' (an AND gate with inverted inputs A' and B') is identical to which gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "OR gate"
+      },
+      {
+        "id": "B",
+        "text": "NAND gate"
+      },
+      {
+        "id": "C",
+        "text": "NOR gate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By De Morgan's theorem, A' . B' = (A + B)', so an AND gate with inverted inputs is logically identical to a NOR gate.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q32",
+    "question": "Which two-level gate structure directly implements any Sum-of-Products (SOP) Boolean expression without needing extra inverters (assuming complemented literals are available)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NOR-NOR two-level network"
+      },
+      {
+        "id": "B",
+        "text": "XOR-AND two-level network"
+      },
+      {
+        "id": "C",
+        "text": "NAND-NAND two-level network"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An AND-OR two-level SOP circuit converts directly to a NAND-NAND two-level circuit by replacing all AND and OR gates with NAND gates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q33",
+    "question": "Which two-level gate structure directly implements any Product-of-Sums (POS) Boolean expression (assuming complemented literals are available)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AND-NOR two-level network"
+      },
+      {
+        "id": "B",
+        "text": "NAND-NAND two-level network"
+      },
+      {
+        "id": "C",
+        "text": "NOR-NOR two-level network"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An OR-AND two-level POS circuit converts directly to a NOR-NOR two-level circuit by replacing all OR and AND gates with NOR gates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q34",
+    "question": "What is the minimum number of 2-input NAND gates required to implement the Boolean function F = A' + BC (assuming uncomplemented inputs A, B, C are available)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Gate 1 computes (B . C)', and Gate 2 computes (A . (BC)')' = A' + BC. Hence only 2 two-input NAND gates are needed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q35",
+    "question": "What is the minimum number of 2-input NAND gates required to implement the Boolean expression F = AB + CD (assuming inputs A, B, C, D are directly available)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Gate 1 = (AB)', Gate 2 = (CD)', Gate 3 = ((AB)' . (CD)')' = AB + CD. Total = 3 two-input NAND gates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q36",
+    "question": "What is the minimum number of 2-input NOR gates required to implement the Boolean expression F = (A + B)(C + D)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Gate 1 = (A + B)', Gate 2 = (C + D)', Gate 3 = ((A + B)' + (C + D)')' = (A + B)(C + D). Total = 3 two-input NOR gates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q37",
+    "question": "What happens when one input of a 2-input NAND gate is permanently connected to logic LOW (0)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The output stays permanently at logic LOW (0)"
+      },
+      {
+        "id": "B",
+        "text": "The output stays permanently at logic HIGH (1)"
+      },
+      {
+        "id": "C",
+        "text": "The output acts as an inverter for the other input"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For any input A, (A . 0)' = (0)' = 1; thus tying one NAND input to 0 forces the output to a constant 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q38",
+    "question": "What happens when one input of a 2-input NOR gate is permanently connected to logic HIGH (1)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The output stays permanently at logic HIGH (1)"
+      },
+      {
+        "id": "B",
+        "text": "The output acts as an inverter for the other input"
+      },
+      {
+        "id": "C",
+        "text": "The output stays permanently at logic LOW (0)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For any input A, (A + 1)' = (1)' = 0; thus tying one NOR input to 1 forces the output to a constant 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q39",
+    "question": "In two-valued Boolean Algebra, what is the maximum number of distinct Boolean functions possible for n binary variables?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^2"
+      },
+      {
+        "id": "B",
+        "text": "2^n"
+      },
+      {
+        "id": "C",
+        "text": "2^(2^n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A truth table for n variables has 2^n rows, and each row can output 0 or 1 independently, yielding 2^(2^n) distinct Boolean functions (e.g., 16 for n=2, 256 for n=3).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q40",
+    "question": "According to De Morgan's Theorems in Boolean Algebra, which pair of identities holds true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(A + B)' = A' . B' and (A . B)' = A' + B'"
+      },
+      {
+        "id": "B",
+        "text": "(A + B)' = A . B and (A . B)' = A + B"
+      },
+      {
+        "id": "C",
+        "text": "(A + B)' = A' + B' and (A . B)' = A' . B'"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "De Morgan's laws state that the complement of a sum equals the product of complements, and the complement of a product equals the sum of complements.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q41",
+    "question": "What does the Boolean expression (X + X'Y) simplify to using Boolean Algebra theorems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "X' + Y"
+      },
+      {
+        "id": "B",
+        "text": "X + XY"
+      },
+      {
+        "id": "C",
+        "text": "X + Y"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By the Distributive Law over OR: X + X'Y = (X + X')(X + Y) = 1 . (X + Y) = X + Y.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q42",
+    "question": "What does the Boolean expression (X + XY) simplify to according to the Absorption Law?",
+    "options": [
+      {
+        "id": "A",
+        "text": "X"
+      },
+      {
+        "id": "B",
+        "text": "Y"
+      },
+      {
+        "id": "C",
+        "text": "X + Y"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By the Absorption Law: X + XY = X(1 + Y) = X . 1 = X.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q43",
+    "question": "What does the Boolean expression X(X + Y) simplify to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "X"
+      },
+      {
+        "id": "B",
+        "text": "XY"
+      },
+      {
+        "id": "C",
+        "text": "Y"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Expanding X(X + Y) = XX + XY = X + XY = X(1 + Y) = X.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q44",
+    "question": "What does the Boolean expression (A + B)(A + C) equal according to the Distributive Law of Boolean Algebra?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AB + AC"
+      },
+      {
+        "id": "B",
+        "text": "A + B + C"
+      },
+      {
+        "id": "C",
+        "text": "A + BC"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Boolean algebra, OR distributes over AND: (A + B)(A + C) = AA + AC + AB + BC = A(1 + C + B) + BC = A + BC.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q45",
+    "question": "According to the 'Consensus Theorem' (Redundancy Theorem), what does the expression AB + A'C + BC simplify to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AB + A'C"
+      },
+      {
+        "id": "B",
+        "text": "A'C + BC"
+      },
+      {
+        "id": "C",
+        "text": "AB + BC"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By the Consensus Theorem, the consensus term BC is redundant because BC = BC(A + A') = ABC + A'BC, which is absorbed by AB and A'C, leaving AB + A'C.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q46",
+    "question": "What is the dual form of the Consensus Theorem: (A + B)(A' + C)(B + C)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(A + B)(A' + C)"
+      },
+      {
+        "id": "B",
+        "text": "(A' + C)(B + C)"
+      },
+      {
+        "id": "C",
+        "text": "(A + B)(B + C)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By duality (swapping + and .), the consensus sum term (B + C) is redundant, simplifying the expression to (A + B)(A' + C).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q47",
+    "question": "How is the 'Dual' of any Boolean expression obtained according to the Principle of Duality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Complement every variable and replace + with ."
+      },
+      {
+        "id": "B",
+        "text": "Replace + with ., . with +, 0 with 1, and 1 with 0"
+      },
+      {
+        "id": "C",
+        "text": "Replace every variable with its complement only"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Principle of Duality swaps OR (+) with AND (.) and identity elements 0 with 1 while keeping variables and their complements unchanged.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q48",
+    "question": "What is the Dual of the Boolean expression: A + B'C + 0?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A . B' . C + 1"
+      },
+      {
+        "id": "B",
+        "text": "A . (B' + C) . 1"
+      },
+      {
+        "id": "C",
+        "text": "A' . (B + C') . 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Swapping + with . and 0 with 1 (preserving operator precedence) turns A + (B' . C) + 0 into A . (B' + C) . 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q49",
+    "question": "When is a Boolean function f(x1, x2, ..., xn) called a 'Self-Dual' function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the function equals its own dual (f = f^D)"
+      },
+      {
+        "id": "B",
+        "text": "When the function contains no complemented variables"
+      },
+      {
+        "id": "C",
+        "text": "When the function always evaluates to constant 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Boolean function is self-dual if its dual expression is logically identical to the original function itself (for example, the 3-variable majority function AB + BC + CA).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q50",
+    "question": "How many Self-Dual Boolean functions exist for n binary variables?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^(2^n)"
+      },
+      {
+        "id": "B",
+        "text": "2^(2^(n - 1))"
+      },
+      {
+        "id": "C",
+        "text": "2^(n - 1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Out of 2^(2^n) total functions, self-duality pairs complementary truth-table rows, leaving 2^(2^(n-1)) self-dual functions (e.g., 4 for n=2, 16 for n=3).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q51",
+    "question": "The simplified form of the Boolean expression F = AB + AB' + A'C + AC is independent of which Boolean variable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "C"
+      },
+      {
+        "id": "B",
+        "text": "B"
+      },
+      {
+        "id": "C",
+        "text": "A"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Grouping terms: AB + AB' = A(B + B') = A, and A'C + AC = C(A' + A) = C. Thus F = A + C, which is independent of variable B.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q52",
+    "question": "Simplify the Boolean function: F(A, B, C) = A'C + A'B + AB'C + BC.",
+    "options": [
+      {
+        "id": "A",
+        "text": "BC + A'C"
+      },
+      {
+        "id": "B",
+        "text": "C + A'B"
+      },
+      {
+        "id": "C",
+        "text": "A'B + B'C"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "F = C(A' + AB' + B) + A'B = C(A' + B' + B) + A'B = C(1) + A'B = C + A'B.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q53",
+    "question": "If X is a Boolean variable, what does the four-times complemented expression ((((X')')')') evaluate to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "X"
+      },
+      {
+        "id": "B",
+        "text": "X'"
+      },
+      {
+        "id": "C",
+        "text": "1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By the Involution Law (Double Negation), (X')' = X; applying complement an even number of times (4 times) yields X.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q54",
+    "question": "Simplify the Boolean expression: Y = (A + B)(A' + B)(A + B')(A' + B').",
+    "options": [
+      {
+        "id": "A",
+        "text": "AB"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "(A + B)(A' + B) = B, and (A + B')(A' + B') = B'; multiplying them gives B . B' = 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q55",
+    "question": "What is the simplified form of the Boolean expression: F = A'B'C' + A'B'C + A'BC' + A'BC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A'B'"
+      },
+      {
+        "id": "B",
+        "text": "A'"
+      },
+      {
+        "id": "C",
+        "text": "B'"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Factoring out A': A'(B'C' + B'C + BC' + BC) = A'(B'(C' + C) + B(C' + C)) = A'(B' + B) = A'(1) = A'.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q56",
+    "question": "What does the Boolean expression (A XOR B) XOR B simplify to for any two Boolean variables A and B?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A"
+      },
+      {
+        "id": "B",
+        "text": "A'"
+      },
+      {
+        "id": "C",
+        "text": "B"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because XOR is associative and B XOR B = 0: (A XOR B) XOR B = A XOR (B XOR B) = A XOR 0 = A.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q57",
+    "question": "Which basic Boolean Algebra identities represent the 'Idempotent Laws' and 'Complement Laws'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A + A = A and A . A = A"
+      },
+      {
+        "id": "B",
+        "text": "A + A' = 1 and A . A' = 0"
+      },
+      {
+        "id": "C",
+        "text": "A + 0 = A and A . 1 = A"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Statement A gives the Idempotent Laws, Statement B gives the Complement Laws, and Statement C gives the Identity Laws—both A and B are covered in the question, making D correct.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q58",
+    "question": "Simplify the Boolean expression: Z = ((A' + B')' + (A' + B)')'.",
+    "options": [
+      {
+        "id": "A",
+        "text": "B"
+      },
+      {
+        "id": "B",
+        "text": "A"
+      },
+      {
+        "id": "C",
+        "text": "A'"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By De Morgan's Law: (A' + B')' = AB and (A' + B)' = AB'. Inside becomes AB + AB' = A(B + B') = A. Outer complement gives A'.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q59",
+    "question": "What is the complement of the Boolean function F(A, B, C) = A(B'C + BC')?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A' . (B + C')(B' + C)"
+      },
+      {
+        "id": "B",
+        "text": "A' + (B + C')(B' + C)"
+      },
+      {
+        "id": "C",
+        "text": "A + B'C' + BC"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Applying De Morgan's theorem: F' = [A(B'C + BC')]' = A' + (B'C + BC')' = A' + (B'C)' . (BC')' = A' + (B + C')(B' + C).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M03_C02_Q60",
+    "question": "For a 3-variable majority function F(A, B, C) = AB + BC + CA, when does the output evaluate to logic 1?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Whenever two or more inputs are equal to 1"
+      },
+      {
+        "id": "B",
+        "text": "Only when all three inputs are equal to 1"
+      },
+      {
+        "id": "C",
+        "text": "Whenever an odd number of inputs are equal to 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "AB + BC + CA evaluates to 1 whenever at least two of the three inputs A, B, C are 1 (the Carry-out expression of a Full Adder).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

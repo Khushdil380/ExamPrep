@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "M05_C03_Q01",
+    "question": "What is the primary architectural purpose of placing 'Cache Memory' between the CPU and Main Memory (RAM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Provide permanent non-volatile storage for operating system boot files"
+      },
+      {
+        "id": "B",
+        "text": "Increase the maximum virtual address space beyond 64 bits"
+      },
+      {
+        "id": "C",
+        "text": "Bridge the speed gap between fast CPU registers and slower main RAM using locality of reference"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Cache memory uses high-speed SRAM to store frequently accessed instructions and data, bridging the CPU-RAM latency gap.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q02",
+    "question": "What are the two fundamental forms of 'Principle of Locality (Locality of Reference)' that make Cache Memory effective?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical Locality (hard disk sectors) and Optical Locality (CD-ROM tracks)"
+      },
+      {
+        "id": "B",
+        "text": "Temporal Locality (recently accessed items are likely accessed again soon) and Spatial Locality (nearby memory addresses are likely accessed soon)"
+      },
+      {
+        "id": "C",
+        "text": "Linear Locality (sorted keys) and Random Locality (uniform hash collisions)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Temporal locality exploits reuse over time (loops, variables), while spatial locality exploits contiguous access (arrays, sequential instructions) via multi-word cache blocks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q03",
+    "question": "Which programming construct best illustrates 'Temporal Locality' versus 'Spatial Locality'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loop counter variable reused every iteration (Temporal); sequential traversal of a 1D array (Spatial)"
+      },
+      {
+        "id": "B",
+        "text": "Recursive function stack overflow (Temporal); hard disk formatting (Spatial)"
+      },
+      {
+        "id": "C",
+        "text": "Sequential array traversal (Temporal); random pointer chasing in a linked list (Spatial)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Re-accessing the same variable repeatedly demonstrates temporal locality, whereas accessing adjacent array elements `arr[i], arr[i+1]` demonstrates spatial locality.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q04",
+    "question": "In the standard Computer Memory Hierarchy (Registers -> Cache -> Main RAM -> Secondary SSD/HDD), how do 'Access Speed' and 'Cost per Bit' change as we move from top (Registers) to bottom (HDD)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both Access Speed and Cost per Bit increase, while Storage Capacity decreases"
+      },
+      {
+        "id": "B",
+        "text": "Access Speed increases while Cost per Bit remains constant across all levels"
+      },
+      {
+        "id": "C",
+        "text": "Both Access Speed and Cost per Bit decrease, while Storage Capacity increases"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Moving down the memory hierarchy trades lower speed for much larger capacity and lower cost per bit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q05",
+    "question": "What is the 'Hit Ratio (h)' and 'Miss Ratio (1 - h)' of a Cache Memory system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hit Ratio = (RAM Size) / (Cache Size); Miss Ratio = Cache Block Size"
+      },
+      {
+        "id": "B",
+        "text": "Hit Ratio = (Cache Misses) / (Cache Hits); Miss Ratio = Cache Hits + Cache Misses"
+      },
+      {
+        "id": "C",
+        "text": "Hit Ratio = (Cache Hits) / (Total Memory References); Miss Ratio = 1 - Hit Ratio"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "If 90 out of 100 CPU memory references are found in cache, Hit Ratio h = 0.90 (90%) and Miss Ratio = 0.10 (10%).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q06",
+    "question": "What is the formula for 'Average Memory Access Time (AMAT)' in a single-level cache system with Hit Time T_c, Hit Ratio h, and Miss Penalty T_m?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AMAT = h * T_m + (1 - h) * T_c"
+      },
+      {
+        "id": "B",
+        "text": "AMAT = T_c + (1 - h) * T_m (or h * T_c + (1 - h) * (T_c + T_m) in hierarchical access)"
+      },
+      {
+        "id": "C",
+        "text": "AMAT = (T_c + T_m) / h"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every access incurs cache lookup time T_c, plus on a miss (probability 1 - h) an additional miss penalty T_m to fetch the block from RAM.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q07",
+    "question": "A system has a Cache Hit Time of 2 ns, a Miss Penalty of 50 ns, and a Hit Ratio of 0.96 (96%). What is the Average Memory Access Time (AMAT)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2.08 ns"
+      },
+      {
+        "id": "B",
+        "text": "48.0 ns"
+      },
+      {
+        "id": "C",
+        "text": "4.0 ns"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "AMAT = T_c + (1 - h) * T_m = 2 ns + (1 - 0.96) * 50 ns = 2 + 0.04 * 50 = 2 + 2 = 4.0 ns.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q08",
+    "question": "What is a 'Cache Line (Cache Block)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The fixed-size contiguous unit of data transferred between Main Memory and Cache Memory on a miss"
+      },
+      {
+        "id": "B",
+        "text": "A single 1-bit parity flag stored inside the ALU accumulator"
+      },
+      {
+        "id": "C",
+        "text": "The external copper trace connecting the CPU socket to the power supply"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Instead of transferring 1 byte at a time, cache transfers fixed-size blocks/lines (commonly 32 or 64 bytes) to exploit spatial locality.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q09",
+    "question": "What are the '3 Cs' classification of Cache Misses in computer architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Circular misses, Coherent misses, and Compression misses"
+      },
+      {
+        "id": "B",
+        "text": "Compulsory (Cold) misses, Capacity misses, and Conflict (Collision) misses"
+      },
+      {
+        "id": "C",
+        "text": "Compile misses, Cache-line misses, and Control-bus misses"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cache misses are categorized as Compulsory (first-ever access to a block), Capacity (cache too small to hold active working set), and Conflict (multiple blocks competing for the same set/line).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q10",
+    "question": "Which type of Cache Miss occurs even in an infinitely large cache when a memory block is referenced for the very first time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Conflict Miss"
+      },
+      {
+        "id": "B",
+        "text": "Capacity Miss"
+      },
+      {
+        "id": "C",
+        "text": "Compulsory (Cold-Start) Miss"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The first access to any block cannot already be in cache, producing an unavoidable Compulsory (Cold) miss.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q11",
+    "question": "How do the two main Cache Write Policies—'Write-Through' and 'Write-Back (Copy-Back)'—differ when the CPU modifies data in cache?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Write-Through updates both cache and main RAM immediately; Write-Back updates only cache and writes to RAM later when the dirty block is evicted"
+      },
+      {
+        "id": "B",
+        "text": "Write-Through is used only for read-only instructions; Write-Back is used only for BIOS ROM"
+      },
+      {
+        "id": "C",
+        "text": "Write-Through updates only main RAM bypassing cache; Write-Back updates both cache and disk simultaneously"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Write-Through keeps RAM continuously consistent at higher bus traffic cost, whereas Write-Back minimizes memory writes using a 'Dirty Bit'.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q12",
+    "question": "What is the purpose of the 'Dirty Bit (Modified Bit)' and 'Valid Bit' in a Cache Line's metadata?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Valid bit indicates if the line holds meaningful data; Dirty bit indicates if the cached line was modified and differs from main RAM"
+      },
+      {
+        "id": "B",
+        "text": "Valid bit counts cache hits; Dirty bit stores the virtual page offset"
+      },
+      {
+        "id": "C",
+        "text": "Valid bit indicates if the address is even; Dirty bit indicates a hardware voltage fault"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Valid bit distinguishes real cached blocks from empty/stale power-on slots, while the Dirty bit tracks whether a Write-Back block needs writing to RAM on eviction.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q13",
+    "question": "What is the difference between 'Write-Allocate (Fetch-on-Write)' and 'No-Write-Allocate (Write-Around)' policies on a Cache Write Miss?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Write-Allocate loads the missed block into cache before writing; No-Write-Allocate writes directly to lower memory without loading into cache"
+      },
+      {
+        "id": "B",
+        "text": "Write-Allocate is used only with Direct Mapping; No-Write-Allocate is used only with ROM"
+      },
+      {
+        "id": "C",
+        "text": "Write-Allocate deletes the entire cache; No-Write-Allocate halts the CPU"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Write-Back caches typically pair with Write-Allocate, whereas Write-Through caches commonly pair with No-Write-Allocate.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q14",
+    "question": "How does a 'Split Cache (Harvard Cache)' differ from a 'Unified Cache' at Level-1 (L1)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Split L1 separates L1-Instruction cache (I-Cache) and L1-Data cache (D-Cache) to prevent structural pipeline hazards; Unified mixes both in one cache"
+      },
+      {
+        "id": "B",
+        "text": "Split L1 stores half the bits on RAM and half on SSD; Unified stores all bits in CPU registers"
+      },
+      {
+        "id": "C",
+        "text": "Split L1 works only on 16-bit CPUs; Unified works only on GPUs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Splitting L1 into I-Cache and D-Cache allows simultaneous instruction fetch and data load/store in pipelined CPUs without structural contention.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q15",
+    "question": "What is the 'Inclusion Policy (Inclusive vs Exclusive Cache)' in multi-level caches (L1, L2, L3)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inclusive cache disables L3 cache; Exclusive cache disables L1 cache"
+      },
+      {
+        "id": "B",
+        "text": "Inclusive cache stores only integer data; Exclusive cache stores only floating-point data"
+      },
+      {
+        "id": "C",
+        "text": "Inclusive cache requires all blocks in L1 to also exist in L2; Exclusive cache ensures L1 and L2 store completely distinct blocks without duplication"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Inclusive caches simplify cache coherence snooping (checking L2 covers L1), whereas exclusive caches maximize total effective cache capacity.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q16",
+    "question": "What is the 'Cache Coherence Problem' in multi-core shared-memory processors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Instruction cache and branch predictor disagree on the PC increment"
+      },
+      {
+        "id": "B",
+        "text": "Different CPU cores may hold stale/inconsistent copies of the same shared memory block in their private L1/L2 caches after one core writes to it"
+      },
+      {
+        "id": "C",
+        "text": "A single core's L1 cache overflows into the hard disk swap partition"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When multiple cores cache the same shared variable and one updates its local copy, snooping or directory protocols (like MESI) maintain cache coherence.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q17",
+    "question": "What do the four letters in the classic 'MESI' Cache Coherence Protocol stand for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Memory, Execution, Stack, Interrupt"
+      },
+      {
+        "id": "B",
+        "text": "Modified, Exclusive, Shared, Invalid"
+      },
+      {
+        "id": "C",
+        "text": "Mapped, Encoded, Synchronized, Indexed"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MESI tracks each cache line's coherence state as Modified (M), Exclusive (E), Shared (S), or Invalid (I).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q18",
+    "question": "What is a 'Victim Cache' in CPU cache architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A small fully associative buffer placed between L1 and L2 that holds recently evicted lines from L1 to reduce conflict misses"
+      },
+      {
+        "id": "B",
+        "text": "A read-only ROM table storing BIOS interrupt vectors"
+      },
+      {
+        "id": "C",
+        "text": "A dedicated buffer that stores instructions discarded after branch misprediction"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Invented by Norman Jouppi, a small victim cache catches lines just kicked out of a direct-mapped L1 cache due to conflict misses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q19",
+    "question": "How do 'Simultaneous (Parallel) Access' and 'Hierarchical (Look-Aside / Serial) Access' differ in multi-level memory systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In Simultaneous access, CPU skips L1 completely; in Hierarchical access, CPU checks RAM before L1"
+      },
+      {
+        "id": "B",
+        "text": "Both models always take the exact same mathematical AMAT formula"
+      },
+      {
+        "id": "C",
+        "text": "In Simultaneous access, CPU queries L1, L2, and RAM concurrently; in Hierarchical access, CPU checks L1 first and accesses L2/RAM only on a miss"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Hierarchical access checks faster levels sequentially (AMAT = T1 + (1-h1)*T2), while simultaneous access sends requests in parallel (AMAT = h1*T1 + (1-h1)*T2).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q20",
+    "question": "Why is Level-1 (L1) cache much smaller (e.g., 32 KB–64 KB) than Level-3 (L3) cache (e.g., 8 MB–64 MB)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Silicon wafers cannot physically fabricate more than 64 KB of SRAM on a die"
+      },
+      {
+        "id": "B",
+        "text": "Larger L1 caches cause virtual memory page faults on every instruction"
+      },
+      {
+        "id": "C",
+        "text": "Smaller SRAM arrays have shorter decoder/wire delays, enabling single-cycle/ultra-low hit latency near the CPU core"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Hit time increases with cache capacity and associativity; keeping L1 small ensures 1–4 cycle hit latency matching the CPU clock.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q21",
+    "question": "What is 'Cache Thrashing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypting cache tags using a random number generator"
+      },
+      {
+        "id": "B",
+        "text": "Overheating of the SRAM die caused by excessive clock voltage"
+      },
+      {
+        "id": "C",
+        "text": "Repeated eviction and reloading of the same competing memory blocks in cache due to severe conflict or capacity misses"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Cache thrashing occurs when active memory blocks repeatedly evict each other (common in direct-mapped caches when accessing addresses spaced by cache size), plummeting the hit ratio.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q22",
+    "question": "Which semiconductor memory technology is used to build CPU Cache Memory (L1, L2, L3)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static RAM (SRAM)"
+      },
+      {
+        "id": "B",
+        "text": "Electrically Erasable PROM (EEPROM)"
+      },
+      {
+        "id": "C",
+        "text": "Dynamic RAM (DRAM)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cache memory uses fast flip-flop-based SRAM because it requires no refresh cycles and matches high CPU clock speeds.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q23",
+    "question": "How is 'Associative Memory (Content Addressable Memory - CAM)' accessed compared to conventional RAM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Accessed strictly in LIFO order using a top-of-stack pointer"
+      },
+      {
+        "id": "B",
+        "text": "Accessed sequentially from address 0 to N - 1 like a magnetic tape"
+      },
+      {
+        "id": "C",
+        "text": "Accessed simultaneously in parallel by its stored data content rather than by a physical memory address"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Associative memory searches all stored words in parallel by comparing an Argument Register against stored key bits, returning matching words in O(1) hardware time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q24",
+    "question": "What are the three essential hardware registers inside a classic Associative Memory (CAM) unit (as described by Morris Mano)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Program Counter (PC), Instruction Register (IR), and Accumulator (AC)"
+      },
+      {
+        "id": "B",
+        "text": "Argument Register (A), Key Register (K), and Match Register (M)"
+      },
+      {
+        "id": "C",
+        "text": "Page Table Base Register (PTBR), Limit Register, and Stack Pointer"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Argument Register (A) holds the search word, Key Register (K) masks which bit positions participate in comparison, and Match Register (M) sets bit M_i = 1 for every matching word.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q25",
+    "question": "What is the role of the 'Key Register (Mask Register)' in an Associative Memory unit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Counts the total number of write cycles performed on each cell"
+      },
+      {
+        "id": "B",
+        "text": "Specifies which bit positions of the Argument Register are compared (1 = compare bit, 0 = mask/ignore bit)"
+      },
+      {
+        "id": "C",
+        "text": "Stores the RSA private encryption key for secure memory access"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Key Register acts as a bitmask: only bit positions where K_j = 1 must match between Argument Register A and memory word W_i.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q26",
+    "question": "For a bit cell C_{ij} in Associative Memory, under what Boolean condition is a bit match (x_j = 1) satisfied?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A_j AND C_{ij} AND K_j == 1"
+      },
+      {
+        "id": "B",
+        "text": "A_j XOR C_{ij} == 1 regardless of K_j"
+      },
+      {
+        "id": "C",
+        "text": "Either A_j == C_{ij} (XNOR match) OR K_j == 0 (bit position is masked out): x_j = (A_j XNOR C_{ij}) + K_j'"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A bit matches if K_j = 0 (ignored) or if K_j = 1 and A_j equals C_{ij} (A_j.C_{ij} + A_j'.C_{ij}'). Word match M_i = x_1 . x_2 ... x_n.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q27",
+    "question": "Why is Associative Memory (CAM) significantly more expensive per bit and higher in power consumption than standard RAM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Associative memory uses mechanical relays for every address line"
+      },
+      {
+        "id": "B",
+        "text": "Every individual memory bit cell includes dedicated comparison logic gates alongside storage transistors"
+      },
+      {
+        "id": "C",
+        "text": "Associative memory requires cryogenic cooling below -100 degrees Celsius"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because every cell embeds matching/comparison transistors (typically 9–10T per bit vs 6T for SRAM or 1T for DRAM), CAM is costly and power-hungry.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q28",
+    "question": "Which critical CPU and Networking hardware components are built using Associative Memory (CAM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Translation Lookaside Buffer (TLB) for virtual-to-physical address translation"
+      },
+      {
+        "id": "B",
+        "text": "Fully Associative and Set-Associative Cache Tag arrays"
+      },
+      {
+        "id": "C",
+        "text": "Network Switch MAC Address Forwarding Tables and Router TCAM ACLs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—TLBs, Cache Tag directories, and Switch/Router CAM/TCAM lookup tables—rely on parallel associative memory lookups.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q29",
+    "question": "How is the 'Translation Lookaside Buffer (TLB)' in Operating Systems / CPU MMU typically organized?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As a small, fast hardware Associative Cache (Fully Associative or Set-Associative) storing recent VPN-to-PFN page table entries"
+      },
+      {
+        "id": "B",
+        "text": "As a direct-mapped FIFO queue inside the keyboard controller"
+      },
+      {
+        "id": "C",
+        "text": "As a sequential linked list stored on secondary magnetic hard disk"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The TLB is a hardware associative cache inside the MMU that translates Virtual Page Numbers (VPN) to Physical Frame Numbers (PFN) in parallel.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q30",
+    "question": "What is 'TCAM (Ternary Content Addressable Memory)' used in high-speed network routers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A memory chip that stores base-3 ternary numbers using three voltage levels"
+      },
+      {
+        "id": "B",
+        "text": "A CAM variant where each cell can store three states—0, 1, or X (Don't Care)—allowing wildcard prefix/subnet matching in a single cycle"
+      },
+      {
+        "id": "C",
+        "text": "A triple-redundant backup RAM used only in space satellites"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "TCAM supports 0, 1, and X (wildcard/mask) per bit, enabling single-cycle longest-prefix IP routing and firewall ACL lookups.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q31",
+    "question": "In an Associative Memory with 'm' words of 'n' bits each, how many bit-match logic circuits operate simultaneously during a single search operation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "log2(m) bit-match circuits"
+      },
+      {
+        "id": "B",
+        "text": "m + n bit-match circuits sequentially"
+      },
+      {
+        "id": "C",
+        "text": "m * n bit-match circuits in parallel"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Every bit of all m words (m * n cells total) compares against the Argument Register in parallel during one search cycle.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q32",
+    "question": "When multiple words in an Associative Memory match the search pattern simultaneously (multiple bits set to 1 in the Match Register M), what hardware circuit is used to read them out one by one?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 1-bit Half Subtractor connected to the data bus"
+      },
+      {
+        "id": "B",
+        "text": "Priority Encoder (or Multiple-Match Resolver) that selects the highest-priority matching word and resets its match bit"
+      },
+      {
+        "id": "C",
+        "text": "A Ripple-Carry Adder that sums all matching addresses together"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A priority resolver/encoder selects the first set bit in Match Register M to output that word, clears its M_i bit, and repeats until M becomes all zeros.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q33",
+    "question": "What is the search time complexity of a hardware Associative Memory (CAM) containing N entries?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1) constant time (single clock cycle parallel search)"
+      },
+      {
+        "id": "B",
+        "text": "O(log N) binary search time"
+      },
+      {
+        "id": "C",
+        "text": "O(N) linear scan time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because all N words are compared simultaneously in hardware, CAM completes a lookup in O(1) constant time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q34",
+    "question": "In a Cache Memory system, which part of the cache line is stored inside an Associative Memory (or compared associatively) during lookup?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The 64-byte raw instruction/data payload only"
+      },
+      {
+        "id": "B",
+        "text": "The main memory refresh timer"
+      },
+      {
+        "id": "C",
+        "text": "The Address Tag field (along with Valid bit)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Cache hardware compares the incoming CPU address's Tag bits against stored Tags in parallel (within the set or across the whole cache) to detect a hit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q35",
+    "question": "What are the three standard Cache Mapping Techniques used to map Main Memory blocks into Cache lines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linear Probing, Quadratic Probing, and Double Hashing"
+      },
+      {
+        "id": "B",
+        "text": "Direct Mapping, Fully Associative Mapping, and Set-Associative Mapping"
+      },
+      {
+        "id": "C",
+        "text": "Paging, Segmentation, and Demand Swapping"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The three cache placement/mapping schemes are Direct Mapping, Fully Associative Mapping, and k-Way Set-Associative Mapping.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q36",
+    "question": "In 'Direct Mapping' with a cache having 'L' lines (or slots), how is Main Memory Block 'B' mapped to a specific cache line?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Block B can be placed freely into any available cache line"
+      },
+      {
+        "id": "B",
+        "text": "Cache Line Index = L mod B"
+      },
+      {
+        "id": "C",
+        "text": "Cache Line Index = B mod L"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Direct mapping restricts each main memory block B to exactly one predetermined cache line given by `B mod L`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q37",
+    "question": "How is a physical memory address partitioned into fields in 'Direct-Mapped Cache'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "[ Tag | Block Offset ] (no Line/Index field)"
+      },
+      {
+        "id": "B",
+        "text": "[ Tag | Line (Index) | Block Offset (Word/Byte Offset) ]"
+      },
+      {
+        "id": "C",
+        "text": "[ Page Number | Page Offset ]"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In Direct Mapping, the address divides into Tag bits, Cache Line/Index bits (log2 L), and Block/Byte Offset bits (log2 Block_Size).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q38",
+    "question": "How is a physical memory address partitioned in a 'Fully Associative Cache'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "[ Tag | Set Index | Block Offset ]"
+      },
+      {
+        "id": "B",
+        "text": "[ Tag | Block Offset (Word/Byte Offset) ] (zero Index bits)"
+      },
+      {
+        "id": "C",
+        "text": "[ Line Index | Block Offset ] (zero Tag bits)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because any memory block can reside in any cache line in Fully Associative mapping, there is no Index field—all upper bits form the Tag.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q39",
+    "question": "How is a physical memory address partitioned in a 'k-Way Set-Associative Cache'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "[ Tag | Set Index | Block Offset ]"
+      },
+      {
+        "id": "B",
+        "text": "[ Tag | Block Offset ]"
+      },
+      {
+        "id": "C",
+        "text": "[ Set Index | Tag | Block Offset ]"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A k-way set-associative cache groups L lines into S = L / k sets; the address has Tag bits, Set Index bits (log2 S), and Block Offset bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q40",
+    "question": "A byte-addressable computer has a 32-bit physical address, a 64 KB Direct-Mapped Cache, and a Block (Line) Size of 32 bytes. How many bits are required for Tag, Line Index, and Byte Offset respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "11 bits Tag, 16 bits Line Index, and 5 bits Byte Offset"
+      },
+      {
+        "id": "B",
+        "text": "16 bits Tag, 10 bits Line Index, and 6 bits Byte Offset"
+      },
+      {
+        "id": "C",
+        "text": "16 bits Tag, 11 bits Line Index, and 5 bits Byte Offset"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Block size = 32 B = 2^5 -> 5 offset bits. Number of lines = 64 KB / 32 B = 2^16 / 2^5 = 2^11 lines -> 11 index bits. Tag = 32 - 11 - 5 = 16 bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q41",
+    "question": "A byte-addressable system has a 32-bit physical address, a 64 KB 4-Way Set-Associative Cache, and a Block Size of 32 bytes. How many bits are required for Tag, Set Index, and Byte Offset respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16 bits Tag, 11 bits Set Index, and 5 bits Byte Offset"
+      },
+      {
+        "id": "B",
+        "text": "18 bits Tag, 9 bits Set Index, and 5 bits Byte Offset"
+      },
+      {
+        "id": "C",
+        "text": "19 bits Tag, 8 bits Set Index, and 5 bits Byte Offset"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Total lines = 64 KB / 32 B = 2048 lines. Number of sets = 2048 / 4 = 512 = 2^9 sets -> 9 Set Index bits, 5 Byte Offset bits, and Tag = 32 - 9 - 5 = 18 bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q42",
+    "question": "A byte-addressable system has a 32-bit physical address, a 64 KB Fully Associative Cache, and a Block Size of 32 bytes. How many bits are required for Tag and Byte Offset respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16 bits Tag and 16 bits Byte Offset"
+      },
+      {
+        "id": "B",
+        "text": "27 bits Tag and 5 bits Byte Offset"
+      },
+      {
+        "id": "C",
+        "text": "21 bits Tag and 11 bits Byte Offset"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In Fully Associative cache, there are 0 index bits; Byte Offset = log2(32) = 5 bits, and Tag = 32 - 5 = 27 bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q43",
+    "question": "In a k-Way Set-Associative Cache, how many hardware Tag Comparators are required to search a selected set in parallel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "S comparators (where S is the total number of sets)"
+      },
+      {
+        "id": "B",
+        "text": "k comparators (one per way in the set)"
+      },
+      {
+        "id": "C",
+        "text": "1 comparator total"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Set Index selects one set of k lines, and all k tags in that set are compared simultaneously using k comparators.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q44",
+    "question": "How many Tag Comparators are required in a Direct-Mapped Cache versus a Fully Associative Cache of L lines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "log2(L) comparators for both"
+      },
+      {
+        "id": "B",
+        "text": "1 comparator for Direct-Mapped; L comparators for Fully Associative"
+      },
+      {
+        "id": "C",
+        "text": "L comparators for Direct-Mapped; 1 comparator for Fully Associative"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Direct mapping checks only 1 candidate line (1 comparator), whereas Fully Associative mapping checks all L lines in parallel (L comparators).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q45",
+    "question": "Why does a 'Direct-Mapped Cache' NOT require any Cache Replacement Algorithm (such as LRU or FIFO)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Direct-mapped caches have infinite capacity and never experience cache misses"
+      },
+      {
+        "id": "B",
+        "text": "Each memory block maps to only one fixed cache line, so an incoming block automatically overwrites that exact line"
+      },
+      {
+        "id": "C",
+        "text": "Direct-mapped caches never allow write operations once loaded"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because there is zero choice of placement in Direct Mapping (1-way), there is no victim selection decision to make on a miss.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q46",
+    "question": "Which Cache Mapping technique suffers the MOST from 'Conflict Misses' (ping-pong thrashing) even when most of the cache is empty?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16-Way Set-Associative Mapping"
+      },
+      {
+        "id": "B",
+        "text": "Fully Associative Mapping"
+      },
+      {
+        "id": "C",
+        "text": "Direct Mapping"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Direct Mapping, two active blocks with the same `B mod L` index repeatedly evict each other even if all other cache lines are empty.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q47",
+    "question": "Which Cache Mapping technique eliminates 'Conflict Misses' completely, at the cost of expensive parallel tag comparison hardware?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Direct Mapping"
+      },
+      {
+        "id": "B",
+        "text": "2-Way Set-Associative Mapping"
+      },
+      {
+        "id": "C",
+        "text": "Fully Associative Mapping"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Fully Associative mapping, a block is evicted only when the entire cache is full (Capacity miss), resulting in zero conflict misses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q48",
+    "question": "A 1-Way Set-Associative Cache is mathematically identical to which mapping scheme, and an L-Way Set-Associative Cache (with L total lines) is identical to which scheme?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1-Way = Direct Mapping; L-Way = Fully Associative Mapping"
+      },
+      {
+        "id": "B",
+        "text": "Both 1-Way and L-Way are identical to Virtual Paging"
+      },
+      {
+        "id": "C",
+        "text": "1-Way = Fully Associative Mapping; L-Way = Direct Mapping"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Set-associativity bridges the spectrum: k = 1 gives L sets of 1 line (Direct Mapped), while k = L gives 1 set of L lines (Fully Associative).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q49",
+    "question": "What is the total SRAM storage size (including Tag, Valid bit, and Dirty bit overhead) of a 32 KB Direct-Mapped Cache with 64-byte blocks, a 32-bit physical address, 1 Valid bit, and 1 Dirty bit per line?",
+    "options": [
+      {
+        "id": "A",
+        "text": "32 KB data + (512 * 19 bits) = 271,872 bits (~33.19 KB)"
+      },
+      {
+        "id": "B",
+        "text": "64 KB total SRAM"
+      },
+      {
+        "id": "C",
+        "text": "32 KB exactly with zero overhead bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Number of lines = 32 KB / 64 B = 512 = 2^9 lines. Offset = 6 bits, Index = 9 bits, Tag = 32 - 9 - 6 = 17 bits. Metadata per line = 17 + 1 + 1 = 19 bits. Total = 512 * (64*8 + 19) = 512 * 531 = 271,872 bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q50",
+    "question": "In a Direct-Mapped Cache with 8 lines (indices 0 to 7), if the CPU accesses main memory blocks in the sequence: 0, 8, 0, 8, 0, 8 (starting with an empty cache), how many cache hits occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 hits and 3 misses"
+      },
+      {
+        "id": "B",
+        "text": "5 hits and 1 miss"
+      },
+      {
+        "id": "C",
+        "text": "0 hits (all 6 accesses are misses due to conflict thrashing at line 0)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Both block 0 (0 mod 8 = 0) and block 8 (8 mod 8 = 0) map to line 0, repeatedly evicting each other on every single access (0% hit rate).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q51",
+    "question": "If the exact same access sequence `0, 8, 0, 8, 0, 8` is executed on an initially empty 2-Way Set-Associative Cache with 4 sets (8 lines total), how many cache hits occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 hits (first 0 and first 8 miss; the remaining 4 accesses all hit)"
+      },
+      {
+        "id": "B",
+        "text": "0 hits"
+      },
+      {
+        "id": "C",
+        "text": "6 hits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Both block 0 and block 8 map to Set 0 (0 mod 4 = 0, 8 mod 4 = 0), which holds 2 ways simultaneously—so after 2 cold misses, the next 4 accesses are all hits!",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q52",
+    "question": "Which Cache Replacement Policy evicts the cache line in a set that has not been referenced for the longest period of time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Random Replacement"
+      },
+      {
+        "id": "B",
+        "text": "LRU (Least Recently Used)"
+      },
+      {
+        "id": "C",
+        "text": "FIFO (First-In, First-Out)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "LRU exploits temporal locality by replacing the line whose last access timestamp is oldest.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q53",
+    "question": "Why is exact LRU easy to implement in hardware for a 2-Way Set-Associative Cache?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It requires only a single 1-bit flag per set to track which of the two ways was accessed most recently"
+      },
+      {
+        "id": "B",
+        "text": "2-way caches never replace any blocks"
+      },
+      {
+        "id": "C",
+        "text": "It requires a 64-bit floating-point timer per byte"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For 2 ways (Way 0 and Way 1), a single bit per set toggled on every access suffices to identify the least recently used way.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q54",
+    "question": "What happens to the Tag field length when moving from Direct Mapping to 2-Way Set-Associative Mapping while keeping total cache size and block size constant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tag decreases by 1 bit because Set Index increases by 1 bit"
+      },
+      {
+        "id": "B",
+        "text": "Tag increases by 1 bit because the number of sets is halved (Set Index decreases by 1 bit)"
+      },
+      {
+        "id": "C",
+        "text": "Both Tag and Set Index remain completely unchanged"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Doubling associativity halves the number of sets, reducing Set Index by 1 bit and adding that 1 bit to the Tag field.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q55",
+    "question": "What happens to the Block Offset field width when the Cache Block (Line) Size is doubled from 32 bytes to 64 bytes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Block Offset decreases by 1 bit (from 5 bits to 4 bits)"
+      },
+      {
+        "id": "B",
+        "text": "Block Offset remains at 5 bits"
+      },
+      {
+        "id": "C",
+        "text": "Block Offset increases by 1 bit (from 5 bits to 6 bits)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Block Offset bits = log2(Block Size in bytes). Doubling block size from 2^5 to 2^6 increases offset width by 1 bit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q56",
+    "question": "Why is 'Set-Associative Mapping' (typically 4-way or 8-way) the dominant choice in real-world commercial CPU caches (Intel, AMD, ARM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates the need for any Tag bits in physical addresses"
+      },
+      {
+        "id": "B",
+        "text": "Balances low conflict miss rates (near Fully Associative) with fast hit time and moderate comparator cost (near Direct Mapped)"
+      },
+      {
+        "id": "C",
+        "text": "Allows cache memory to retain data when the computer is unplugged"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "4-way/8-way set-associative caches capture almost all the miss-rate benefits of full associativity without its high power and latency penalties.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q57",
+    "question": "In a 16 KB Direct-Mapped Cache with 16-byte blocks and a 24-bit physical address, which cache line index does physical address `0x123456` map to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Line index 0x145 (decimal 325)"
+      },
+      {
+        "id": "B",
+        "text": "Line index 0x456 (decimal 1110)"
+      },
+      {
+        "id": "C",
+        "text": "Line index 0x123 (decimal 291)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Block size = 16 B -> 4 offset bits (hex digit `6`). Lines = 16 KB / 16 B = 1024 = 2^10 lines -> next 10 bits above offset: `0x12345` in binary ends in `...0001 0100 0101` -> lower 10 bits = `01 0100 0101` = `0x145` (325).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q58",
+    "question": "What is 'Critical Word First (Early Restart)' in cache miss handling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fetching the exact requested word from RAM first and forwarding it immediately to the CPU while the rest of the cache line fills in background"
+      },
+      {
+        "id": "B",
+        "text": "Executing division instructions before addition instructions in the ALU"
+      },
+      {
+        "id": "C",
+        "text": "Always discarding the first word of every cache block to save parity bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Critical Word First reduces miss stall latency by delivering the needed word to the CPU immediately instead of waiting for the entire 64-byte line transfer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q59",
+    "question": "What is a 'Non-Blocking (Lockup-Free) Cache'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A cache that contains zero valid bits or tag comparators"
+      },
+      {
+        "id": "B",
+        "text": "A cache that continues servicing subsequent cache hits while simultaneously handling one or more pending cache misses"
+      },
+      {
+        "id": "C",
+        "text": "A cache that disables all write-back buffers during DMA transfers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Using Miss Status Holding Registers (MSHRs), non-blocking caches support 'hit under miss' and 'miss under miss' in out-of-order CPUs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C03_Q60",
+    "question": "In a 'VIPT (Virtually Indexed, Physically Tagged)' cache, how can virtual-to-physical TLB translation happen in parallel with cache set indexing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the cache has zero tag bits and uses virtual addresses for tags"
+      },
+      {
+        "id": "B",
+        "text": "When the page table is stored inside the L1 instruction cache"
+      },
+      {
+        "id": "C",
+        "text": "When the Set Index + Block Offset bits lie completely within the Page Offset bits (Cache Size / Associativity <= Page Size)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Since Page Offset bits are identical in virtual and physical addresses, keeping `(Set Index + Block Offset) <= Page Offset` allows indexing the cache set before TLB translation finishes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

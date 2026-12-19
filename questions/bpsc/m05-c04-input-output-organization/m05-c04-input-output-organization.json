@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M05_C04_Q01",
+    "question": "Why do external peripherals (such as keyboards, printers, and hard drives) require an 'I/O Interface (I/O Module)' rather than connecting directly to the CPU system bus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To resolve differences in operating speed, signal voltage levels, data formats, and electromechanical timing"
+      },
+      {
+        "id": "B",
+        "text": "To convert all user programs into HTML web pages before execution"
+      },
+      {
+        "id": "C",
+        "text": "To permanently replace main RAM with external USB flash storage"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Peripherals are electromechanical/optical devices that are much slower than the CPU, use different word formats/signal levels, and require an I/O module for synchronization and buffering.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q02",
+    "question": "What are the three major functional categories of 'External (Peripheral) Devices' attached to a computer system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Volatile (SRAM, DRAM), Non-Volatile (ROM, Flash), and Optical (CD, DVD)"
+      },
+      {
+        "id": "B",
+        "text": "Arithmetic (ALUs), Control (Decoders), and Register (Accumulators)"
+      },
+      {
+        "id": "C",
+        "text": "Human-Readable (monitors, keyboards, printers), Machine-Readable (disks, tapes, sensors), and Communication (modems, NICs)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "William Stallings classifies external devices into Human-Readable, Machine-Readable, and Communication devices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q03",
+    "question": "What are the three types of signals exchanged between an 'External Device' and an 'I/O Module' across the peripheral interface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Virtual Page Numbers, Frame Offsets, and TLB Tags"
+      },
+      {
+        "id": "B",
+        "text": "Opcode bits, Stack Pointers, and Carry Flags"
+      },
+      {
+        "id": "C",
+        "text": "Control signals, Status signals, and Data bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An I/O module sends Control signals (Read/Write/Seek) to the device, receives Status signals (Ready/Busy/Error) from it, and exchanges Data bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q04",
+    "question": "What are the core internal registers typically contained inside a standard 'I/O Interface Module'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Page Directory Base Register (PDBR) and Segment Limit Register"
+      },
+      {
+        "id": "B",
+        "text": "Instruction Register (IR), Program Counter (PC), and Accumulator (AC)"
+      },
+      {
+        "id": "C",
+        "text": "Data Register (Buffer), Status Register, and Control (Command) Register"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An I/O interface contains a Data Register for buffering bytes/words, a Status Register holding device flags, and a Control Register receiving CPU commands.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q05",
+    "question": "What is 'Data Buffering' in an I/O Module and why is it necessary?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Temporarily holding data in fast interface registers/FIFOs to smooth out speed mismatches between high-speed CPU/RAM and slower peripherals"
+      },
+      {
+        "id": "B",
+        "text": "Encrypting all keyboard keystrokes using 256-bit AES before displaying them"
+      },
+      {
+        "id": "C",
+        "text": "Deleting duplicate files automatically when a hard disk reaches 90% capacity"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Buffering decouples bursts of fast system-bus transfers from slower peripheral mechanical or serial transmission rates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q06",
+    "question": "Which essential functions are performed by an 'I/O Module' in a computer system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Control & Timing coordination and Processor/Device communication"
+      },
+      {
+        "id": "B",
+        "text": "Data Buffering and Error Detection (parity/CRC checks)"
+      },
+      {
+        "id": "C",
+        "text": "Address decoding to recognize its assigned I/O port or memory-mapped address"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—control/timing, data buffering & error detection, and port address decoding—are fundamental responsibilities of an I/O module.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q07",
+    "question": "How do 'Memory-Mapped I/O' and 'Isolated (Port-Mapped / I/O-Mapped) I/O' differ in address space and CPU instructions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Memory-Mapped I/O works only with magnetic tapes; Isolated I/O works only with monitors"
+      },
+      {
+        "id": "B",
+        "text": "Memory-Mapped I/O uses dedicated IN/OUT instructions; Isolated I/O shares RAM addresses with regular variables"
+      },
+      {
+        "id": "C",
+        "text": "Memory-Mapped I/O uses the same address space and standard LOAD/STORE instructions; Isolated I/O uses a separate I/O address space and dedicated IN/OUT instructions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Memory-Mapped I/O assigns memory addresses to I/O registers (using full ALU/memory instructions), whereas Isolated I/O separates I/O ports via distinct control lines (IOR/IOW) and IN/OUT instructions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q08",
+    "question": "What is the primary disadvantage of 'Memory-Mapped I/O' compared to 'Isolated I/O'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It requires adding extra IN and OUT opcodes to the processor instruction set"
+      },
+      {
+        "id": "B",
+        "text": "I/O device registers consume part of the CPU's usable physical memory address space"
+      },
+      {
+        "id": "C",
+        "text": "It prevents DMA controllers from accessing main RAM"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because device registers occupy addresses inside the physical memory map, slightly fewer addresses remain available for actual RAM (though negligible on 64-bit systems).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q09",
+    "question": "How do 'Serial I/O Interfaces' (e.g., USB, SATA, UART) differ from 'Parallel I/O Interfaces' (e.g., legacy Centronics printer port, IDE/PATA)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serial requires a separate clock wire for every single data bit; Parallel uses optical fiber only"
+      },
+      {
+        "id": "B",
+        "text": "Serial transfers 64 bits simultaneously; Parallel transfers 1 bit per second"
+      },
+      {
+        "id": "C",
+        "text": "Serial transfers 1 bit at a time over a single channel (less crosstalk/skew, longer distance); Parallel transfers multiple bits simultaneously over multiple wires"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Modern high-speed interconnects (USB, SATA, PCIe) favor differential serial links because parallel cables suffer from clock skew and crosstalk at high frequencies.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q10",
+    "question": "What is the role of a 'UART (Universal Asynchronous Receiver-Transmitter)' inside a serial I/O interface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Manages virtual memory page tables inside the CPU MMU"
+      },
+      {
+        "id": "B",
+        "text": "Converts parallel byte data from the CPU data bus into a serial bit stream with start/stop/parity bits (and vice versa)"
+      },
+      {
+        "id": "C",
+        "text": "Translates high-level C++ source code into x86 machine instructions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A UART performs parallel-to-serial conversion for transmission and serial-to-parallel conversion for reception in asynchronous serial communication (such as RS-232).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q11",
+    "question": "In Asynchronous Serial I/O transmission (such as UART), how does the receiver synchronize with incoming character bits without a shared clock wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using a dedicated coaxial clock cable running at 5 GHz"
+      },
+      {
+        "id": "B",
+        "text": "By resetting the CPU Program Counter after every single bit"
+      },
+      {
+        "id": "C",
+        "text": "Using a START bit (logic 0) at the beginning and one or two STOP bits (logic 1) framing each character"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Asynchronous serial framing transitions from idle HIGH (1) to a LOW (0) Start bit to align bit sampling, ending with HIGH (1) Stop bit(s).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q12",
+    "question": "In Asynchronous Data Transfer between two independent units (CPU and I/O interface), what are the two standard coordination methods?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inorder Traversal and Postorder Traversal"
+      },
+      {
+        "id": "B",
+        "text": "Strobe Control and Handshaking (Request / Acknowledge)"
+      },
+      {
+        "id": "C",
+        "text": "Paging and Segmentation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Asynchronous transfer uses either a single Strobe pulse (source-initiated or destination-initiated) or a two-wire Handshaking protocol (Data Valid + Data Accepted).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q13",
+    "question": "Why is 'Handshaking' more reliable than simple 'Strobe Control' in asynchronous I/O interfaces?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Handshaking locks the CPU clock permanently at 1 MHz"
+      },
+      {
+        "id": "B",
+        "text": "Handshaking eliminates all data wires and transmits bits wirelessly"
+      },
+      {
+        "id": "C",
+        "text": "Handshaking provides explicit acknowledgment feedback confirming that the destination actually received the data before changing bus lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Strobe control assumes the receiver responds within a fixed delay without confirmation, whereas Handshaking waits for an explicit Acknowledge signal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q14",
+    "question": "What is a 'FIFO (First-In, First-Out) Buffer' in an I/O controller (such as a 16550 UART or network card)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A read-only ROM table holding ASCII font bitmaps"
+      },
+      {
+        "id": "B",
+        "text": "A hardware queue that stores multiple incoming/outgoing bytes so the CPU can service them in bursts rather than interrupting on every single byte"
+      },
+      {
+        "id": "C",
+        "text": "A LIFO stack that reverses the byte order of every disk sector"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Hardware FIFOs buffer multi-byte bursts, drastically reducing interrupt frequency and preventing character overrun errors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q15",
+    "question": "Which device controller chip in classic x86 PC architecture was responsible for managing keyboard/mouse PS/2 interfaces and general programmable parallel I/O ports?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intel 8253/8254 PIT (Programmable Interval Timer)"
+      },
+      {
+        "id": "B",
+        "text": "Intel 8255 PPI (Programmable Peripheral Interface) / 8042 Keyboard Controller"
+      },
+      {
+        "id": "C",
+        "text": "Intel 8087 Math Coprocessor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Intel 8255 PPI provides programmable parallel I/O ports (Port A, B, C), while the 8042 handles keyboard/mouse interfacing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q16",
+    "question": "Which classic Intel peripheral controller IC manages hardware interrupt prioritization and masking (PIC), and which manages DMA transfers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intel 8255 (Parallel Interface) and Intel 8251 (USART)"
+      },
+      {
+        "id": "B",
+        "text": "Intel 8086 (Microprocessor) and Intel 80287 (FPU)"
+      },
+      {
+        "id": "C",
+        "text": "Intel 8259A (Programmable Interrupt Controller) and Intel 8237 (DMA Controller)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Intel 8259A is the classic Programmable Interrupt Controller (PIC), and Intel 8237 is the classic multi-channel DMA Controller.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q17",
+    "question": "What is 'Device Driver' software in relation to an I/O Module?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A physical copper ribbon cable connecting a motherboard to an optical drive"
+      },
+      {
+        "id": "B",
+        "text": "A compiler pass that optimizes recursive tail calls into loops"
+      },
+      {
+        "id": "C",
+        "text": "An OS kernel module that abstracts hardware-specific I/O module registers and commands into a uniform OS device interface"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A device driver communicates directly with the I/O controller's control/status/data registers and exposes standard `open/read/write/ioctl` interfaces to the OS.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q18",
+    "question": "In I/O address decoding, how does an I/O module determine that a bus transaction is intended for it rather than another peripheral?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The CPU halts all other modules by cutting their +5V power supply"
+      },
+      {
+        "id": "B",
+        "text": "An address decoder compares the upper address bus lines against the module's assigned port/base address and asserts its Chip Select (CS) line"
+      },
+      {
+        "id": "C",
+        "text": "The peripheral broadcasts its manufacturer name over the ground wire"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Address decoding logic matches the address bus pattern (along with I/O Read/Write control signals) to enable only the target I/O module.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q19",
+    "question": "How are 'Block-Oriented Devices' (e.g., SSDs, HDDs) distinguished from 'Character/Stream-Oriented Devices' (e.g., keyboards, serial ports, mice)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Block devices transfer fixed-size addressable blocks (e.g., 512 B or 4 KB) supporting random seek; Character devices transfer unaddressed byte streams sequentially"
+      },
+      {
+        "id": "B",
+        "text": "Block devices are strictly read-only; Character devices are strictly write-only"
+      },
+      {
+        "id": "C",
+        "text": "Block devices work only with Interrupt-Driven I/O; Character devices work only with DMA"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Block devices support random-access block reads/writes and OS page caching, whereas character devices deliver sequential byte streams.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q20",
+    "question": "What does 'USB (Universal Serial Bus)' support that legacy RS-232 serial and parallel ports lacked?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unshielded 100-meter analog coaxial video transmission"
+      },
+      {
+        "id": "B",
+        "text": "Direct 32-bit parallel address bus extension to CPU L1 cache"
+      },
+      {
+        "id": "C",
+        "text": "Hot-swapping (Plug-and-Play), tiered star topology supporting up to 127 devices per host controller, and bus power delivery"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "USB provides Plug-and-Play auto-enumeration, hot-swapping, power delivery, and packetized serial communication for up to 127 devices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q21",
+    "question": "What is 'Spooling (Simultaneous Peripheral Operations On-Line)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Connecting two CPUs together using a direct cross-over Ethernet cable"
+      },
+      {
+        "id": "B",
+        "text": "Buffering I/O jobs (such as print files) onto a fast disk queue so slow output devices can process them asynchronously while the CPU runs other tasks"
+      },
+      {
+        "id": "C",
+        "text": "Compressing RAM pages into CPU registers during power failure"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Spooling uses secondary disk as a large buffer queue for slow devices like printers, overlapping I/O of one job with CPU execution of others.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q22",
+    "question": "What is an 'Overrun Error' in an I/O interface register?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A new character/word arrives from the peripheral and overwrites the Data Register before the CPU has read the previous character"
+      },
+      {
+        "id": "B",
+        "text": "The CPU executes an infinite recursive function without a base case"
+      },
+      {
+        "id": "C",
+        "text": "A hard disk sector contains more than 1024 ASCII spaces"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Overrun errors happen when the CPU fails to read buffered input data quickly enough before the next incoming byte arrives.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q23",
+    "question": "What are the three progressive evolutionary modes/techniques of performing I/O data transfers in Computer Architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Programmed I/O -> Interrupt-Driven I/O -> Direct Memory Access (DMA) (and I/O Channels)"
+      },
+      {
+        "id": "B",
+        "text": "Batch I/O -> Optical I/O -> Quantum I/O"
+      },
+      {
+        "id": "C",
+        "text": "Static I/O -> Dynamic I/O -> Virtual I/O"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "I/O evolved from CPU-bound Programmed I/O (polling) to Interrupt-Driven I/O, and finally to hardware-offloaded DMA and autonomous I/O Channels.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q24",
+    "question": "In 'Programmed I/O (Polling)', who initiates the transfer, checks device readiness, and moves every word between the I/O module and memory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The external printer writes directly into main RAM"
+      },
+      {
+        "id": "B",
+        "text": "The DMA Controller handles everything without CPU involvement"
+      },
+      {
+        "id": "C",
+        "text": "The CPU executes explicit software instructions in a continuous busy-wait polling loop"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Programmed I/O, the CPU actively polls the device's status flag and executes instructions to transfer each data word one by one.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q25",
+    "question": "Why is 'Programmed I/O' acceptable for very simple low-rate embedded sensors but severely inefficient for general-purpose multitasking computers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Programmed I/O cannot read binary values greater than 255"
+      },
+      {
+        "id": "B",
+        "text": "Busy-waiting wastes huge numbers of CPU cycles checking status flags while waiting for slow peripherals"
+      },
+      {
+        "id": "C",
+        "text": "Programmed I/O permanently disables all RAM refresh circuits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because peripherals are thousands of times slower than the CPU, polling loops waste almost all CPU cycles doing unproductive status checks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q26",
+    "question": "In 'Interrupt-Driven I/O', what happens immediately after the CPU issues a Read command to an I/O module?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The CPU switches to executing other useful programs/processes until the I/O module asserts an Interrupt Request (IRQ) when data is ready"
+      },
+      {
+        "id": "B",
+        "text": "The I/O module transfers 10 MB directly to RAM without interrupting the CPU"
+      },
+      {
+        "id": "C",
+        "text": "The CPU freezes in a NOP loop until the disk platter finishes spinning"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Interrupt-Driven I/O eliminates busy-waiting by letting the CPU do useful work until the device signals readiness via an interrupt.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q27",
+    "question": "What is the main remaining bottleneck of 'Interrupt-Driven I/O' when transferring large blocks of data (such as reading a 4 MB file from an SSD)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The CPU is still interrupted for every single byte/word transferred and must execute ISR instructions to copy each word to RAM"
+      },
+      {
+        "id": "B",
+        "text": "Interrupt-Driven I/O cannot detect when a peripheral finishes reading"
+      },
+      {
+        "id": "C",
+        "text": "Interrupts can only be used for output devices and never for input devices"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In standard Interrupt-Driven I/O, the CPU still acts as the middleman copying every word through CPU registers during thousands of interrupts—which DMA solves.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q28",
+    "question": "Arrange the following I/O techniques in increasing order of CPU efficiency (from highest CPU overhead to lowest CPU overhead) for bulk data transfer:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interrupt-Driven I/O -> Programmed I/O -> I/O Channel -> DMA"
+      },
+      {
+        "id": "B",
+        "text": "Programmed I/O -> Interrupt-Driven I/O -> Direct Memory Access (DMA) -> I/O Channel"
+      },
+      {
+        "id": "C",
+        "text": "DMA -> I/O Channel -> Interrupt-Driven I/O -> Programmed I/O"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Programmed I/O has the highest CPU overhead, followed by Interrupt-Driven I/O, then DMA, and finally autonomous I/O Channels (IOPs) with minimal CPU involvement.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q29",
+    "question": "What three essential parameters must the CPU write into the 'DMA Controller' registers before initiating a DMA block transfer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Starting Memory Address (Address Register), Word/Byte Transfer Count (Word Count Register), and Transfer Direction/Control Mode (Read/Write)"
+      },
+      {
+        "id": "B",
+        "text": "ASCII Character Font, Screen Resolution, and Refresh Rate"
+      },
+      {
+        "id": "C",
+        "text": "Virtual Page Table Base, TLB Associativity, and Cache Line Size"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The CPU programs the DMA controller with the RAM starting address, transfer byte/word count, and direction (I/O-to-RAM or RAM-to-I/O).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q30",
+    "question": "How does the DMA Controller signal the CPU when the entire block transfer (Word Count reaches 0) is finished?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By sending a single hardware Interrupt Request (IRQ) to the CPU upon completion"
+      },
+      {
+        "id": "B",
+        "text": "By resetting the CPU's BIOS ROM to factory defaults"
+      },
+      {
+        "id": "C",
+        "text": "By polling the keyboard status register 1,000 times"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Instead of interrupting on every byte, DMA interrupts the CPU only once at the end of the entire block transfer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q31",
+    "question": "What are the three standard data transfer modes of a 'DMA Controller'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Direct Mode, Indirect Mode, and Indexed Mode"
+      },
+      {
+        "id": "B",
+        "text": "Simplex Mode, Half-Duplex Mode, and Full-Duplex Mode"
+      },
+      {
+        "id": "C",
+        "text": "Burst Mode (Block Transfer), Cycle Stealing Mode, and Transparent (Hidden) Mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "DMA operates in Burst mode (holds bus until full block finishes), Cycle Stealing mode (transfers 1 word per stolen bus cycle), or Transparent mode (transfers only when CPU is not using the bus).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q32",
+    "question": "Compare 'DMA Burst Mode' and 'DMA Cycle Stealing Mode':",
+    "options": [
+      {
+        "id": "A",
+        "text": "Burst Mode requires zero bus arbitration; Cycle Stealing disables main RAM permanently"
+      },
+      {
+        "id": "B",
+        "text": "Burst Mode achieves maximum transfer throughput by locking the bus for the whole block (pausing CPU longer); Cycle Stealing interleaves single-word transfers with CPU execution"
+      },
+      {
+        "id": "C",
+        "text": "Burst Mode transfers 1 bit per second; Cycle Stealing transfers 1 GB per cycle"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Burst mode maximizes I/O speed by holding the bus continuously, whereas Cycle Stealing minimizes CPU latency impact by taking one memory cycle at a time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q33",
+    "question": "In 'Transparent (Hidden) DMA Mode', when does the DMA controller transfer data over the system bus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only during clock cycles when the CPU is performing internal register/ALU operations and does not need the system bus"
+      },
+      {
+        "id": "B",
+        "text": "Only when the user holds down the Ctrl+Alt+Del keys"
+      },
+      {
+        "id": "C",
+        "text": "Only after the operating system shuts down all user processes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Transparent DMA steals only idle bus cycles when the CPU is busy internally, causing zero performance penalty to the CPU.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q34",
+    "question": "During a DMA transfer between a disk controller and RAM, who generates the RAM memory addresses and Read/Write control signals on the system bus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The CPU's Arithmetic Logic Unit (ALU)"
+      },
+      {
+        "id": "B",
+        "text": "The DMA Controller itself (acting as temporary Bus Master)"
+      },
+      {
+        "id": "C",
+        "text": "The Instruction Register (IR)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Once the CPU grants the bus (HLDA), the DMA controller becomes Bus Master and directly drives the Address Bus and Memory Read/Write lines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q35",
+    "question": "What is the 'Cache Coherence Issue' introduced by Direct Memory Access (DMA)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DMA modifies main RAM directly without updating stale copies in CPU caches (or reads stale RAM before Write-Back cache flushes dirty lines)"
+      },
+      {
+        "id": "B",
+        "text": "DMA converts all L1 SRAM cells into dynamic DRAM capacitors"
+      },
+      {
+        "id": "C",
+        "text": "DMA overwrites the CPU's read-only microcode control store"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because DMA bypasses the CPU cache and accesses RAM directly, OS/hardware must flush/invalidate affected cache lines around DMA buffers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q36",
+    "question": "What is 'Scatter-Gather DMA'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A network protocol that broadcasts packets to all subnets simultaneously"
+      },
+      {
+        "id": "B",
+        "text": "A DMA capability that transfers data to/from multiple non-contiguous memory buffers in a single operation using a linked descriptor list"
+      },
+      {
+        "id": "C",
+        "text": "A CPU instruction that clears all general-purpose registers to zero"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Scatter-Gather (Vectored) DMA reads/writes scattered virtual memory pages without forcing the OS to copy them into a single contiguous physical buffer first.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q37",
+    "question": "What is an 'I/O Channel (Input-Output Processor - IOP)' in mainframe and high-end server architectures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A simple copper wire connecting a mouse to a serial port"
+      },
+      {
+        "id": "B",
+        "text": "A 1-bit status flip-flop inside the CPU Flag Register"
+      },
+      {
+        "id": "C",
+        "text": "A specialized co-processor with its own local instruction set capable of executing complete I/O channel programs independently of the main CPU"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An I/O Channel / IOP is an autonomous processor dedicated to I/O that fetches and executes its own channel command programs from main memory.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q38",
+    "question": "How does an 'I/O Channel (IOP)' represent a major architectural advancement over a basic 'DMA Controller'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A DMA controller transfers one contiguous block per CPU setup, whereas an I/O Channel executes full channel programs with branching, loops, and multi-device control"
+      },
+      {
+        "id": "B",
+        "text": "A DMA controller has its own C++ compiler, whereas an I/O Channel uses mechanical relays"
+      },
+      {
+        "id": "C",
+        "text": "An I/O Channel can transfer only 1 byte per second, whereas DMA transfers gigabytes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "While a DMA controller is a state machine limited to simple block moves, an I/O Channel is a programmable processor handling complex multi-step I/O sequences.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q39",
+    "question": "What are the three classic types of 'I/O Channels' used in mainframe architectures (such as IBM System/360 and z/Architecture)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Selector Channel, Byte Multiplexer Channel, and Block Multiplexer Channel"
+      },
+      {
+        "id": "B",
+        "text": "Direct Channel, Indirect Channel, and Indexed Channel"
+      },
+      {
+        "id": "C",
+        "text": "Simplex Channel, Optical Channel, and Wireless Channel"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Mainframe I/O channels divide into Selector Channels (one high-speed device at a time), Byte Multiplexer Channels (interleaves bytes from many slow devices), and Block Multiplexer Channels (interleaves blocks from multiple fast devices).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q40",
+    "question": "Which type of I/O Channel handles multiple slow character-oriented devices (such as terminals and card readers) simultaneously by interleaving single bytes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Byte Multiplexer Channel"
+      },
+      {
+        "id": "B",
+        "text": "Block Multiplexer Channel"
+      },
+      {
+        "id": "C",
+        "text": "Selector Channel"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Byte Multiplexer Channel time-slices across many slow peripherals by transferring one byte per device in round-robin fashion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q41",
+    "question": "Which type of I/O Channel dedicates itself exclusively to a single high-speed device (such as a magnetic disk or tape drive) until its entire burst transfer completes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Byte Multiplexer Channel"
+      },
+      {
+        "id": "B",
+        "text": "Selector Channel"
+      },
+      {
+        "id": "C",
+        "text": "Dual-Slope Channel"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Selector Channel selects one high-speed peripheral and dedicates its full bandwidth to that device for the duration of the transfer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q42",
+    "question": "How does a 'Block Multiplexer Channel' combine the strengths of Selector and Byte Multiplexer channels?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interleaves complete data blocks from multiple high-speed devices (switching to another device while one is seeking/latency-bound)"
+      },
+      {
+        "id": "B",
+        "text": "Forces all devices to wait until the CPU finishes compiling"
+      },
+      {
+        "id": "C",
+        "text": "Transfers single bits across slow telephone modems"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Block Multiplexer Channel disconnects during mechanical seek/rotational latency of one fast disk to service blocks from other fast devices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q43",
+    "question": "In CPU–IOP (Input-Output Processor) communication (as described by Morris Mano), where does the CPU place the 'Channel Program (CCWs)' and 'IOP Status Word'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In shared Main Memory (RAM), signaling the IOP via a control command to fetch and execute the channel program"
+      },
+      {
+        "id": "B",
+        "text": "Inside the monitor's HDMI video cable"
+      },
+      {
+        "id": "C",
+        "text": "Inside the keyboard's internal EEPROM"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "CPU and IOP communicate through shared main memory: the CPU builds Channel Command Words (CCWs) in RAM, triggers the IOP, and the IOP writes back a status word and interrupts upon completion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q44",
+    "question": "When a CPU receives simultaneous interrupt requests from multiple I/O devices, what are the two primary hardware mechanisms used to identify the highest-priority interrupting device?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two's Complement Addition and Booth Multiplication"
+      },
+      {
+        "id": "B",
+        "text": "Vectored Interrupts (with Priority Interrupt Controller / Daisy Chain) and Software Polling of device status bits"
+      },
+      {
+        "id": "C",
+        "text": "Virtual Memory Page Replacement and Disk Defragmentation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Systems either poll status flags in priority order (software) or use vectored hardware priority logic (Daisy Chaining or a Priority Interrupt Controller like 8259A).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q45",
+    "question": "In a Hardware Priority Interrupt system (such as a Parallel Priority Encoder), how is the 'Mask Register' used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allows the CPU to selectively enable (1) or disable/mask out (0) interrupts from individual I/O devices"
+      },
+      {
+        "id": "B",
+        "text": "Stores the physical RAM address of the currently running user process"
+      },
+      {
+        "id": "C",
+        "text": "Holds the binary quotient of integer division"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ANDing each interrupt request bit with its corresponding Mask Register bit lets software selectively block lower-priority or unwanted device interrupts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q46",
+    "question": "What is an 'Interrupt Vector Table (IVT)' (or Interrupt Descriptor Table - IDT in protected mode)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A list of all syntax errors generated by a C++ compiler"
+      },
+      {
+        "id": "B",
+        "text": "A memory table holding the starting addresses (vectors) of Interrupt Service Routines (ISRs) indexed by interrupt number"
+      },
+      {
+        "id": "C",
+        "text": "A hardware register bank inside the Arithmetic Logic Unit"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When interrupt number `n` occurs, the CPU indexes entry `n` in the IVT/IDT to jump directly to the corresponding ISR.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q47",
+    "question": "What must an 'Interrupt Service Routine (ISR)' always do at its beginning and end so the interrupted user program resumes seamlessly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clear all RAM pages to zero and reboot the operating system kernel"
+      },
+      {
+        "id": "B",
+        "text": "Save CPU registers/flags onto the stack upon entry, restore them upon exit, and execute a Return-from-Interrupt (`IRET`/`RETI`) instruction"
+      },
+      {
+        "id": "C",
+        "text": "Disable all future hardware interrupts permanently"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Preserving and restoring registers/flags ensures the interrupted program's state is completely intact when `IRET` pops the return PC and flags.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q48",
+    "question": "What is 'Interrupt Latency'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The total number of years a hard drive lasts before mechanical failure"
+      },
+      {
+        "id": "B",
+        "text": "The clock frequency of the GPU shader cores"
+      },
+      {
+        "id": "C",
+        "text": "The elapsed time between the assertion of a hardware interrupt signal and the execution of the first instruction of its ISR"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Interrupt latency measures responsiveness—how quickly the CPU finishes its current instruction, saves context, and starts the ISR.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q49",
+    "question": "What is 'Interrupt Coalescing (Interrupt Moderation)' in high-speed Network Interface Cards (NICs) and NVMe SSDs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Disabling DMA completely on gigabit network interfaces"
+      },
+      {
+        "id": "B",
+        "text": "Delaying and grouping multiple rapid packet arrivals into a single hardware interrupt to prevent interrupt storms from overwhelming the CPU"
+      },
+      {
+        "id": "C",
+        "text": "Sending ten duplicate interrupts for every single received Ethernet frame"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "At 10–100 Gbps speeds, interrupting per packet causes livelock; interrupt coalescing batches events into periodic interrupts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M05_C04_Q50",
+    "question": "In a system with a 32-bit DMA Address Register and 16-bit Word Count Register, what is the maximum number of words that can be transferred in a single DMA block operation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16 words"
+      },
+      {
+        "id": "B",
+        "text": "4,294,967,296 words (2^32)"
+      },
+      {
+        "id": "C",
+        "text": "65,536 words (2^16)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The transfer block size is bounded by the 16-bit Word Count Register, which can count up to 2^16 = 65,536 words per setup.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

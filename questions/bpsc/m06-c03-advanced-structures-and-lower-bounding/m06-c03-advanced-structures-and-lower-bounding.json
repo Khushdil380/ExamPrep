@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M06_C03_Q01",
+    "question": "What do internal nodes and leaf nodes represent in a comparison-based sorting Decision Tree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Internal nodes represent memory frames; leaves represent instruction opcodes"
+      },
+      {
+        "id": "B",
+        "text": "Internal nodes represent output arrays; leaves represent hash collision buckets"
+      },
+      {
+        "id": "C",
+        "text": "Internal nodes represent key comparisons; leaves represent output permutations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a decision tree model, each internal node tests a comparison (a_i <= a_j) and each leaf corresponds to one of the n! output permutations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q02",
+    "question": "How many minimum leaves must the Decision Tree of any valid comparison sort on n distinct elements contain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^2 leaves"
+      },
+      {
+        "id": "B",
+        "text": "n! leaves"
+      },
+      {
+        "id": "C",
+        "text": "2^n leaves"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because any of the n! possible input permutations could be the sorted order, the decision tree must have at least n! reachable leaves.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q03",
+    "question": "What does the height 'h' of a comparison Decision Tree correspond to in algorithm analysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The best-case number of element swaps"
+      },
+      {
+        "id": "B",
+        "text": "The worst-case number of key comparisons"
+      },
+      {
+        "id": "C",
+        "text": "The average auxiliary memory space used"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The longest root-to-leaf path in the decision tree equals the maximum number of comparisons executed in the worst case.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q04",
+    "question": "Using the Decision Tree model (2^h >= n!) and Stirling's approximation, what is the worst-case lower bound for comparison sorting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Omega(n)"
+      },
+      {
+        "id": "B",
+        "text": "Omega(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "Omega(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Taking log2 of 2^h >= n! gives h >= log2(n!) = Theta(n log n), proving no comparison sort can beat O(n log n) in the worst case.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q05",
+    "question": "What is the minimum height of a binary Decision Tree required to sort n = 4 distinct elements in the worst case?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6 comparisons"
+      },
+      {
+        "id": "B",
+        "text": "5 comparisons"
+      },
+      {
+        "id": "C",
+        "text": "4 comparisons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For n = 4, n! = 24 leaves. We need 2^h >= 24; since 2^4 = 16 and 2^5 = 32, at least h = ceil(log2(24)) = 5 comparisons are needed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q06",
+    "question": "In a Decision Tree for Binary Search on a sorted array of n elements, how many leaves exist and what is the lower bound?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n + 1 leaves and Omega(log n) comparisons"
+      },
+      {
+        "id": "B",
+        "text": "n! leaves and Omega(n log n) comparisons"
+      },
+      {
+        "id": "C",
+        "text": "2n leaves and Omega(n) comparisons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Binary search has n successful outcomes and 1 unsuccessful outcome, requiring at least ceil(log2(n + 1)) = Omega(log n) comparisons.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q07",
+    "question": "What is an 'Adversary Argument' in Lower Bounding Techniques?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A randomized heuristic picking random pivots to avoid worst-case inputs"
+      },
+      {
+        "id": "B",
+        "text": "A proof method constructing worst-case inputs dynamically to force maximum work"
+      },
+      {
+        "id": "C",
+        "text": "A compiler optimization eliminating dead code branches before runtime"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An adversary acts as an oracle answering algorithm queries consistently while keeping the largest possible set of valid inputs unresolved.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q08",
+    "question": "Using an Adversary Argument, what is the exact worst-case lower bound on comparisons needed to merge two sorted arrays of size n each?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n log2(n) comparisons"
+      },
+      {
+        "id": "B",
+        "text": "2n - 1 comparisons"
+      },
+      {
+        "id": "C",
+        "text": "n comparisons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An adversary interleaving elements (a_1 < b_1 < a_2 < b_2 < ... < a_n < b_n) forces every adjacent pair to be compared, requiring 2n - 1 comparisons.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q09",
+    "question": "What is the trivial Information-Theoretic lower bound for finding the maximum of an unsorted array of n elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Omega(n), since every element must be examined at least once"
+      },
+      {
+        "id": "B",
+        "text": "Omega(log n), since elements can be halved recursively"
+      },
+      {
+        "id": "C",
+        "text": "Omega(1), since the maximum always sits at index zero"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If any element is left uninspected, it could be larger than the reported maximum, establishing an Omega(n) lower bound.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q10",
+    "question": "When is a comparison-based sorting algorithm called 'Asymptotically Optimal'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When its best-case runtime is O(1) on already sorted inputs"
+      },
+      {
+        "id": "B",
+        "text": "When it uses O(n^2) auxiliary space to store intermediate states"
+      },
+      {
+        "id": "C",
+        "text": "When its worst-case upper bound matches the Omega(n log n) lower bound"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Merge Sort and Heap Sort run in O(n log n) worst-case time, matching the Omega(n log n) decision-tree lower bound.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q11",
+    "question": "Why does the Decision Tree lower bound Omega(n log n) NOT apply to Counting Sort or Radix Sort?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They discard duplicate keys before building the comparison tree"
+      },
+      {
+        "id": "B",
+        "text": "Their decision trees have infinite branching factor at the root node"
+      },
+      {
+        "id": "C",
+        "text": "They branch on integer values directly rather than pairwise comparisons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Decision trees model binary comparison branching (<=); non-comparison sorts use multi-way direct array indexing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q12",
+    "question": "For n = 3 distinct elements, what is the minimum worst-case number of comparisons required by any comparison sort?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 comparisons"
+      },
+      {
+        "id": "B",
+        "text": "4 comparisons"
+      },
+      {
+        "id": "C",
+        "text": "3 comparisons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For n = 3, 3! = 6 permutations require 2^h >= 6, giving h = ceil(log2(6)) = 3 comparisons.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q13",
+    "question": "What is 'Problem Reduction' as a Lower Bounding Technique?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Splitting a single problem into two equal halves and merging their outputs"
+      },
+      {
+        "id": "B",
+        "text": "Approximating an NP-Hard problem within a constant factor using greedy rules"
+      },
+      {
+        "id": "C",
+        "text": "Transforming problem A with known lower bound into B to prove B's lower bound"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "If problem A reduces to B in O(n) time and A has an Omega(n log n) lower bound, then B also requires Omega(n log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q14",
+    "question": "Using Problem Reduction from Sorting, what is the worst-case time lower bound for the 'Element Uniqueness Problem' in the comparison model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Omega(n)"
+      },
+      {
+        "id": "B",
+        "text": "Omega(log n)"
+      },
+      {
+        "id": "C",
+        "text": "Omega(n log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Sorting reduces to Element Uniqueness in the algebraic/comparison decision tree model, giving an Omega(n log n) lower bound.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q15",
+    "question": "Why are self-balancing BSTs (such as Red-Black Trees and AVL Trees) needed over standard unbalanced BSTs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevent skewed O(n) degeneration and guarantee O(log n) worst-case operations"
+      },
+      {
+        "id": "B",
+        "text": "Eliminate all pointer fields so trees occupy zero bytes in RAM"
+      },
+      {
+        "id": "C",
+        "text": "Allow duplicate keys to be stored at negative array indices"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Self-balancing BSTs maintain O(log n) height across arbitrary insertion and deletion sequences.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q16",
+    "question": "Which set of properties must every valid 'Red-Black Tree' satisfy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Root is Black, NIL leaves are Black, Red has Black children, equal Black-Height"
+      },
+      {
+        "id": "B",
+        "text": "Root is Red, NIL leaves are Red, and subtree heights differ by at most 1"
+      },
+      {
+        "id": "C",
+        "text": "Keys follow Min-Heap order, NIL leaves are Red, and nodes have 3 children"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Red-Black invariants ensure no root-to-leaf path is more than twice as long as any other, bounding height by 2 log2(n + 1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q17",
+    "question": "What is the 'Black-Height' of a node x in a Red-Black Tree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Difference between Red node count and Black node count at the root"
+      },
+      {
+        "id": "B",
+        "text": "Count of Black nodes on any path from x excluding x down to a NIL leaf"
+      },
+      {
+        "id": "C",
+        "text": "Count of Red and Black nodes in the entire left subtree of x"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every downward path from node x to any descendant NIL leaf contains the exact same number of Black nodes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q18",
+    "question": "What is the maximum possible height 'h' of a Red-Black Tree containing 'n' internal nodes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "log2(n + 1)"
+      },
+      {
+        "id": "B",
+        "text": "2 log2(n + 1)"
+      },
+      {
+        "id": "C",
+        "text": "n - 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Red-Black tree with black-height bh has at least 2^bh - 1 internal nodes and h <= 2 * bh, yielding h <= 2 log2(n + 1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q19",
+    "question": "What color is assigned to a newly inserted node in a Red-Black Tree before fix-up rotations or recoloring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alternating Red and Black"
+      },
+      {
+        "id": "B",
+        "text": "Red"
+      },
+      {
+        "id": "C",
+        "text": "Black"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Inserting a new node as Red preserves the Black-Height invariant on all paths immediately.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q20",
+    "question": "During Red-Black Tree insertion fix-up, when new node Z and parent P are both Red, what action occurs if Z's Uncle U is also Red?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recolor Parent and Uncle Black, recolor Grandparent Red, move Z up"
+      },
+      {
+        "id": "B",
+        "text": "Perform a single Left Rotation at Root and delete the Uncle node"
+      },
+      {
+        "id": "C",
+        "text": "Convert the Red-Black tree into an unbalanced singly linked list"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When Uncle is Red, simple recoloring resolves the local Red-Red violation without any structural tree rotations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q21",
+    "question": "How many structural rotations at most are required to restore Red-Black invariants after Insertion versus Deletion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At most O(log n) rotations for Insertion and O(n) rotations for Deletion"
+      },
+      {
+        "id": "B",
+        "text": "Zero rotations for Insertion and at most 1 rotation for Deletion"
+      },
+      {
+        "id": "C",
+        "text": "At most 2 rotations for Insertion and at most 3 rotations for Deletion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Red-Black trees require O(1) rotations—at most 2 rotations on insert and at most 3 rotations on delete.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q22",
+    "question": "How do 'AVL Trees' and 'Red-Black Trees' compare in height balance and update rotation cost?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both enforce identical balance factors and perform identical rotation counts"
+      },
+      {
+        "id": "B",
+        "text": "AVL is more strictly balanced for lookups; Red-Black does fewer update rotations"
+      },
+      {
+        "id": "C",
+        "text": "Red-Black is more strictly balanced for lookups; AVL does fewer update rotations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "AVL height is bounded by ~1.44 log2(n) for faster lookups, whereas Red-Black height is bounded by 2 log2(n) with O(1) rotations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q23",
+    "question": "Which standard library containers and OS components rely internally on 'Red-Black Trees'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "C++ STL std::map and std::set"
+      },
+      {
+        "id": "B",
+        "text": "Java TreeMap and TreeSet"
+      },
+      {
+        "id": "C",
+        "text": "Linux kernel Completely Fair Scheduler runqueue"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—C++ std::map/std::set, Java TreeMap/TreeSet, and the Linux CFS scheduler—use Red-Black Trees.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q24",
+    "question": "What is the approximate maximum height of an AVL Tree with n nodes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.50 log2(n)"
+      },
+      {
+        "id": "B",
+        "text": "1.44 log2(n)"
+      },
+      {
+        "id": "C",
+        "text": "2.00 log2(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The minimum nodes in an AVL tree of height h follow N(h) = N(h-1) + N(h-2) + 1, yielding h < 1.4404 log2(n + 2).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q25",
+    "question": "What is the minimum number of nodes required to form an AVL Tree of height h = 4 (single-node height = 0)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 nodes"
+      },
+      {
+        "id": "B",
+        "text": "15 nodes"
+      },
+      {
+        "id": "C",
+        "text": "7 nodes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Using N(0)=1, N(1)=2, N(2)=4, N(3)=7, N(4) = N(3) + N(2) + 1 = 7 + 4 + 1 = 12 nodes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q26",
+    "question": "In an AVL Tree, which rotation fixes an imbalance caused by inserting into the right subtree of the left child?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LR (Left-Right) Double Rotation"
+      },
+      {
+        "id": "B",
+        "text": "RR (Single Left) Rotation"
+      },
+      {
+        "id": "C",
+        "text": "LL (Single Right) Rotation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Left-Right insertion creates a zig-zag imbalance resolved by a Left rotation on the left child followed by a Right rotation on the ancestor.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q27",
+    "question": "How many rotations can an AVL Tree Deletion require in the worst case compared to an AVL Tree Insertion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero rotations on Deletion vs up to O(log n) rotations on Insertion"
+      },
+      {
+        "id": "B",
+        "text": "At most 1 rotation on Deletion vs up to O(n) rotations on Insertion"
+      },
+      {
+        "id": "C",
+        "text": "Up to O(log n) rotations on Deletion vs at most 1 single/double rotation on Insertion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "AVL insertion stops after the first rotation, whereas deletion may propagate height changes all the way up to the root.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q28",
+    "question": "What is a 'Splay Tree' in self-adjusting binary search trees?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A BST moving accessed nodes to the root via rotations with O(log n) amortized time"
+      },
+      {
+        "id": "B",
+        "text": "A multiway tree where every internal node holds 100 sorted keys"
+      },
+      {
+        "id": "C",
+        "text": "A fixed-height tree forbidding all rotations after initial construction"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Splay trees need no balance/color bits and move recently accessed keys to the root with O(log n) amortized bounds.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q29",
+    "question": "A Red-Black Tree is structurally isometric to which multiway B-Tree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2-3-4 Tree"
+      },
+      {
+        "id": "B",
+        "text": "2-3 Tree"
+      },
+      {
+        "id": "C",
+        "text": "Binary Max-Heap"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Merging each Red child into its Black parent maps a Red-Black Tree directly into a 2-3-4 B-Tree (order 4).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q30",
+    "question": "In a Red-Black Tree, if a root-to-NIL path has 4 Black nodes (including root and NIL), what are the minimum and maximum total nodes on that path?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minimum 4 nodes and Maximum 7 nodes"
+      },
+      {
+        "id": "B",
+        "text": "Minimum 2 nodes and Maximum 4 nodes"
+      },
+      {
+        "id": "C",
+        "text": "Minimum 4 nodes and Maximum 8 nodes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "With 4 Black nodes (B-B-B-B), at most 3 Red nodes can sit between them (B-R-B-R-B-R-B), giving min 4 and max 7 nodes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q31",
+    "question": "Which statement is TRUE about a Red-Black Tree with n = 1 node?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The root is Black and it has one Red leaf child"
+      },
+      {
+        "id": "B",
+        "text": "The root is Red and its two NIL children are Red"
+      },
+      {
+        "id": "C",
+        "text": "The root is Black and its two NIL children are Black"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By Red-Black axioms, the root is always Black and every NIL leaf pointer is treated as a Black sentinel node.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q32",
+    "question": "What extra field is stored in each node of an 'Order-Statistic Tree' built on a Red-Black Tree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parent memory page offset"
+      },
+      {
+        "id": "B",
+        "text": "Floating-point hash code"
+      },
+      {
+        "id": "C",
+        "text": "Subtree node count size"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Augmenting each Red-Black node with its subtree node count enables finding the i-th smallest element or rank in O(log n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q33",
+    "question": "What is the time complexity of finding an overlapping interval in an augmented Red-Black 'Interval Tree' of n intervals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n)"
+      },
+      {
+        "id": "C",
+        "text": "O(1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Augmenting Red-Black nodes with the maximum endpoint in their subtree finds overlapping intervals in O(log n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q34",
+    "question": "How many extra bits of metadata per node store color in a Red-Black Tree versus balance factor in an AVL Tree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 bit for Red-Black vs 2 bits for AVL"
+      },
+      {
+        "id": "B",
+        "text": "8 bits for Red-Black vs 1 bit for AVL"
+      },
+      {
+        "id": "C",
+        "text": "16 bits for Red-Black vs 32 bits for AVL"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Red-Black needs only 1 bit (0 = Black, 1 = Red), whereas AVL needs 2 bits to encode {-1, 0, +1}.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q35",
+    "question": "Which data structure is a probabilistic alternative to balanced BSTs using multi-level linked lists with random coin flips?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Huffman Tree"
+      },
+      {
+        "id": "B",
+        "text": "Trie"
+      },
+      {
+        "id": "C",
+        "text": "Skip List"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Skip lists achieve O(log n) expected search, insert, and delete without tree rotations by promoting nodes across layered linked lists.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q36",
+    "question": "Which balanced tree structure guarantees O(log n) worst-case Search, Insertion, and Deletion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Red-Black Tree"
+      },
+      {
+        "id": "B",
+        "text": "AVL Tree"
+      },
+      {
+        "id": "C",
+        "text": "B-Tree and B+ Tree"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Red-Black Trees, AVL Trees, and B/B+ Trees—guarantee O(log n) worst-case time for search, insert, and delete.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q37",
+    "question": "What does 'Amortized Analysis' evaluate in algorithm design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Average cost per operation over a worst-case sequence without probability"
+      },
+      {
+        "id": "B",
+        "text": "Empirical runtime across random inputs using a hardware system timer"
+      },
+      {
+        "id": "C",
+        "text": "Best-case cost of a single isolated operation on sorted inputs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Amortized analysis guarantees the average performance of each operation in the worst case over a sequence of operations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q38",
+    "question": "How does 'Amortized Analysis' differ from 'Average-Case Analysis'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amortized uses no probability; Average-case assumes an input distribution"
+      },
+      {
+        "id": "B",
+        "text": "Amortized uses random coin flips; Average-case holds for worst-case inputs"
+      },
+      {
+        "id": "C",
+        "text": "Amortized applies only to sorting; Average-case applies only to graphs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Amortized analysis is a deterministic worst-case bound averaged over a sequence, whereas average-case takes expectation over input distributions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q39",
+    "question": "What are the three standard methods used to perform 'Amortized Analysis'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Divide Method, Conquer Method, and Combine Method"
+      },
+      {
+        "id": "B",
+        "text": "Aggregate Method, Accounting Method, and Potential Method"
+      },
+      {
+        "id": "C",
+        "text": "Master Method, Recursion Tree Method, and Substitution Method"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The three classic amortized analysis techniques are the Aggregate Method, Accounting (Banker's) Method, and Potential (Physicist's) Method.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q40",
+    "question": "How does the 'Aggregate Method' compute the amortized cost per operation for n operations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assigns variable credit balances to individual data structure slots"
+      },
+      {
+        "id": "B",
+        "text": "Defines a potential energy function over data structure states"
+      },
+      {
+        "id": "C",
+        "text": "Computes worst-case total sequence cost T(n) and divides by n"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In the Aggregate Method, every operation in the sequence is assigned the same amortized cost T(n) / n.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q41",
+    "question": "In the 'Accounting Method' of Amortized Analysis, what condition must total stored credit satisfy at all times?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Total credit must remain non-negative at all times"
+      },
+      {
+        "id": "B",
+        "text": "Total credit must equal zero after every single operation"
+      },
+      {
+        "id": "C",
+        "text": "Total credit must grow exponentially across operations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Overcharging cheap operations stores positive credit on objects to pay for later expensive operations, requiring sum(c_hat_i) >= sum(c_i).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q42",
+    "question": "In the 'Potential Method', what is the formula for amortized cost c_hat_i with actual cost c_i and potential Phi?",
+    "options": [
+      {
+        "id": "A",
+        "text": "c_i - Phi(D_i) + Phi(D_{i-1})"
+      },
+      {
+        "id": "B",
+        "text": "c_i * Phi(D_i) / Phi(D_{i-1})"
+      },
+      {
+        "id": "C",
+        "text": "c_i + Phi(D_i) - Phi(D_{i-1})"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Amortized cost equals actual cost plus the change in potential energy Delta_Phi = Phi(D_i) - Phi(D_{i-1}).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q43",
+    "question": "For a Stack supporting PUSH, POP, and MULTIPOP(k), what are the worst-case single-operation cost and amortized cost per operation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n) worst-case single operation and O(log n) amortized cost"
+      },
+      {
+        "id": "B",
+        "text": "O(n) worst-case single operation and O(1) amortized cost"
+      },
+      {
+        "id": "C",
+        "text": "O(1) worst-case single operation and O(n) amortized cost"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A single MULTIPOP can pop up to n items in O(n), but each pushed item is popped at most once, giving O(1) amortized cost.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q44",
+    "question": "In a k-bit Binary Counter incremented n times from 0, what are the worst-case single-increment cost and amortized cost per increment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(k) worst-case single increment and O(1) amortized cost"
+      },
+      {
+        "id": "B",
+        "text": "O(1) worst-case single increment and O(k) amortized cost"
+      },
+      {
+        "id": "C",
+        "text": "O(2^k) worst-case single increment and O(log k) amortized cost"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Bit i flips floor(n / 2^i) times, summing to fewer than 2n total bit flips over n increments, i.e., O(1) amortized time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q45",
+    "question": "In a Dynamic Array that doubles capacity when full, what are the worst-case single push_back cost and amortized push_back cost?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n) worst-case single insertion and O(1) amortized cost"
+      },
+      {
+        "id": "B",
+        "text": "O(log n) worst-case single insertion and O(1) amortized cost"
+      },
+      {
+        "id": "C",
+        "text": "O(1) worst-case single insertion and O(n) amortized cost"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Doubling capacity triggers O(n) copies only at powers of 2 (1 + 2 + 4 + ... + n < 2n), yielding O(1) amortized insertion time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q46",
+    "question": "What happens to the amortized insertion cost of a Dynamic Array if capacity grows by +100 slots instead of doubling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amortized insertion cost degrades from O(1) to O(n)"
+      },
+      {
+        "id": "B",
+        "text": "Amortized insertion cost improves from O(1) to O(1 / n)"
+      },
+      {
+        "id": "C",
+        "text": "Amortized insertion cost remains strictly O(1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Growing by a fixed constant causes reallocations every 100 steps, summing to Theta(n^2) total work, or O(n) amortized per insertion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q47",
+    "question": "What is the amortized time per operation of Disjoint Set Union using both Union by Rank and Path Compression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(alpha(n)) inverse Ackermann time"
+      },
+      {
+        "id": "B",
+        "text": "O(n) linear time"
+      },
+      {
+        "id": "C",
+        "text": "O(log n) logarithmic time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Combining Union by Rank and Path Compression gives O(alpha(n)) amortized time per operation, which is <= 4 in practice.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q48",
+    "question": "When simulating a FIFO Queue using two LIFO Stacks (lazy transfer on dequeue), what is the amortized time per enqueue and dequeue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n) amortized time for enqueue and O(1) for dequeue"
+      },
+      {
+        "id": "B",
+        "text": "O(log n) amortized time for both enqueue and dequeue"
+      },
+      {
+        "id": "C",
+        "text": "O(1) amortized time for both enqueue and dequeue"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Each element is pushed to Stack1 once, moved to Stack2 once, and popped once (at most 3 stack ops per element), giving O(1) amortized time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q49",
+    "question": "Which data structure relies on 'Amortized Analysis' to establish its headline efficiency bounds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dynamic Array Table Doubling"
+      },
+      {
+        "id": "B",
+        "text": "Splay Trees and Fibonacci Heaps"
+      },
+      {
+        "id": "C",
+        "text": "Disjoint Set Union with Path Compression"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Dynamic Arrays, Splay Trees/Fibonacci Heaps, and Union-Find—derive their core efficiency guarantees via Amortized Analysis.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C03_Q50",
+    "question": "In a 'Fibonacci Heap', which operations achieve O(1) amortized time compared to O(log n) in a standard Binary Heap?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extract-Min and Delete"
+      },
+      {
+        "id": "B",
+        "text": "Insert and Decrease-Key"
+      },
+      {
+        "id": "C",
+        "text": "Arbitrary Key Search"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Fibonacci Heaps achieve O(1) amortized Insert, Find-Min, Merge, and Decrease-Key, while Extract-Min and Delete take O(log n) amortized.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

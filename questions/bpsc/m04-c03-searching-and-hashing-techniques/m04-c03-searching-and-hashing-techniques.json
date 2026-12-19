@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "M04_C03_Q01",
+    "question": "What is the prerequisite condition on the input dataset before applying standard Binary Search?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The dataset must be stored in a singly linked list"
+      },
+      {
+        "id": "B",
+        "text": "All elements in the dataset must be distinct primes"
+      },
+      {
+        "id": "C",
+        "text": "The dataset must be sorted in monotonic order"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Binary search eliminates half of the search space at each comparison, which works only if the elements are already sorted.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q02",
+    "question": "What are the best-case, average-case, and worst-case time complexities of Linear (Sequential) Search on an unsorted array of n elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1), O(log n), and O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n), O(n), and O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(1), O(n), and O(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Linear Search, the target may be at index 0 in O(1), at the middle on average in O(n), or at the end/absent in O(n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q03",
+    "question": "What is the average number of key comparisons made by a successful Linear Search on an array of n elements (assuming uniform search probability)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(n + 1) / 2"
+      },
+      {
+        "id": "B",
+        "text": "log2(n)"
+      },
+      {
+        "id": "C",
+        "text": "n / 2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Summing comparisons 1 + 2 + ... + n = n(n + 1)/2 and dividing by n yields (n + 1)/2 comparisons on average.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q04",
+    "question": "What are the best-case and worst-case time complexities of Binary Search on a sorted array of n elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1) and O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n) and O(n)"
+      },
+      {
+        "id": "C",
+        "text": "O(1) and O(log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "If the middle element matches immediately, Binary Search finishes in O(1); otherwise halving takes at most floor(log2(n)) + 1 steps, i.e., O(log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q05",
+    "question": "What is the maximum number of key comparisons required by Binary Search to search a sorted array of 1,024 elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "11 comparisons"
+      },
+      {
+        "id": "B",
+        "text": "10 comparisons"
+      },
+      {
+        "id": "C",
+        "text": "32 comparisons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Maximum comparisons in worst-case Binary Search is floor(log2(1024)) + 1 = 10 + 1 = 11 comparisons.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q06",
+    "question": "Why is iterative Binary Search preferred over recursive Binary Search in memory-constrained systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recursive Binary Search cannot operate on floating-point numbers"
+      },
+      {
+        "id": "B",
+        "text": "Iterative Binary Search uses O(1) auxiliary space instead of O(log n) call-stack space"
+      },
+      {
+        "id": "C",
+        "text": "Iterative Binary Search reduces worst-case comparisons from O(log n) to O(1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Iterative Binary Search maintains low, high, and mid pointers in O(1) space, whereas recursive Binary Search pushes O(log n) stack frames.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q07",
+    "question": "Why does applying Binary Search to a sorted Singly Linked List fail to achieve O(log n) time complexity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linked lists cannot store elements in sorted ascending order"
+      },
+      {
+        "id": "B",
+        "text": "Linked lists lack O(1) random indexing, requiring O(n) traversal to locate middle nodes"
+      },
+      {
+        "id": "C",
+        "text": "Binary search requires every node to hold two backward pointers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Finding the middle node of a singly linked list takes O(n/2) pointer hops, making Binary Search on a linked list degrade to O(n) overall time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q08",
+    "question": "In Binary Search implementations, why is `mid = low + (high - low) / 2` preferred over `mid = (low + high) / 2`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It prevents signed integer overflow when low + high exceeds INT_MAX"
+      },
+      {
+        "id": "B",
+        "text": "It guarantees mid always lands on an even array index"
+      },
+      {
+        "id": "C",
+        "text": "It eliminates the need for integer division instructions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When low and high are large positive integers, (low + high) can overflow INT_MAX into a negative index; low + (high - low)/2 avoids overflow.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q09",
+    "question": "Which searching algorithm improves upon Binary Search on uniformly distributed sorted numerical data by estimating the probable target position using key values?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jump Search"
+      },
+      {
+        "id": "B",
+        "text": "Exponential Search"
+      },
+      {
+        "id": "C",
+        "text": "Interpolation Search"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Interpolation Search probes pos = low + ((key - arr[low])*(high - low))/(arr[high] - arr[low]), achieving O(log log n) average time on uniform distributions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q10",
+    "question": "What is the optimal block step size and worst-case time complexity of 'Jump Search' on a sorted array of n elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Block size n/2 and time complexity O(n)"
+      },
+      {
+        "id": "B",
+        "text": "Block size log2(n) and time complexity O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "Block size sqrt(n) and time complexity O(sqrt(n))"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Jump Search leaps ahead by m = sqrt(n) steps and then performs linear search within the target block, taking O(sqrt(n)) comparisons.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q11",
+    "question": "What is 'Sentinel Linear Search'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sorting the array in reverse order before running binary search"
+      },
+      {
+        "id": "B",
+        "text": "Using two pointers starting simultaneously from index 0 and index n-1"
+      },
+      {
+        "id": "C",
+        "text": "Placing the target key at the end of the array to eliminate the index-bounds check inside each loop iteration"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Sentinel Linear Search places the search key at arr[n] as a guaranteed match so the inner loop checks only `arr[i] != key` instead of two conditions per step.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q12",
+    "question": "Which searching algorithm is specifically designed to locate an element in an unbounded (infinite) sorted array by doubling the search index (1, 2, 4, 8, ...)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exponential Search"
+      },
+      {
+        "id": "B",
+        "text": "Fibonacci Search"
+      },
+      {
+        "id": "C",
+        "text": "Ternary Search"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Exponential Search finds a range [2^(k-1), 2^k] containing the target by doubling indices and then runs Binary Search within that bounded range.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q13",
+    "question": "How does 'Ternary Search' divide a sorted search range, and how does its worst-case comparison count compare with Binary Search?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Divides into 4 parts using 3 midpoints; runs in O(1) worst-case time"
+      },
+      {
+        "id": "B",
+        "text": "Divides into 3 parts using 2 midpoints; requires more comparisons (4 log3 n) than Binary Search (2 log2 n)"
+      },
+      {
+        "id": "C",
+        "text": "Divides into 3 parts using 2 midpoints; requires half as many comparisons as Binary Search"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Ternary Search splits the array into thirds using two midpoints, performing more key comparisons per step (log3(n) iterations * 2 comparisons) than Binary Search.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q14",
+    "question": "In a 'Self-Organizing Linear List', how do the 'Move-to-Front (MTF)' and 'Transpose' heuristics optimize repeated searches?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MTF moves an accessed element to the head; Transpose swaps it one position closer to the head"
+      },
+      {
+        "id": "B",
+        "text": "Both heuristics delete the accessed element after reading it once"
+      },
+      {
+        "id": "C",
+        "text": "MTF moves an accessed element to the tail; Transpose sorts the entire list"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Self-organizing lists exploit temporal locality: Move-to-Front places the found item at the front, while Transpose swaps it with its immediate predecessor.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q15",
+    "question": "When is Linear Search genuinely preferred over Binary Search in practice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the dataset is unsorted and searched only once or twice"
+      },
+      {
+        "id": "B",
+        "text": "When the dataset is very small (e.g., fewer than 15–20 elements)"
+      },
+      {
+        "id": "C",
+        "text": "When the data resides in a singly linked list without random access"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three scenarios favor Linear Search because sorting costs O(n log n), tiny arrays favor cache-friendly sequential scans, and linked lists lack O(1) indexing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q16",
+    "question": "In the Binary Search decision tree for n = 7 sorted elements, what is the height of the decision tree and the average number of comparisons for a successful search?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Height = 7 and average comparisons = 4.0"
+      },
+      {
+        "id": "B",
+        "text": "Height = 2 (3 levels) and average comparisons = 17/7 (~2.43)"
+      },
+      {
+        "id": "C",
+        "text": "Height = 1 and average comparisons = 1.5"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Level 0 has 1 node (1 comp), Level 1 has 2 nodes (2 comps each), Level 2 has 4 nodes (3 comps each): (1*1 + 2*2 + 4*3)/7 = 17/7 ≈ 2.43.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q17",
+    "question": "What is the recurrence relation describing the worst-case time complexity of Binary Search?",
+    "options": [
+      {
+        "id": "A",
+        "text": "T(n) = 2T(n / 2) + c"
+      },
+      {
+        "id": "B",
+        "text": "T(n) = T(n - 1) + c"
+      },
+      {
+        "id": "C",
+        "text": "T(n) = T(n / 2) + c"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Binary Search performs O(1) work per step and recurses on a single half of size n/2, giving T(n) = T(n/2) + c = O(log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q18",
+    "question": "In a sorted array containing duplicate keys, how is Binary Search modified to find the FIRST (leftmost) occurrence of a target key?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When arr[mid] == key, record mid as a candidate and continue searching left (high = mid - 1)"
+      },
+      {
+        "id": "B",
+        "text": "Return mid immediately as soon as arr[mid] == key is encountered"
+      },
+      {
+        "id": "C",
+        "text": "When arr[mid] == key, continue searching right (low = mid + 1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Recording mid and moving high = mid - 1 narrows the search toward earlier indices to locate the leftmost occurrence in O(log n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q19",
+    "question": "Which search algorithm uses Fibonacci numbers to divide a sorted array into unequal subarrays using only addition and subtraction (avoiding division/bit-shift)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jump Search"
+      },
+      {
+        "id": "B",
+        "text": "Fibonacci Search"
+      },
+      {
+        "id": "C",
+        "text": "Interpolation Search"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Fibonacci Search splits the array according to consecutive Fibonacci numbers using only addition and subtraction operations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q20",
+    "question": "What is the worst-case time complexity of 'Interpolation Search' when the sorted keys are exponentially skewed (non-uniform)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(log log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "On heavily skewed distributions, Interpolation Search can shrink the search interval by just 1 element per step, degrading to O(n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q21",
+    "question": "What is the lower bound on the worst-case number of key comparisons required by ANY comparison-based search algorithm on n sorted elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Omega(1)"
+      },
+      {
+        "id": "B",
+        "text": "Omega(log n)"
+      },
+      {
+        "id": "C",
+        "text": "Omega(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A binary decision tree with at least n leaves must have height at least floor(log2(n)), proving Omega(log n) is optimal for comparison-based search.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q22",
+    "question": "If a sorted array has 100,000 elements, approximately how many comparisons does Binary Search need in the worst case?",
+    "options": [
+      {
+        "id": "A",
+        "text": "17 comparisons"
+      },
+      {
+        "id": "B",
+        "text": "50,000 comparisons"
+      },
+      {
+        "id": "C",
+        "text": "100 comparisons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since 2^16 = 65,536 and 2^17 = 131,072, floor(log2(100,000)) + 1 = 16 + 1 = 17 comparisons.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q23",
+    "question": "What is a 'Skip List' invented by William Pugh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A contiguous hash table that resolves collisions using secondary bitmaps"
+      },
+      {
+        "id": "B",
+        "text": "A deterministic balanced binary tree storing colors on each internal node"
+      },
+      {
+        "id": "C",
+        "text": "A probabilistic multi-level linked list with express forward pointers enabling O(log n) search"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Skip List layers multiple sorted linked lists where higher levels skip over multiple nodes, achieving O(log n) expected search, insertion, and deletion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q24",
+    "question": "What are the average-case and worst-case time complexities for Search, Insertion, and Deletion in a Skip List of n elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n) average-case and O(n^2) worst-case"
+      },
+      {
+        "id": "B",
+        "text": "O(log n) average-case and O(n) worst-case"
+      },
+      {
+        "id": "C",
+        "text": "O(1) average-case and O(log n) worst-case"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "With randomized coin-flip level promotion (p = 1/2), a Skip List achieves O(log n) expected time and O(n) worst-case time if all nodes stay at level 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q25",
+    "question": "Why is a Skip List often preferred over balanced search trees (like AVL or Red-Black Trees) in concurrent/multi-threaded systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skip lists require zero extra memory beyond the base singly linked list"
+      },
+      {
+        "id": "B",
+        "text": "Lock-free or fine-grained local node locking is far simpler than tree rotations"
+      },
+      {
+        "id": "C",
+        "text": "Skip lists guarantee O(1) worst-case search without any pointers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Skip list insertions and deletions update local forward pointers without global structural rotations, making concurrent lock-free implementations much easier.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q26",
+    "question": "In a standard Skip List where each node is promoted to the next higher level independently with probability p = 1/2, what is the expected number of pointers per node?",
+    "options": [
+      {
+        "id": "A",
+        "text": "log2(n) pointers per node"
+      },
+      {
+        "id": "B",
+        "text": "2 pointers per node"
+      },
+      {
+        "id": "C",
+        "text": "n / 2 pointers per node"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The expected level height is 1 / (1 - p) = 1 / (1 - 0.5) = 2 pointers per node on average, so total space is O(n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q27",
+    "question": "What is the primary goal of 'Hashing' in data structures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sort all input records in ascending alphabetical order automatically"
+      },
+      {
+        "id": "B",
+        "text": "Compress large multimedia files using lossless prefix trees"
+      },
+      {
+        "id": "C",
+        "text": "Map keys directly to array indices via a hash function for O(1) average lookup"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Hashing transforms a large key universe into fixed-range table indices [0 .. m-1] via h(k) to support O(1) average-case search, insertion, and deletion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q28",
+    "question": "What is a 'Hash Collision'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When a hash table is resized to twice its original capacity"
+      },
+      {
+        "id": "B",
+        "text": "When the hash function returns a negative floating-point index"
+      },
+      {
+        "id": "C",
+        "text": "When two or more distinct keys map to the exact same hash table slot (h(k1) == h(k2))"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Because the universe of possible keys is vastly larger than table size m, different keys inevitably hash to the same index, causing a collision.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q29",
+    "question": "What is the 'Load Factor (alpha)' of a hash table storing 'n' elements across 'm' slots (buckets)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "alpha = m / n"
+      },
+      {
+        "id": "B",
+        "text": "alpha = n * m"
+      },
+      {
+        "id": "C",
+        "text": "alpha = n / m"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The load factor alpha = n / m measures how full the hash table is (average elements per slot).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q30",
+    "question": "In the 'Division Method' hash function h(k) = k mod m, what value should be chosen for the table size 'm' to minimize collisions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An even composite number divisible by 10"
+      },
+      {
+        "id": "B",
+        "text": "An exact power of 2 (such as 256 or 1024)"
+      },
+      {
+        "id": "C",
+        "text": "A prime number not close to an exact power of 2 or 10"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Choosing m as a prime far from powers of 2 ensures all bits of key k contribute to the remainder, preventing patterns in low-order bits from causing clustering.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q31",
+    "question": "Which standard hash function method extracts the middle digits/bits of the squared key (k^2) to compute the table index?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mid-Square Method"
+      },
+      {
+        "id": "B",
+        "text": "Folding Method"
+      },
+      {
+        "id": "C",
+        "text": "Universal Hashing Method"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In the Mid-Square method, the key k is squared and a fixed number of middle digits/bits are extracted so every digit of k influences the result.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q32",
+    "question": "How does the 'Folding Method' construct a hash address from a multi-digit key?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Splits the key into equal-sized parts and sums (or XORs) them together"
+      },
+      {
+        "id": "B",
+        "text": "Divides the key by the largest prime smaller than table size"
+      },
+      {
+        "id": "C",
+        "text": "Multiplies the key by the golden ratio and takes the integer part"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In the Folding method (Shift Folding or Boundary Folding), the key is partitioned into chunks matching the address width and added together.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q33",
+    "question": "What are the two broad categories of Collision Resolution Techniques in hash tables?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Separate Chaining (Open Hashing) and Open Addressing (Closed Hashing)"
+      },
+      {
+        "id": "B",
+        "text": "Preorder Traversal and Postorder Traversal"
+      },
+      {
+        "id": "C",
+        "text": "Row-Major Ordering and Column-Major Ordering"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Separate Chaining stores colliding elements in external linked lists per bucket, whereas Open Addressing probes for alternative empty slots inside the table array itself.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q34",
+    "question": "In 'Separate Chaining' with a hash table of m slots storing n keys (load factor alpha = n/m), what is the expected time complexity of an unsuccessful search and a successful search under Simple Uniform Hashing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Theta(n^2) for both"
+      },
+      {
+        "id": "B",
+        "text": "Theta(1 + alpha) for both"
+      },
+      {
+        "id": "C",
+        "text": "Theta(log n) for both"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Under simple uniform hashing, each chain has expected length alpha = n/m, so searching takes Theta(1 + alpha) time (O(1) when alpha = O(1)).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q35",
+    "question": "Can the Load Factor (alpha = n / m) exceed 1.0 in Separate Chaining versus Open Addressing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Can exceed 1.0 in Separate Chaining; must always be <= 1.0 in Open Addressing"
+      },
+      {
+        "id": "B",
+        "text": "Must always be <= 1.0 in Separate Chaining; can exceed 1.0 in Open Addressing"
+      },
+      {
+        "id": "C",
+        "text": "Can exceed 1.0 in both Separate Chaining and Open Addressing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Separate Chaining, chains can grow arbitrarily long (alpha > 1); in Open Addressing, every element occupies a table slot directly, so n <= m (alpha <= 1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q36",
+    "question": "What is 'Linear Probing' in Open Addressing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Storing colliding keys in an auxiliary binary search tree attached to slot h(k)"
+      },
+      {
+        "id": "B",
+        "text": "Probing at quadratic offsets (h(k) + c1*i + c2*i^2) mod m"
+      },
+      {
+        "id": "C",
+        "text": "Probing sequentially at indices (h(k) + i) mod m for i = 0, 1, 2, ... until an empty slot is found"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Linear probing resolves collisions by checking consecutive slots h(k), h(k)+1, h(k)+2, ... (mod m) linearly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q37",
+    "question": "What major performance problem affects 'Linear Probing' as the hash table fills up?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Infinite recursion during hash table initialization"
+      },
+      {
+        "id": "B",
+        "text": "Secondary Clustering only (keys with identical initial hash follow same path)"
+      },
+      {
+        "id": "C",
+        "text": "Primary Clustering (long contiguous runs of occupied slots grow and merge)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Linear probing suffers from Primary Clustering: contiguous blocks of occupied cells form and attract even more collisions, degrading search time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q38",
+    "question": "How does 'Quadratic Probing' improve upon Linear Probing, and what clustering phenomenon does it still exhibit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates Secondary Clustering, but worsens Primary Clustering"
+      },
+      {
+        "id": "B",
+        "text": "Eliminates both Primary and Secondary Clustering completely"
+      },
+      {
+        "id": "C",
+        "text": "Eliminates Primary Clustering, but still suffers from Secondary Clustering"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Quadratic probing (h(k) + i^2) mod m breaks up contiguous primary clusters, but two keys hashing to the same initial slot still follow the exact same probe sequence (Secondary Clustering).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q39",
+    "question": "Which Open Addressing probing technique eliminates BOTH Primary Clustering and Secondary Clustering by using a second independent hash function h2(k) as the step size?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linear Probing: (h1(k) + i) mod m"
+      },
+      {
+        "id": "B",
+        "text": "Quadratic Probing: (h1(k) + i^2) mod m"
+      },
+      {
+        "id": "C",
+        "text": "Double Hashing: (h1(k) + i * h2(k)) mod m"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Double Hashing computes step size via h2(k), giving distinct probe sequences even for keys that collide at h1(k).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q40",
+    "question": "In Double Hashing h(k, i) = (h1(k) + i * h2(k)) mod m, what two rules must the secondary hash function h2(k) satisfy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "h2(k) must never evaluate to 0 and must be relatively prime (coprime) to table size m"
+      },
+      {
+        "id": "B",
+        "text": "h2(k) must always return an even integer equal to m / 2"
+      },
+      {
+        "id": "C",
+        "text": "h2(k) must be identical to h1(k) for all input keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If h2(k) == 0, probing stays stuck at h1(k); making h2(k) coprime to m guarantees the probe sequence visits all m table slots.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q41",
+    "question": "In Quadratic Probing h(k, i) = (h(k) + i^2) mod m, under what condition is insertion guaranteed to find an empty slot?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When table size m is a power of 2 and load factor alpha = 0.99"
+      },
+      {
+        "id": "B",
+        "text": "For any composite table size m regardless of load factor"
+      },
+      {
+        "id": "C",
+        "text": "When table size m is a prime number and load factor alpha < 0.5 (table less than half full)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A classic theorem guarantees that if m is prime and the table is strictly less than half full (n <= m/2), the first m/2 quadratic probes visit distinct slots.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q42",
+    "question": "Why is 'Lazy Deletion' (marking deleted slots with a special TOMBSTONE / DELETED marker instead of NULL) mandatory when deleting from an Open Addressing hash table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Operating systems forbid freeing individual array indices in user memory"
+      },
+      {
+        "id": "B",
+        "text": "Tombstones automatically compress the hash table to half its size"
+      },
+      {
+        "id": "C",
+        "text": "Setting a slot to empty/NULL breaks probe chains for keys inserted after it during a collision"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "If a deleted slot is reset to empty, subsequent searches for keys that probed past that slot will terminate prematurely and falsely report 'not found'.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q43",
+    "question": "Given a hash table of size m = 7 with hash function h(k) = k mod 7 and Linear Probing, at which index will key 18 be placed if keys 10, 17, and 24 are already inserted in that order?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Index 5"
+      },
+      {
+        "id": "B",
+        "text": "Index 6"
+      },
+      {
+        "id": "C",
+        "text": "Index 4"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "10 % 7 = 3 (slot 3); 17 % 7 = 3 -> probes to slot 4; 24 % 7 = 3 -> probes 4, lands at slot 5; 18 % 7 = 4 -> collides at 4, 5, lands at slot 6.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q44",
+    "question": "What is 'Rehashing' in dynamic hash tables (such as Java HashMap or Python dict)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deleting all keys that caused collisions during insertion"
+      },
+      {
+        "id": "B",
+        "text": "Allocating a larger table (usually ~2x prime size) and recomputing hashes for all existing keys when load factor exceeds a threshold"
+      },
+      {
+        "id": "C",
+        "text": "Reversing the order of nodes inside every linked-list bucket"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When load factor alpha crosses a threshold (e.g., 0.75), rehashing creates a larger table and re-inserts all elements to restore O(1) lookup performance.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q45",
+    "question": "What is 'Universal Hashing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using a single global SHA-256 function hardcoded into all operating systems"
+      },
+      {
+        "id": "B",
+        "text": "Selecting a hash function randomly at runtime from a carefully designed family of functions to prevent worst-case adversarial inputs"
+      },
+      {
+        "id": "C",
+        "text": "Mapping every key to index 0 regardless of its value"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Universal hashing chooses h randomly from a universal family H so that for any two distinct keys x != y, Pr[h(x) == h(y)] <= 1/m, thwarting worst-case collision attacks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q46",
+    "question": "What is 'Perfect Hashing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A hash function that uses floating-point trigonometry on string keys"
+      },
+      {
+        "id": "B",
+        "text": "A static hashing scheme with zero collisions, guaranteeing O(1) worst-case lookup time"
+      },
+      {
+        "id": "C",
+        "text": "A hash table that never requires more than 2 memory bytes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Perfect hashing (such as Fredman-Komlos-Szemeredi two-level hashing) constructs a collision-free hash table for a fixed static key set with O(1) worst-case lookup.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q47",
+    "question": "What is 'Cuckoo Hashing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using two hash functions and two tables where an inserted key kicks out an existing key to its alternate location"
+      },
+      {
+        "id": "B",
+        "text": "Storing colliding keys inside a circular doubly linked list"
+      },
+      {
+        "id": "C",
+        "text": "Sorting each bucket using merge sort after every insertion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cuckoo hashing gives each key two candidate positions (h1(k) and h2(k)), guaranteeing O(1) worst-case lookup (at most 2 probes) by displacing colliding keys.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q48",
+    "question": "What is 'Consistent Hashing' and where is it widely used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stores all distributed database rows on a single master node"
+      },
+      {
+        "id": "B",
+        "text": "Maps both keys and servers onto a circular hash ring so adding/removing a server remaps only K/N keys; used in distributed caches/CDNs"
+      },
+      {
+        "id": "C",
+        "text": "Forces every key to hash to the exact same slot across all servers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Consistent hashing minimizes key movement when nodes join or leave a distributed cluster (e.g., DynamoDB, Cassandra, Memcached).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q49",
+    "question": "What is a 'Bloom Filter' in probabilistic hashing data structures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A space-efficient bit-array using k hash functions that tests set membership with possible false positives but zero false negatives"
+      },
+      {
+        "id": "B",
+        "text": "A hash table that guarantees zero false positives and zero collisions"
+      },
+      {
+        "id": "C",
+        "text": "A lossless compression algorithm for binary search trees"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Bloom filter checks whether an element is 'possibly in set' or 'definitely not in set' using k hash functions and a bit array (no false negatives, tunable false positives).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q50",
+    "question": "What is 'Extendible Hashing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A dynamic disk-oriented hashing scheme using a directory of pointers with global and local depths that doubles directory size without full-file rewrites"
+      },
+      {
+        "id": "B",
+        "text": "A technique that converts every hash table into an AVL tree"
+      },
+      {
+        "id": "C",
+        "text": "A static array hash table with fixed prime size 101"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Extendible hashing uses a directory indexed by bit prefixes (global depth) pointing to disk buckets (local depth), avoiding full table rebuilds when buckets overflow.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q51",
+    "question": "Which property is essential for a good Hash Function in data structures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deterministic (same key always produces same hash)"
+      },
+      {
+        "id": "B",
+        "text": "Fast O(1) computation and uniform distribution across buckets"
+      },
+      {
+        "id": "C",
+        "text": "Minimizes collisions across the table range"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three properties—determinism, fast computation, and uniform key distribution—are fundamental requirements of a good hash function.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q52",
+    "question": "How does a 'Cryptographic Hash Function' (such as SHA-256) differ from a standard 'Data-Structure Hash Function' (such as MurmurHash or Division)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cryptographic hashes require preimage resistance and collision resistance at higher CPU cost"
+      },
+      {
+        "id": "B",
+        "text": "Data-structure hashes are irreversible one-way functions taking seconds per key"
+      },
+      {
+        "id": "C",
+        "text": "Cryptographic hashes always output integers strictly between 0 and 100"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Data-structure hashes optimize for speed and uniform bucket spread, whereas cryptographic hashes enforce one-way preimage resistance and avalanche effect for security.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q53",
+    "question": "According to the 'Birthday Paradox' in hashing, approximately how many random keys must be hashed into a table of size m = 365 before the probability of at least one collision exceeds 50%?",
+    "options": [
+      {
+        "id": "A",
+        "text": "183 keys"
+      },
+      {
+        "id": "B",
+        "text": "365 keys"
+      },
+      {
+        "id": "C",
+        "text": "23 keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By the Birthday Paradox, collisions exceed 50% probability after roughly sqrt(2 * m * ln 2) ≈ 1.18 * sqrt(m) keys (23 keys for m = 365).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q54",
+    "question": "In Knuth's 'Multiplication Method' h(k) = floor(m * ((k * A) mod 1)), what value of constant A (0 < A < 1) is famously recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.2500000 exactly"
+      },
+      {
+        "id": "B",
+        "text": "0.5000000 exactly"
+      },
+      {
+        "id": "C",
+        "text": "(sqrt(5) - 1) / 2 (~0.6180339, the Golden Ratio conjugate)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Knuth suggested A ≈ (sqrt(5) - 1)/2 ≈ 0.6180339887 because it spreads consecutive keys uniformly across [0, m) even when m is a power of 2.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q55",
+    "question": "What is the worst-case time complexity of searching for a key in a Hash Table of size n when all n keys collide into a single bucket/chain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n)"
+      },
+      {
+        "id": "C",
+        "text": "O(1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If a poor hash function or adversarial input hashes all n keys to the same slot, searching degrades to scanning a list of n items in O(n) time (O(log n) in Java 8+ when chains treeify into Red-Black trees).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q56",
+    "question": "How does Java 8+ `HashMap` optimize worst-case collision performance when a single bucket's linked list grows beyond a threshold (TREEIFY_THRESHOLD = 8)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Switches the entire HashMap into Linear Probing mode"
+      },
+      {
+        "id": "B",
+        "text": "Converts that bucket's linked list into a balanced Red-Black Tree, improving worst-case lookup to O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "Discards any newly inserted keys once a bucket reaches 8 items"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Java 8+ converts long bucket chains (length >= 8, when table capacity >= 64) into Red-Black Trees, reducing worst-case bucket lookup from O(n) to O(log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q57",
+    "question": "What is 'Coalesced Hashing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A sorting algorithm that merges two sorted hash tables in O(n log n) time"
+      },
+      {
+        "id": "B",
+        "text": "A compression technique that removes vowels from string keys before hashing"
+      },
+      {
+        "id": "C",
+        "text": "A hybrid collision resolution technique that links colliding chains inside the fixed hash table array itself"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Coalesced hashing combines Separate Chaining and Open Addressing by storing chain links inside empty slots of the primary hash table array.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q58",
+    "question": "Which data structure is most efficient for implementing a 'Dictionary / Symbol Table' when fast O(1) average lookup is needed without requiring sorted range queries?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unsorted Dynamic Array"
+      },
+      {
+        "id": "B",
+        "text": "Sorted Singly Linked List"
+      },
+      {
+        "id": "C",
+        "text": "Hash Table"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Hash tables provide O(1) expected lookup, insert, and delete for exact-match dictionary/symbol-table operations (whereas BSTs/Skip Lists are preferred if ordered range queries are required).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q59",
+    "question": "In Open Addressing with Linear Probing, what is the expected number of probes in an unsuccessful search as the load factor alpha approaches 1 (e.g., alpha = 0.9)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(1 / 2) * (1 + 1 / (1 - alpha)^2) = 50.5 probes (grows rapidly)"
+      },
+      {
+        "id": "B",
+        "text": "1 + alpha = 1.9 probes"
+      },
+      {
+        "id": "C",
+        "text": "log2(n) probes regardless of alpha"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For Linear Probing, unsuccessful probes ≈ 0.5 * (1 + 1/(1 - alpha)^2); at alpha = 0.9, this jumps to 0.5 * (1 + 100) = 50.5 probes, showing why alpha must be kept below ~0.7.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M04_C03_Q60",
+    "question": "Which task is better suited for a Balanced BST or Skip List rather than a standard Hash Table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Finding all keys within a range [low, high] or finding the minimum/maximum key in O(log n)"
+      },
+      {
+        "id": "B",
+        "text": "Checking exact key membership in O(1) average time"
+      },
+      {
+        "id": "C",
+        "text": "Counting word frequencies in an unsorted document"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hash tables scatter keys randomly and lack ordering, whereas Balanced BSTs and Skip Lists maintain sorted key order for O(log n) min/max, predecessor/successor, and range queries.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

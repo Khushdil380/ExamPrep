@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "M06_C02_Q01",
+    "question": "What are the best-case, average-case, and worst-case time complexities of optimized Bubble Sort?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n log n), O(n^2), and O(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "O(n), O(n^2), and O(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2), O(n^2), and O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "With a swapped flag optimization, an already sorted array terminates after one pass in O(n), while average and worst cases take O(n^2).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q02",
+    "question": "How many total passes and maximum adjacent swaps does Bubble Sort perform on an array of n elements in the worst case?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n - 1 passes and n(n - 1)/2 swaps"
+      },
+      {
+        "id": "B",
+        "text": "n - 1 passes and n log2(n) swaps"
+      },
+      {
+        "id": "C",
+        "text": "n passes and n(n + 1)/2 swaps"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Each pass places at least one element into its final position, requiring n - 1 passes and up to n(n - 1)/2 swaps on a reverse-sorted array.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q03",
+    "question": "When is a sorting algorithm defined as 'Stable'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When equal elements retain their original relative order after sorting"
+      },
+      {
+        "id": "B",
+        "text": "When the running time remains O(n log n) for all input orders"
+      },
+      {
+        "id": "C",
+        "text": "When the algorithm uses strictly O(1) auxiliary memory space"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Stability guarantees that if A[i] == A[j] with i < j before sorting, A[i] still appears before A[j] after sorting.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q04",
+    "question": "Which of the following elementary sorting algorithms are inherently 'Stable'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bubble Sort"
+      },
+      {
+        "id": "B",
+        "text": "Insertion Sort"
+      },
+      {
+        "id": "C",
+        "text": "Merge Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Bubble Sort, Insertion Sort, and Merge Sort—preserve the relative order of equal keys and are stable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q05",
+    "question": "Why is Insertion Sort preferred over Merge Sort and Quick Sort for small or nearly sorted arrays?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partitions elements in parallel across multiple CPU cache lines"
+      },
+      {
+        "id": "B",
+        "text": "Runs in O(n + d) adaptive time with low constant overhead and O(1) space"
+      },
+      {
+        "id": "C",
+        "text": "Eliminates all key comparisons using direct address hashing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Insertion Sort performs O(n + d) operations (where d is the number of inversions), making it linear on nearly sorted data with zero recursion overhead.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q06",
+    "question": "What is the exact number of comparisons and shifts performed by Insertion Sort on an already sorted array of n elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n(n - 1)/2 comparisons and 0 shifts"
+      },
+      {
+        "id": "B",
+        "text": "n - 1 comparisons and 0 shifts"
+      },
+      {
+        "id": "C",
+        "text": "n comparisons and n - 1 shifts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "On an already sorted array, each of the n - 1 elements compares once against its immediate predecessor and requires zero shifts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q07",
+    "question": "In an array of n distinct elements, what is the maximum number of 'Inversions' possible, and which sorting algorithm's swaps equal the inversion count?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n(n - 1)/2 inversions, matching Insertion Sort swaps"
+      },
+      {
+        "id": "B",
+        "text": "n log2(n) inversions, matching Quick Sort swaps"
+      },
+      {
+        "id": "C",
+        "text": "n(n + 1)/2 inversions, matching Heap Sort swaps"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A reverse-sorted array has n(n - 1)/2 inversions, and each adjacent swap in Insertion Sort removes exactly one inversion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q08",
+    "question": "How does Selection Sort differ from Bubble Sort and Insertion Sort regarding data movements and stability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Performs at most O(n) swaps but is unstable in standard array implementation"
+      },
+      {
+        "id": "B",
+        "text": "Performs O(n^2) swaps in all cases and is always stable"
+      },
+      {
+        "id": "C",
+        "text": "Performs O(n) comparisons on sorted inputs and requires O(n) extra space"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Selection Sort makes only n - 1 swaps (useful when writes are expensive), runs in Theta(n^2) comparisons always, and is unstable due to long-distance swaps.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q09",
+    "question": "What is the auxiliary space complexity of standard array-based Merge Sort versus Linked-List Merge Sort?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n^2) auxiliary space for arrays and O(1) auxiliary space for linked lists"
+      },
+      {
+        "id": "B",
+        "text": "O(1) auxiliary space for arrays and O(n) auxiliary space for linked lists"
+      },
+      {
+        "id": "C",
+        "text": "O(n) auxiliary space for arrays and O(log n) stack space for linked lists"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Array Merge Sort needs an O(n) temporary merge buffer, whereas Linked-List Merge Sort relinks pointers in-place using only O(log n) recursion stack.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q10",
+    "question": "Why is Merge Sort the standard choice for 'External Sorting' of massive disk files that do not fit in main RAM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sorts files in-place using O(1) disk sectors and zero buffer memory"
+      },
+      {
+        "id": "B",
+        "text": "Avoids comparing keys by computing cryptographic hashes of disk blocks"
+      },
+      {
+        "id": "C",
+        "text": "Accesses data sequentially in sorted runs without needing random memory indexing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "External Merge Sort creates sorted runs in RAM and merges them sequentially via k-way buffered disk I/O.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q11",
+    "question": "What is the time complexity of merging two already sorted arrays of sizes m and n into a single sorted array?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(m * n)"
+      },
+      {
+        "id": "B",
+        "text": "O(m log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(m + n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Two-pointer linear merging compares and copies one element per step, finishing in Theta(m + n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q12",
+    "question": "Which hybrid sorting algorithm combines Merge Sort and Insertion Sort and is used as the built-in sort in Python and Java?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Introsort"
+      },
+      {
+        "id": "B",
+        "text": "Timsort"
+      },
+      {
+        "id": "C",
+        "text": "Shellsort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Timsort detects natural sorted runs, sorts small runs with Insertion Sort, and merges them using Merge Sort in O(n log n) worst-case time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q13",
+    "question": "Which generalization of Insertion Sort compares elements separated by a diminishing gap sequence before performing a final 1-gap pass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Comb Sort"
+      },
+      {
+        "id": "B",
+        "text": "Shell Sort"
+      },
+      {
+        "id": "C",
+        "text": "Cocktail Shaker Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Shell Sort reduces inversions rapidly using h-sorted gap passes (e.g., n/2, n/4, ..., 1), beating O(n^2) in practice.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q14",
+    "question": "After 2 complete outer passes of Bubble Sort on the array [45, 20, 60, 10, 35], what is the resulting array state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "[10, 20, 35, 45, 60]"
+      },
+      {
+        "id": "B",
+        "text": "[20, 10, 35, 45, 60]"
+      },
+      {
+        "id": "C",
+        "text": "[20, 45, 10, 35, 60]"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Pass 1 bubbles 60 to the end: [20, 45, 10, 35, 60]. Pass 2 bubbles 45 to index 3: [20, 10, 35, 45, 60].",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q15",
+    "question": "After 3 iterations (placing the first 4 elements in sorted order) of Insertion Sort on [50, 20, 40, 10, 30], what is the array state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "[20, 40, 10, 50, 30]"
+      },
+      {
+        "id": "B",
+        "text": "[10, 20, 40, 50, 30]"
+      },
+      {
+        "id": "C",
+        "text": "[10, 20, 30, 40, 50]"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Step 1 (key=20): [20, 50, 40, 10, 30]; Step 2 (key=40): [20, 40, 50, 10, 30]; Step 3 (key=10): [10, 20, 40, 50, 30].",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q16",
+    "question": "What is the recurrence relation for Merge Sort's worst-case running time on n elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "T(n) = T(n/2) + O(n)"
+      },
+      {
+        "id": "B",
+        "text": "T(n) = 2T(n - 1) + O(1)"
+      },
+      {
+        "id": "C",
+        "text": "T(n) = 2T(n/2) + O(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Merge Sort makes two recursive calls of size n/2 and merges in O(n) time, solving to O(n log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q17",
+    "question": "Which sorting algorithm is 'Adaptive' (speeds up automatically when the input is partially sorted)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insertion Sort"
+      },
+      {
+        "id": "B",
+        "text": "Optimized Bubble Sort"
+      },
+      {
+        "id": "C",
+        "text": "Timsort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Insertion Sort, flag-optimized Bubble Sort, and Timsort—adapt to existing order in the input.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q18",
+    "question": "Why is Merge Sort rarely used for sorting small in-memory arrays compared to Quick Sort?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cannot sort linked lists or non-integer floating-point data types"
+      },
+      {
+        "id": "B",
+        "text": "Degrades to O(n^2) worst-case time whenever duplicate keys appear in the array"
+      },
+      {
+        "id": "C",
+        "text": "Requires O(n) extra memory allocation and data copying during every merge step"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Allocating and copying into a temporary O(n) array creates higher memory overhead than in-place Quick Sort.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q19",
+    "question": "What are the best-case, average-case, and worst-case time complexities of Heap Sort?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n log n), O(n log n), and O(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n), O(n log n), and O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n), O(n log n), and O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Heap Sort builds a heap in O(n) and performs n - 1 extract-max heapify operations taking O(log n) each, guaranteeing Theta(n log n) in all cases.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q20",
+    "question": "What are the auxiliary space complexity and stability properties of standard array-based Heap Sort?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Not in-place with O(n) auxiliary space, and Stable"
+      },
+      {
+        "id": "B",
+        "text": "In-place with O(log n) auxiliary space, and Stable"
+      },
+      {
+        "id": "C",
+        "text": "In-place with O(1) auxiliary space, and Unstable"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Heap Sort sorts directly inside the input array using O(1) extra space, but long-range heap swaps disrupt relative order of equal keys (unstable).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q21",
+    "question": "Which heap type is used to sort an array in 'Ascending Order' using in-place Heap Sort?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Min-Heap"
+      },
+      {
+        "id": "B",
+        "text": "Max-Heap"
+      },
+      {
+        "id": "C",
+        "text": "Fibonacci Heap"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In-place ascending Heap Sort builds a Max-Heap so the largest element at index 0 swaps repeatedly to the end of the array.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q22",
+    "question": "In Heap Sort, what are the time complexities of the 'Build-Max-Heap' phase and a single 'Max-Heapify' call respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n^2) for Build-Max-Heap and O(n) for Max-Heapify"
+      },
+      {
+        "id": "B",
+        "text": "O(n) for Build-Max-Heap and O(log n) for Max-Heapify"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n) for Build-Max-Heap and O(1) for Max-Heapify"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Floyd's bottom-up heap construction runs in tight O(n) linear time, while sifting down a single node takes O(log n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q23",
+    "question": "What are the best-case, average-case, and worst-case time complexities of standard Quick Sort?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n log n), O(n^2), and O(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "O(n), O(n log n), and O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n), O(n log n), and O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Balanced partitions give O(n log n) best/average time, whereas maximally skewed partitions give O(n^2) worst-case time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q24",
+    "question": "What is the auxiliary recursion-stack space complexity of Quick Sort in the best/average case versus the worst case?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n) in best/average case and O(n) in worst case"
+      },
+      {
+        "id": "B",
+        "text": "O(1) in best/average case and O(log n) in worst case"
+      },
+      {
+        "id": "C",
+        "text": "O(n) in best/average case and O(n^2) in worst case"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Balanced splits produce O(log n) recursion depth, whereas skewed splits create a chain of n recursive stack frames (reducible to O(log n) via tail-call elimination on the larger partition).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q25",
+    "question": "Which pivot selection strategies prevent Quick Sort from hitting O(n^2) worst-case behavior on already sorted inputs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Randomized Pivot Selection"
+      },
+      {
+        "id": "B",
+        "text": "Median-of-Three Pivot Selection"
+      },
+      {
+        "id": "C",
+        "text": "Deterministic Median-of-Medians Pivot"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Randomized pivot, Median-of-Three (first, middle, last), and Median-of-Medians—prevent worst-case behavior on sorted inputs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q26",
+    "question": "Why is Quick Sort generally faster in practice than Heap Sort and Merge Sort despite having an O(n^2) worst case?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uses O(n) extra hash buckets to bypass key comparisons"
+      },
+      {
+        "id": "B",
+        "text": "Performs zero element swaps during the entire partitioning phase"
+      },
+      {
+        "id": "C",
+        "text": "Exhibits superior CPU cache spatial locality and a tight inner comparison loop"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Quick Sort scans contiguous memory linearly, achieving high L1/L2 cache hit rates unlike Heap Sort's scattered parent-child jumps.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q27",
+    "question": "How do 'Lomuto Partition' and 'Hoare Partition' schemes differ in Quick Sort?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hoare uses two pointers moving inward and performs roughly three times fewer swaps than Lomuto"
+      },
+      {
+        "id": "B",
+        "text": "Hoare requires O(n) extra memory while Lomuto operates strictly on linked lists"
+      },
+      {
+        "id": "C",
+        "text": "Lomuto uses two pointers moving inward and guarantees O(n log n) worst-case time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hoare's original two-pointer scheme swaps far fewer elements on average than Lomuto's single-scan partition.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q28",
+    "question": "What is '3-Way Quick Sort (Dutch National Flag Partitioning)' specifically designed to optimize?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrays stored on external magnetic tape drives without random access"
+      },
+      {
+        "id": "B",
+        "text": "Arrays containing strictly negative floating-point numbers"
+      },
+      {
+        "id": "C",
+        "text": "Arrays containing many duplicate keys, running in O(n) when all keys are equal"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "3-way partitioning splits elements into `< pivot`, `== pivot`, and `> pivot`, avoiding recursive work on equal keys.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q29",
+    "question": "Which hybrid algorithm (used in C++ `std::sort`) starts with Quick Sort, switches to Heap Sort if recursion depth exceeds 2 log2(n), and uses Insertion Sort for small partitions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Introsort (Introspective Sort)"
+      },
+      {
+        "id": "B",
+        "text": "Timsort"
+      },
+      {
+        "id": "C",
+        "text": "Radix Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Introsort combines Quick Sort's average speed with Heap Sort's O(n log n) worst-case guarantee.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q30",
+    "question": "What happens to standard Lomuto/Hoare Quick Sort when all n elements in the input array are identical?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lomuto partitioning splits the array into two equal halves, taking O(n log n) time"
+      },
+      {
+        "id": "B",
+        "text": "Lomuto partitioning detects duplicates immediately and finishes in O(1) time"
+      },
+      {
+        "id": "C",
+        "text": "Lomuto partitioning produces maximally unbalanced splits of size 0 and n - 1, taking O(n^2) time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "With all identical elements, Lomuto moves the pivot to the end on every pass, resulting in O(n^2) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q31",
+    "question": "Is standard in-place Quick Sort a 'Stable' sorting algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, whenever the last element is chosen as the pivot"
+      },
+      {
+        "id": "B",
+        "text": "No, long-range partition swaps can reverse the relative order of equal elements"
+      },
+      {
+        "id": "C",
+        "text": "Yes, because pivot comparisons always preserve original indices"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Standard in-place partitioning swaps non-adjacent elements across the pivot, making Quick Sort unstable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q32",
+    "question": "If Quick Sort partitions an array of size n into uneven ratios of 9n/10 and n/10 at every recursive level, what is its asymptotic time complexity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Any constant proportional split (even 99:1) yields recursion tree depth log_{10/9}(n) = O(log n) with O(n) work per level, totaling O(n log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q33",
+    "question": "Which sorting algorithm guarantees BOTH O(n log n) worst-case time complexity AND O(1) auxiliary space complexity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quick Sort"
+      },
+      {
+        "id": "B",
+        "text": "Heap Sort"
+      },
+      {
+        "id": "C",
+        "text": "Merge Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Heap Sort achieves O(n log n) worst-case time in-place with O(1) space (Merge Sort uses O(n) space; Quick Sort has O(n^2) worst time).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q34",
+    "question": "Which sorting algorithm guarantees BOTH O(n log n) worst-case time complexity AND Stability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Merge Sort"
+      },
+      {
+        "id": "B",
+        "text": "Quick Sort"
+      },
+      {
+        "id": "C",
+        "text": "Heap Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Merge Sort is both O(n log n) worst-case optimal and stable (Heap Sort and Quick Sort are unstable).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q35",
+    "question": "How do Counting Sort, Radix Sort, and Bucket Sort bypass the Omega(n log n) lower bound of sorting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They discard duplicate elements before executing merge passes"
+      },
+      {
+        "id": "B",
+        "text": "They are non-comparison sorts that exploit integer range, digit structure, or distribution"
+      },
+      {
+        "id": "C",
+        "text": "They use quantum parallel comparators that evaluate all pairs in one cycle"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Omega(n log n) bound applies only to comparison-based sorting; non-comparison sorts use key values directly for indexing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q36",
+    "question": "What are the time complexity and auxiliary space complexity of 'Counting Sort' for n integers in the range [0, k]?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n + k) time and O(n + k) auxiliary space"
+      },
+      {
+        "id": "B",
+        "text": "O(n log k) time and O(1) auxiliary space"
+      },
+      {
+        "id": "C",
+        "text": "O(n * k) time and O(k) auxiliary space"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Counting Sort counts frequencies in an array of size k + 1 and writes output to an array of size n in Theta(n + k) time and space.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q37",
+    "question": "When is 'Counting Sort' efficient versus impractical?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Efficient when k = 2^64, but impractical when k <= n"
+      },
+      {
+        "id": "B",
+        "text": "Efficient when k = O(n), but impractical when key range k is vastly larger than n"
+      },
+      {
+        "id": "C",
+        "text": "Efficient when keys are arbitrary strings, but impractical for small integers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If n = 100 and k = 10^9, O(n + k) wastes huge time and memory allocating a billion-element count array.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q38",
+    "question": "Why does standard Counting Sort iterate backward from `j = n - 1` down to `0` when placing elements into the output array?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To sort the output array in descending order automatically"
+      },
+      {
+        "id": "B",
+        "text": "To avoid integer overflow in the prefix-sum count array"
+      },
+      {
+        "id": "C",
+        "text": "To make Counting Sort a Stable sorting algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Iterating right-to-left places later duplicate occurrences at higher indices first, preserving stability—essential when used inside Radix Sort.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q39",
+    "question": "How does 'LSD (Least Significant Digit) Radix Sort' process d-digit numbers, and why must its digit-by-digit subroutine be Stable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sorts only binary numbers; stability reduces auxiliary space to zero"
+      },
+      {
+        "id": "B",
+        "text": "Sorts from most significant to least significant digit; stability prevents negative integer underflow"
+      },
+      {
+        "id": "C",
+        "text": "Sorts from least significant to most significant digit; stability preserves ordering established by lower digits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "When higher digits tie, stability keeps the relative order already resolved by the less significant digits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q40",
+    "question": "What is the time complexity of 'Radix Sort' for n numbers having d digits each in base b (using Counting Sort per pass)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(d * (n + b))"
+      },
+      {
+        "id": "B",
+        "text": "O(d log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n * b^d)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Each of the d digit passes runs Counting Sort in O(n + b) time, giving O(d * (n + b)) total time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q41",
+    "question": "What are the average-case and worst-case time complexities of 'Bucket Sort' on n elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1) average-case and O(n) worst-case"
+      },
+      {
+        "id": "B",
+        "text": "O(n) average-case (for uniform distribution) and O(n^2) worst-case (all elements in one bucket)"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n) average-case and O(n log n) worst-case"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Uniformly distributed inputs put O(1) items per bucket for O(n) expected time, while skewed inputs clustering into one bucket degrade to O(n^2) with Insertion Sort.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q42",
+    "question": "Which linear-time sorting algorithm is specifically designed for real numbers uniformly distributed over the half-open interval [0, 1)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heap Sort"
+      },
+      {
+        "id": "B",
+        "text": "Bucket Sort"
+      },
+      {
+        "id": "C",
+        "text": "Counting Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Bucket Sort partitions [0, 1) into n equal-sized subintervals (buckets), sorts each bucket, and concatenates them in O(n) expected time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q43",
+    "question": "Which of the following linear-time sorting algorithms are 'Stable'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Counting Sort"
+      },
+      {
+        "id": "B",
+        "text": "Radix Sort"
+      },
+      {
+        "id": "C",
+        "text": "Bucket Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Counting Sort, Radix Sort, and Bucket Sort (when buckets are sorted stably)—are stable sorting algorithms.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q44",
+    "question": "If we sort n integers in the range [0, n^3 - 1] using Radix Sort with base b = n, how many passes d are needed and what is the total time complexity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 passes (d = 3), running in O(n) linear time"
+      },
+      {
+        "id": "B",
+        "text": "log2(n) passes, running in O(n log n) time"
+      },
+      {
+        "id": "C",
+        "text": "n passes (d = n), running in O(n^2) quadratic time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In base b = n, numbers up to n^3 - 1 have d = 3 digits, so O(3 * (n + n)) = O(n) linear time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q45",
+    "question": "Which sorting algorithm uses prefix sums (`C[i] = C[i] + C[i - 1]`) on a frequency histogram to determine exact final output indices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Selection Sort"
+      },
+      {
+        "id": "B",
+        "text": "Shell Sort"
+      },
+      {
+        "id": "C",
+        "text": "Counting Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Counting Sort computes cumulative frequencies so C[x] directly gives the final sorted position of key x.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q46",
+    "question": "Can standard Counting Sort directly handle negative integers without modification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, negative array indices are natively supported in all C/C++ arrays"
+      },
+      {
+        "id": "B",
+        "text": "No, array indices start at 0, so keys must first be shifted by subtracting min_val"
+      },
+      {
+        "id": "C",
+        "text": "No, negative integers require switching to Floyd-Warshall sorting"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Mapping each key x to `x - min_val` shifts the range [min_val, max_val] to [0, max_val - min_val] for valid array indexing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q47",
+    "question": "Which sorting algorithm is ideal for sorting 1 million 10-digit Indian mobile numbers or fixed-length postal PIN codes in linear time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Selection Sort"
+      },
+      {
+        "id": "B",
+        "text": "Bubble Sort"
+      },
+      {
+        "id": "C",
+        "text": "Radix Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Fixed-length 6-digit PINs or 10-digit numbers have small constant d and base 10, making Radix Sort run in O(d * (n + 10)) = O(n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q48",
+    "question": "Which linear-time sorting algorithm is NOT an in-place algorithm because it requires auxiliary arrays/lists proportional to n?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Counting Sort"
+      },
+      {
+        "id": "B",
+        "text": "Radix Sort"
+      },
+      {
+        "id": "C",
+        "text": "Bucket Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three linear-time non-comparison sorts require O(n + k) or O(n) extra memory and are not in-place.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q49",
+    "question": "What is the 'i-th Order Statistic' of a set of n elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The arithmetic mean of the first i elements in the array"
+      },
+      {
+        "id": "B",
+        "text": "The i-th smallest element in the set (1 <= i <= n)"
+      },
+      {
+        "id": "C",
+        "text": "The total number of duplicate occurrences of element i"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The 1st order statistic is the minimum, the n-th order statistic is the maximum, and the floor((n+1)/2)-th is the median.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q50",
+    "question": "How many comparisons are required in the worst case to find ONLY the minimum (or only the maximum) of n elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n - 1 comparisons"
+      },
+      {
+        "id": "B",
+        "text": "log2(n) comparisons"
+      },
+      {
+        "id": "C",
+        "text": "n comparisons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Every element except the winner must lose at least one comparison, proving n - 1 comparisons is both sufficient and optimal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q51",
+    "question": "How many comparisons are required to find BOTH the minimum and maximum simultaneously in an unsorted array of n elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2n comparisons"
+      },
+      {
+        "id": "B",
+        "text": "3 * floor(n/2) comparisons (at most ceil(3n/2) - 2)"
+      },
+      {
+        "id": "C",
+        "text": "n log2(n) comparisons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Comparing elements in pairs first (n/2 comparisons) and testing winners against max and losers against min takes ~1.5n comparisons instead of 2n - 2.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q52",
+    "question": "In the deterministic 'Median-of-Medians (Blum-Floyd-Pratt-Rivest-Tarjan)' selection algorithm, into what group size are the n elements divided?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Groups of 2 elements"
+      },
+      {
+        "id": "B",
+        "text": "Groups of 3 elements"
+      },
+      {
+        "id": "C",
+        "text": "Groups of 5 elements"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Dividing into groups of 5 yields recurrence T(n) <= T(n/5) + T(7n/10) + O(n), which solves to O(n) worst-case time (groups of 3 fail linear time).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q53",
+    "question": "What is the time complexity of finding the 'Median' of an unsorted array of n elements using Randomized Quickselect versus Sorting first?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n log n) via Quickselect vs O(n) via Sorting"
+      },
+      {
+        "id": "B",
+        "text": "O(1) via Quickselect vs O(log n) via Sorting"
+      },
+      {
+        "id": "C",
+        "text": "O(n) expected time via Quickselect vs O(n log n) via Sorting"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Quickselect finds the median (n/2-th order statistic) in O(n) expected time without fully sorting the entire array.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q54",
+    "question": "What is the theoretical lower bound on the number of comparisons required in the worst case by ANY comparison-based sorting algorithm on n elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Omega(n log n)"
+      },
+      {
+        "id": "B",
+        "text": "Omega(n)"
+      },
+      {
+        "id": "C",
+        "text": "Omega(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A binary decision tree with n! leaf permutations must have height at least log2(n!) = Theta(n log n) by Stirling's approximation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q55",
+    "question": "What is the worst-case time complexity of Binary Search, Interpolation Search, and Jump Search on a sorted array of n elements respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n), O(log log n), and O(log n)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n), O(n), and O(sqrt(n))"
+      },
+      {
+        "id": "C",
+        "text": "O(1), O(log n), and O(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Binary Search guarantees O(log n) worst case, Interpolation Search degrades to O(n) on skewed data, and Jump Search runs in O(sqrt(n)).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q56",
+    "question": "Which searching technique achieves O(log log n) average-case time complexity on uniformly distributed sorted numerical keys?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jump Search"
+      },
+      {
+        "id": "B",
+        "text": "Sentinel Linear Search"
+      },
+      {
+        "id": "C",
+        "text": "Interpolation Search"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Interpolation Search estimates key position proportionally, running in O(log log n) expected time on uniform distributions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q57",
+    "question": "How can the 'Second Smallest' element of an unsorted array of n distinct elements be found with the minimum number of comparisons?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2n - 1 comparisons using two full linear scans"
+      },
+      {
+        "id": "B",
+        "text": "n log2(n) comparisons using Merge Sort"
+      },
+      {
+        "id": "C",
+        "text": "n + ceil(log2(n)) - 2 comparisons using a tournament tree"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The second smallest must have lost directly to the overall minimum in a knockout tournament of height ceil(log2(n)), needing n - 1 + ceil(log2(n)) - 1 comparisons.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q58",
+    "question": "What is the time complexity of finding the 'Median of Two Sorted Arrays' each of size n?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n) using binary search partitioning"
+      },
+      {
+        "id": "B",
+        "text": "O(n^2) using nested comparison loops"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n) using full heap reconstruction"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Binary searching the partition cut across the two sorted arrays finds the combined median in O(log n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q59",
+    "question": "Which sorting algorithm's running time is completely independent of the initial ordering of input elements (best, average, and worst cases are all Theta(n^2))?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insertion Sort"
+      },
+      {
+        "id": "B",
+        "text": "Bubble Sort"
+      },
+      {
+        "id": "C",
+        "text": "Selection Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Selection Sort always scans the remaining unsorted suffix to find the minimum, executing n(n - 1)/2 comparisons regardless of input order.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C02_Q60",
+    "question": "Which sorting algorithms are 'Comparison-Based' (bounded by Omega(n log n) worst-case comparisons)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Merge Sort"
+      },
+      {
+        "id": "B",
+        "text": "Heap Sort"
+      },
+      {
+        "id": "C",
+        "text": "Quick Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Merge Sort, Heap Sort, and Quick Sort—determine order solely through pairwise element comparisons.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

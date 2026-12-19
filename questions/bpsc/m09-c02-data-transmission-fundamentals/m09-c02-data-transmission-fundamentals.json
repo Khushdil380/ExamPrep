@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M09_C02_Q01",
+    "question": "How do 'Analog Signals' and 'Digital Signals' differ in signal representation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analog signals vary continuously over time; Digital signals take discrete finite voltage levels"
+      },
+      {
+        "id": "B",
+        "text": "Analog signals travel only in optical fiber; Digital signals travel only in vacuum space"
+      },
+      {
+        "id": "C",
+        "text": "Analog signals use binary 0s and 1s only; Digital signals use continuous sine waves only"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Analog signals have infinitely many continuous amplitude values over a range, whereas digital signals have a finite number of discrete levels.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q02",
+    "question": "What is the exact relationship between the 'Frequency (f)' and 'Period (T)' of a periodic signal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "f = 2 * pi * T (linearly proportional)"
+      },
+      {
+        "id": "B",
+        "text": "f = 1 / T (inversely proportional)"
+      },
+      {
+        "id": "C",
+        "text": "f = T^2 (quadratically proportional)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Frequency (in Hertz) is the inverse of Period (in seconds): f = 1/T.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q03",
+    "question": "What are the three fundamental characteristics that completely define a periodic 'Sine Wave'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bandwidth, Throughput, and Jitter"
+      },
+      {
+        "id": "B",
+        "text": "Peak Amplitude, Frequency, and Phase"
+      },
+      {
+        "id": "C",
+        "text": "Attenuation, Distortion, and Crosstalk"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A sine wave s(t) = A sin(2*pi*f*t + phi) is fully determined by its peak amplitude (A), frequency (f), and phase (phi).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q04",
+    "question": "What is the 'Bandwidth' of a composite analog signal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The sum of its highest and lowest peak voltage amplitudes (V_max + V_min)"
+      },
+      {
+        "id": "B",
+        "text": "The difference between its highest and lowest component frequencies (f_high - f_low)"
+      },
+      {
+        "id": "C",
+        "text": "The total physical length of the copper cable measured in kilometers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Analog bandwidth (in Hz) is the frequency span between the highest and lowest frequencies contained in the signal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q05",
+    "question": "How do 'Bit Rate' and 'Baud Rate (Signal Rate)' differ in data transmission?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bit rate is voltage levels per meter; Baud rate is frequency harmonics per kilometer"
+      },
+      {
+        "id": "B",
+        "text": "Bit rate is bits transmitted per second; Baud rate is signal elements (symbols) transmitted per second"
+      },
+      {
+        "id": "C",
+        "text": "Bit rate applies only to analog radio; Baud rate applies only to optical fiber lasers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Bit rate (bps) counts data bits per second, whereas Baud rate (baud) counts signal changes/symbols per second (Bit Rate = Baud Rate * log2(L)).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q06",
+    "question": "If a digital signal carries 4 bits per signal element (L = 16 voltage levels) at a baud rate of 1,000 baud, what is its Bit Rate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4,000 bps"
+      },
+      {
+        "id": "B",
+        "text": "16,000 bps"
+      },
+      {
+        "id": "C",
+        "text": "250 bps"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Bit Rate = Baud Rate * log2(L) = 1,000 * log2(16) = 1,000 * 4 = 4,000 bps.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q07",
+    "question": "What is the 'Nyquist Bit Rate Formula' for determining the maximum theoretical data rate of a 'Noiseless' channel of bandwidth B with L signal levels?",
+    "options": [
+      {
+        "id": "A",
+        "text": "BitRate = 2 * B * log2(L)"
+      },
+      {
+        "id": "B",
+        "text": "BitRate = B / (2 * L)"
+      },
+      {
+        "id": "C",
+        "text": "BitRate = B * log2(1 + SNR)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Nyquist's theorem states that a noiseless low-pass channel of bandwidth B Hz can carry at most 2 * B * log2(L) bits per second.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q08",
+    "question": "What is the 'Shannon-Hartley Capacity Formula' for the maximum theoretical capacity C of a 'Noisy' channel of bandwidth B and Signal-to-Noise Ratio SNR?",
+    "options": [
+      {
+        "id": "A",
+        "text": "C = B * (1 + SNR^2)"
+      },
+      {
+        "id": "B",
+        "text": "C = B * log2(1 + SNR)"
+      },
+      {
+        "id": "C",
+        "text": "C = 2 * B * log2(SNR)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Shannon capacity C = B * log2(1 + SNR) gives the absolute upper limit in bps for a noisy channel independent of signal levels.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q09",
+    "question": "A noisy telephone channel has bandwidth B = 3,000 Hz and a Signal-to-Noise Ratio SNR = 31. What is its theoretical Shannon channel capacity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "93,000 bps"
+      },
+      {
+        "id": "B",
+        "text": "30,000 bps"
+      },
+      {
+        "id": "C",
+        "text": "15,000 bps"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "C = 3,000 * log2(1 + 31) = 3,000 * log2(32) = 3,000 * 5 = 15,000 bps.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q10",
+    "question": "What are the three primary causes of 'Transmission Impairment' in physical communication media?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Attenuation, Distortion, and Noise"
+      },
+      {
+        "id": "B",
+        "text": "Encryption, Compression, and Framing"
+      },
+      {
+        "id": "C",
+        "text": "Routing, Switching, and Multiplexing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Signals degrade during transit due to Attenuation (loss of energy/amplitude), Distortion (phase/frequency shape change), and Noise (thermal, induced, impulse, crosstalk).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q11",
+    "question": "What is 'Line Coding' in digital data transmission?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting a sequence of binary digital bits into a digital electrical/optical signal waveform"
+      },
+      {
+        "id": "B",
+        "text": "Converting IPv4 domain names into 48-bit Ethernet MAC addresses"
+      },
+      {
+        "id": "C",
+        "text": "Converting analog human speech into compressed MP3 audio files"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Line coding maps binary 0s and 1s at the sender into voltage pulses on a wire and decodes them back at the receiver.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q12",
+    "question": "What are the two major drawbacks of basic 'Unipolar' and 'Polar NRZ (Non-Return-to-Zero)' line encoding schemes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inability to represent binary 1s without using optical laser pulses"
+      },
+      {
+        "id": "B",
+        "text": "Excessive encryption overhead and incompatibility with copper twisted-pair wires"
+      },
+      {
+        "id": "C",
+        "text": "Baseline wandering (DC component) and loss of clock synchronization during long runs of 0s or 1s"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Long runs of identical bits produce constant voltage levels causing DC baseline wander and receiver clock drift.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q13",
+    "question": "How do 'Manchester' and 'Differential Manchester' encoding guarantee built-in 'Self-Synchronization'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Voltage remains completely flat at zero volts throughout every bit interval"
+      },
+      {
+        "id": "B",
+        "text": "Every bit period contains a guaranteed mid-bit voltage transition used by the receiver clock"
+      },
+      {
+        "id": "C",
+        "text": "Every byte is prefixed with a 32-bit GPS atomic timestamp header"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Manchester (transition direction encodes 0 vs 1) and Differential Manchester (presence/absence of start-of-bit transition encodes 0 vs 1) always transition at the middle of every bit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q14",
+    "question": "What is the main bandwidth trade-off of 'Manchester Encoding' (used in classic 10Base-T Ethernet) compared to NRZ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Requires half the bandwidth of NRZ by packing four bits per voltage pulse"
+      },
+      {
+        "id": "B",
+        "text": "Eliminates all voltage transitions to reduce wire temperature to zero"
+      },
+      {
+        "id": "C",
+        "text": "Requires twice the minimum bandwidth (baud rate equals 2x bit rate) due to mid-bit transitions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Because every bit can have up to two signal transitions, Manchester's baud rate is double its bit rate (requiring 2x bandwidth).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q15",
+    "question": "How does 'Bipolar AMI (Alternate Mark Inversion)' encode binary 0s and 1s?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary 0 is represented by zero voltage; binary 1 alternates between positive and negative voltages"
+      },
+      {
+        "id": "B",
+        "text": "Both binary 0 and binary 1 use strictly positive +5V pulses"
+      },
+      {
+        "id": "C",
+        "text": "Binary 0 alternates positive/negative; binary 1 is always represented by zero voltage"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "AMI uses three voltage levels (+V, 0, -V): 0 is neutral zero voltage and successive 1s alternate polarity, eliminating DC component.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q16",
+    "question": "Which scrambling techniques replace long sequences of consecutive zeros in Bipolar AMI to maintain clock synchronization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DHCP and ARP"
+      },
+      {
+        "id": "B",
+        "text": "CSMA/CD and CSMA/CA"
+      },
+      {
+        "id": "C",
+        "text": "B8ZS (Bipolar with 8-Zero Substitution) and HDB3 (High-Density Bipolar 3-Zero)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "B8ZS (North America) and HDB3 (Europe/India) inject deliberate bipolar violations into long runs of 0s so receiver clocks stay locked without adding DC bias.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q17",
+    "question": "What is the primary purpose of 'Pulse Code Modulation (PCM)' in data communications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Digitizing an analog signal (such as voice) into a binary digital bit stream"
+      },
+      {
+        "id": "B",
+        "text": "Routing IPv6 packets across autonomous optical backbone networks"
+      },
+      {
+        "id": "C",
+        "text": "Converting binary digital files into analog radio waves for AM broadcasting"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "PCM is the standard analog-to-digital conversion method used in digital telephony, CDs, and VoIP.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q18",
+    "question": "What are the three sequential steps performed by a 'PCM Encoder' to convert an analog signal into digital bits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Modulation, Multiplexing, and Amplification"
+      },
+      {
+        "id": "B",
+        "text": "Sampling, Quantization, and Encoding"
+      },
+      {
+        "id": "C",
+        "text": "Framing, Routing, and Error Correction"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "PCM first samples the continuous signal at uniform intervals (PAM), quantizes sample amplitudes to discrete levels, and encodes each level into binary bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q19",
+    "question": "What does the 'Nyquist Sampling Theorem' state for accurately reconstructing a low-pass analog signal with maximum frequency `f_max`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The sampling rate `f_s` must be equal to half the lowest frequency (`f_s = 0.5 * f_min`)"
+      },
+      {
+        "id": "B",
+        "text": "The sampling rate `f_s` must be at least twice the highest frequency component (`f_s >= 2 * f_max`)"
+      },
+      {
+        "id": "C",
+        "text": "The sampling rate `f_s` must always be fixed at exactly 100 samples per second"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Sampling at >= 2 * f_max (the Nyquist rate) prevents spectral overlap (aliasing) and allows exact signal recovery.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q20",
+    "question": "Standard telephone voice signals are band-limited to 4,000 Hz (0–4 kHz) and quantized into 256 levels (8 bits/sample). What are the Nyquist sampling rate and resulting PCM bit rate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16,000 samples/sec and 128 kbps"
+      },
+      {
+        "id": "B",
+        "text": "8,000 samples/sec and 64 kbps"
+      },
+      {
+        "id": "C",
+        "text": "4,000 samples/sec and 32 kbps"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Nyquist rate = 2 * 4,000 = 8,000 samples/s; with 8 bits per sample (log2(256)), bit rate = 8,000 * 8 = 64,000 bps (64 kbps — standard DS0 voice channel).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q21",
+    "question": "What is 'Aliasing' in Pulse Code Modulation (PCM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Signal distortion caused by undersampling an analog signal below the Nyquist rate (`f_s < 2 * f_max`)"
+      },
+      {
+        "id": "B",
+        "text": "Assigning two different IP addresses to the same Ethernet network card"
+      },
+      {
+        "id": "C",
+        "text": "Thermal noise added by an optical fiber amplifier over long ocean cables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When f_s < 2 * f_max, high-frequency components fold back into lower frequencies, making exact reconstruction impossible.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q22",
+    "question": "What is 'Quantization Error (Quantization Noise)' in PCM, and how does increasing the number of bits per sample `n_b` affect the Signal-to-Quantization-Noise Ratio (SQNR)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Delaying clock pulses on parallel wires; each extra bit doubles cable attenuation"
+      },
+      {
+        "id": "B",
+        "text": "Rounding continuous sample amplitudes to discrete levels; each extra bit increases SQNR by ~6.02 dB"
+      },
+      {
+        "id": "C",
+        "text": "Dropping network packets during congestion; each extra bit decreases SQNR by 10 dB"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Quantization introduces irreversible rounding error; SQNR_dB ≈ 6.02 * n_b + 1.76 dB, improving by ~6 dB per additional bit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q23",
+    "question": "How do 'Parallel Transmission' and 'Serial Transmission' differ in sending `n` bits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parallel works over thousands of kilometers; Serial works only inside CPU registers"
+      },
+      {
+        "id": "B",
+        "text": "Parallel sends bits sequentially over wireless radio; Serial sends 64 bits simultaneously over one copper strand"
+      },
+      {
+        "id": "C",
+        "text": "Parallel sends n bits simultaneously over n separate wires; Serial sends bits one after another over a single channel"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Parallel transmission uses n parallel lines for simultaneous multi-bit transfer (short internal buses), while Serial sends 1 bit at a time (long-distance links).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q24",
+    "question": "Why has high-speed 'Serial Transmission' (PCIe, SATA, USB) replaced 'Parallel Transmission' (PCI, PATA) even inside modern computers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parallel cables cannot carry binary 0s without converting them to analog sound"
+      },
+      {
+        "id": "B",
+        "text": "Serial transmission uses zero copper conductors and requires no voltage"
+      },
+      {
+        "id": "C",
+        "text": "Parallel wires suffer from clock skew and electromagnetic crosstalk at high frequencies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "At GHz speeds, slight propagation differences across parallel wires cause 'clock skew' and crosstalk, whereas serial differential pairs scale much faster.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q25",
+    "question": "What are the three modes of 'Serial Transmission'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simplex, Half-Duplex, and Full-Duplex"
+      },
+      {
+        "id": "B",
+        "text": "Unicast, Multicast, and Broadcast"
+      },
+      {
+        "id": "C",
+        "text": "Asynchronous, Synchronous, and Isochronous"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Serial bit streams are framed using Asynchronous (start/stop bits per byte), Synchronous (contiguous bit frames with sync flags), or Isochronous (fixed-rate real-time streams).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q26",
+    "question": "How does 'Asynchronous Serial Transmission' frame each character byte?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wraps each byte with a Start bit (0) at the beginning and one or more Stop bits (1) at the end"
+      },
+      {
+        "id": "B",
+        "text": "Uses 16 separate parallel wires to send all 8 bits twice simultaneously"
+      },
+      {
+        "id": "C",
+        "text": "Transmits millions of bits continuously without any start or stop markers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Asynchronous serial communication (like UART) resynchronizes the receiver clock at every byte using a start bit and stop bit(s).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q27",
+    "question": "What is 'Digital-to-Analog Modulation (Shift Keying)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Splitting a single fiber optic cable into eight twisted copper pairs"
+      },
+      {
+        "id": "B",
+        "text": "Sampling analog voice waves into 8-bit binary PCM integers"
+      },
+      {
+        "id": "C",
+        "text": "Varying amplitude, frequency, or phase of an analog carrier wave to represent digital binary data"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Digital-to-analog conversion modulates a high-frequency analog carrier signal so digital bits can travel over bandpass channels (radio, Wi-Fi, DSL).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q28",
+    "question": "What are the three basic Digital-to-Analog modulation schemes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amplitude Shift Keying (ASK), Frequency Shift Keying (FSK), and Phase Shift Keying (PSK)"
+      },
+      {
+        "id": "B",
+        "text": "Pulse Amplitude Modulation (PAM), Pulse Width Modulation (PWM), and Pulse Code Modulation (PCM)"
+      },
+      {
+        "id": "C",
+        "text": "Frequency Division Multiplexing (FDM), Time Division Multiplexing (TDM), and Wavelength Division Multiplexing (WDM)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ASK varies carrier amplitude, FSK varies carrier frequency, and PSK varies carrier phase to encode digital bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q29",
+    "question": "Which Digital-to-Analog modulation technique is most susceptible to sudden amplitude noise spikes, and which technique combines ASK and PSK for high spectral efficiency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FSK is most noise-susceptible; Manchester combines TDM and FDM"
+      },
+      {
+        "id": "B",
+        "text": "PSK is most noise-susceptible; FSK combines ASK and PCM"
+      },
+      {
+        "id": "C",
+        "text": "ASK is most noise-susceptible; QAM (Quadrature Amplitude Modulation) combines ASK and PSK"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Noise directly alters signal amplitude (making ASK fragile), while QAM varies both amplitude and phase simultaneously (used in Wi-Fi, 4G/5G, and cable modems).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q30",
+    "question": "What is 'Multiplexing' in data communications, and which devices perform multiplexing and demultiplexing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Splitting one slow keyboard cable into ten parallel monitor cables using a graphics card"
+      },
+      {
+        "id": "B",
+        "text": "Combining multiple signals over a single shared high-capacity link using a Multiplexer (MUX) and separating them via a Demultiplexer (DEMUX)"
+      },
+      {
+        "id": "C",
+        "text": "Encrypting email attachments into password-protected ZIP files using an SMTP server"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Multiplexing shares one physical medium across `n` concurrent channels (n-to-1 MUX at sender, 1-to-n DEMUX at receiver).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q31",
+    "question": "How do 'Frequency Division Multiplexing (FDM)' and 'Time Division Multiplexing (TDM)' share a communication channel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FDM works only for digital signals; TDM works only for analog FM radio broadcasts"
+      },
+      {
+        "id": "B",
+        "text": "FDM divides channel bandwidth into distinct frequency bands; TDM divides channel time into rotating time slots"
+      },
+      {
+        "id": "C",
+        "text": "FDM divides channel time into rotating slots; TDM divides optical light into distinct colors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "FDM is an analog technique allocating separate frequency sub-bands simultaneously, whereas TDM is a digital technique allocating full bandwidth in periodic time slots.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q32",
+    "question": "What is 'Wavelength Division Multiplexing (WDM)' and which transmission medium uses it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An analog multiplexing technique combining multiple optical light wavelengths (colors) onto a single Fiber Optic cable"
+      },
+      {
+        "id": "B",
+        "text": "A wireless cellular scheme dividing radio towers into hexagonal time slots"
+      },
+      {
+        "id": "C",
+        "text": "A copper Ethernet technique twisting four pairs of wires at different pitches"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "WDM (and Dense WDM) is conceptually identical to FDM, operating at optical frequencies over single-mode fiber optic cables.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q33",
+    "question": "How do 'Synchronous TDM' and 'Statistical (Asynchronous) TDM' differ when an input source has no data to send?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Synchronous TDM drops all active users; Statistical TDM duplicates empty slots ten times"
+      },
+      {
+        "id": "B",
+        "text": "Synchronous TDM uses analog radio frequencies; Statistical TDM uses copper twisted pairs only"
+      },
+      {
+        "id": "C",
+        "text": "Synchronous TDM leaves its assigned slot empty (wasting capacity); Statistical TDM dynamically allocates slots only to active sources"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Synchronous TDM pre-assigns fixed slots per frame even if idle, whereas Statistical TDM allocates slots on demand with source address tags.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q34",
+    "question": "What are 'Guard Bands' in Frequency Division Multiplexing (FDM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unused narrow frequency strips placed between adjacent channels to prevent signal overlap and interference"
+      },
+      {
+        "id": "B",
+        "text": "Extra parity bits appended to the end of Ethernet frames"
+      },
+      {
+        "id": "C",
+        "text": "Physical copper shields wrapped around fiber optic glass cores"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Guard bands separate adjacent modulated carrier bands in FDM so bandpass filters can isolate channels cleanly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q35",
+    "question": "What are the two broad categories of 'Transmission Media' in computer networks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary Memory Media and Secondary Cache Media"
+      },
+      {
+        "id": "B",
+        "text": "Guided (Wired) Media and Unguided (Wireless) Media"
+      },
+      {
+        "id": "C",
+        "text": "Relational Media and Object-Oriented Media"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Guided media (Twisted Pair, Coaxial, Fiber Optic) confine signals inside physical conductors/fibers, while Unguided media (Radio, Microwave, Infrared) propagate through free space.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q36",
+    "question": "Why are the two copper wires in a 'Twisted-Pair Cable' twisted together in a helix?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To allow optical laser beams to reflect internally along the copper surface"
+      },
+      {
+        "id": "B",
+        "text": "To cancel out external Electromagnetic Interference (EMI) and reduce crosstalk between adjacent pairs"
+      },
+      {
+        "id": "C",
+        "text": "To increase the physical length of the wire so signals travel slower"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Twisting ensures both wires experience equal noise exposure, allowing differential receivers to cancel induced EMI and crosstalk.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q37",
+    "question": "How do 'UTP (Unshielded Twisted Pair)' and 'STP (Shielded Twisted Pair)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "UTP carries optical light signals, whereas STP carries only analog telephone voice"
+      },
+      {
+        "id": "B",
+        "text": "STP adds a metallic foil/braid shield around pairs for better EMI immunity, making it bulkier and costlier than UTP"
+      },
+      {
+        "id": "C",
+        "text": "UTP requires zero connectors, whereas STP works exclusively in outer space satellites"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "STP wraps wire pairs in metallic shielding to block strong external interference, while UTP relies solely on twist cancellation (lighter, cheaper, standard in Ethernet LANs).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q38",
+    "question": "What is the physical structure of a 'Coaxial Cable', and where is it commonly used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eight unshielded color-coded copper wires; used exclusively inside CPU cache memory"
+      },
+      {
+        "id": "B",
+        "text": "Glass core surrounded by glass cladding and Kevlar jacket; used in transoceanic optical links"
+      },
+      {
+        "id": "C",
+        "text": "Central copper core, insulating dielectric, metallic braided outer shield, and plastic jacket; used in cable TV and broadband"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Coaxial cable's concentric outer conductor shields the inner core against noise, supporting higher frequencies than UTP (used in cable TV/DOCSIS).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q39",
+    "question": "On which optical physics principle does 'Fiber Optic Cable' transmit light pulses through its glass/plastic core?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Photoelectric Thermionic Emission"
+      },
+      {
+        "id": "B",
+        "text": "Electromagnetic Induction"
+      },
+      {
+        "id": "C",
+        "text": "Total Internal Reflection"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Light travels through a high-refractive-index core surrounded by lower-refractive-index cladding via Total Internal Reflection.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q40",
+    "question": "Which transmission medium is completely immune to Electromagnetic Interference (EMI) and crosstalk, making it ideal for electrically noisy industrial environments?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Optical Fiber Cable"
+      },
+      {
+        "id": "B",
+        "text": "Unshielded Twisted Pair (UTP)"
+      },
+      {
+        "id": "C",
+        "text": "Coaxial Cable"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because optical fiber transmits photons (light) rather than electrical currents, it is completely immune to EMI, lightning surges, and crosstalk.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q41",
+    "question": "How do 'Single-Mode Fiber (SMF)' and 'Multimode Fiber (MMF)' differ in core diameter, light source, and distance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Single-Mode uses LEDs for short 10-meter links; Multimode uses lasers for 10,000-km undersea cables"
+      },
+      {
+        "id": "B",
+        "text": "Single-Mode is made of braided copper; Multimode is made of aluminum foil"
+      },
+      {
+        "id": "C",
+        "text": "Single-Mode has a narrow core (~9 um), uses lasers, and spans long distances; Multimode has a wider core (~50–62.5 um), uses LEDs, and spans shorter distances"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Single-mode eliminates modal dispersion via a tiny core and laser source for long-haul backbones, while multimode uses cheaper LEDs for short building/campus links.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q42",
+    "question": "What are the three primary propagation modes of 'Unguided (Wireless) Electromagnetic Waves'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contiguous Propagation, Linked Propagation, and Indexed Propagation"
+      },
+      {
+        "id": "B",
+        "text": "Ground Propagation, Sky Propagation, and Line-of-Sight (LOS) Propagation"
+      },
+      {
+        "id": "C",
+        "text": "Simplex Propagation, Half-Duplex Propagation, and Full-Duplex Propagation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Low-frequency radio follows Earth's curvature (Ground), medium/high-frequency bounces off the ionosphere (Sky), and VHF/UHF/microwaves travel straight (Line-of-Sight).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q43",
+    "question": "How do 'Radio Waves', 'Microwaves', and 'Infrared Waves' differ in directionality and obstacle penetration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radio waves are blocked by paper; Microwaves penetrate thick concrete easily; Infrared spans 500 km outdoors"
+      },
+      {
+        "id": "B",
+        "text": "Radio waves are omnidirectional and penetrate walls; Microwaves are unidirectional line-of-sight; Infrared is short-range and blocked by walls"
+      },
+      {
+        "id": "C",
+        "text": "All three require physical copper coaxial cables between sender and receiver"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Radio waves propagate omnidirectionally through walls (Wi-Fi/FM), microwaves require aligned directional antennas (cellular/satellite), and infrared is confined indoors (TV remotes).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q44",
+    "question": "Which connector types are standardly used with 'UTP Ethernet Cable', 'Coaxial Cable', and 'Fiber Optic Cable' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "BNC, RJ-11, and HDMI connectors"
+      },
+      {
+        "id": "B",
+        "text": "RJ-45, BNC, and SC/LC/ST connectors"
+      },
+      {
+        "id": "C",
+        "text": "USB-C, VGA, and PS/2 connectors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "UTP Ethernet uses 8-pin RJ-45, Coaxial uses BNC/F-type, and Fiber Optic uses SC (Subscriber), LC (Lucent), or ST (Straight-Tip) connectors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q45",
+    "question": "What is 'Spread Spectrum' wireless transmission (such as FHSS and DSSS)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spreads a narrowband signal across a wider frequency band to resist jamming, interference, and eavesdropping"
+      },
+      {
+        "id": "B",
+        "text": "Compresses a wide optical laser beam into a single 1 Hz audio tone"
+      },
+      {
+        "id": "C",
+        "text": "Restricts all wireless devices in a city to a single unencrypted copper wire"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Frequency-Hopping Spread Spectrum (FHSS) and Direct-Sequence Spread Spectrum (DSSS) expand signal bandwidth for security and noise resilience (used in Bluetooth/Wi-Fi).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q46",
+    "question": "What are the three orbital altitudes used in 'Satellite Microwave Communication'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LAN, MAN, and WAN"
+      },
+      {
+        "id": "B",
+        "text": "L1, L2, and L3"
+      },
+      {
+        "id": "C",
+        "text": "GEO (Geostationary ~35,786 km), MEO (Medium Earth Orbit), and LEO (Low Earth Orbit ~500–2,000 km)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "GEO satellites appear stationary over the equator (high latency ~250 ms), MEO hosts GPS constellations, and LEO provides low-latency broadband (e.g., Starlink).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q47",
+    "question": "What is 'Attenuation' measured in, and how is a signal boosted in digital vs analog transmission?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measured in Hertz (Hz); boosted by Compilers for digital and Routers for analog"
+      },
+      {
+        "id": "B",
+        "text": "Measured in bytes (B); boosted by Firewalls for digital and Switches for analog"
+      },
+      {
+        "id": "C",
+        "text": "Measured in decibels (dB); boosted by Repeaters (regenerators) for digital and Amplifiers for analog"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Attenuation (signal power loss in dB = 10 log10(P2/P1)) is countered by digital repeaters (which regenerate clean bits) and analog amplifiers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q48",
+    "question": "How do 'Baseband Transmission' and 'Broadband Transmission' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Baseband supports thousands of TV channels simultaneously; Broadband carries only 1 bit per hour"
+      },
+      {
+        "id": "B",
+        "text": "Baseband uses analog satellites only; Broadband uses unshielded parallel printer wires only"
+      },
+      {
+        "id": "C",
+        "text": "Baseband sends digital signals directly over a channel without modulation using full bandwidth; Broadband modulates signals onto carrier frequencies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Baseband (Ethernet LANs) puts unmodulated digital pulses directly on the wire, whereas Broadband modulates signals onto carrier frequencies to share bandwidth.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q49",
+    "question": "Which multiplexing technique is used in standard 'Digital Telephone Hierarchy (T1/E1 lines)' and 'GSM Cellular Systems'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wavelength Division Multiplexing (WDM)"
+      },
+      {
+        "id": "B",
+        "text": "Frequency Division Multiplexing (FDM)"
+      },
+      {
+        "id": "C",
+        "text": "Time Division Multiplexing (TDM)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "T1 (24 channels, 1.544 Mbps) and E1 (32 channels, 2.048 Mbps) carriers multiplex digitized 64 kbps PCM voice streams using Synchronous TDM.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C02_Q50",
+    "question": "Which guided transmission medium offers the highest bandwidth, lowest attenuation per kilometer, and lightest weight?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coaxial Cable"
+      },
+      {
+        "id": "B",
+        "text": "Shielded Twisted Pair (STP)"
+      },
+      {
+        "id": "C",
+        "text": "Optical Fiber Cable"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Optical fiber supports multi-terabit bandwidths with ultra-low attenuation (~0.2 dB/km) and lightweight glass strands.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

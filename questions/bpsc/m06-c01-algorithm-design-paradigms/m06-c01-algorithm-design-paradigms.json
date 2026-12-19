@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "M06_C01_Q01",
+    "question": "Which set of five properties must every valid algorithm satisfy according to Donald Knuth?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compilation, Linking, Loading, Paging, and Swapping"
+      },
+      {
+        "id": "B",
+        "text": "Input, Output, Definiteness, Finiteness, and Effectiveness"
+      },
+      {
+        "id": "C",
+        "text": "Abstraction, Inheritance, Polymorphism, Encapsulation, and Binding"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Knuth defined five essential properties of an algorithm: Input, Output, Definiteness, Finiteness, and Effectiveness.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q02",
+    "question": "Which asymptotic notation expresses the worst-case upper bound on an algorithm's running time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Big-Omega Notation (Ω)"
+      },
+      {
+        "id": "B",
+        "text": "Big-O Notation (O)"
+      },
+      {
+        "id": "C",
+        "text": "Little-o Notation (o)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Big-O notation gives the asymptotic upper bound on growth rate, bounding the maximum running time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q03",
+    "question": "Which ordering arranges standard time complexities in strictly increasing order of growth rate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n) < O(1) < O(n log n) < O(n) < O(2^n) < O(n^2) < O(n!)"
+      },
+      {
+        "id": "B",
+        "text": "O(1) < O(log n) < O(n) < O(n log n) < O(n^2) < O(2^n) < O(n!)"
+      },
+      {
+        "id": "C",
+        "text": "O(1) < O(n) < O(log n) < O(n^2) < O(n log n) < O(n!) < O(2^n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Constant < Logarithmic < Linear < Linearithmic < Quadratic < Exponential < Factorial is the standard growth hierarchy.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q04",
+    "question": "What are the three steps required to prove iterative algorithm correctness using a Loop Invariant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compilation, Verification, and Optimization"
+      },
+      {
+        "id": "B",
+        "text": "Initialization, Maintenance, and Termination"
+      },
+      {
+        "id": "C",
+        "text": "Allocation, Execution, and Deallocation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A loop invariant proof checks Initialization (before first iteration), Maintenance (across iterations), and Termination (at loop exit).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q05",
+    "question": "How does 'Total Correctness' differ from 'Partial Correctness' in algorithm verification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Total correctness applies only to recursive functions without base cases"
+      },
+      {
+        "id": "B",
+        "text": "Total correctness requires both partial correctness and guaranteed termination"
+      },
+      {
+        "id": "C",
+        "text": "Total correctness requires only loop termination without checking output accuracy"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Partial correctness proves output accuracy assuming termination, whereas Total correctness proves both accuracy and termination.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q06",
+    "question": "What does 'Auxiliary Space Complexity' measure for an algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extra temporary memory used excluding the space occupied by inputs"
+      },
+      {
+        "id": "B",
+        "text": "Total memory used including both input arrays and compiled code"
+      },
+      {
+        "id": "C",
+        "text": "Maximum disk storage reserved for virtual page swap files"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Auxiliary space measures extra working memory allocated by the algorithm beyond the input size.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q07",
+    "question": "When is an algorithm classified as an 'In-Place' algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When it transforms input using only O(1) extra auxiliary memory"
+      },
+      {
+        "id": "B",
+        "text": "When it preserves the original relative order of duplicate elements"
+      },
+      {
+        "id": "C",
+        "text": "When it executes exclusively inside CPU Level-1 instruction cache"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An in-place algorithm modifies data directly within the input array using O(1) auxiliary space.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q08",
+    "question": "Using the Master Theorem, what is the asymptotic solution to T(n) = 2 T(n/2) + O(n)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "O(n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Here a = 2, b = 2, so n^(log_2 2) = n. Since f(n) = Theta(n), Case 2 yields Theta(n log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q09",
+    "question": "Using the Master Theorem, what is the asymptotic solution to T(n) = 4 T(n/2) + O(n)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^4)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Here a = 4, b = 2, so n^(log_2 4) = n^2, which dominates f(n) = O(n). Case 1 gives Theta(n^2).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q10",
+    "question": "Using the Master Theorem, what is the asymptotic solution to T(n) = T(n/2) + O(1)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(1)"
+      },
+      {
+        "id": "C",
+        "text": "O(log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Here a = 1, b = 2, so n^(log_2 1) = 1. Since f(n) = Theta(1), Case 2 yields Theta(log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q11",
+    "question": "What is the time complexity of the following nested loop?\nfor (int i = 1; i <= n; i *= 2)\n  for (int j = 1; j <= n; j++)\n    sum++;",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The outer loop runs log2(n) times and the inner loop runs n times per outer iteration, giving O(n log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q12",
+    "question": "What is the time complexity of the following nested loop?\nfor (int i = 1; i <= n; i++)\n  for (int j = 1; j <= i; j++)\n    sum++;",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The inner loop executes 1 + 2 + ... + n = n(n + 1)/2 times, which is O(n^2).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q13",
+    "question": "What is the time complexity of the following loop?\nfor (int i = 2; i <= n; i = i * i)\n  count++;",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log log n)"
+      },
+      {
+        "id": "B",
+        "text": "O(sqrt(n))"
+      },
+      {
+        "id": "C",
+        "text": "O(log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "After k steps, i = 2^(2^k) <= n, giving k <= log2(log2(n)), so complexity is O(log log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q14",
+    "question": "How does 'Priori Analysis' differ from 'Posteriori Analysis' of algorithms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Priori analysis measures wall-clock execution time; Posteriori derives asymptotic Big-O bounds"
+      },
+      {
+        "id": "B",
+        "text": "Priori analysis is theoretical hardware-independent evaluation; Posteriori measures actual machine runtime"
+      },
+      {
+        "id": "C",
+        "text": "Priori analysis applies only to hardware circuits; Posteriori applies only to relational databases"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Priori analysis evaluates theoretical asymptotic growth before execution, while Posteriori measures empirical runtime/memory on real hardware.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q15",
+    "question": "Which statement accurately characterizes problems in complexity class 'NP'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every problem in the class is proven to require exponential time"
+      },
+      {
+        "id": "B",
+        "text": "Every candidate solution can be verified in deterministic polynomial time"
+      },
+      {
+        "id": "C",
+        "text": "Every problem in the class is undecidable on a Turing machine"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "NP consists of decision problems whose 'yes' certificates can be verified in deterministic polynomial time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q16",
+    "question": "Which of the following problems is solvable in Polynomial time rather than being NP-Complete?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Single-Source Shortest Path with non-negative weights"
+      },
+      {
+        "id": "B",
+        "text": "Boolean Satisfiability Problem"
+      },
+      {
+        "id": "C",
+        "text": "Traveling Salesman Decision Problem"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Single-Source Shortest Path (Dijkstra/Bellman-Ford) runs in polynomial time, whereas TSP and SAT are NP-Complete.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q17",
+    "question": "What is the primary advantage of 'Iterative Techniques' over naive recursion for linear problems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoids call-stack frame overhead and runs in O(1) auxiliary space"
+      },
+      {
+        "id": "B",
+        "text": "Reduces exponential time complexity to constant O(1) lookup time"
+      },
+      {
+        "id": "C",
+        "text": "Eliminates the need for termination conditions inside loop headers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Iterative loops update variables in-place without pushing stack frames per step, saving memory and call overhead.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q18",
+    "question": "What are the three sequential steps of the 'Divide and Conquer' paradigm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encode, Compress, and Transmit"
+      },
+      {
+        "id": "B",
+        "text": "Initialize, Relax, and Terminate"
+      },
+      {
+        "id": "C",
+        "text": "Divide, Conquer, and Combine"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Divide and Conquer breaks a problem into independent subproblems (Divide), solves them recursively (Conquer), and merges results (Combine).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q19",
+    "question": "Which of the following is NOT a phase of the Divide and Conquer algorithm paradigm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Divide"
+      },
+      {
+        "id": "B",
+        "text": "Conquer"
+      },
+      {
+        "id": "C",
+        "text": "Memoize"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Divide, Conquer, and Combine are the three phases of Divide and Conquer; Memoize belongs to Dynamic Programming.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q20",
+    "question": "Which of the following algorithms is designed using the 'Divide and Conquer' paradigm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Merge Sort"
+      },
+      {
+        "id": "B",
+        "text": "Quick Sort"
+      },
+      {
+        "id": "C",
+        "text": "Strassen's Matrix Multiplication"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Merge Sort, Quick Sort, and Strassen's Matrix Multiplication—are classic Divide and Conquer algorithms.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q21",
+    "question": "What are the best-case, average-case, and worst-case time complexities of 'Merge Sort'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n log n), O(n log n), and O(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "O(n), O(n log n), and O(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n), O(n log n), and O(n log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Merge Sort always splits into two halves and merges in O(n), giving Theta(n log n) in all cases.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q22",
+    "question": "What is the worst-case time complexity of 'Quick Sort', and what input triggers it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n), triggered when all elements in the input array are distinct primes"
+      },
+      {
+        "id": "B",
+        "text": "O(n^2), triggered when the pivot repeatedly creates maximally unbalanced partitions"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n), triggered when the input array is already sorted in ascending order"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When the pivot is consistently the smallest or largest element, Quick Sort degenerates to T(n) = T(n-1) + O(n) = O(n^2).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q23",
+    "question": "How many recursive submatrix multiplications does 'Strassen's Matrix Multiplication' perform, and what is its time complexity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6 multiplications, achieving O(n^2) time complexity"
+      },
+      {
+        "id": "B",
+        "text": "8 multiplications, achieving O(n^3) time complexity"
+      },
+      {
+        "id": "C",
+        "text": "7 multiplications, achieving O(n^2.81) time complexity"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Strassen's algorithm reduces recursive submatrix multiplications from 8 to 7, yielding O(n^(log_2 7)) ≈ O(n^2.81).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q24",
+    "question": "How many key comparisons are required to find both the Minimum and Maximum of an unsorted array of n elements using Divide and Conquer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At most n log2(n) comparisons"
+      },
+      {
+        "id": "B",
+        "text": "At most ceil(3n/2) - 2 comparisons"
+      },
+      {
+        "id": "C",
+        "text": "Exactly 2n - 1 comparisons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Pairwise Divide and Conquer finds both min and max in 3n/2 - 2 comparisons instead of 2n - 2.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q25",
+    "question": "How many recursive half-size multiplications does 'Karatsuba's Algorithm' use to multiply two n-digit integers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 multiplications, running in O(n log n) time"
+      },
+      {
+        "id": "B",
+        "text": "3 multiplications, running in O(n^1.585) time"
+      },
+      {
+        "id": "C",
+        "text": "4 multiplications, running in O(n^2) time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Karatsuba uses 3 recursive multiplications of n/2-digit integers instead of 4, achieving O(n^(log_2 3)) ≈ O(n^1.585).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q26",
+    "question": "How do subproblems in 'Divide and Conquer' differ structurally from subproblems in 'Dynamic Programming'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Divide and Conquer subproblems are independent; Dynamic Programming subproblems overlap"
+      },
+      {
+        "id": "B",
+        "text": "Divide and Conquer subproblems overlap; Dynamic Programming subproblems are independent"
+      },
+      {
+        "id": "C",
+        "text": "Divide and Conquer uses memoization tables; Dynamic Programming avoids recursion completely"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Divide and Conquer solves disjoint subproblems, whereas Dynamic Programming solves recurring overlapping subproblems.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q27",
+    "question": "What is the time complexity of the Divide-and-Conquer 'Closest Pair of Points' algorithm in a 2D plane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Recursively splitting sorted 2D points and checking a bounded y-strip solves Closest Pair in O(n log n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q28",
+    "question": "What are the average-case and worst-case time complexities of 'Deterministic Median-of-Medians Quickselect' for finding the k-th smallest element?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n) average-case and O(n) worst-case"
+      },
+      {
+        "id": "B",
+        "text": "O(log n) average-case and O(n) worst-case"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n) average-case and O(n^2) worst-case"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Median-of-Medians guarantees a good pivot split, ensuring linear O(n) time in both average and worst cases.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q29",
+    "question": "What is the time complexity of computing x^n using 'Binary Exponentiation (Exponentiation by Squaring)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(log n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Squaring the base and halving the exponent at each step computes x^n in O(log n) multiplications.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q30",
+    "question": "Why is naive recursive Fibonacci O(2^n) while bottom-up iterative Fibonacci is O(n)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Naive recursion recomputes identical overlapping subproblems exponentially many times"
+      },
+      {
+        "id": "B",
+        "text": "Iterative loops skip computing all even-indexed Fibonacci numbers"
+      },
+      {
+        "id": "C",
+        "text": "Recursive calls execute floating-point division on every step"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Naive recursion evaluates overlapping calls like F(n-2) repeatedly, whereas bottom-up iteration computes each term once.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q31",
+    "question": "Which two properties must a problem possess for 'Dynamic Programming' to apply effectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Optimal Substructure and Overlapping Subproblems"
+      },
+      {
+        "id": "B",
+        "text": "Linear Recurrence and Constant Auxiliary Space"
+      },
+      {
+        "id": "C",
+        "text": "Greedy Choice Property and Disjoint Subproblems"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dynamic Programming requires Optimal Substructure and Overlapping Subproblems.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q32",
+    "question": "What are the two standard ways to implement a Dynamic Programming solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Top-Down Memoization and Bottom-Up Tabulation"
+      },
+      {
+        "id": "B",
+        "text": "Forward Chaining and Backward Pruning"
+      },
+      {
+        "id": "C",
+        "text": "Linear Probing and Quadratic Hashing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "DP is implemented either top-down using recursion with a memoization cache or bottom-up by filling a table iteratively.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q33",
+    "question": "Which of the following problems is classically solved using 'Dynamic Programming'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0/1 Knapsack Problem"
+      },
+      {
+        "id": "B",
+        "text": "Longest Common Subsequence"
+      },
+      {
+        "id": "C",
+        "text": "Matrix Chain Multiplication"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—0/1 Knapsack, Longest Common Subsequence, and Matrix Chain Multiplication—are classic Dynamic Programming problems.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q34",
+    "question": "What is the time complexity of solving the '0/1 Knapsack Problem' for n items and integer capacity W using Dynamic Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n + W)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n * W)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "DP fills an (n + 1) x (W + 1) table in O(n * W) pseudo-polynomial time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q35",
+    "question": "Why does a Greedy algorithm fail to guarantee optimality on the '0/1 Knapsack Problem'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Greedy algorithms cannot sort items by their value-to-weight ratios"
+      },
+      {
+        "id": "B",
+        "text": "Selecting highest value-to-weight items greedily can leave unused capacity that lowers total profit"
+      },
+      {
+        "id": "C",
+        "text": "0/1 Knapsack allows items to be split into arbitrary decimal fractions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because items cannot be fractionally split, a greedy pick can block a higher-value combination that fits the capacity better.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q36",
+    "question": "What is the time complexity of finding the 'Longest Common Subsequence (LCS)' of two strings of lengths m and n using Dynamic Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(m log n)"
+      },
+      {
+        "id": "B",
+        "text": "O(m * n)"
+      },
+      {
+        "id": "C",
+        "text": "O(m + n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Standard LCS fills a 2D table of size (m + 1) x (n + 1) in O(m * n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q37",
+    "question": "What is the time complexity of the 'Matrix Chain Multiplication' Dynamic Programming algorithm for a sequence of n matrices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n^3)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Matrix Chain Multiplication evaluates O(n^2) subproblems with up to O(n) split points each, taking O(n^3) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q38",
+    "question": "Which All-Pairs Shortest Path algorithm uses Dynamic Programming in O(V^3) time and supports negative edge weights (without negative cycles)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dijkstra's Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Kruskal's Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Floyd-Warshall Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Floyd-Warshall uses Dynamic Programming over intermediate vertices k = 1..V in O(V^3) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q39",
+    "question": "Which Single-Source Shortest Path algorithm uses Dynamic Programming in O(V * E) time and detects negative-weight cycles?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prim's Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Bellman-Ford Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Huffman Coding Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Bellman-Ford relaxes all E edges V - 1 times in O(V * E) time and detects negative cycles on the V-th pass.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q40",
+    "question": "What are the time complexities of standard DP and binary-search-optimized DP for 'Longest Increasing Subsequence (LIS)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(2^n) and O(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "O(n^2) and O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n) and O(1)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Standard LIS DP takes O(n^2) time, while patience sorting with binary search optimizes it to O(n log n).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q41",
+    "question": "For coin denominations {1, 3, 4} and target sum 6, how many coins do Greedy and Dynamic Programming return respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Greedy returns 3 coins (4+1+1); Dynamic Programming returns 2 coins (3+3)"
+      },
+      {
+        "id": "B",
+        "text": "Greedy returns 2 coins (3+3); Dynamic Programming returns 3 coins (4+1+1)"
+      },
+      {
+        "id": "C",
+        "text": "Both Greedy and Dynamic Programming return 2 coins (3+3)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Greedy picks the largest coin 4 first (needing 4+1+1 = 3 coins), whereas DP finds the optimal 3+3 = 2 coins.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q42",
+    "question": "Which mathematician formulated the 'Principle of Optimality' underlying Dynamic Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edsger Dijkstra"
+      },
+      {
+        "id": "B",
+        "text": "Donald Knuth"
+      },
+      {
+        "id": "C",
+        "text": "Richard Bellman"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Richard Bellman introduced Dynamic Programming and the Principle of Optimality in the 1950s.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q43",
+    "question": "What is the time complexity of computing the 'Edit Distance (Levenshtein Distance)' between two strings of lengths m and n using Dynamic Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(m + n)"
+      },
+      {
+        "id": "B",
+        "text": "O(m log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(m * n)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Edit Distance uses an (m + 1) x (n + 1) DP matrix to compute minimum edits in O(m * n) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q44",
+    "question": "Which Dynamic Programming algorithm parses strings against a Context-Free Grammar in Chomsky Normal Form in O(n^3) time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kruskal's Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Kadane's Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "CYK Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Cocke-Younger-Kasami (CYK) algorithm uses bottom-up Dynamic Programming to test CFG membership in O(n^3) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q45",
+    "question": "What problem does 'Kadane's Algorithm' solve in O(n) time and O(1) space using Dynamic Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maximum Contiguous Subarray Sum"
+      },
+      {
+        "id": "B",
+        "text": "Minimum Spanning Tree Weight"
+      },
+      {
+        "id": "C",
+        "text": "All-Pairs Shortest Path Distance"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Kadane's algorithm finds the contiguous subarray with the maximum sum in a single O(n) pass.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q46",
+    "question": "How does a 'Greedy Algorithm' make decisions while building a solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Explores every possible subset recursively and picks the global best"
+      },
+      {
+        "id": "B",
+        "text": "Selects the locally optimal choice at each step without backtracking"
+      },
+      {
+        "id": "C",
+        "text": "Fills a multi-dimensional table bottom-up from smallest subproblems"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Greedy algorithms commit permanently to the best immediate local choice at each step without reconsidering past choices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q47",
+    "question": "Which two properties guarantee that a 'Greedy Algorithm' produces a globally optimal solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Overlapping Subproblems and Memoization"
+      },
+      {
+        "id": "B",
+        "text": "Disjoint Partitioning and Tail Recursion"
+      },
+      {
+        "id": "C",
+        "text": "Greedy Choice Property and Optimal Substructure"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A greedy algorithm yields a global optimum when both the Greedy Choice Property and Optimal Substructure hold.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q48",
+    "question": "Which of the following algorithms follows the 'Greedy' design paradigm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kruskal's Minimum Spanning Tree Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Huffman Coding Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Dijkstra's Shortest Path Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Kruskal's MST, Huffman Coding, and Dijkstra's Shortest Path—are classic Greedy algorithms.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q49",
+    "question": "In the 'Fractional Knapsack Problem', which sorting criterion guarantees an optimal greedy solution in O(n log n) time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Descending order of Value-to-Weight ratio (v_i / w_i)"
+      },
+      {
+        "id": "B",
+        "text": "Ascending order of item Weight (w_i)"
+      },
+      {
+        "id": "C",
+        "text": "Descending order of item Value (v_i)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Selecting items with the highest value per unit weight (v_i / w_i) maximizes total profit in Fractional Knapsack.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q50",
+    "question": "In the 'Activity Selection Problem', which greedy selection rule maximizes the number of non-overlapping activities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Select the compatible activity with the earliest finish time"
+      },
+      {
+        "id": "B",
+        "text": "Select the compatible activity with the earliest start time"
+      },
+      {
+        "id": "C",
+        "text": "Select the compatible activity with the shortest total duration"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Picking the compatible activity that finishes earliest leaves maximum remaining time for subsequent activities.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q51",
+    "question": "What is the time complexity of constructing a 'Huffman Coding Tree' for n symbols using a Binary Min-Heap?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Huffman coding executes n - 1 heap merges, each taking O(log n) time, for O(n log n) total time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q52",
+    "question": "Which auxiliary data structure is standardly used in 'Kruskal's Algorithm' to detect cycles in near-constant amortized time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doubly Threaded Binary Tree"
+      },
+      {
+        "id": "B",
+        "text": "FIFO Circular Queue"
+      },
+      {
+        "id": "C",
+        "text": "Disjoint Set Union (Union-Find)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Kruskal's algorithm uses Disjoint Set Union (with path compression and union by rank) to check whether adding an edge creates a cycle.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q53",
+    "question": "What is the time complexity of 'Prim's Minimum Spanning Tree Algorithm' using a Binary Min-Heap and Adjacency List?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(V^3)"
+      },
+      {
+        "id": "B",
+        "text": "O(E log V)"
+      },
+      {
+        "id": "C",
+        "text": "O(V + E)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "With an adjacency list and binary min-heap, Prim's algorithm runs in O((V + E) log V) = O(E log V) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q54",
+    "question": "Under which graph condition can 'Dijkstra's Shortest Path Algorithm' produce incorrect shortest paths?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the graph contains cycles of positive total weight"
+      },
+      {
+        "id": "B",
+        "text": "When the graph contains negative-weight edges"
+      },
+      {
+        "id": "C",
+        "text": "When the graph is directed and unweighted"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Dijkstra's greedy assumption fails when negative edge weights exist because a longer path in hops can have a smaller total weight.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q55",
+    "question": "What is the time complexity of 'Dijkstra's Algorithm' using an Adjacency Matrix without a priority heap?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(E log V)"
+      },
+      {
+        "id": "B",
+        "text": "O(V^3)"
+      },
+      {
+        "id": "C",
+        "text": "O(V^2)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Using a simple array and adjacency matrix, finding the minimum-distance unvisited vertex V times takes O(V^2) time (optimal for dense graphs).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q56",
+    "question": "In 'Job Sequencing with Deadlines' (unit-time jobs), how is each job scheduled after sorting jobs in descending order of profit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Placed in the latest available free time slot at or before its deadline"
+      },
+      {
+        "id": "B",
+        "text": "Placed immediately after the job with the smallest profit value"
+      },
+      {
+        "id": "C",
+        "text": "Placed in the earliest available free time slot starting from time zero"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Assigning a job as late as possible before its deadline keeps earlier slots open for jobs with tighter deadlines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q57",
+    "question": "In the 'Optimal Merge Pattern' for merging k sorted files, which pair of files should be merged at each step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The first two files in alphabetical order of filenames"
+      },
+      {
+        "id": "B",
+        "text": "The two files with the largest current record counts"
+      },
+      {
+        "id": "C",
+        "text": "The two files with the smallest current record counts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Repeatedly merging the two smallest files using a Min-Heap minimizes total record movements in O(k log k) time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q58",
+    "question": "How does 'Backtracking' differ fundamentally from a 'Greedy Algorithm'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Backtracking uses dynamic programming tables; Greedy uses depth-first recursion"
+      },
+      {
+        "id": "B",
+        "text": "Backtracking always runs in O(n log n) time; Greedy always runs in exponential O(2^n) time"
+      },
+      {
+        "id": "C",
+        "text": "Backtracking undoes invalid choices to explore alternative branches; Greedy never undoes a choice"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Backtracking explores state-space trees via DFS and reverts dead-end decisions, whereas Greedy commits irreversibly to each local choice.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q59",
+    "question": "Which search strategy uses bounding functions to prune suboptimal branches in combinatorial optimization problems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linear Interpolation"
+      },
+      {
+        "id": "B",
+        "text": "Divide and Conquer"
+      },
+      {
+        "id": "C",
+        "text": "Branch and Bound"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Branch and Bound computes upper/lower cost bounds on partial solutions to prune branches that cannot beat the best known optimum.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M06_C01_Q60",
+    "question": "Which problem admits an optimal polynomial-time Greedy solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minimum Spanning Tree"
+      },
+      {
+        "id": "B",
+        "text": "Fractional Knapsack"
+      },
+      {
+        "id": "C",
+        "text": "Huffman Prefix Coding"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—Minimum Spanning Tree, Fractional Knapsack, and Huffman Prefix Coding—satisfy the greedy-choice property and have optimal greedy algorithms.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

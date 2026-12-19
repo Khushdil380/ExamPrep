@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M09_C03_Q01",
+    "question": "What are the three major switching techniques used in communication networks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Time Switching, Space Switching, and Wavelength Switching"
+      },
+      {
+        "id": "B",
+        "text": "Simplex Switching, Duplex Switching, and Multiplex Switching"
+      },
+      {
+        "id": "C",
+        "text": "Circuit Switching, Packet Switching, and Message Switching"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Networks switch data via Circuit Switching (dedicated physical path), Packet Switching (datagram/virtual circuit), and legacy Message Switching (store-and-forward whole messages).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q02",
+    "question": "What are the three sequential phases required in 'Circuit Switching' (such as traditional PSTN telephony)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Circuit Establishment, Data Transfer, and Circuit Disconnect"
+      },
+      {
+        "id": "B",
+        "text": "DNS Resolution, ARP Lookup, and DHCP Lease Renewal"
+      },
+      {
+        "id": "C",
+        "text": "Packet Framing, Checksum Verification, and ACK Broadcast"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Circuit switching reserves a dedicated end-to-end physical path during setup, transfers data with constant delay, and releases the path on teardown.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q03",
+    "question": "Why is 'Circuit Switching' inefficient for bursty computer data traffic compared to 'Packet Switching'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Packets arrive out of order and require complex reassembly buffers"
+      },
+      {
+        "id": "B",
+        "text": "Intermediate routers drop frames whenever queue thresholds overflow"
+      },
+      {
+        "id": "C",
+        "text": "Dedicated bandwidth stays reserved and wasted during idle periods"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Circuit switching allocates fixed resources exclusively for the entire session, leaving capacity idle when no data is being sent.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q04",
+    "question": "Which switching technique divides messages into bounded chunks and uses 'Store-and-Forward' transmission without pre-reserving bandwidth?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Frequency Division Switching"
+      },
+      {
+        "id": "B",
+        "text": "Circuit Switching"
+      },
+      {
+        "id": "C",
+        "text": "Packet Switching"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Packet switching divides data into packets buffered and forwarded hop-by-hop across dynamically shared links.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q05",
+    "question": "How do 'Datagram Packet Switching' and 'Virtual-Circuit Packet Switching' differ in routing and arrival order?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Datagram guarantees zero jitter; Virtual-Circuit routes packets along random paths"
+      },
+      {
+        "id": "B",
+        "text": "Datagram routes packets independently; Virtual-Circuit follows one fixed setup path"
+      },
+      {
+        "id": "C",
+        "text": "Datagram reserves dedicated copper wires; Virtual-Circuit broadcasts to all hosts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Datagram networks (like IP) make independent routing decisions per packet (may arrive out of order), whereas Virtual-Circuit networks (MPLS/ATM) use a fixed path so packets arrive in order.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q06",
+    "question": "What are the four components of total 'Nodal Delay' experienced by a packet at each router?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compilation, Linking, Loading, and Context-Switch Delays"
+      },
+      {
+        "id": "B",
+        "text": "Processing, Queuing, Transmission, and Propagation Delays"
+      },
+      {
+        "id": "C",
+        "text": "Seek, Rotational, Transfer, and Disk Formatting Delays"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Total nodal delay equals d_proc + d_queue + d_trans (L/R) + d_prop (d/s).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q07",
+    "question": "How do 'Transmission Delay' and 'Propagation Delay' differ in packet networks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transmission delay is packet size over link rate (L/R); Propagation delay is distance over speed (d/s)"
+      },
+      {
+        "id": "B",
+        "text": "Both delays depend exclusively on the number of processor cores inside the intermediate router"
+      },
+      {
+        "id": "C",
+        "text": "Transmission delay is cable distance over speed (d/s); Propagation delay is packet size over rate (L/R)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Transmission delay is the time to push all packet bits onto the link (L/R), whereas propagation delay is the physical travel time across the medium (d/s).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q08",
+    "question": "What is a 'Virtual Circuit Identifier (VCI)' in Virtual-Circuit Packet Switching?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A short local header label updated at each switch table along the established path"
+      },
+      {
+        "id": "B",
+        "text": "A permanent 128-bit global IPv6 address burned into the sender's network card"
+      },
+      {
+        "id": "C",
+        "text": "A cryptographic hash signature verifying email sender authenticity over SMTP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Virtual-circuit switches use local VCI numbers (swapped per hop via VCI tables) instead of full destination IP addresses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q09",
+    "question": "At which OSI layers are 'Circuit Switching', 'Datagram Packet Switching', and 'Virtual-Circuit Switching' typically implemented?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Circuit at Application; Datagram at Physical; Virtual-Circuit at Session Layer"
+      },
+      {
+        "id": "B",
+        "text": "All three operate exclusively inside the Transport Layer above TCP sockets"
+      },
+      {
+        "id": "C",
+        "text": "Circuit at Physical; Datagram at Network; Virtual-Circuit at Data Link/Network"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Circuit switching operates at Layer 1, Datagram switching at Layer 3 (IP), and Virtual-Circuit switching at Layer 2/3 (ATM, Frame Relay, MPLS).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q10",
+    "question": "How does legacy 'Message Switching' differ from modern 'Packet Switching'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Message switching stores and forwards whole variable-length messages without splitting"
+      },
+      {
+        "id": "B",
+        "text": "Message switching eliminates all intermediate storage buffers at network switches"
+      },
+      {
+        "id": "C",
+        "text": "Message switching establishes dedicated copper circuits before sending a single bit"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Message switching buffers whole messages (requiring large disk storage at switches and high delay), whereas packet switching pipelines bounded packets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q11",
+    "question": "What does 'MODEM' stand for, and what is its primary role in telephone-line internet access?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Modulator-Demodulator; converts digital bits into analog signals and back"
+      },
+      {
+        "id": "B",
+        "text": "Memory Output Data Engine; compresses relational database tables into XML files"
+      },
+      {
+        "id": "C",
+        "text": "Modular Device Emulator; converts optical laser beams into parallel printer commands"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A modem modulates digital data onto an analog carrier at the sender and demodulates incoming analog signals back to digital bits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q12",
+    "question": "What was the maximum standardized downstream data rate of traditional analog 'Dial-up Modems' (ITU-T V.90/V.92)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.544 Mbps"
+      },
+      {
+        "id": "B",
+        "text": "10 Mbps"
+      },
+      {
+        "id": "C",
+        "text": "56 kbps"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Voice-grade telephone channels (0–4 kHz) limit analog dial-up modems to 56 kbps downstream (33.6 kbps upstream in V.90).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q13",
+    "question": "How does 'DSL (Digital Subscriber Line)' provide broadband over copper phone lines while permitting simultaneous voice calls?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Disconnects all voice telephone calls whenever a web page is requested"
+      },
+      {
+        "id": "B",
+        "text": "Replaces copper telephone wires with hollow glass optical fibers automatically"
+      },
+      {
+        "id": "C",
+        "text": "Uses higher frequencies above the 4 kHz voice band via FDM and a splitter"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Traditional voice uses 0–4 kHz; DSL utilizes unused higher frequencies (up to ~1.1 MHz+ in ADSL) separated by a low-pass POTS splitter.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q14",
+    "question": "Why is residential 'ADSL (Asymmetric DSL)' engineered with higher downstream bandwidth than upstream bandwidth?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HTTP protocol forbids uploading files larger than 64 KB over residential lines"
+      },
+      {
+        "id": "B",
+        "text": "Home users download far more content than they upload, and splitting reduces crosstalk"
+      },
+      {
+        "id": "C",
+        "text": "Copper wires physically conduct electrons faster from exchange to home than in reverse"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ADSL allocates more frequency sub-channels (via DMT/QAM) to downstream traffic to match typical residential download-heavy usage.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q15",
+    "question": "Which equipment at the telephone company's Central Office aggregates multiple residential DSL lines onto a high-speed backbone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DSLAM (DSL Access Multiplexer)"
+      },
+      {
+        "id": "B",
+        "text": "CMTS (Cable Modem Termination System)"
+      },
+      {
+        "id": "C",
+        "text": "PSTN Mechanical Relay Switch"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A DSLAM terminates customer DSL loops at the central office, separates voice/data, and multiplexes data onto the ISP core network.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q16",
+    "question": "How does 'Cable TV Internet Access (HFC — Hybrid Fiber-Coaxial)' differ from 'DSL' in channel sharing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cable TV uses dedicated copper lines per house; DSL broadcasts on one shared loop"
+      },
+      {
+        "id": "B",
+        "text": "Cable TV works only over satellite dishes; DSL works only over Wi-Fi radio"
+      },
+      {
+        "id": "C",
+        "text": "Cable TV uses a shared neighborhood coaxial bus; DSL uses a dedicated twisted pair"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "HFC uses optical fiber to neighborhood nodes and shared coaxial cable to homes (DOCSIS), whereas DSL uses a dedicated twisted pair to the DSLAM.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q17",
+    "question": "Which international standard governs high-speed data transfer over Cable TV Hybrid Fiber-Coaxial (HFC) networks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SMTP / POP3"
+      },
+      {
+        "id": "B",
+        "text": "DOCSIS (Data Over Cable Service Interface Specification)"
+      },
+      {
+        "id": "C",
+        "text": "IEEE 802.15.4"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "DOCSIS defines physical and MAC layer protocols between residential Cable Modems and the headend CMTS.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q18",
+    "question": "What is 'FTTH (Fiber to the Home)' / PON (Passive Optical Network) in broadband access?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Delivers optical fiber directly to residences using unpowered optical splitters"
+      },
+      {
+        "id": "B",
+        "text": "Connects desktop computers directly to geostationary satellites via coaxial cables"
+      },
+      {
+        "id": "C",
+        "text": "Uses existing household AC electrical outlets to transmit dial-up audio tones"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "FTTH replaces copper access loops with end-to-end fiber (GPON/EPON), delivering symmetrical multi-gigabit speeds.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q19",
+    "question": "What are the four core responsibilities of the 'Data Link Layer'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Process Scheduling, Virtual Memory Paging, File Allocation, and Deadlocks"
+      },
+      {
+        "id": "B",
+        "text": "Framing, Physical Addressing, Flow Control, and Error Control"
+      },
+      {
+        "id": "C",
+        "text": "Logical IP Routing, DNS Resolution, Email Transfer, and Encryption"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Data Link Layer encapsulates packets into frames, adds MAC addresses, regulates sender rate (flow control), and detects/corrects bit errors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q20",
+    "question": "What is 'Framing' at the Data Link Layer, and what are its common implementation methods?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypting packet payloads; AES, RSA, SHA-256, and Diffie-Hellman"
+      },
+      {
+        "id": "B",
+        "text": "Routing datagrams across subnets; RIP, OSPF, BGP, and IS-IS"
+      },
+      {
+        "id": "C",
+        "text": "Marking frame boundaries; Character Count, Byte Stuffing, and Bit Stuffing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Framing marks frame start/end so receivers extract discrete frames from raw physical bits without losing sync.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q21",
+    "question": "How does 'Byte Stuffing (Character Stuffing)' prevent payload bytes from mimicking frame delimiter flags?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inserts an Escape byte (`ESC`) before any payload byte matching `FLAG` or `ESC`"
+      },
+      {
+        "id": "B",
+        "text": "Converts all ASCII characters into 32-bit floating-point numbers"
+      },
+      {
+        "id": "C",
+        "text": "Deletes every byte in the payload that equals the frame delimiter flag"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In character-oriented framing (like PPP), inserting an `ESC` byte before accidental `FLAG`/`ESC` occurrences ensures transparent payload delivery.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q22",
+    "question": "In bit-oriented protocols (such as HDLC) using the frame delimiter `01111110`, what does 'Bit Stuffing' do during transmission?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inserts a `0` bit immediately after every sequence of five consecutive `1` bits"
+      },
+      {
+        "id": "B",
+        "text": "Appends eight `1` bits to the end of every even-numbered payload byte"
+      },
+      {
+        "id": "C",
+        "text": "Inserts a `1` bit immediately after every sequence of five consecutive `0` bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Stuffing a `0` after five consecutive `1`s prevents six `1`s (`01111110`) from appearing inside user data; the receiver strips the stuffed `0`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q23",
+    "question": "How do a 'Single-Bit Error' and a 'Burst Error' differ in data transmission?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Single-bit error alters 1 bit; Burst error alters 2 or more bits across a span"
+      },
+      {
+        "id": "B",
+        "text": "Single-bit error flips all bits to 1; Burst error deletes the entire Ethernet header"
+      },
+      {
+        "id": "C",
+        "text": "Single-bit error occurs only in optical fiber; Burst error occurs only in registers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Burst errors (common in wireless and high-speed links) corrupt multiple bits between the first and last corrupted bit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q24",
+    "question": "Which error-detection limits apply to a 'Simple Single-Bit Parity Check'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Corrects up to three simultaneous burst errors without retransmission"
+      },
+      {
+        "id": "B",
+        "text": "Detects all even numbers of bit errors, but misses single-bit errors"
+      },
+      {
+        "id": "C",
+        "text": "Detects all odd numbers of bit errors, but misses any even number of bit errors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An even number of bit flips leaves the total count of 1s unchanged in parity, escaping simple parity detection.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q25",
+    "question": "How does '2D Parity (Two-Dimensional Parity)' improve upon simple 1D parity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates all redundant parity bits while doubling physical channel bandwidth"
+      },
+      {
+        "id": "B",
+        "text": "Guarantees 100% detection of every 4-bit rectangular error pattern without exception"
+      },
+      {
+        "id": "C",
+        "text": "Detects all 1-, 2-, and 3-bit errors and locates/corrects any single-bit error"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Arranging data in rows and columns with row + column parity bits locates exact row/column intersections for single-bit errors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q26",
+    "question": "Which error detection method treats bit strings as binary polynomials over GF(2) and performs modulo-2 division (used in Ethernet and HDLC)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hamming Code"
+      },
+      {
+        "id": "B",
+        "text": "Internet Checksum"
+      },
+      {
+        "id": "C",
+        "text": "Cyclic Redundancy Check (CRC)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "CRC appends an r-bit Frame Check Sequence (remainder of modulo-2 polynomial division) and detects single, double, odd, and burst errors up to length r.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q27",
+    "question": "In 'Cyclic Redundancy Check (CRC)', if the generator polynomial `G(x)` has degree `r` (`r + 1` bits), how many zero bits are appended to the dataword before modulo-2 division?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2r zero bits"
+      },
+      {
+        "id": "B",
+        "text": "r + 1 zero bits"
+      },
+      {
+        "id": "C",
+        "text": "r zero bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Appending `r` zeros shifts the message polynomial by x^r so dividing by the (r+1)-bit generator leaves an r-bit CRC remainder.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q28",
+    "question": "Which error detection technique sums 16-bit data words using 1's complement arithmetic and takes the 1's complement of the sum (used in IPv4, TCP, and UDP)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CRC-32"
+      },
+      {
+        "id": "B",
+        "text": "Checksum"
+      },
+      {
+        "id": "C",
+        "text": "Hamming Distance"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Internet protocols (IP, TCP, UDP) compute the 1's complement sum of 16-bit segments; the receiver sums all segments plus checksum and checks for all 1s.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q29",
+    "question": "How do 'Forward Error Correction (FEC)' and 'Automatic Repeat Request (ARQ)' differ in handling detected errors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FEC requests retransmission via ACK timeouts; ARQ drops corrupted packets silently"
+      },
+      {
+        "id": "B",
+        "text": "FEC works only on wired Ethernet; ARQ works only on deep-space optical probes"
+      },
+      {
+        "id": "C",
+        "text": "FEC corrects errors at the receiver using redundant bits; ARQ requests retransmission"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "FEC (Hamming, Reed-Solomon, LDPC) embeds enough redundancy to reconstruct corrupted bits without retransmission, while ARQ retransmits on error.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q30",
+    "question": "What are the minimum 'Hamming Distance (d_min)' requirements to 'Detect up to s bit errors' and 'Correct up to t bit errors' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "d_min >= 2s + 1 for detection, and d_min >= t + 1 for correction"
+      },
+      {
+        "id": "B",
+        "text": "d_min >= s + 1 for detection, and d_min >= 2t + 1 for correction"
+      },
+      {
+        "id": "C",
+        "text": "d_min >= s for detection, and d_min >= t for correction"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "To detect `s` errors, codewords must be separated by `s + 1`; to correct `t` errors via nearest valid codeword, separation must be `2t + 1`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q31",
+    "question": "In a Single-Error-Correcting 'Hamming Code' protecting `m` data bits, what inequality determines the minimum number of parity bits `r`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^r >= m + r + 1"
+      },
+      {
+        "id": "B",
+        "text": "2^r >= m - r"
+      },
+      {
+        "id": "C",
+        "text": "2^m >= r + 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The `r` parity bits must encode `m + r` single-bit error positions plus 1 no-error state, requiring 2^r >= m + r + 1.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q32",
+    "question": "What is the primary purpose of 'Flow Control' at the Data Link Layer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevent a fast sender from overwhelming a slower receiver's buffer capacity"
+      },
+      {
+        "id": "B",
+        "text": "Determine the shortest geographic path between two routers across continents"
+      },
+      {
+        "id": "C",
+        "text": "Convert analog human speech into 64 kbps digital PCM samples"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Flow control regulates frame transmission rate using feedback (ACKs / sliding windows) so the receiver buffer never overflows.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q33",
+    "question": "How does 'Stop-and-Wait ARQ' operate during normal frame transmission and timeout recovery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sends 100 frames back-to-back without ever waiting for acknowledgments"
+      },
+      {
+        "id": "B",
+        "text": "Sends one frame, waits for ACK before the next, and retransmits on timeout"
+      },
+      {
+        "id": "C",
+        "text": "Broadcasts every frame simultaneously on three different wireless channels"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Stop-and-Wait keeps at most one unacknowledged frame in flight, relying on sequence numbers (0 and 1), ACKs, and retransmission timers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q34",
+    "question": "Why does 'Stop-and-Wait ARQ' require at least a 1-bit sequence number (`0` and `1`) instead of no sequence number at all?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lets the receiver detect and discard duplicate frames when an ACK is lost"
+      },
+      {
+        "id": "B",
+        "text": "Compresses the Ethernet frame header by fifty percent automatically"
+      },
+      {
+        "id": "C",
+        "text": "Encrypts the frame payload using a 1-bit symmetric block cipher key"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If an ACK is lost, the sender resends the same frame; alternating sequence numbers `0` and `1` let the receiver distinguish a duplicate from a new frame.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q35",
+    "question": "What is the channel 'Utilization (Efficiency)' formula for Stop-and-Wait protocol where `a = T_p / T_t`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 / (1 + 2a)"
+      },
+      {
+        "id": "B",
+        "text": "1 + 2a"
+      },
+      {
+        "id": "C",
+        "text": "2a / (1 + a)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Total cycle time is T_t + 2*T_p (ignoring ACK transmission time), so utilization = T_t / (T_t + 2*T_p) = 1 / (1 + 2a).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q36",
+    "question": "Why is 'Stop-and-Wait ARQ' inefficient on high-bandwidth, high-latency links (such as satellite or long fiber links)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sender stays idle waiting for round-trip ACKs when `a = T_p / T_t` is large"
+      },
+      {
+        "id": "B",
+        "text": "Stop-and-Wait drops all frames whenever round-trip time exceeds 1 millisecond"
+      },
+      {
+        "id": "C",
+        "text": "Stop-and-Wait cannot compute CRC checksums on frames larger than 64 bytes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When propagation delay T_p >> transmission time T_t, keeping only 1 frame in flight leaves the high-speed pipe nearly empty.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q37",
+    "question": "How does 'Sliding Window Pipelining' improve link utilization over Stop-and-Wait?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases the physical speed of light inside copper twisted-pair cables"
+      },
+      {
+        "id": "B",
+        "text": "Allows the sender to keep multiple unacknowledged frames (`W`) in flight"
+      },
+      {
+        "id": "C",
+        "text": "Eliminates all frame headers and error-checking trailers completely"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Pipelining keeps `W` frames in transit simultaneously, boosting utilization up to `W / (1 + 2a)` (or 100% when W >= 1 + 2a).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q38",
+    "question": "How do 'Go-Back-N ARQ' and 'Selective Repeat ARQ' differ when frame `k` is lost in a window of `N` frames?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Go-Back-N resends only frame `k`; Selective Repeat restarts from frame 0"
+      },
+      {
+        "id": "B",
+        "text": "Go-Back-N resends frame `k` and all following frames; Selective Repeat resends only `k`"
+      },
+      {
+        "id": "C",
+        "text": "Go-Back-N buffers out-of-order frames; Selective Repeat uses receiver window 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Go-Back-N uses cumulative ACKs and receiver window = 1, whereas Selective Repeat buffers out-of-order frames (receiver window = N) and retransmits only lost frames.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q39",
+    "question": "With `m`-bit sequence numbers, what are the maximum Sender Window Sizes in 'Go-Back-N ARQ' and 'Selective Repeat ARQ' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^m for Go-Back-N, and 2^m - 1 for Selective Repeat"
+      },
+      {
+        "id": "B",
+        "text": "2^(m - 1) for Go-Back-N, and 2^m - 1 for Selective Repeat"
+      },
+      {
+        "id": "C",
+        "text": "2^m - 1 for Go-Back-N, and 2^(m - 1) for Selective Repeat"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "To prevent wrap-around ambiguity, Go-Back-N restricts W_s <= 2^m - 1 (with W_r = 1), while Selective Repeat restricts W_s = W_r <= 2^(m-1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q40",
+    "question": "In a 'Go-Back-N ARQ' protocol using 3-bit sequence numbers (`m = 3`), what is the maximum Sender Window Size?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "7"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "With m = 3 bits, there are 2^3 = 8 sequence numbers (0–7), so maximum sender window size is 2^3 - 1 = 7.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q41",
+    "question": "In a 'Selective Repeat ARQ' protocol using 4-bit sequence numbers (`m = 4`), what are the maximum Sender and Receiver Window Sizes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 for Sender and 8 for Receiver"
+      },
+      {
+        "id": "B",
+        "text": "15 for Sender and 1 for Receiver"
+      },
+      {
+        "id": "C",
+        "text": "16 for Sender and 16 for Receiver"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "With m = 4 bits, maximum window size in Selective Repeat is 2^(4 - 1) = 2^3 = 8 for both sender and receiver.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q42",
+    "question": "What is 'Piggybacking' in bidirectional Data Link Layer protocols?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Connecting two Ethernet switches using four parallel crossover cables"
+      },
+      {
+        "id": "B",
+        "text": "Storing duplicate copies of DNS tables inside browser cookies"
+      },
+      {
+        "id": "C",
+        "text": "Attaching outgoing ACK feedback onto an outgoing data frame header"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Piggybacking saves bandwidth and frame overhead by embedding acknowledgment numbers inside the header of reverse-direction data frames.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q43",
+    "question": "What is 'Point-to-Point Protocol (PPP)' and at which OSI layer does it operate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A byte-oriented Data Link Layer (Layer 2) framing protocol for direct links"
+      },
+      {
+        "id": "B",
+        "text": "An Application Layer (Layer 7) web protocol transferring encrypted HTML pages"
+      },
+      {
+        "id": "C",
+        "text": "A Network Layer (Layer 3) routing protocol exchanging BGP tables between ISPs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "PPP (RFC 1661) is a Layer 2 protocol providing framing, link configuration, authentication, and multi-protocol encapsulation over point-to-point links.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q44",
+    "question": "Which framing method and flag byte does 'Point-to-Point Protocol (PPP)' use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fixed 53-byte ATM cells with zero flag delimiters or escape bytes"
+      },
+      {
+        "id": "B",
+        "text": "Character-count framing without any error-checking frame trailer"
+      },
+      {
+        "id": "C",
+        "text": "Byte Stuffing with flag byte `01111110` (`0x7E`) and escape byte `0x7D`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "PPP uses byte-oriented framing delimited by `0x7E` (`01111110`) and escapes in-band `0x7E`/`0x7D` bytes using `0x7D` (`01111101`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q45",
+    "question": "What are the three core components of the 'Point-to-Point Protocol (PPP)' suite?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNS, DHCP, and SMTP"
+      },
+      {
+        "id": "B",
+        "text": "HDLC-like Framing, Link Control Protocol (LCP), and Network Control Protocols (NCPs)"
+      },
+      {
+        "id": "C",
+        "text": "CSMA/CD, Spanning Tree Protocol (STP), and IEEE 802.1Q VLAN Tagging"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "PPP comprises Framing, LCP (establishes/configures/tests the link and negotiates authentication), and NCPs (e.g., IPCP to configure IPv4/IPv6 over the link).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q46",
+    "question": "Which two authentication protocols are supported by PPP's Link Control Protocol (LCP), and which one is stronger?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ARP and RARP; RARP is stronger (broadcasts hardware MAC addresses)"
+      },
+      {
+        "id": "B",
+        "text": "HTTP and FTP; FTP is stronger (uses unencrypted port 21 credentials)"
+      },
+      {
+        "id": "C",
+        "text": "PAP and CHAP; CHAP is stronger (3-way cryptographic challenge-response)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "PAP sends plaintext credentials once (2-way), whereas CHAP uses a 3-way cryptographic challenge-response hash repeatedly without sending the password over the wire.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q47",
+    "question": "Which services are intentionally OMITTED from standard 'Point-to-Point Protocol (PPP)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Multi-protocol network-layer encapsulation for IPv4 and IPv6"
+      },
+      {
+        "id": "B",
+        "text": "Frame boundary delimiting and CRC error detection checksums"
+      },
+      {
+        "id": "C",
+        "text": "Flow control, sequence numbering, and reliable frame retransmission"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "PPP detects corrupted frames via CRC and drops them, leaving flow control and retransmission recovery to higher layers such as TCP.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q48",
+    "question": "What is 'PPPoE (Point-to-Point Protocol over Ethernet)' used for in broadband access?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replacing IPv6 addresses with 8-bit serial port numbers inside USB cables"
+      },
+      {
+        "id": "B",
+        "text": "Broadcasting wireless Wi-Fi beacons without encryption keys or passwords"
+      },
+      {
+        "id": "C",
+        "text": "Encapsulating PPP frames inside Ethernet frames for ISP subscriber authentication"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "PPPoE combines PPP's user authentication/session management with Ethernet LAN framing for broadband DSL/FTTH connections.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q49",
+    "question": "What is 'HDLC (High-Level Data Link Control)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A relational database query optimizer used for distributed SQL table joins"
+      },
+      {
+        "id": "B",
+        "text": "A wireless Bluetooth pairing protocol designed for low-power audio headsets"
+      },
+      {
+        "id": "C",
+        "text": "A bit-oriented synchronous Data Link protocol using `01111110` flags and bit stuffing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "HDLC is ISO's bit-oriented Data Link protocol from which PPP, Frame Relay, and IEEE 802.2 LLC evolved.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M09_C03_Q50",
+    "question": "In 'Cumulative Acknowledgment' (used in Go-Back-N ARQ and TCP), what does receiving `ACK 5` signify to the sender?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Frame 5 was corrupted and must be deleted from the sender's buffer immediately"
+      },
+      {
+        "id": "B",
+        "text": "All frames through sequence number 4 arrived intact; frame 5 is expected next"
+      },
+      {
+        "id": "C",
+        "text": "Only frame 5 arrived intact, while frames 0 through 4 were all lost in transit"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A cumulative ACK `k` confirms in-order receipt of all frames `< k` and requests frame `k` next.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]
