@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "BONUS_IT_Q01",
+    "question": "Which lightweight publish-subscribe messaging protocol is most widely used in low-bandwidth 'IoT' devices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SMTP (Simple Mail Transfer Protocol)"
+      },
+      {
+        "id": "B",
+        "text": "MQTT (Message Queuing Telemetry Transport)"
+      },
+      {
+        "id": "C",
+        "text": "FTP (File Transfer Protocol)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MQTT runs over TCP/IP with minimal header overhead (2 bytes), making it ideal for constrained IoT sensors and unreliable networks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q02",
+    "question": "Which lightweight RESTful IoT protocol runs over 'UDP' and mirrors HTTP `GET/POST/PUT/DELETE` methods for constrained nodes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Telnet (Teletype Network Protocol)"
+      },
+      {
+        "id": "B",
+        "text": "CoAP (Constrained Application Protocol)"
+      },
+      {
+        "id": "C",
+        "text": "POP3 (Post Office Protocol Version 3)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "CoAP (RFC 7252) uses compact binary headers over UDP with optional confirmable messages for low-power IoT devices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q03",
+    "question": "What is the maximum theoretical data rate of 'Bluetooth 5.0' (in LE 2M PHY mode)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 Mbps"
+      },
+      {
+        "id": "B",
+        "text": "5 Mbps"
+      },
+      {
+        "id": "C",
+        "text": "1 Mbps"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Bluetooth 5.0 doubled the low-energy data rate from 1 Mbps (Bluetooth 4.2) to 2 Mbps and quadrupled range.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q04",
+    "question": "Which wireless communication technologies are commonly used in 'IoT' devices for short-range low-power connectivity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bluetooth Low Energy (BLE) and Zigbee (IEEE 802.15.4)"
+      },
+      {
+        "id": "B",
+        "text": "Wi-Fi (IEEE 802.11) and NFC (Near Field Communication)"
+      },
+      {
+        "id": "C",
+        "text": "Submarine Optical Fiber Cable and Geostationary Satellite"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Both A (BLE, Zigbee) and B (Wi-Fi, NFC) are standard short-range wireless technologies widely deployed in IoT ecosystems.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q05",
+    "question": "How do 'LoRaWAN' and 'Zigbee' differ in IoT wireless networking?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LoRaWAN is long-range LPWAN (kilometers); Zigbee is short-range mesh (10–100 m)"
+      },
+      {
+        "id": "B",
+        "text": "LoRaWAN requires wired Cat-6 Ethernet; Zigbee runs strictly over TCP port 80"
+      },
+      {
+        "id": "C",
+        "text": "LoRaWAN is short-range NFC (4 cm); Zigbee is global satellite broadband"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "LoRaWAN targets smart agriculture and city-wide metering over kilometers at low bitrates, whereas Zigbee builds local smart-home mesh networks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q06",
+    "question": "What are the four standard architectural layers of an 'IoT System' from bottom to top?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perception (Sensing) -> Network -> Middleware -> Application"
+      },
+      {
+        "id": "B",
+        "text": "Physical -> Data Link -> Kernel -> User Shell"
+      },
+      {
+        "id": "C",
+        "text": "Application -> Presentation -> Session -> Transport"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Sensors/actuators capture physical data at the Perception layer, transmit via Network layer, process in Middleware/Cloud, and serve users at Application layer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q07",
+    "question": "How do a 'Sensor' and an 'Actuator' differ in an IoT hardware node?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sensor stores SQL database tables; Actuator encrypts wireless Wi-Fi packets"
+      },
+      {
+        "id": "B",
+        "text": "Sensor moves mechanical motors; Actuator measures ambient room temperature"
+      },
+      {
+        "id": "C",
+        "text": "Sensor converts environment to signals; Actuator converts signals to motion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For example, a DHT11 temperature sensor reads heat, while a relay or servo motor actuator switches on a cooling fan.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q08",
+    "question": "What is 'RFID (Radio-Frequency Identification)' used for in IoT and supply-chain tracking?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uses radio fields to identify and track tags attached to physical objects"
+      },
+      {
+        "id": "B",
+        "text": "Assigns dynamic IPv4 subnet masks to desktop workstations on an office LAN"
+      },
+      {
+        "id": "C",
+        "text": "Compresses high-definition 4K video streams into lossless MP4 containers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Passive RFID tags draw power from the reader's radio waves (e.g., FASTag toll collection and warehouse inventory), while active tags have onboard batteries.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q09",
+    "question": "Which of the following is a classic example of a 'B2C (Business-to-Consumer)' E-Commerce platform?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alibaba.com (Wholesale B2B)"
+      },
+      {
+        "id": "B",
+        "text": "Amazon (and Flipkart)"
+      },
+      {
+        "id": "C",
+        "text": "OLX / Quikr (C2C Classifieds)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In B2C, businesses sell products or services directly to individual end consumers (this exact comparison appeared in BPSC TRE).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q10",
+    "question": "Which of the following are standard 'E-Commerce Business Models'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Business-to-Consumer (B2C) and Business-to-Business (B2B)"
+      },
+      {
+        "id": "B",
+        "text": "Consumer-to-Consumer (C2C) and Consumer-to-Business (C2B)"
+      },
+      {
+        "id": "C",
+        "text": "Compiler-to-Linker (C2L) and Register-to-Memory (R2M)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "B2C, B2B, C2C (e.g., eBay/OLX), and C2B (e.g., freelancers/influencers offering services to companies) are all valid E-Commerce models.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q11",
+    "question": "What does 'G2C (Government-to-Citizen)' E-Governance / E-Commerce refer to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Digital delivery of public services (tax, passports) directly to citizens"
+      },
+      {
+        "id": "B",
+        "text": "Individual consumers auctioning used household furniture to neighbors"
+      },
+      {
+        "id": "C",
+        "text": "Private retail companies selling electronics to corporate wholesalers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Portals like DigiLocker, UMANG, and Income Tax e-Filing are classic Indian G2C initiatives.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q12",
+    "question": "What is 'EDI (Electronic Data Interchange)' in B2B E-Commerce?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Computer-to-computer exchange of standard business documents without paper"
+      },
+      {
+        "id": "B",
+        "text": "Manual scanning of handwritten receipts into unformatted JPEG images"
+      },
+      {
+        "id": "C",
+        "text": "Broadcast television advertising of retail discount shopping coupons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "EDI automates purchase orders, shipping notices, and invoices directly between trading partners' ERP systems.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q13",
+    "question": "Which organization developed and operates India's 'UPI (Unified Payments Interface)' real-time payment system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CERT-In (Indian Computer Emergency Response Team)"
+      },
+      {
+        "id": "B",
+        "text": "TRAI (Telecom Regulatory Authority of India)"
+      },
+      {
+        "id": "C",
+        "text": "NPCI (National Payments Corporation of India)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "NPCI built UPI on top of IMPS infrastructure to enable instant 24x7 inter-bank mobile transfers via Virtual Payment Addresses (VPAs).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q14",
+    "question": "What are 'SSL/TLS (HTTPS)' and 'PCI-DSS' compliance used for in E-Commerce websites?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boosting search-engine page rank by compressing product thumbnail images"
+      },
+      {
+        "id": "B",
+        "text": "Encrypting checkout traffic in transit and securing cardholder data storage"
+      },
+      {
+        "id": "C",
+        "text": "Converting relational SQL product catalogs into static HTML web pages"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "HTTPS protects data over the network, while PCI-DSS (Payment Card Industry Data Security Standard) governs secure handling of credit/debit card details.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q15",
+    "question": "Which of the following is a classic 'Multimedia Authoring Tool' used to combine text, graphics, audio, animation, and interactivity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Notepad++"
+      },
+      {
+        "id": "B",
+        "text": "Microsoft Word"
+      },
+      {
+        "id": "C",
+        "text": "Adobe Flash (Animate)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Multimedia authoring tools integrate multiple media types with timeline/icon/card-based interactivity (asked directly in BPSC TRE).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q16",
+    "question": "How do 'Lossless' and 'Lossy' Multimedia Compression formats differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lossless restores exact data (`PNG`); Lossy discards detail (`JPEG`, `MP3`)"
+      },
+      {
+        "id": "B",
+        "text": "Lossless deletes pixels for 99% savings; Lossy preserves every bit identically"
+      },
+      {
+        "id": "C",
+        "text": "Lossless works only on video streams; Lossy works only on plain text files"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Lossless compression (Huffman, LZW, RLE) is mandatory for executable programs and medical imaging, while lossy (DCT/JPEG, MP3, H.264) achieves high compression for media.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q17",
+    "question": "How do 'Bitmap (Raster) Images' (`JPEG`, `PNG`) and 'Vector Graphics' (`SVG`, `EPS`) differ when scaled up?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Raster images use Bezier equations; Vector graphics store fixed pixel grids"
+      },
+      {
+        "id": "B",
+        "text": "Raster images pixelate when enlarged; Vector graphics scale smoothly forever"
+      },
+      {
+        "id": "C",
+        "text": "Raster images support only lines; Vector graphics support only photographs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Vector formats describe paths, curves, and polygons mathematically, making them ideal for logos and typography.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q18",
+    "question": "Which image file formats natively support 'Alpha-Channel Transparency' and 'Multi-Frame Animation' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`TXT` for alpha transparency; `WAV` for vector path animation"
+      },
+      {
+        "id": "B",
+        "text": "`PNG` for alpha transparency; `GIF` for multi-frame animation"
+      },
+      {
+        "id": "C",
+        "text": "`JPEG` for alpha transparency; `BMP` for multi-frame streaming video"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Standard `JPEG` does not support transparency, whereas `PNG` provides lossless compression with full 8-bit alpha transparency.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q19",
+    "question": "What does 'MIDI (Musical Instrument Digital Interface)' store compared to 'WAV' or 'MP3' audio files?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uncompressed raw PCM microphone voltage samples at 44.1 kHz"
+      },
+      {
+        "id": "B",
+        "text": "Compact event instructions (pitch, timing) rather than sampled waveforms"
+      },
+      {
+        "id": "C",
+        "text": "Lossy psychoacoustic frequency-domain audio compression frames"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because MIDI stores musical performance commands instead of recorded sound waves, MIDI files are tiny (a few kilobytes).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q20",
+    "question": "What is 'Codec (Coder-Decoder)' versus 'Container Format' (`MP4`, `MKV`, `AVI`) in digital video?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Codec stores subtitle text only; Container converts VGA signals to HDMI"
+      },
+      {
+        "id": "B",
+        "text": "Codec encrypts disk partitions; Container assigns IP addresses to players"
+      },
+      {
+        "id": "C",
+        "text": "Codec compresses media streams (`H.264`); Container bundles streams + metadata"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An `.mp4` or `.mkv` container file wraps encoded video (e.g., H.264/HEVC), audio (AAC/Opus), and subtitle tracks together.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q21",
+    "question": "Who is widely recognized as the 'Father of the Computer' (and who created 'C' and 'Java' respectively)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dennis Ritchie (Computer); James Gosling (C); Charles Babbage (Java)"
+      },
+      {
+        "id": "B",
+        "text": "Charles Babbage (Computer); Dennis Ritchie (C); James Gosling (Java)"
+      },
+      {
+        "id": "C",
+        "text": "James Gosling (Computer); Charles Babbage (C); Dennis Ritchie (Java)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Charles Babbage designed the Analytical Engine, Dennis Ritchie created C at Bell Labs, and James Gosling created Java at Sun Microsystems.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q22",
+    "question": "Which semiconductor chemical element is primarily used to manufacture integrated circuit 'Computer Chips'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron"
+      },
+      {
+        "id": "B",
+        "text": "Carbon"
+      },
+      {
+        "id": "C",
+        "text": "Silicon"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Silicon (atomic number 14) is abundant and forms stable silicon dioxide (`SiO2`) insulating layers ideal for MOSFET fabrication.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q23",
+    "question": "Which Windows keyboard shortcut permanently deletes a selected file without moving it to the 'Recycle Bin'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`Ctrl + Delete`"
+      },
+      {
+        "id": "B",
+        "text": "`Alt + Delete`"
+      },
+      {
+        "id": "C",
+        "text": "`Shift + Delete`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`Delete` alone moves files to the Recycle Bin, whereas `Shift + Delete` bypasses the Recycle Bin immediately (asked in BPSC TRE).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q24",
+    "question": "Which of the following is a built-in 'Windows System Tool / Utility' versus a basic filesystem container?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`Recycle Bin` is a C++ compiler; `Format` is a web browser bookmark manager"
+      },
+      {
+        "id": "B",
+        "text": "`ScanDisk` and `Format` are system utilities; `Folder` is a directory container"
+      },
+      {
+        "id": "C",
+        "text": "`Folder` is a disk defragmenter; `ScanDisk` is a spreadsheet formula editor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "System utilities (ScanDisk/CHKDSK, Disk Defragmenter, Disk Cleanup, Format) maintain OS and storage health, whereas a Folder simply organizes files.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q25",
+    "question": "What do Windows shortcuts `Ctrl + Shift + Esc`, `Win + L`, and `Alt + Tab` perform respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Open Command Prompt, Sleep PC, and Minimize all desktop windows"
+      },
+      {
+        "id": "B",
+        "text": "Open Control Panel, Shutdown PC, and Close active browser tab"
+      },
+      {
+        "id": "C",
+        "text": "Open Task Manager, Lock PC, and Switch between open applications"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`Ctrl + Shift + Esc` launches Task Manager directly without going through the `Ctrl + Alt + Del` security screen.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q26",
+    "question": "In Microsoft Excel / Calc spreadsheets, how do 'Relative (`A1`)', 'Absolute (`$A$1`)', and 'Mixed (`$A1`)' cell references behave when copied?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Relative works only for text strings; Absolute works only for dates"
+      },
+      {
+        "id": "B",
+        "text": "Relative locks both row/column; Absolute changes both randomly on paste"
+      },
+      {
+        "id": "C",
+        "text": "Relative adjusts both row/column; Absolute locks both; Mixed locks one"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Pressing `F4` in Excel toggles a cell reference through `A1 -> $A$1 -> A$1 -> $A1`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q27",
+    "question": "What do `Ctrl + H`, `F7`, and `Ctrl + K` perform in Microsoft Word / Office applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`Ctrl + H`: Print File; `F7`: Save As PDF; `Ctrl + K`: Center Align Text"
+      },
+      {
+        "id": "B",
+        "text": "`Ctrl + H`: Close Window; `F7`: Undo Action; `Ctrl + K`: Bold Font"
+      },
+      {
+        "id": "C",
+        "text": "`Ctrl + H`: Find & Replace; `F7`: Spell Check; `Ctrl + K`: Insert Link"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "These universal Office shortcuts are frequent staples in state-level computer awareness exams.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q28",
+    "question": "What is the difference between 'Cold Booting (Hard Boot)' and 'Warm Booting (Soft Boot)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cold boot runs in low temperature; Warm boot unplugs the power cable"
+      },
+      {
+        "id": "B",
+        "text": "Cold boot loads Linux kernels; Warm boot formats the SSD partition"
+      },
+      {
+        "id": "C",
+        "text": "Cold boot powers on from off state; Warm boot restarts a running OS"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Cold booting executes full hardware POST (Power-On Self-Test) from power-off, whereas warm booting (`Restart`) reloads the OS without cutting power.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q29",
+    "question": "How do 'IaaS', 'PaaS', and 'SaaS' differ in Cloud Computing Service Models?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IaaS runs offline on USB drives; PaaS disables internet; SaaS needs C++"
+      },
+      {
+        "id": "B",
+        "text": "IaaS gives finished email apps; PaaS gives cables; SaaS gives raw CPUs"
+      },
+      {
+        "id": "C",
+        "text": "IaaS gives virtual hardware; PaaS gives app runtime; SaaS gives software"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Examples: AWS EC2 (IaaS), Google App Engine / Heroku (PaaS), and Gmail / Salesforce / Google Docs (SaaS).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q30",
+    "question": "What are the four standard 'Cloud Deployment Models'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linear Cloud, Circular Cloud, Star Cloud, and Mesh Cloud"
+      },
+      {
+        "id": "B",
+        "text": "Primary Cloud, Foreign Cloud, Candidate Cloud, and Super Cloud"
+      },
+      {
+        "id": "C",
+        "text": "Public Cloud, Private Cloud, Hybrid Cloud, and Community Cloud"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Hybrid Cloud combines on-premises Private Cloud infrastructure with third-party Public Cloud scalability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q31",
+    "question": "How do 'Edge Computing' and 'Fog Computing' improve upon centralized 'Cloud Computing' for real-time IoT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replace wireless Wi-Fi routers with dial-up telephone analog modems"
+      },
+      {
+        "id": "B",
+        "text": "Eliminate all local sensors and send raw video to distant satellites"
+      },
+      {
+        "id": "C",
+        "text": "Process latency-sensitive data near sources instead of distant clouds"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Autonomous vehicles and industrial robotics rely on Edge Computing for sub-millisecond response times and bandwidth savings.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q32",
+    "question": "What are the classic '5 V's of Big Data'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Validation, Verification, Visibility, Vulnerability, and Virus"
+      },
+      {
+        "id": "B",
+        "text": "Volume, Velocity, Variety, Veracity, and Value"
+      },
+      {
+        "id": "C",
+        "text": "Voltage, Vector, Virtual, Variable, and Version"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Big Data is characterized by massive scale (Volume), streaming speed (Velocity), structured/unstructured formats (Variety), trustworthiness (Veracity), and business insight (Value).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q33",
+    "question": "What are the two core components of the 'Apache Hadoop' Big Data framework?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HDFS for distributed storage and MapReduce (YARN) for parallel processing"
+      },
+      {
+        "id": "B",
+        "text": "MySQL for relational tables and Apache Tomcat for Java Servlet pages"
+      },
+      {
+        "id": "C",
+        "text": "Wireshark for packet capture and iptables for Linux kernel firewalling"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "HDFS splits huge files into blocks (typically 128 MB) replicated across commodity nodes, while MapReduce processes data locally where it resides.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q34",
+    "question": "What is a 'Blockchain' in Distributed Ledger Technology?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Append-only decentralized ledger of hash-linked tamper-resistant blocks"
+      },
+      {
+        "id": "B",
+        "text": "Centralized SQL spreadsheet controlled by a single bank administrator"
+      },
+      {
+        "id": "C",
+        "text": "Lossless video compression codec used for streaming 8K digital movies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Each block stores the cryptographic hash of the previous block (`Merkle Tree` + `Prev_Hash`), making retroactive alteration computationally infeasible.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q35",
+    "question": "How do 'Proof of Work (PoW)' and 'Proof of Stake (PoS)' differ as Blockchain Consensus Mechanisms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PoW uses zero electricity; PoS requires specialized ASIC mining farms"
+      },
+      {
+        "id": "B",
+        "text": "PoW works only in SQL databases; PoS relies on central bank approval"
+      },
+      {
+        "id": "C",
+        "text": "PoW solves cryptographic hash puzzles; PoS selects validators by stake"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "PoS drastically reduces energy consumption compared to computational hash-mining in PoW.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q36",
+    "question": "What is a 'Smart Contract' in Blockchain platforms like Ethereum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Self-executing on-chain program enforcing terms when conditions are met"
+      },
+      {
+        "id": "B",
+        "text": "Paper legal agreement scanned and emailed as an encrypted PDF attachment"
+      },
+      {
+        "id": "C",
+        "text": "Hardware firewall rule blocking unauthorized remote SSH login attempts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Smart contracts run deterministically across network nodes without requiring trusted third-party intermediaries.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q37",
+    "question": "How does a 'Qubit (Quantum Bit)' differ from a classical 'Binary Bit' in Quantum Computing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Classical bit stores real numbers; Qubit stores only uppercase ASCII"
+      },
+      {
+        "id": "B",
+        "text": "Classical bit uses laser photons; Qubit uses vacuum tubes and cards"
+      },
+      {
+        "id": "C",
+        "text": "Classical bit is `0` or `1`; Qubit exists in superposition of `0` and `1`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Superposition and Entanglement allow `n` qubits to represent `2^n` states simultaneously.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q38",
+    "question": "How do 'Virtual Reality (VR)' and 'Augmented Reality (AR)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "VR runs exclusively on text terminals; AR requires mainframe punch cards"
+      },
+      {
+        "id": "B",
+        "text": "VR uses phone cameras on streets; AR blocks all computer-drawn graphics"
+      },
+      {
+        "id": "C",
+        "text": "VR immerses in synthetic 3D worlds; AR overlays digital items on reality"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Mixed Reality (MR) blends AR and VR so digital objects interact physically with the real-world environment.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q39",
+    "question": "What are the three defining capabilities of '5G Wireless Networks' (IMT-2020)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "eMBB (Broadband), URLLC (Low-Latency), and mMTC (Massive IoT)"
+      },
+      {
+        "id": "B",
+        "text": "Circuit Voice Only, 56 kbps Dial-Up, and Infrared Line-of-Sight"
+      },
+      {
+        "id": "C",
+        "text": "Token Ring Passing, Coaxial Bus Ethernet, and Analog AM Radio"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "5G achieves peak multi-Gbps speeds, ~1 ms latency (URLLC), and up to 1 million connected IoT devices per square kilometer (mMTC).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "BONUS_IT_Q40",
+    "question": "What is a 'Digital Twin' in Industry 4.0 and Cyber-Physical Systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Real-time virtual replica of a physical asset updated via live IoT data"
+      },
+      {
+        "id": "B",
+        "text": "Two identical monitors mirroring the same Windows desktop wallpaper"
+      },
+      {
+        "id": "C",
+        "text": "Duplicate backup copy of a password stored in plaintext on a USB stick"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Digital twins allow engineers to simulate, predict failures, and optimize aircraft engines, factories, and smart cities in real time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]
