@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "M18_C02_Q01",
+    "question": "How do 'Telnet' and 'SSH (Secure Shell)' differ for Remote Logging and Command Execution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Telnet sends plaintext over TCP 23; SSH encrypts sessions over TCP 22"
+      },
+      {
+        "id": "B",
+        "text": "Telnet encrypts sessions over UDP 22; SSH sends plaintext over TCP 23"
+      },
+      {
+        "id": "C",
+        "text": "Telnet uses X.509 certificates only; SSH uses unencrypted ASCII streams"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Telnet transmits keystrokes and passwords in clear text, whereas SSH provides encrypted authentication, confidentiality, and port forwarding over TCP port 22.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q02",
+    "question": "What does 'NVT (Network Virtual Terminal)' achieve in the Telnet remote login protocol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Translates local OS terminal characters into a universal 7-bit ASCII format"
+      },
+      {
+        "id": "B",
+        "text": "Compresses graphical X11 desktop windows into lossless PNG video streams"
+      },
+      {
+        "id": "C",
+        "text": "Encrypts remote terminal sessions using asymmetric Elliptic Curve keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "NVT bridges heterogeneous client and server operating systems (such as Windows, Linux, and mainframes) using a standard character representation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q03",
+    "question": "How do 'SSH Port Forwarding (Tunneling)', 'SCP', and 'SFTP' operate over SSH?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All transmit files over connectionless UDP datagrams without ACKs"
+      },
+      {
+        "id": "B",
+        "text": "All run encrypted inside a single SSH TCP port 22 session"
+      },
+      {
+        "id": "C",
+        "text": "Each requires opening separate unencrypted FTP ports 20 and 21"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "SSH multiplexes interactive shells, secure file transfer (SFTP/SCP), and TCP port tunnels over a single authenticated encrypted channel.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q04",
+    "question": "In Internet Electronic Mail Architecture, what are the distinct roles of 'MUA', 'MTA', and 'MDA'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MUA is user client; MTA routes mail between servers; MDA delivers to mailbox"
+      },
+      {
+        "id": "B",
+        "text": "MUA routes between servers; MTA renders HTML pages; MDA assigns IP leases"
+      },
+      {
+        "id": "C",
+        "text": "MUA encrypts DNS queries; MTA stores web cookies; MDA filters ARP packets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Mail User Agents (Thunderbird/Outlook) compose/read mail, Mail Transfer Agents (Postfix/Sendmail) relay via SMTP, and Mail Delivery Agents store messages in user mailboxes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q05",
+    "question": "Why is 'SMTP' classified as a 'Push Protocol', whereas 'POP3' and 'IMAP' are 'Pull Protocols'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SMTP pulls mail from recipient inbox; POP3/IMAP push mail to DNS roots"
+      },
+      {
+        "id": "B",
+        "text": "SMTP runs over UDP datagrams; POP3/IMAP run over raw Ethernet frames"
+      },
+      {
+        "id": "C",
+        "text": "SMTP pushes mail from sender to server; POP3/IMAP pull mail to recipient"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "SMTP pushes messages from client to mail server and between mail servers (TCP port 25/587), while recipients retrieve mail via POP3 or IMAP.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q06",
+    "question": "How do 'POP3' and 'IMAP4' differ in managing user emails across multiple devices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "POP3 keeps all folders synced on server; IMAP deletes mail after one read"
+      },
+      {
+        "id": "B",
+        "text": "POP3 encrypts attachments natively; IMAP transmits only 7-bit plain ASCII"
+      },
+      {
+        "id": "C",
+        "text": "POP3 downloads and typically deletes mail; IMAP syncs folders on the server"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "IMAP (TCP 143 / IMAPS 993) leaves messages organized in server-side folders for multi-device access, whereas POP3 (TCP 110 / POP3S 995) is download-and-delete by default.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q07",
+    "question": "What is the purpose of 'MIME (Multipurpose Internet Mail Extensions)' in Email Services?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resolves recipient domain MX records into 32-bit IPv4 server addresses"
+      },
+      {
+        "id": "B",
+        "text": "Encodes non-ASCII text, images, audio, and attachments into 7-bit SMTP mail"
+      },
+      {
+        "id": "C",
+        "text": "Blocks incoming spam connections using firewall stateful packet inspection"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because classic SMTP only carries 7-bit ASCII text, MIME headers (`Content-Type`, `Content-Transfer-Encoding: base64`) enable multimedia and Unicode emails.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q08",
+    "question": "Which DNS Resource Record type must an SMTP server query to find the mail server responsible for a destination domain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`MX` (Mail Exchange) record"
+      },
+      {
+        "id": "B",
+        "text": "`PTR` (Pointer) record"
+      },
+      {
+        "id": "C",
+        "text": "`CNAME` (Canonical Name) record"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An `MX` record specifies the mail server hostname and preference priority for accepting email on behalf of a domain.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q09",
+    "question": "What are the standard TCP port numbers for 'SMTP (Relay)', 'SMTP (Submission)', 'IMAP', and 'POP3'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SMTP Relay: 110; Submission: 143; IMAP: 25; POP3: 587"
+      },
+      {
+        "id": "B",
+        "text": "SMTP Relay: 80; Submission: 443; IMAP: 22; POP3: 23"
+      },
+      {
+        "id": "C",
+        "text": "SMTP Relay: 25; Submission: 587; IMAP: 143; POP3: 110"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Server-to-server SMTP uses port 25, authenticated client mail submission uses port 587, IMAP uses 143, and POP3 uses 110.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q10",
+    "question": "What are the three foundational technologies created by Tim Berners-Lee in 1989–1991 to launch the 'World Wide Web (WWW)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP, IPv4, and BGP"
+      },
+      {
+        "id": "B",
+        "text": "URL (URI), HTTP, and HTML"
+      },
+      {
+        "id": "C",
+        "text": "SMTP, POP3, and MIME"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "URLs uniquely address resources, HTTP transfers hypertext documents, and HTML formats structured linked web pages.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q11",
+    "question": "How do 'Static Web Pages' and 'Dynamic Web Pages' differ in WWW architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static pages serve stored files as-is; Dynamic pages generate HTML per request"
+      },
+      {
+        "id": "B",
+        "text": "Static pages require SQL database queries; Dynamic pages forbid server scripts"
+      },
+      {
+        "id": "C",
+        "text": "Static pages run exclusively over UDP; Dynamic pages run exclusively over FTP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dynamic web applications execute server-side logic (JSP, Servlets, PHP, Python, Node.js) or client-side DOM updates to tailor responses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q12",
+    "question": "Why is 'HTTP' designed as a 'Stateless Protocol', and how do web applications maintain user login sessions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Servers broadcast user passwords in DNS; Sessions use ICMP echo replies"
+      },
+      {
+        "id": "B",
+        "text": "Servers retain no state between requests; Sessions use Cookies or Tokens"
+      },
+      {
+        "id": "C",
+        "text": "Servers keep permanent TCP sockets open forever; Sessions use MAC addresses"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Statelessness simplifies server scalability; browsers send `Cookie` or `Authorization` headers on subsequent requests to identify sessions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q13",
+    "question": "How do 'Non-Persistent HTTP (HTTP/1.0)' and 'Persistent HTTP (HTTP/1.1 Keep-Alive)' differ when loading a page with 10 images?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Non-persistent uses UDP datagrams; Persistent uses raw Ethernet frames"
+      },
+      {
+        "id": "B",
+        "text": "Non-persistent encrypts all images; Persistent sends only plain text"
+      },
+      {
+        "id": "C",
+        "text": "Non-persistent opens 11 separate TCP connections; Persistent reuses 1 connection"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Persistent connections (`Connection: keep-alive`, default in HTTP/1.1) avoid repeated 3-way handshakes and TCP slow-start delays per embedded object.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q14",
+    "question": "Which HTTP request methods are 'Idempotent' (repeating the exact request produces the same server state)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`GET`, `HEAD`, `PUT`, and `DELETE`"
+      },
+      {
+        "id": "B",
+        "text": "`PATCH` and `POST`"
+      },
+      {
+        "id": "C",
+        "text": "`POST` and `CONNECT`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Calling `PUT` or `DELETE` multiple times leaves the target resource in the same state, whereas repeated `POST` requests may create duplicate records.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q15",
+    "question": "What do HTTP status code categories `2xx`, `3xx`, `4xx`, and `5xx` indicate respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`2xx` Success, `3xx` Redirection, `4xx` Client Error, `5xx` Server Error"
+      },
+      {
+        "id": "B",
+        "text": "`2xx` Client Error, `3xx` Server Error, `4xx` Success, `5xx` Redirection"
+      },
+      {
+        "id": "C",
+        "text": "`2xx` Informational, `3xx` Success, `4xx` Redirection, `5xx` Client Error"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For example, `200 OK`, `301 Moved Permanently`, `404 Not Found` (client error), and `500 Internal Server Error` (server error).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q16",
+    "question": "How do 'HTTP/2' and 'HTTP/3' improve web transport performance over 'HTTP/1.1'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HTTP/2 removes TLS encryption; HTTP/3 switches back to plaintext Telnet"
+      },
+      {
+        "id": "B",
+        "text": "HTTP/2 opens one TCP socket per image; HTTP/3 uses circuit-switched modems"
+      },
+      {
+        "id": "C",
+        "text": "HTTP/2 adds binary stream multiplexing; HTTP/3 runs over QUIC (UDP)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "HTTP/2 solves HTTP-level HOL blocking via multiplexed binary streams over one TCP connection, while HTTP/3 eliminates TCP-level HOL blocking using QUIC over UDP.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q17",
+    "question": "How does 'HTTPS' (HTTP over TLS, TCP port 443) secure web communication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uses CRC-32 checksums alone without cryptographic keys or authentication"
+      },
+      {
+        "id": "B",
+        "text": "Uses asymmetric handshake for key exchange and symmetric cipher for bulk data"
+      },
+      {
+        "id": "C",
+        "text": "Uses symmetric encryption for certificates and plaintext ASCII for passwords"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "TLS verifies server identity via X.509 certificates, negotiates session keys asymmetrically, and encrypts HTTP traffic symmetrically (e.g., AES-GCM).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q18",
+    "question": "What is the role of an HTTP 'Conditional GET' using `If-None-Match` (ETag) or `If-Modified-Since` headers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allows caches to verify freshness and receive `304 Not Modified` without body"
+      },
+      {
+        "id": "B",
+        "text": "Forces web servers to delete all cached CSS and image files immediately"
+      },
+      {
+        "id": "C",
+        "text": "Converts HTTP `POST` form submissions into anonymous FTP file uploads"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Conditional GET saves bandwidth and latency by letting the origin server confirm cached copies are still valid with an empty-body `304` response.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q19",
+    "question": "In Linux TCP/IP networking, which configuration file stores local static hostname-to-IP mappings checked before DNS queries?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`/etc/resolv.conf`"
+      },
+      {
+        "id": "B",
+        "text": "`/etc/passwd`"
+      },
+      {
+        "id": "C",
+        "text": "`/etc/hosts`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`/etc/hosts` provides local static name resolution, while `/etc/nsswitch.conf` controls lookup order (`files dns`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q20",
+    "question": "Which Linux file specifies the IP addresses of upstream recursive DNS nameservers (`nameserver 8.8.8.8`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`/etc/fstab`"
+      },
+      {
+        "id": "B",
+        "text": "`/etc/resolv.conf`"
+      },
+      {
+        "id": "C",
+        "text": "`/etc/hosts`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The glibc resolver library reads `/etc/resolv.conf` to determine which DNS servers and search domains to query.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q21",
+    "question": "Which modern Linux `iproute2` command replaces legacy `ifconfig` and `route` for viewing IP addresses and routing tables?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`ip addr` and `ip route`"
+      },
+      {
+        "id": "B",
+        "text": "`lsblk` and `fdisk`"
+      },
+      {
+        "id": "C",
+        "text": "`chmod` and `chown`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The `iproute2` suite (`ip a`, `ip r`, `ip link`, `ss`) is the standard Linux network administration toolset replacing deprecated `net-tools`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q22",
+    "question": "What is the 'Loopback Interface (`lo`)' (`127.0.0.1` / `::1`) in Linux TCP/IP Networking?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical fiber-optic uplink port connecting a LAN switch to an ISP router"
+      },
+      {
+        "id": "B",
+        "text": "Virtual kernel interface routing local traffic internally without NIC hardware"
+      },
+      {
+        "id": "C",
+        "text": "Broadcast MAC address used by DHCP clients to discover local lease servers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Loopback lets local services communicate over TCP/IP and allows administrators to test the local TCP/IP stack even with no physical network.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q23",
+    "question": "What does 'DHCP (Dynamic Host Configuration Protocol)' follow during its 4-message IP lease assignment (`DORA`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`Discover -> Offer -> Request -> Acknowledge` over UDP ports 67 and 68"
+      },
+      {
+        "id": "B",
+        "text": "`SYN -> SYN-ACK -> ACK -> FIN` over TCP ports 80 and 443"
+      },
+      {
+        "id": "C",
+        "text": "`Request -> Challenge -> Response -> Success` over ICMP type 8"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "DHCP automatically assigns IP address, subnet mask, default gateway, and DNS server settings to LAN hosts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q24",
+    "question": "How do 'NAT (Network Address Translation)' and 'PAT (Port Address Translation / IP Masquerading)' conserve public IPv4 addresses on a LAN?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compresses 32-bit IPv4 headers into 8-bit Ethernet VLAN priority tags"
+      },
+      {
+        "id": "B",
+        "text": "Assigns every internal LAN host a permanent global IPv6 unicast prefix"
+      },
+      {
+        "id": "C",
+        "text": "Maps many private RFC 1918 LAN IPs to one public IP using distinct ports"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "PAT translates both private source IP and source port on outbound packets, tracking flows in a translation table.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q25",
+    "question": "What is the purpose of 'VLANs (IEEE 802.1Q Virtual LANs)' in Enterprise LAN Administration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converts analog telephone voice signals into 64 kbps PCM channels"
+      },
+      {
+        "id": "B",
+        "text": "Logically segments a physical switch into isolated broadcast domains"
+      },
+      {
+        "id": "C",
+        "text": "Encrypts wireless Wi-Fi frames using WPA3-Enterprise RADIUS keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "IEEE 802.1Q inserts a 4-byte VLAN tag into Ethernet frames, isolating departments for security and reducing broadcast traffic.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q26",
+    "question": "How do 'Forwarding' and 'Masquerading/NAT' work in Linux Kernel IP Routing (`/proc/sys/net/ipv4/ip_forward`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enabling `ip_forward=1` converts Ethernet frames into Token Ring tokens"
+      },
+      {
+        "id": "B",
+        "text": "Enabling `ip_forward=1` allows a Linux host to route packets between interfaces"
+      },
+      {
+        "id": "C",
+        "text": "Enabling `ip_forward=1` disables all incoming SSH and HTTP firewall ports"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By default Linux drops packets not destined for itself; setting `net.ipv4.ip_forward=1` turns a multi-homed Linux machine into a router.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q27",
+    "question": "Which Linux firewall subsystem (`iptables` / `nftables`) filters packets based on connection state (`NEW`, `ESTABLISHED`, `RELATED`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apache Reverse Proxy Caching"
+      },
+      {
+        "id": "B",
+        "text": "Netfilter Stateful Packet Inspection"
+      },
+      {
+        "id": "C",
+        "text": "Postfix SMTP Mail Relaying"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Netfilter tracks active TCP/UDP flows in `conntrack` so return packets for established outbound connections are permitted cleanly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q28",
+    "question": "What are the core architectural components of 'SNMP (Simple Network Management Protocol)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNS Root Servers, TLD Registrars, and Recursive Stub Resolvers"
+      },
+      {
+        "id": "B",
+        "text": "SNMP Manager (NMS), SNMP Agents on managed devices, and MIB database"
+      },
+      {
+        "id": "C",
+        "text": "DHCP Relay Agents, ARP Broadcast Caches, and ICMP Echo Daemons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "SNMP Managers poll Agents (UDP port 161) to read/write OIDs defined in the Management Information Base (MIB), while Agents send asynchronous Traps (UDP port 162).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q29",
+    "question": "In SNMP Network Management, what is an 'OID (Object Identifier)' inside a 'MIB (Management Information Base)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hierarchical tree address uniquely identifying a managed variable on a device"
+      },
+      {
+        "id": "B",
+        "text": "Physical MAC address burned into an Ethernet network interface card ROM"
+      },
+      {
+        "id": "C",
+        "text": "Random session cookie generated by an HTTP web server upon user login"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A MIB organizes device metrics (interface counters, CPU load, uptime) in an ISO/ITU hierarchical OID tree.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q30",
+    "question": "How do 'SNMP Polling (`GET` / `GETNEXT`)' and 'SNMP Traps' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polling encrypts syslog files; Traps assign dynamic DHCP subnet masks"
+      },
+      {
+        "id": "B",
+        "text": "Polling is Agent-initiated on TCP 22; Traps are Manager-initiated on TCP 80"
+      },
+      {
+        "id": "C",
+        "text": "Polling is Manager-initiated on UDP 161; Traps are Agent-initiated alerts on UDP 162"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Traps allow routers and switches to notify the NMS immediately on critical events (such as a link going down) without waiting for the next poll cycle.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q31",
+    "question": "Which enhancement did 'SNMPv3' introduce over 'SNMPv1' and 'SNMPv2c'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Support for 128-bit IPv6 addresses using plaintext community strings"
+      },
+      {
+        "id": "B",
+        "text": "Cryptographic authentication, message integrity, and encryption (USM/VACM)"
+      },
+      {
+        "id": "C",
+        "text": "Replacement of UDP transport with unencrypted Telnet terminal sessions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "SNMPv1/v2c relied on plaintext community strings (`public`/`private`), whereas SNMPv3 added user-based authentication and privacy encryption.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q32",
+    "question": "What are the five functional areas of 'Network Management' defined by the ISO 'FCAPS' model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Framing, Coding, Attenuation, Propagation, and Synchronization"
+      },
+      {
+        "id": "B",
+        "text": "Fault, Configuration, Accounting, Performance, and Security Management"
+      },
+      {
+        "id": "C",
+        "text": "Firewall, Caching, Addressing, Packet-Switching, and Subnetting"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "FCAPS is the standard framework for enterprise network operations and NMS platforms.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q33",
+    "question": "How do `ping` and `traceroute` (`tracert`) use ICMP/IP mechanisms for Network Debugging?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`ping` restarts network daemons; `traceroute` edits `/etc/resolv.conf` files"
+      },
+      {
+        "id": "B",
+        "text": "`ping` captures raw Ethernet frames; `traceroute` queries SQL database tables"
+      },
+      {
+        "id": "C",
+        "text": "`ping` sends ICMP Echo Requests; `traceroute` increments IP TTL to map hops"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`traceroute` sends probes with `TTL = 1, 2, 3...`, causing each intermediate router to return ICMP `Time Exceeded` and reveal the path.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q34",
+    "question": "Which modern Linux command replaces deprecated `netstat` to inspect active TCP/UDP sockets, listening ports, and owning processes (`ss -tulnp`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`ss` (Socket Statistics)"
+      },
+      {
+        "id": "B",
+        "text": "`arp` (Address Resolution Protocol)"
+      },
+      {
+        "id": "C",
+        "text": "`dig` (Domain Information Groper)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`ss` reads socket state directly from kernel netlink structures, making it much faster than parsing `/proc/net` via `netstat`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q35",
+    "question": "Which tools perform 'Packet Capture and Protocol Analysis' at the network interface level (`libpcap`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`grep` and `sed`"
+      },
+      {
+        "id": "B",
+        "text": "`cron` and `systemd`"
+      },
+      {
+        "id": "C",
+        "text": "`tcpdump` (CLI) and `Wireshark` (GUI)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`tcpdump` and `Wireshark` put NICs into promiscuous mode to capture and decode Ethernet, IP, TCP, UDP, DNS, and HTTP headers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q36",
+    "question": "Which command-line tools are specifically used for debugging 'DNS Resolution' issues (`A`, `MX`, `NS`, `CNAME` records)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`ping` and `arp`"
+      },
+      {
+        "id": "B",
+        "text": "`iptables` and `ufw`"
+      },
+      {
+        "id": "C",
+        "text": "`dig` and `nslookup` (plus `host`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`dig` displays full DNS query/answer sections, TTLs, and authoritative server responses for troubleshooting domain records.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q37",
+    "question": "If a Linux host can `ping 8.8.8.8` successfully but fails to `ping google.com`, where does the fault lie?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical Ethernet NIC cable link or Layer-2 switch port connectivity"
+      },
+      {
+        "id": "B",
+        "text": "Default gateway IP routing table entry for outbound internet traffic"
+      },
+      {
+        "id": "C",
+        "text": "DNS name resolution configuration (e.g., `/etc/resolv.conf` or UDP/TCP 53)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Reaching an external IP confirms Layer 1–3 routing works, isolating the failure specifically to DNS resolution.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q38",
+    "question": "What does the `ip neigh` (or `arp -n`) command display during LAN troubleshooting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Active TLS cipher suites negotiated by remote HTTPS web servers"
+      },
+      {
+        "id": "B",
+        "text": "Disk partition mount points and free inode counts on local drives"
+      },
+      {
+        "id": "C",
+        "text": "IP-to-MAC address mappings cached for devices on the local subnet"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Inspecting the ARP/neighbor cache reveals whether a local host can resolve the Layer-2 MAC address of its default gateway or LAN peers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q39",
+    "question": "What is the role of 'Syslog' (UDP/TCP port 514) in Enterprise Network Administration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Balances HTTP/2 web traffic across multiple backend application containers"
+      },
+      {
+        "id": "B",
+        "text": "Centralizes timestamped event and error logs from routers, switches, and servers"
+      },
+      {
+        "id": "C",
+        "text": "Assigns dynamic IPv6 prefixes to wireless clients via Neighbor Discovery"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Centralized syslog servers collect severity-ranked logs (`0 Emergency` to `7 Debug`) for auditing and incident debugging.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C02_Q40",
+    "question": "What does 'NTP (Network Time Protocol, UDP port 123)' synchronize across managed network devices and servers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "System clocks via hierarchical Stratum time servers for accurate log correlation"
+      },
+      {
+        "id": "B",
+        "text": "Routing tables across autonomous systems using path-vector BGP updates"
+      },
+      {
+        "id": "C",
+        "text": "User home directories across Linux workstations using NFS file mounts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Accurate NTP clock synchronization is essential for correlating syslog timestamps, TLS certificate validity, and Kerberos authentication.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

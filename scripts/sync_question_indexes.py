@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Rebuild practice subject indexes from questions/<subject>/<chapter>/*.json."""
+"""Rebuild subject indexes from questions/<subject>/<chapter>/*.json.
+
+Subjects may optionally group chapter folders inside module folders:
+questions/<subject>/<module>/<chapter>/<topic>.json.
+"""
 
 import json
 import os
@@ -179,8 +183,18 @@ def build_indexes():
             ),
             default=0,
         ) + 1
+        chapter_dirs = []
+        for path in sorted(
+            (item for item in subject_dir.iterdir() if item.is_dir()),
+            key=lambda item: item.name.casefold(),
+        ):
+            nested_dirs = [
+                item for item in path.iterdir() if item.is_dir()
+            ]
+            chapter_dirs.extend(nested_dirs or [path])
+
         for chapter_dir in sorted(
-            (path for path in subject_dir.iterdir() if path.is_dir()),
+            chapter_dirs,
             key=lambda path: (
                 (subject_id, path.name) not in chapter_order,
                 chapter_order.get((subject_id, path.name), 0),

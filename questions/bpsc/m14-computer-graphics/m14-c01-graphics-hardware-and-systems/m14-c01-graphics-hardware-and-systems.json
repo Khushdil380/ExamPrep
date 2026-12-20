@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "M14_C01_Q01",
+    "question": "Who is widely regarded as the 'Father of Computer Graphics' for developing Sketchpad in 1963?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ivan Sutherland"
+      },
+      {
+        "id": "B",
+        "text": "Alan Turing"
+      },
+      {
+        "id": "C",
+        "text": "John von Neumann"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Ivan Sutherland created Sketchpad at MIT in 1963, pioneering interactive computer graphics and object-oriented graphical constraints.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q02",
+    "question": "How do 'Interactive Computer Graphics' and 'Non-Interactive (Passive) Computer Graphics' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interactive works only on monochrome screens; Non-interactive requires 3D VR headsets"
+      },
+      {
+        "id": "B",
+        "text": "Interactive runs without a CPU; Non-interactive requires constant mouse clicks"
+      },
+      {
+        "id": "C",
+        "text": "Interactive allows user control of visuals; Non-interactive displays static pre-computed visuals"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Interactive graphics (CAD, video games, GUIs) allow real-time two-way user control, whereas passive graphics (TV broadcast titles, pre-rendered charts) forbid user interaction.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q03",
+    "question": "What is a 'Pixel (Picture Element)' in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Smallest addressable point of color or intensity on a digital display screen"
+      },
+      {
+        "id": "B",
+        "text": "A physical copper cable connecting the graphics card to a laser printer"
+      },
+      {
+        "id": "C",
+        "text": "A 64-bit floating-point register inside the central processing unit"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A pixel is the fundamental discrete unit of a raster image or display grid.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q04",
+    "question": "What does 'Display Resolution' (e.g., `1920 x 1080`) represent in a graphics system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical weight of the display monitor measured in grams"
+      },
+      {
+        "id": "B",
+        "text": "Total number of horizontal and vertical pixels displayed on the screen"
+      },
+      {
+        "id": "C",
+        "text": "Maximum clock speed of the motherboard system memory bus"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Resolution specifies pixel dimensions (`columns x rows`); higher resolution yields sharper detail.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q05",
+    "question": "What is 'Aspect Ratio' of a display monitor or image frame?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ratio of horizontal width to vertical height (e.g., `16:9` or `4:3`)"
+      },
+      {
+        "id": "B",
+        "text": "Ratio of red pixels to blue pixels in a grayscale image"
+      },
+      {
+        "id": "C",
+        "text": "Ratio of CPU clock frequency to GPU memory bandwidth"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Aspect ratio expresses proportional width-to-height geometry (`Width : Height`); preserving it prevents image stretching.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q06",
+    "question": "What is 'Color Depth (Bit Depth)' in a digital graphics system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Number of bits per pixel (`bpp`) stored in frame buffer for color"
+      },
+      {
+        "id": "B",
+        "text": "Distance in meters between the viewer and the display screen"
+      },
+      {
+        "id": "C",
+        "text": "Physical thickness of the glass screen on a CRT monitor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An `n`-bit color depth supports `2^n` distinct colors per pixel (e.g., 8-bit = 256 colors; 24-bit True Color = 16.77 million colors).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q07",
+    "question": "How much memory is required for a 'Frame Buffer' of resolution `1024 x 768` pixels with `24-bit` (3 bytes) True Color per pixel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,024 bytes (1 KB)"
+      },
+      {
+        "id": "B",
+        "text": "2,359,296 bytes (2.25 MB)"
+      },
+      {
+        "id": "C",
+        "text": "786,432 bytes (768 KB)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`1024 * 768 = 786,432` pixels; multiplying by `3 bytes` (24 bits) per pixel gives `2,359,296 bytes = 2.25 MB`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q08",
+    "question": "How do 'Bitmap Graphics (Raster Images)' and 'Vector Graphics' differ fundamentally?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bitmap is used only for 3D CAD engineering; Vector is used only for camera photos"
+      },
+      {
+        "id": "B",
+        "text": "Bitmap stores a pixel grid (blurs on zoom); Vector stores math primitives (scales cleanly)"
+      },
+      {
+        "id": "C",
+        "text": "Bitmap uses mathematical equations; Vector uses fixed pixel grids that blur on zoom"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Raster formats (JPEG, PNG, BMP) are resolution-dependent pixel grids, whereas Vector formats (SVG, PDF paths, CAD) are resolution-independent geometric primitives.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q09",
+    "question": "What are the 'Basic Output Primitives' in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Points, Lines, Circles/Conics, Polygons, Spline Curves, and Character Text"
+      },
+      {
+        "id": "B",
+        "text": "Registers, Address Buses, Semaphores, Sockets, and Compilers"
+      },
+      {
+        "id": "C",
+        "text": "Keyboards, Mice, Document Scanners, Trackballs, and Joysticks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Output primitives are the fundamental geometric building blocks used by graphics APIs (like OpenGL) to construct complex scenes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q10",
+    "question": "What is 'Persistence' in a phosphor-coated CRT display screen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Speed at which a mouse cursor moves across the desktop screen"
+      },
+      {
+        "id": "B",
+        "text": "Duration for which phosphor emits light after the electron beam leaves"
+      },
+      {
+        "id": "C",
+        "text": "Maximum number of colors a graphics card can store in video ROM"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Low-persistence phosphors require higher refresh rates to avoid flicker (good for animation), while high-persistence phosphors retain images longer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q11",
+    "question": "What is 'Refresh Rate' in a video display system, and what happens if it falls below ~24–30 Hz?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen redraws per second (Hz); low rate causes visible screen flicker"
+      },
+      {
+        "id": "B",
+        "text": "Bytes sent over Ethernet per second; low rate causes packet collisions"
+      },
+      {
+        "id": "C",
+        "text": "SQL queries executed per second; low rate causes database deadlocks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Standard displays refresh at 60 Hz or higher so the human eye perceives a steady, flicker-free image.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q12",
+    "question": "How do 'RGB' and 'CMYK' color models differ in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RGB uses Cyan, Magenta, Yellow; CMYK uses Red, Green, and Blue"
+      },
+      {
+        "id": "B",
+        "text": "RGB is additive light model for displays; CMYK is subtractive ink model for printers"
+      },
+      {
+        "id": "C",
+        "text": "RGB is used for inkjet color printers; CMYK is used for LED computer monitors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Displays emit Red, Green, and Blue light (combining to White), while printers layer Cyan, Magenta, Yellow, and Key/Black ink (absorbing light).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q13",
+    "question": "What are 'Aliasing (Jaggies)' and 'Anti-Aliasing' in Raster Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aliasing gives two variables one address; Anti-Aliasing deletes duplicate rows"
+      },
+      {
+        "id": "B",
+        "text": "Aliasing is stair-step jagged edges on pixel grids; Anti-Aliasing smooths them"
+      },
+      {
+        "id": "C",
+        "text": "Aliasing is a keyboard shortcut; Anti-Aliasing powers off the display monitor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Rasterizing continuous lines onto discrete pixels causes staircase 'jaggies', mitigated by anti-aliasing techniques like supersampling and area sampling.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q14",
+    "question": "Which of the following are major real-world 'Applications of Computer Graphics'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Computer-Aided Design (CAD/CAM) and Scientific/Medical Visualization"
+      },
+      {
+        "id": "B",
+        "text": "Graphical User Interfaces (GUIs), Flight Simulators, and Computer Art/Animation"
+      },
+      {
+        "id": "C",
+        "text": "Presentation Graphics (Charts/Graphs) and Image Processing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three pairs represent core domain applications of Computer Graphics across engineering, education, entertainment, and business.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q15",
+    "question": "How do 'Computer Graphics' and 'Image Processing' differ in their input-to-output pipeline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Computer Graphics generates images from models; Image Processing modifies existing images"
+      },
+      {
+        "id": "B",
+        "text": "Both terms refer to writing SQL queries for relational database tables"
+      },
+      {
+        "id": "C",
+        "text": "Computer Graphics works only on printed paper; Image Processing works only on audio"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Graphics goes from abstract model -> image, whereas Image Processing goes from existing image -> enhanced image or extracted features.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q16",
+    "question": "How do 'DPI (Dots Per Inch)' and 'PPI (Pixels Per Inch)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DPI measures physical ink dot density of printers; PPI measures screen pixel density"
+      },
+      {
+        "id": "B",
+        "text": "DPI measures CPU clock frequency; PPI measures hard disk rotational speed"
+      },
+      {
+        "id": "C",
+        "text": "DPI measures network bandwidth; PPI measures system RAM access latency"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Higher PPI yields crisper screens (e.g., Retina displays), while higher DPI yields finer print detail.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q17",
+    "question": "What are the core internal components of a 'Cathode Ray Tube (CRT)' display device?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Electron Gun, Focusing System, Deflection Plates/Coils, and Phosphor Screen"
+      },
+      {
+        "id": "B",
+        "text": "Liquid Crystal Layer, LED Backlight, Polarizing Filters, and TFT Array"
+      },
+      {
+        "id": "C",
+        "text": "Laser Diode, Photosensitive Drum, Toner Cartridge, and Fuser Rollers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A CRT fires a focused, magnetically/electrostatically deflected electron beam onto a phosphor screen to emit visible light.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q18",
+    "question": "How do 'Raster Scan Displays' and 'Random Scan (Vector) Displays' differ in how they draw images?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Raster draws only geometric vectors without pixels; Random sweeps all horizontal lines"
+      },
+      {
+        "id": "B",
+        "text": "Raster sweeps beam across every horizontal line; Random directs beam along picture lines"
+      },
+      {
+        "id": "C",
+        "text": "Raster cannot display shaded colors; Random displays photorealistic movies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Raster displays refresh the entire pixel matrix line-by-line (ideal for realistic shaded scenes), whereas Random Scan (Vector) displays trace line primitives directly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q19",
+    "question": "In a 'Raster Scan Display Architecture', what is the 'Frame Buffer (Refresh Buffer)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Read-only memory chip storing ASCII keyboard scan code lookup tables"
+      },
+      {
+        "id": "B",
+        "text": "Dedicated video memory storing color/intensity values for every screen pixel"
+      },
+      {
+        "id": "C",
+        "text": "Mechanical cooling fan attached to the back of the display monitor stand"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Video Controller reads pixel values continuously from the Frame Buffer to modulate electron beam intensity during each refresh scan.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q20",
+    "question": "In a 'Random Scan (Vector) Display Architecture', where is the picture definition stored?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As line-drawing commands inside a 'Display File (Refresh Display List)'"
+      },
+      {
+        "id": "B",
+        "text": "Inside an external removable USB flash storage drive"
+      },
+      {
+        "id": "C",
+        "text": "As an uncompressed 2D grid of RGB pixel values in a Frame Buffer"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Random scan systems store geometric vector commands (`MoveTo`, `LineTo`) in a Display List executed repeatedly by the Display Processor.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q21",
+    "question": "Why do 'Random Scan Displays' produce smoother diagonal lines than 'Raster Scan Displays'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Random scan uses ten times more discrete pixels per square millimeter"
+      },
+      {
+        "id": "B",
+        "text": "Random scan uses microscopic inkjet nozzles instead of electron beams"
+      },
+      {
+        "id": "C",
+        "text": "Random scan deflects the beam smoothly along the line without pixel grid steps"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Because vector displays draw continuous strokes between endpoints, they suffer zero stair-step aliasing, though they cannot easily render filled/shaded areas.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q22",
+    "question": "What do 'Horizontal Retrace' and 'Vertical Retrace' mean in a Raster Scan CRT display?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Horizontal powers off the computer; Vertical formats the internal hard disk"
+      },
+      {
+        "id": "B",
+        "text": "Horizontal returns beam to left of next line; Vertical returns beam to top-left"
+      },
+      {
+        "id": "C",
+        "text": "Horizontal prints a paper page; Vertical scans an optical barcode label"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "During both retrace intervals, the electron beam is blanked (turned off) so diagonal return paths do not leave visible streaks on screen.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q23",
+    "question": "How does 'Interlaced Scanning' reduce screen flicker in Raster Scan displays without doubling bandwidth?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Draws only the center 100 pixels of the screen and leaves borders black"
+      },
+      {
+        "id": "B",
+        "text": "Draws every pixel twice simultaneously using dual electron guns"
+      },
+      {
+        "id": "C",
+        "text": "Draws each frame in two passes: all odd scan lines first, then even lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Interlacing halves the time needed to sweep from top to bottom (e.g., 60 half-fields/sec for 30 full frames/sec), reducing perceived flicker.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q24",
+    "question": "What are the two classic methods for producing color in CRT displays?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Beam-Penetration Method (Random Scan) and Shadow-Mask Method (Raster Scan)"
+      },
+      {
+        "id": "B",
+        "text": "Ray-Tracing Method and Texture-Mapping Method"
+      },
+      {
+        "id": "C",
+        "text": "Huffman Coding Method and LZW Compression Method"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Beam-penetration uses red/green phosphor layers (4 colors, random scan), whereas Shadow-Mask uses three R/G/B electron guns and triad phosphor dots (millions of colors, raster scan).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q25",
+    "question": "How does a 'Shadow-Mask CRT' ensure the Red, Green, and Blue electron beams strike only their matching phosphor dots?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perforated metal mask aligns each RGB electron gun with its matching phosphor dot"
+      },
+      {
+        "id": "B",
+        "text": "Uses three separate CRT monitors stacked side by side on the desk"
+      },
+      {
+        "id": "C",
+        "text": "Rotates a physical mechanical color wheel in front of the user's eyes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The shadow mask's tiny holes geometrically block each gun from hitting neighboring color dots in the RGB triad.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q26",
+    "question": "What is a 'Color Look-Up Table (CLUT / Video Palette)' in a raster graphics controller?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fast hardware table mapping small pixel indices (e.g., 8-bit) to full 24-bit RGB colors"
+      },
+      {
+        "id": "B",
+        "text": "Relational SQL database table storing user login session timestamps"
+      },
+      {
+        "id": "C",
+        "text": "Network routing table mapping IPv4 subnets to Ethernet switch ports"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Indexed color mode stores an 8-bit index per pixel in the frame buffer and looks up the full 24-bit RGB triplet in the 256-entry CLUT.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q27",
+    "question": "What is the role of the 'Display Controller (Video Controller)' in a raster graphics architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compiles C++ OpenGL shaders into executable x86 machine code"
+      },
+      {
+        "id": "B",
+        "text": "Manages operating system virtual memory page faults and disk swaps"
+      },
+      {
+        "id": "C",
+        "text": "Reads pixel addresses from Frame Buffer in sync with raster scan and drives video output"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Dedicated video controllers (and modern GPUs) offload continuous frame-buffer scanning and primitive rasterization from the main CPU.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q28",
+    "question": "How do 'Emissive Displays' and 'Non-Emissive Displays' differ among Flat-Panel Display technologies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Emissive converts electricity directly to light (Plasma/OLED); Non-emissive modulates backlight (LCD)"
+      },
+      {
+        "id": "B",
+        "text": "Emissive requires external sunlight only; Non-emissive uses cathode electron guns"
+      },
+      {
+        "id": "C",
+        "text": "Both terms refer exclusively to mechanical dot-matrix impact printers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Plasma and OLED pixels emit their own light, whereas Liquid Crystal Displays (LCDs) block or pass light from a backlight using polarized liquid crystals.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q29",
+    "question": "How does an 'LCD (Liquid Crystal Display)' control light transmission at each pixel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ionizes neon-xenon gas pockets to emit ultraviolet light onto phosphors"
+      },
+      {
+        "id": "B",
+        "text": "Fires high-voltage electron beams onto red, green, and blue phosphor dots"
+      },
+      {
+        "id": "C",
+        "text": "Applies voltage across liquid crystals between polarizers to twist light polarization"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Active-matrix TFT-LCDs place a thin-film transistor and capacitor at every pixel to control liquid crystal twist accurately.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q30",
+    "question": "What is a 'DVST (Direct-View Storage Tube)' display device?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wireless Bluetooth stylus pen used on pressure-sensitive drawing tablets"
+      },
+      {
+        "id": "B",
+        "text": "CRT storing the picture as positive charge on a mesh behind screen, avoiding refresh flicker"
+      },
+      {
+        "id": "C",
+        "text": "Solid-state NVMe flash drive used for storing uncompressed 4K video files"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "DVSTs display complex vector graphics without flicker or refresh memory, though selective erasure of parts of an image requires redrawing the whole screen.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q31",
+    "question": "What is a 'Graphics Tablet (Digitizer)' used for as a graphics input device?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prints large architectural engineering blueprints onto A0 paper rolls"
+      },
+      {
+        "id": "B",
+        "text": "Converts digital audio waveforms into analog stereo speaker signals"
+      },
+      {
+        "id": "C",
+        "text": "Captures precise 2D coordinates and stylus pressure/tilt for CAD and digital art"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Digitizers sense electromagnetic or capacitive stylus positions across a flat surface with high spatial resolution.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q32",
+    "question": "How does a 'Light Pen' detect screen positions when pointed at a CRT monitor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Photocell in pen tip detects light burst the instant the CRT beam hits that spot"
+      },
+      {
+        "id": "B",
+        "text": "Uses GPS satellites to triangulate desk coordinates in three dimensions"
+      },
+      {
+        "id": "C",
+        "text": "Projects a red laser beam onto a barcode sticker attached to the keyboard"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When the light pen sees the phosphor flash, it interrupts the display controller, which reads the current `(x, y)` beam deflection coordinates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q33",
+    "question": "Which graphics input device provides 6 Degrees of Freedom (3D translation + 3D rotation) for manipulating 3D CAD models?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spaceball / 3D Mouse (or Data Glove in VR)"
+      },
+      {
+        "id": "B",
+        "text": "Standard 104-key Membrane Keyboard"
+      },
+      {
+        "id": "C",
+        "text": "Flatbed Optical Document Scanner"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Spaceballs and VR Data Gloves measure 3D translations (`X, Y, Z`) and rotations (`pitch, yaw, roll`) simultaneously.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q34",
+    "question": "What are the six 'Logical Input Device Classifications' defined in graphics standards like GKS and PHIGS?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Keyboard, Mouse, Monitor, Printer, Scanner, and Speaker"
+      },
+      {
+        "id": "B",
+        "text": "Point, Line, Circle, Polygon, Curve, and Text"
+      },
+      {
+        "id": "C",
+        "text": "Locator, Stroke, String, Valuator, Choice, and Pick"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Graphics standards classify logical inputs by data returned: Locator (position), Stroke (sequence of positions), String (text), Valuator (scalar number), Choice (menu selection), Pick (object ID).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q35",
+    "question": "How does a 'Plotter' differ from a standard 'Raster Printer' as a hard-copy graphics output device?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plotter displays 3D holograms in mid-air without paper; Raster printer uses pens"
+      },
+      {
+        "id": "B",
+        "text": "Plotter draws continuous vector lines with moving pens; Raster printer prints dot matrices"
+      },
+      {
+        "id": "C",
+        "text": "Plotter is an input device scanning negatives; Raster printer is a display monitor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Drum and flatbed pen plotters execute vector movement commands directly, producing crisp large-scale architectural and engineering schematics.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q36",
+    "question": "What is a 'GPU (Graphics Processing Unit)' and why is it vastly faster than a CPU for rendering 3D graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Magnetic tape storage drive used for nightly incremental database backups"
+      },
+      {
+        "id": "B",
+        "text": "Massively parallel processor with thousands of cores optimized for shading and matrix math"
+      },
+      {
+        "id": "C",
+        "text": "Mechanical cooling pump circulating liquid nitrogen over motherboard RAM chips"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "GPUs execute SIMD/SIMT parallel pipelines across millions of vertices and pixels simultaneously, far outperforming general-purpose CPUs on graphics workloads.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q37",
+    "question": "What is 'Double Buffering' in interactive graphics and animation hardware?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Connecting two identical USB keyboards to one desktop computer simultaneously"
+      },
+      {
+        "id": "B",
+        "text": "Using Front and Back frame buffers swapped on VSYNC to prevent screen tearing/flicker"
+      },
+      {
+        "id": "C",
+        "text": "Printing every document twice on both sides of the paper automatically"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Double buffering prevents viewers from seeing partially drawn frames during rendering by swapping completed back buffers during vertical retrace.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q38",
+    "question": "How do 'Capacitive Touchscreens' and 'Resistive Touchscreens' differ in operation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both technologies use miniature CRT electron guns behind the display glass"
+      },
+      {
+        "id": "B",
+        "text": "Capacitive senses electrical charge/capacitance (multi-touch); Resistive senses mechanical pressure"
+      },
+      {
+        "id": "C",
+        "text": "Capacitive requires a wooden hammer to press; Resistive works only with voice commands"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Modern smartphones use projected capacitive touchscreens for high clarity and multi-touch gestures, while resistive screens work with any stylus or gloved finger.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q39",
+    "question": "What is a 'Head-Mounted Display (HMD)' used for in graphics systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prints high-speed railway reservation tickets at station counters"
+      },
+      {
+        "id": "B",
+        "text": "Provides stereoscopic 3D visuals and head-tracking immersion in VR/AR systems"
+      },
+      {
+        "id": "C",
+        "text": "Scans optical barcodes on retail grocery store checkout packages"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "HMDs render separate slightly offset left/right eye views (stereopsis) updated in real time via inertial/optical head tracking.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C01_Q40",
+    "question": "Which statement accurately compares 'Raster Scan' and 'Random Scan' displays regarding cost, realism, and memory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both display architectures use identical deflection circuits and identical frame buffers"
+      },
+      {
+        "id": "B",
+        "text": "Raster is lower cost, renders shaded scenes via Frame Buffer; Random is costlier, draws wireframes via Display List"
+      },
+      {
+        "id": "C",
+        "text": "Raster requires zero memory and draws only wireframes; Random renders realistic photographs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Raster displays dominate modern computing due to low memory cost and full-color shaded realism, whereas random scan was historically used in early CAD/radar terminals.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

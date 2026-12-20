@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "M14_C02_Q01",
+    "question": "What is 'Scan Conversion (Rasterization)' in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting printed paper photographs into ASCII text files using an optical scanner"
+      },
+      {
+        "id": "B",
+        "text": "Converting continuous geometric primitives into discrete pixel coordinates in the frame buffer"
+      },
+      {
+        "id": "C",
+        "text": "Compressing 3D CAD models into ZIP archives for network transmission"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Scan conversion determines which discrete integer pixels best approximate a continuous line, circle, or polygon on a raster grid.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q02",
+    "question": "How do the 'DDA (Digital Differential Analyzer)' and 'Bresenham's Line Drawing Algorithm' differ in arithmetic operations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DDA uses only integer bit shifts; Bresenham uses trigonometric sine and cosine tables"
+      },
+      {
+        "id": "B",
+        "text": "DDA uses floating-point addition and rounding; Bresenham uses only fast integer addition, subtraction, and bit shifts"
+      },
+      {
+        "id": "C",
+        "text": "Both algorithms require floating-point square roots at every pixel step"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Bresenham's line algorithm avoids costly floating-point arithmetic and `round()` calls by maintaining an integer decision parameter.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q03",
+    "question": "In 'DDA Line Drawing Algorithm', when the slope magnitude `|m| <= 1` (gentle slope, `|dx| >= |dy|`), how are `x` and `y` incremented at each step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both `x` and `y` are incremented by `m^2` simultaneously"
+      },
+      {
+        "id": "B",
+        "text": "`x` is incremented by `1`, and `y` is incremented by `m` (`dy / dx`)"
+      },
+      {
+        "id": "C",
+        "text": "`y` is incremented by `1`, and `x` is incremented by `1 / m`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When `|m| <= 1`, sampling along the unit `x` interval (`dx = 1, dy = m`) prevents gaps in the rasterized line; when `|m| > 1`, `dy = 1` and `dx = 1/m`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q04",
+    "question": "In 'Bresenham's Line Algorithm' for `0 < m < 1`, what is the initial decision parameter `p0`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "p0 = 2*dy - dx"
+      },
+      {
+        "id": "B",
+        "text": "p0 = dy + dx"
+      },
+      {
+        "id": "C",
+        "text": "p0 = dx - 2*dy"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Bresenham starts with `p0 = 2*dy - dx`; if `p_k < 0`, next pixel is `(x_k+1, y_k)` with `p_{k+1} = p_k + 2*dy`, else `(x_k+1, y_k+1)` with `p_{k+1} = p_k + 2*dy - 2*dx`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q05",
+    "question": "How many symmetric octants are exploited by 'Midpoint / Bresenham's Circle Drawing Algorithm' to plot a full circle from one octant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2-way symmetry (computing the upper semicircle yields the lower semicircle)"
+      },
+      {
+        "id": "B",
+        "text": "8-way symmetry (computing one 45-degree octant yields all 8 symmetric points)"
+      },
+      {
+        "id": "C",
+        "text": "4-way symmetry (computing one 90-degree quadrant yields all 4 symmetric points)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For a circle centered at `(0,0)`, computing `(x, y)` in one octant immediately gives `(±x, ±y)` and `(±y, ±x)`—all 8 points.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q06",
+    "question": "In the 'Midpoint Circle Algorithm' for radius `R` (centered at origin, starting at `(0, R)`), what is the initial decision parameter `p0`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "p0 = R^2 - 1"
+      },
+      {
+        "id": "B",
+        "text": "p0 = 1 - R (derived from 5/4 - R rounded to integer)"
+      },
+      {
+        "id": "C",
+        "text": "p0 = 2*R + 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Evaluating `f_circle(1, R - 1/2) = 1 + (R - 1/2)^2 - R^2 = 5/4 - R`, which simplifies to integer `p0 = 1 - R`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q07",
+    "question": "Why does the 'Midpoint Ellipse Drawing Algorithm' exploit only '4-way symmetry' (quadrants) instead of 8-way symmetry, and why is a quadrant split into Region 1 and Region 2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An ellipse has 8 equal axes; the quadrant splits where `x = 0`"
+      },
+      {
+        "id": "B",
+        "text": "An ellipse cannot be drawn on raster displays without floating-point division"
+      },
+      {
+        "id": "C",
+        "text": "An ellipse is symmetric across x and y axes (4 quadrants) but not `y = x`; the quadrant splits where slope `dy/dx = -1`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Region 1 (`|slope| < 1`), unit steps are taken in `x`; once `2*r_y^2*x >= 2*r_x^2*y` (`|slope| >= 1`), Region 2 steps in `y`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q08",
+    "question": "Which methods are used to render 'Thick Primitives' (lines/curves wider than 1 pixel) in raster graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Huffman Encoding, Run-Length Decoding, and LZW Dictionary Compression"
+      },
+      {
+        "id": "B",
+        "text": "Depth Buffer Z-Sorting, Gouraud Shading, and Phong Specular Reflection"
+      },
+      {
+        "id": "C",
+        "text": "Column/Row Pixel Replication, Moving Pen/Brush Mask, and Filled Boundary Polygons"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Thick lines are drawn by replicating pixels vertically (for `|m|<=1`) or horizontally (for `|m|>1`), stamping a circular/square brush mask, or filling a bounding rectangle.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q09",
+    "question": "What are the three standard 'Line Cap' styles used at endpoints of thick lines in graphics libraries?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Miter Join, Bevel Join, and Dashed Join"
+      },
+      {
+        "id": "B",
+        "text": "Butt Cap, Round Cap, and Projecting Square Cap"
+      },
+      {
+        "id": "C",
+        "text": "Orthographic Cap, Perspective Cap, and Isometric Cap"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Butt cap stops flush at the endpoint, Round cap adds a semicircle of diameter `w`, and Projecting Square cap extends by `w/2` past the endpoint.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q10",
+    "question": "How do 'Convex Polygons' and 'Concave Polygons' differ geometrically in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In a convex polygon, all interior angles are <= 180° and any line segment between two interior points lies entirely inside"
+      },
+      {
+        "id": "B",
+        "text": "In a convex polygon, at least one interior angle exceeds 180°"
+      },
+      {
+        "id": "C",
+        "text": "Convex polygons have curved edges, whereas concave polygons have straight edges"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Graphics hardware renders convex polygons much faster; concave polygons are often split into convex triangles/trapezoids first.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q11",
+    "question": "What are the two standard rules used to determine whether a point lies 'Inside' or 'Outside' a self-intersecting polygon?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cramer's Rule and Simpson's 1/3 Rule"
+      },
+      {
+        "id": "B",
+        "text": "Odd-Even (Parity) Rule and Non-Zero Winding Number Rule"
+      },
+      {
+        "id": "C",
+        "text": "Right-Hand Rule and Fleming's Left-Hand Rule"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Odd-Even counts ray crossings (odd = inside); Non-Zero Winding Number sums edge direction crossings (+1/-1; non-zero = inside).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q12",
+    "question": "How do 'Boundary-Fill' and 'Flood-Fill' seed-based region filling algorithms differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boundary-Fill stops at a specified border color; Flood-Fill replaces a contiguous interior area sharing an old target color"
+      },
+      {
+        "id": "B",
+        "text": "Boundary-Fill uses scan-line tables; Flood-Fill uses Cohen-Sutherland outcodes"
+      },
+      {
+        "id": "C",
+        "text": "Boundary-Fill works only on circles; Flood-Fill works only on 3D spheres"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Boundary-fill spreads until hitting `boundary_color`, whereas flood-fill (like MS Paint's bucket tool) replaces connected pixels matching `old_color`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q13",
+    "question": "Why can a '4-Connected' Boundary/Flood Fill miss diagonal corners that an '8-Connected' fill successfully reaches?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4-connected runs only on 4-bit grayscale monitors"
+      },
+      {
+        "id": "B",
+        "text": "8-connected ignores all polygon boundary pixels completely"
+      },
+      {
+        "id": "C",
+        "text": "4-connected checks only up, down, left, right neighbors, whereas 8-connected also checks the 4 diagonal neighbors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "4-connected fills may leave diagonal pockets unvisited, while 8-connected fills traverse diagonal gaps (and may leak through thin 1-pixel diagonal borders).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q14",
+    "question": "Which data structures does the 'Scan-Line Polygon Fill Algorithm' maintain to fill polygons efficiently row-by-row?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Page Table (PT) and Translation Lookaside Buffer (TLB)"
+      },
+      {
+        "id": "B",
+        "text": "Sorted Edge Table (ET) and Active Edge Table (AET)"
+      },
+      {
+        "id": "C",
+        "text": "Symbol Table (ST) and Abstract Syntax Tree (AST)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Scan-line filling sorts edges by `y_min` in the Edge Table, updates active intersections in the AET using edge coherence (`x + 1/m`), and fills spans between pairs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q15",
+    "question": "What is 'Clipping' in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Identifying and retaining only the portions of a scene/primitive that lie inside a specified Clip Window while discarding everything outside"
+      },
+      {
+        "id": "B",
+        "text": "Increasing the brightness and contrast of a digital photograph"
+      },
+      {
+        "id": "C",
+        "text": "Converting a 2D circle into a 3D rotating wireframe sphere"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Clipping eliminates geometry outside the viewing region before rasterization to save rendering computation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q16",
+    "question": "In the 'Cohen-Sutherland Line Clipping Algorithm', how many bits are in a 2D endpoint 'Region Code (Outcode)', and what do they represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 bits representing the RGB color intensity of the line segment"
+      },
+      {
+        "id": "B",
+        "text": "2 bits indicating whether the line is horizontal or vertical"
+      },
+      {
+        "id": "C",
+        "text": "4 bits (`TBRL`: Top, Bottom, Right, Left) indicating whether the point lies outside each of the 4 clip window edges"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Each endpoint gets a 4-bit `TBRL` outcode (`0000` means inside the clip window; for 3D clipping it extends to 6 bits).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q17",
+    "question": "In 'Cohen-Sutherland Line Clipping', given two endpoint 4-bit region codes `C1` and `C2`, what are the conditions for 'Trivial Acceptance' and 'Trivial Rejection'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trivial Accept if `(C1 OR C2) == 0000`; Trivial Reject if `(C1 AND C2) != 0000`"
+      },
+      {
+        "id": "B",
+        "text": "Trivial Accept if `C1 == C2`; Trivial Reject if `C1 != C2`"
+      },
+      {
+        "id": "C",
+        "text": "Trivial Accept if `(C1 AND C2) == 1111`; Trivial Reject if `(C1 OR C2) == 0000`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If both codes are `0000`, both endpoints are inside; if bitwise `C1 & C2 != 0`, both lie on the same outside side of a window boundary and are trivially rejected.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q18",
+    "question": "How does the 'Liang-Barsky Line Clipping Algorithm' improve upon Cohen-Sutherland?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Draws circles instead of straight lines"
+      },
+      {
+        "id": "B",
+        "text": "Uses parametric line equations (`x = x1 + u*dx`, `y = y1 + u*dy` for `0 <= u <= 1`) to compute exact entry/exit parameters directly with fewer intersection calculations"
+      },
+      {
+        "id": "C",
+        "text": "Clips polygons only after converting them to bitmap JPEGs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Liang-Barsky tests four inequalities `u * p_k <= q_k` to shrink `[u1, u2]` directly without iterative subdivision.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q19",
+    "question": "Which line clipping algorithm repeatedly divides a non-trivial line at its midpoint until segments are trivially accepted or rejected (hardware-friendly via bit shifts)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gouraud Shading Clipping Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Midpoint Subdivision Line Clipping Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Flood-Fill Clipping Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Midpoint subdivision uses binary search (`(x1+x2)/2`, `(y1+y2)/2`) requiring only integer additions and right shifts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q20",
+    "question": "Which algorithm clips a polygon sequentially against the four edges (Left, Right, Bottom, Top) of a rectangular clip window using 4 In/Out vertex rules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dijkstra's Shortest Path Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Bresenham's Polygon Clipping Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Sutherland-Hodgman Polygon Clipping Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Sutherland-Hodgman pipelines the polygon vertex list through four clip-edge stages (In->In, In->Out, Out->Out, Out->In).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q21",
+    "question": "What is a known limitation of the 'Sutherland-Hodgman Polygon Clipping Algorithm' when clipping a 'Concave Polygon'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cannot clip triangles or rectangles"
+      },
+      {
+        "id": "B",
+        "text": "May produce extraneous connecting edges linking disconnected clipped parts of a concave polygon (solved by Weiler-Atherton algorithm)"
+      },
+      {
+        "id": "C",
+        "text": "Always crashes when a polygon has more than 4 vertices"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Sutherland-Hodgman outputs a single continuous vertex list, whereas Weiler-Atherton follows polygon/window contours to output separate disjoint polygons cleanly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q22",
+    "question": "What are the three 'Basic (Rigid/Affine) 2D Geometric Transformations' in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sampling, Quantization, and Encoding"
+      },
+      {
+        "id": "B",
+        "text": "Compiling, Linking, and Loading"
+      },
+      {
+        "id": "C",
+        "text": "Translation, Rotation, and Scaling"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Translation (repositioning), Rotation (orienting), and Scaling (resizing) form the core geometric transformations, supplemented by Reflection and Shearing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q23",
+    "question": "Why are 'Homogeneous Coordinates' (`(x, y, 1)` in 2D and `(x, y, z, 1)` in 3D) used in Computer Graphics transformations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allows Translation (normally vector addition) to be represented as a matrix multiplication so all transformations compose via uniform `3x3` (2D) or `4x4` (3D) matrix multiplication"
+      },
+      {
+        "id": "B",
+        "text": "Eliminates the need for monitors by projecting images directly onto walls"
+      },
+      {
+        "id": "C",
+        "text": "Converts color RGB images into black-and-white halftone dots"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Cartesian coordinates, translation is additive while rotation/scaling are multiplicative; homogeneous coordinates unify all affine and perspective transforms into single matrix products.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q24",
+    "question": "What matrix sizes are used for '2D' and '3D' Homogeneous Coordinate Transformations respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`3 x 3` matrix for 2D transformations, and `4 x 4` matrix for 3D transformations"
+      },
+      {
+        "id": "B",
+        "text": "`4 x 4` matrix for 2D transformations, and `8 x 8` matrix for 3D transformations"
+      },
+      {
+        "id": "C",
+        "text": "`2 x 2` matrix for 2D transformations, and `3 x 3` matrix for 3D transformations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Adding one homogeneous coordinate `w` turns 2D points into 3-vectors (`3x3` matrix) and 3D points into 4-vectors (`4x4` matrix).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q25",
+    "question": "In 2D Homogeneous Coordinates, if a point is represented as `(x_h, y_h, w)` with `w != 0`, what are its Cartesian `(x, y)` coordinates?",
+    "options": [
+      {
+        "id": "A",
+        "text": "x = x_h / w and y = y_h / w"
+      },
+      {
+        "id": "B",
+        "text": "x = x_h + w and y = y_h - w"
+      },
+      {
+        "id": "C",
+        "text": "x = x_h * w and y = y_h * w"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dividing by the homogeneous scale factor `w` recovers Cartesian coordinates (points at infinity have `w = 0`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q26",
+    "question": "What are the new coordinates `(x', y')` when a 2D point `(x, y)` is rotated counter-clockwise by angle `theta` about the origin `(0, 0)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "x' = x*cos(theta) + y*sin(theta) and y' = x*sin(theta) - y*cos(theta)"
+      },
+      {
+        "id": "B",
+        "text": "x' = x*cos(theta) - y*sin(theta) and y' = x*sin(theta) + y*cos(theta)"
+      },
+      {
+        "id": "C",
+        "text": "x' = x + cos(theta) and y' = y + sin(theta)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Standard counter-clockwise 2D rotation matrix `[[cos, -sin], [sin, cos]]` maps `(1,0) -> (cos, sin)` and `(0,1) -> (-sin, cos)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q27",
+    "question": "What sequence of composite transformations is required to rotate or scale a 2D object about an arbitrary pivot/fixed point `(x_f, y_f)` instead of the origin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1. Translate `(+x_f, +y_f)` -> 2. Rotate/Scale -> 3. Translate `(+x_f, +y_f)`"
+      },
+      {
+        "id": "B",
+        "text": "1. Translate `(-x_f, -y_f)` to origin -> 2. Rotate/Scale about origin -> 3. Translate back `(+x_f, +y_f)`"
+      },
+      {
+        "id": "C",
+        "text": "1. Rotate/Scale first -> 2. Translate `(-x_f, -y_f)` -> 3. Stop"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Composite matrix `T(x_f, y_f) * R(theta) * T(-x_f, -y_f)` moves the pivot to `(0,0)`, applies rotation/scaling, and restores position.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q28",
+    "question": "How do 'Uniform Scaling' and 'Differential (Non-Uniform) Scaling' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uniform scaling applies only to 3D spheres; Differential scaling applies only to text"
+      },
+      {
+        "id": "B",
+        "text": "Uniform scaling uses equal scale factors (`s_x == s_y`), preserving proportions; Differential scaling uses unequal factors (`s_x != s_y`), distorting aspect ratio"
+      },
+      {
+        "id": "C",
+        "text": "Uniform scaling rotates the object by 90°; Differential scaling deletes the object"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When `s_x = s_y`, shapes scale proportionally without distortion; when `s_x != s_y`, circles stretch into ellipses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q29",
+    "question": "What is a 'Rigid-Body Transformation' in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A transformation that stretches an object to twice its width while halving its height"
+      },
+      {
+        "id": "B",
+        "text": "A transformation (such as Translation and Rotation) that preserves distances between points and angles without changing object size or shape"
+      },
+      {
+        "id": "C",
+        "text": "A transformation that projects a 3D cube onto a 1D line"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Translations and rotations (orthogonal rotation matrices with determinant `+1`) move objects rigidly without deformation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q30",
+    "question": "In 2D Geometric Transformations, what happens when a point `(x, y)` undergoes 'Reflection about the line `y = x`'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both coordinates negate: `(x', y') = (-x, -y)`"
+      },
+      {
+        "id": "B",
+        "text": "Coordinates swap: `(x', y') = (y, x)`"
+      },
+      {
+        "id": "C",
+        "text": "Only `y` negates: `(x', y') = (x, -y)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Reflection across `y = x` swaps `x` and `y` (`(y, x)`), across x-axis gives `(x, -y)`, across y-axis gives `(-x, y)`, and across origin gives `(-x, -y)` (equivalent to 180° rotation).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q31",
+    "question": "What does a 'Shearing Transformation' (x-shear or y-shear) do to a 2D rectangle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slants/skews the shape along one coordinate axis proportional to the other coordinate (`x' = x + sh_x * y`), turning a rectangle into a parallelogram"
+      },
+      {
+        "id": "B",
+        "text": "Rotates the rectangle uniformly by 45 degrees counter-clockwise"
+      },
+      {
+        "id": "C",
+        "text": "Shrinks the rectangle to a single point at the origin"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An x-direction shear shifts `x` proportionally to `y` while keeping `y` unchanged (`y' = y`), preserving area while slanting vertical edges.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q32",
+    "question": "Which pairs of 2D transformations are 'Commutative' (`M1 * M2 == M2 * M1`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rotation + Non-Uniform Scaling"
+      },
+      {
+        "id": "B",
+        "text": "Translation + Rotation, or Translation + Scaling"
+      },
+      {
+        "id": "C",
+        "text": "Two Translations, Two Rotations, Two Scalings, or Uniform Scaling + Rotation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In general matrix multiplication is NOT commutative (`T * R != R * T`), except for two same-type transforms or uniform scaling combined with rotation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q33",
+    "question": "In '3D Rotation', why do 3D rotations about different coordinate axes (`R_x`, `R_y`, `R_z`) NOT commute in general?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because 3D matrix multiplication is non-commutative (`R_x(alpha) * R_y(beta) != R_y(beta) * R_x(alpha)`)"
+      },
+      {
+        "id": "B",
+        "text": "Because 3D space has only two coordinate axes"
+      },
+      {
+        "id": "C",
+        "text": "Because rotation angles in 3D must always be multiples of 360 degrees"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unlike 2D rotations (which all occur in one plane and commute), 3D rotations around distinct axes yield different final orientations depending on order.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q34",
+    "question": "In '2D Viewing Transformation', how do a 'Window' and a 'Viewport' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Window defines WHAT region of World Coordinates to select; Viewport defines WHERE on the Display Device coordinates to map and display it"
+      },
+      {
+        "id": "B",
+        "text": "Window applies only to 3D spheres; Viewport applies only to sound cards"
+      },
+      {
+        "id": "C",
+        "text": "Window is a hardware monitor bezel; Viewport is a relational database table"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Window-to-Viewport transformation maps selected world-coordinate content onto normalized device/screen coordinates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q35",
+    "question": "In 'Window-to-Viewport Mapping', if the Window has size `(xw_max - xw_min, yw_max - yw_min)` and the Viewport has size `(xv_max - xv_min, yv_max - yv_min)`, what are the scaling factors `(s_x, s_y)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "s_x = (xv_max - xv_min) / (xw_max - xw_min) and s_y = (yv_max - yv_min) / (yw_max - yw_min)"
+      },
+      {
+        "id": "B",
+        "text": "s_x = (xw_max - xw_min) / (xv_max - xv_min) and s_y = (yw_max - yw_min) / (yv_max - yv_min)"
+      },
+      {
+        "id": "C",
+        "text": "s_x = xv_min + xw_min and s_y = yv_min + yw_min"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Viewport width divided by window width gives `s_x`; if `s_x != s_y`, the mapped image stretches relative to its original aspect ratio.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q36",
+    "question": "What is the complete '2D Viewing Transformation Pipeline' order?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Viewport -> Window -> Modeling Coordinates -> Frame Buffer"
+      },
+      {
+        "id": "B",
+        "text": "Device Coordinates -> World Coordinates -> Binary Machine Code -> Hard Disk"
+      },
+      {
+        "id": "C",
+        "text": "Modeling Coordinates -> World Coordinates -> Viewing Coordinates -> Normalized Viewing Coordinates -> Device Coordinates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Objects are built in Modeling Coordinates, placed in World Coordinates, aligned to Viewing Coordinates, clipped in Normalized Coordinates, and mapped to Device Coordinates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q37",
+    "question": "What is '3D Projection' in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting a 2D PNG image into a 3D printed plastic statue"
+      },
+      {
+        "id": "B",
+        "text": "Sorting an array of 3D vertices by their ASCII names"
+      },
+      {
+        "id": "C",
+        "text": "Transforming 3D world/viewing coordinates onto a 2D view plane (projection plane) using projectors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Planar geometric projections map 3D scenes onto a 2D display surface via straight projection rays (projectors) emanating from a Center of Projection (COP).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q38",
+    "question": "What is the fundamental geometric difference between 'Parallel Projection' and 'Perspective Projection'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In Parallel projection, the Center of Projection is at INFINITY and projectors are parallel; in Perspective projection, the COP is at a FINITE distance and projectors converge to it"
+      },
+      {
+        "id": "B",
+        "text": "Parallel projection works only for circles; Perspective projection works only for text"
+      },
+      {
+        "id": "C",
+        "text": "In Parallel projection, distant objects look smaller; in Perspective projection, all objects stay identical size"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Parallel projection preserves true relative dimensions and parallel lines (used in CAD/engineering), whereas Perspective projection mimics human vision with foreshortening.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q39",
+    "question": "What is 'Perspective Foreshortening' in 3D Perspective Projection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The error where parallel lines remain strictly parallel at infinite depth"
+      },
+      {
+        "id": "B",
+        "text": "A technique that doubles the frame rate of LCD monitors"
+      },
+      {
+        "id": "C",
+        "text": "The visual effect where objects farther from the Center of Projection appear smaller (`x_p = x / (z/d)`, `y_p = y / (z/d)`) than closer objects of equal size"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In perspective projection, projected screen coordinates are inversely proportional to depth `z`, creating realistic depth perception.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q40",
+    "question": "How do 'Orthographic Projection' and 'Oblique Projection' differ as sub-types of Parallel Projection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In Orthographic projection, parallel projectors are PERPENDICULAR (90°) to the view plane; in Oblique projection, parallel projectors hit the view plane at a non-90° angle"
+      },
+      {
+        "id": "B",
+        "text": "Orthographic projection shows 3 faces at once; Oblique shows only 1 vertex"
+      },
+      {
+        "id": "C",
+        "text": "In Orthographic projection, projectors converge to a point; in Oblique projection, projectors never touch the view plane"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Orthographic projections (front, top, side elevations & axonometric) have projectors normal to the view plane, whereas Oblique projections (Cavalier, Cabinet) use angled projectors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q41",
+    "question": "What are the three types of 'Axonometric Orthographic Projections' (where the view plane intersects all three principal axes)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One-point, Two-point, and Three-point projections"
+      },
+      {
+        "id": "B",
+        "text": "Cavalier, Cabinet, and General oblique projections"
+      },
+      {
+        "id": "C",
+        "text": "Isometric (all 3 axes foreshortened equally at 120°), Dimetric (2 axes equal), and Trimetric (all 3 axes unequal)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Isometric projection aligns the view plane normal equally with X, Y, and Z axes (`(1,1,1)`), giving equal foreshortening along all three axes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q42",
+    "question": "How do 'Cavalier' and 'Cabinet' Oblique Parallel Projections differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cavalier uses perspective convergence; Cabinet uses orthographic 90° rays"
+      },
+      {
+        "id": "B",
+        "text": "Cavalier displays only wireframes; Cabinet displays full ray-traced shadows"
+      },
+      {
+        "id": "C",
+        "text": "Cavalier uses a 45° projector angle with NO foreshortening of receding depth (scale = 1); Cabinet uses ~63.4° (`arctan(2)`) halving receding depth (scale = 1/2) for more natural appearance"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Cavalier preserves true receding edge lengths (appearing slightly elongated), while Cabinet halves receding lengths (`0.5`) to look visually balanced.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q43",
+    "question": "What is a 'Vanishing Point' in Perspective Projection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The exact center pixel of a raster CRT monitor"
+      },
+      {
+        "id": "B",
+        "text": "The point on the projection plane where the projections of a set of parallel 3D lines (not parallel to the view plane) appear to converge"
+      },
+      {
+        "id": "C",
+        "text": "A dead state in a Deterministic Finite Automaton"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Parallel 3D lines receding from the viewer (like railroad tracks) converge to a vanishing point in perspective projection (whereas lines parallel to the view plane stay parallel).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q44",
+    "question": "What is a 'Principal Vanishing Point', and what is the maximum number of principal vanishing points in a perspective projection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A vanishing point formed by lines parallel to one of the three principal coordinate axes (`X, Y, Z`); at most 3 principal vanishing points exist"
+      },
+      {
+        "id": "B",
+        "text": "A point where the camera lens touches the object; at most 1 exists"
+      },
+      {
+        "id": "C",
+        "text": "A vanishing point formed by circles; at most 8 principal vanishing points exist"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Depending on how many principal axes (`X, Y, Z`) intersect the projection plane, perspective projections are classified as 1-point, 2-point, or 3-point perspective.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q45",
+    "question": "When does a '1-Point Perspective Projection' occur for a cube aligned with the `X, Y, Z` axes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the projection plane cuts all three `X, Y, Z` axes obliquely"
+      },
+      {
+        "id": "B",
+        "text": "When the projection plane cuts ONLY ONE principal axis (e.g., `Z`-axis) and is parallel to the other two (`X` and `Y` axes)"
+      },
+      {
+        "id": "C",
+        "text": "When the Center of Projection is placed at infinity"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If the view plane is parallel to the `XY` face of a cube, `X` and `Y` edges remain parallel while `Z`-parallel edges converge to a single vanishing point.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q46",
+    "question": "What is the shape of the '3D Viewing Volume (View Frustum)' in Perspective Projection versus Parallel Orthographic Projection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both projections use a 2D flat triangle"
+      },
+      {
+        "id": "B",
+        "text": "Perspective uses a truncated pyramid (View Frustum); Orthographic uses a rectangular box (parallelepiped)"
+      },
+      {
+        "id": "C",
+        "text": "Perspective uses a rectangular box; Orthographic uses a sphere"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Defined by near and far clipping planes plus top/bottom/left/right bounds, perspective forms a truncated pyramid frustum while orthographic forms a rectangular box.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q47",
+    "question": "Which Hidden-Surface Removal algorithm compares pixel depth (`z`-values) in a dedicated depth buffer alongside the frame buffer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cohen-Sutherland Outcode Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Z-Buffer (Depth-Buffer) Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Midpoint Circle Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Z-buffer stores the closest `z` depth seen so far at each `(x, y)` pixel, updating color and depth whenever a closer surface fragment is rendered.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q48",
+    "question": "Which Hidden-Surface Removal algorithm sorts all 3D polygons by depth (`z`) from back to front and paints them onto the frame buffer in that order?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Painter's Algorithm (Depth-Sorting Method)"
+      },
+      {
+        "id": "B",
+        "text": "Flood-Fill Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Bresenham's Line Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Like an oil painter painting distant background mountains before foreground trees, Painter's Algorithm renders polygons in back-to-front depth order.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q49",
+    "question": "How do 'Gouraud Shading' and 'Phong Shading' differ in 3D polygon rendering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gouraud draws only 2D lines; Phong draws only wireframe circles"
+      },
+      {
+        "id": "B",
+        "text": "Gouraud runs only on printers; Phong runs only on keyboards"
+      },
+      {
+        "id": "C",
+        "text": "Gouraud interpolates vertex colors/intensities across the polygon; Phong interpolates surface normal vectors per pixel and computes illumination at every pixel (capturing sharp specular highlights)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Gouraud shading is faster (per-vertex lighting + bilinear intensity interpolation) but can miss interior specular highlights, whereas Phong shading computes per-pixel normals.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q50",
+    "question": "What is 'Back-Face Detection (Back-Face Culling)' in 3D Viewing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deleting the front monitor bezel before rendering"
+      },
+      {
+        "id": "B",
+        "text": "Eliminating polygon faces whose outward surface normal points away from the viewer (`V . N > 0` in right-handed view space), instantly discarding ~50% of closed polyhedron faces"
+      },
+      {
+        "id": "C",
+        "text": "Converting perspective projections into isometric drawings"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For a solid opaque polyhedron, faces pointing away from the camera can never be seen and are culled immediately before rasterization.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q51",
+    "question": "Which parametric curve formulation uses control points where the curve passes through the first and last control points and is governed by Bernstein polynomials?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Homogeneous Shear Matrix"
+      },
+      {
+        "id": "B",
+        "text": "Bezier Curve"
+      },
+      {
+        "id": "C",
+        "text": "Scan-Line Polygon"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Bezier curves lie inside the convex hull of their control points, interpolate endpoints, and are widely used in vector graphics (SVG/fonts/CAD) alongside B-splines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q52",
+    "question": "In 2D Transformations, what is the result of applying two successive rotations `R(theta1)` and `R(theta2)` about the origin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A pure translation by `(theta1, theta2)`"
+      },
+      {
+        "id": "B",
+        "text": "A single rotation `R(theta1 + theta2)` (rotations are additive)"
+      },
+      {
+        "id": "C",
+        "text": "A single rotation `R(theta1 * theta2)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Successive rotations add angles (`R(t1) * R(t2) = R(t1 + t2)`), successive translations add offsets (`T(dx1,dy1) * T(dx2,dy2) = T(dx1+dx2, dy1+dy2)`), and successive scalings multiply factors (`S(sx1,sy1) * S(sx2,sy2) = S(sx1*sx2, sy1*sy2)`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q53",
+    "question": "If a 2D point `(4, 6)` is translated by `t_x = 3, t_y = -2` and then scaled by `s_x = 2, s_y = 0.5` about the origin, what are its final coordinates?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(14, 2)"
+      },
+      {
+        "id": "B",
+        "text": "(11, 1)"
+      },
+      {
+        "id": "C",
+        "text": "(8, 3)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "First translate: `(4 + 3, 6 - 2) = (7, 4)`; then scale about origin: `(7 * 2, 4 * 0.5) = (14, 2)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q54",
+    "question": "What is 'Aspect Ratio Distortion' during Window-to-Viewport mapping, and how is it prevented?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Occurs when the viewport aspect ratio differs from the window aspect ratio (`s_x != s_y`); prevented by setting equal scaling (`s_x = s_y`) inside a fitted sub-viewport"
+      },
+      {
+        "id": "B",
+        "text": "Occurs when a line has slope `m = 1`; prevented by using DDA instead of Bresenham"
+      },
+      {
+        "id": "C",
+        "text": "Occurs when a monitor refresh rate exceeds 60 Hz; prevented by disabling double buffering"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If window width/height ratio differs from viewport width/height ratio, circles appear as ovals unless uniform scaling is enforced.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C02_Q55",
+    "question": "In 3D Perspective Projection onto the plane `z = d` with Center of Projection at the origin `(0, 0, 0)`, what are the projected 2D coordinates `(x_p, y_p)` of a 3D point `(x, y, z)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "x_p = x + d + z and y_p = y + d + z"
+      },
+      {
+        "id": "B",
+        "text": "x_p = x * (d / z) and y_p = y * (d / z)"
+      },
+      {
+        "id": "C",
+        "text": "x_p = x and y_p = y (independent of z)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By similar triangles, dividing `x` and `y` by `z / d` scales coordinates inversely with distance `z` from the COP.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

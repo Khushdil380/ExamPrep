@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M12_ALL_Q01",
+    "question": "How do a 'Microprocessor' and a 'Microcontroller' differ fundamentally?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Microprocessor includes built-in flash ROM; Microcontroller has only an ALU unit"
+      },
+      {
+        "id": "B",
+        "text": "Microprocessor executes analog signals; Microcontroller runs high-level Python"
+      },
+      {
+        "id": "C",
+        "text": "Microprocessor is a CPU on one chip; Microcontroller integrates CPU, RAM, ROM, I/O"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A microprocessor (e.g., Intel 8085/8086) is a CPU on a single chip requiring external memory/I/O, whereas a microcontroller (e.g., 8051) integrates CPU, memory, and peripherals on one chip.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q02",
+    "question": "Which microprocessor introduced by Intel in 1971 was the world's first commercial single-chip 4-bit microprocessor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intel 8086"
+      },
+      {
+        "id": "B",
+        "text": "Intel 4004"
+      },
+      {
+        "id": "C",
+        "text": "Intel 8085"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Intel 4004 (1971) was the first 4-bit microprocessor, followed by 8-bit 8008/8080/8085 and 16-bit 8086.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q03",
+    "question": "Which microprocessor generation does the 'Intel 8085' belong to, and what are its data and address bus widths?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Second generation (8-bit); 8-bit data bus and 16-bit address bus (64 KB)"
+      },
+      {
+        "id": "B",
+        "text": "Third generation (16-bit); 16-bit data bus and 24-bit address bus (16 MB)"
+      },
+      {
+        "id": "C",
+        "text": "First generation (4-bit); 4-bit data bus and 12-bit address bus (4 KB)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Intel 8085 is an 8-bit (2nd-gen) NMOS microprocessor with an 8-bit data bus and 16-bit address bus (`2^16 = 64 KB`), whereas 3rd-gen 16-bit processors like 80286 address 16 MB.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q04",
+    "question": "What is the maximum physical memory addressing capacity of a third-generation 16-bit microprocessor with a 24-bit address bus (such as Intel 80286)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 GB (2^32 bytes)"
+      },
+      {
+        "id": "B",
+        "text": "64 KB (2^16 bytes)"
+      },
+      {
+        "id": "C",
+        "text": "16 MB (2^24 bytes)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A 24-bit address bus addresses `2^24 = 16,777,216` bytes = 16 MB, whereas 20-bit (8086) addresses 1 MB and 32-bit (80386/80486) addresses 4 GB.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q05",
+    "question": "What are the three major internal functional sections of a basic 'Microprocessor'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hard Disk Platter, Optical Laser Lens, and Inkjet Print Head"
+      },
+      {
+        "id": "B",
+        "text": "Ethernet Switch Fabric, Wi-Fi Antenna, and USB Hub Controller"
+      },
+      {
+        "id": "C",
+        "text": "Arithmetic Logic Unit (ALU), Register Array, and Timing & Control Unit"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Every microprocessor consists of an ALU for computation, internal registers for fast temporary storage, and a Timing & Control Unit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q06",
+    "question": "How do the 'Address Bus', 'Data Bus', and 'Control Bus' differ in signal directionality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Address bus is unidirectional; Data bus is bidirectional; Control bus has both"
+      },
+      {
+        "id": "B",
+        "text": "All three system buses are strictly unidirectional from peripherals to the ALU"
+      },
+      {
+        "id": "C",
+        "text": "Address bus is bidirectional; Data bus is unidirectional; Control bus is 64-bit"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The CPU alone outputs target addresses on the unidirectional Address Bus, while data moves both ways on the bidirectional Data Bus.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q07",
+    "question": "How does the 'Intel 8085' multiplex its lower 8 address lines (`A0–A7`) and 8 data lines (`D0–D7`) to save IC pins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transmits address bits on the `HOLD` pin and data bits on `TRAP`"
+      },
+      {
+        "id": "B",
+        "text": "Uses separate dedicated 32-bit optical fiber pins for address and data"
+      },
+      {
+        "id": "C",
+        "text": "Uses multiplexed `AD0–AD7` pins controlled by `ALE` (Address Latch Enable)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "During T1 of a machine cycle, `ALE = 1` latches the lower 8-bit address from `AD0–AD7` into an external latch (74LS373), after which `AD0–AD7` carries data.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q08",
+    "question": "What are the two internal pipelined units inside the 'Intel 8086' microprocessor architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Memory Management Unit (MMU) and Northbridge PCI Controller"
+      },
+      {
+        "id": "B",
+        "text": "Bus Interface Unit (BIU) and Execution Unit (EU)"
+      },
+      {
+        "id": "C",
+        "text": "Floating-Point Unit (FPU) and Graphics Shader Unit (GPU)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The 8086 splits into the BIU (fetches instructions into a 6-byte prefetch queue and computes 20-bit physical addresses) and the EU (decodes and executes instructions).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q09",
+    "question": "How does the 'Intel 8086' compute a 20-bit Physical Address (1 MB space) from a 16-bit Segment Register and 16-bit Offset?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical Address = (Segment Register * 16) + Offset"
+      },
+      {
+        "id": "B",
+        "text": "Physical Address = Segment Register + Offset (16-bit)"
+      },
+      {
+        "id": "C",
+        "text": "Physical Address = (Offset * 16) - Segment Register"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Shifting the 16-bit segment value left by 4 bits (multiplying by `10H` = 16) and adding the 16-bit effective offset produces a 20-bit physical address.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q10",
+    "question": "What are the four 16-bit 'Segment Registers' in the Intel 8086 microprocessor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SP (Stack Pointer), BP (Base), SI (Source), and DI (Dest)"
+      },
+      {
+        "id": "B",
+        "text": "AX (Accumulator), BX (Base), CX (Counter), and DX (Data)"
+      },
+      {
+        "id": "C",
+        "text": "CS (Code), DS (Data), SS (Stack), and ES (Extra Segment)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The 8086 uses CS, DS, SS, and ES in the BIU to address up to four active 64 KB memory segments simultaneously.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q11",
+    "question": "Which registers in the Intel 8085 are 16-bit special-purpose pointer registers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Program Counter (PC) and Stack Pointer (SP)"
+      },
+      {
+        "id": "B",
+        "text": "General-purpose B, C, D, and E registers"
+      },
+      {
+        "id": "C",
+        "text": "Accumulator (A) and Flag Register (F)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In 8085, A, B, C, D, E, H, L, and Flags are 8-bit registers, while PC and SP are 16-bit registers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q12",
+    "question": "How many status flags exist in the 'Intel 8085 Flag Register' (8-bit), and what are they?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 flags: one dedicated status flag per system data bus wire"
+      },
+      {
+        "id": "B",
+        "text": "5 flags: Sign (S), Zero (Z), Auxiliary Carry (AC), Parity (P), Carry (CY)"
+      },
+      {
+        "id": "C",
+        "text": "3 flags: Overflow (OF), Direction (DF), and Trap Flag (TF)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The 8085 flag register has 5 active flip-flop flags (S, Z, AC, P, CY) and 3 unused bits; combined with Accumulator A it forms the 16-bit PSW.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q13",
+    "question": "In IA-32 / Intel 8086 architecture, along with status flags, which control/system flags are provided in the EFLAGS register?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TF (Trap Flag), IF (Interrupt Flag), and IOPL (I/O Privilege Level)"
+      },
+      {
+        "id": "B",
+        "text": "CS (Code Segment), DS (Data Segment), and SS (Stack Segment)"
+      },
+      {
+        "id": "C",
+        "text": "ALE (Address Latch Enable), HOLD, and HLDA"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "TF (single-step debugging), IF (enables/disables maskable INTR), and IOPL (I/O Privilege Level in IA-32) are all flags in the IA-32 EFLAGS register.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q14",
+    "question": "What are the roles of the 'Program Counter (PC)' and 'Instruction Register (IR)' during instruction execution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PC holds address of next instruction; IR holds current instruction opcode"
+      },
+      {
+        "id": "B",
+        "text": "PC counts total clock cycles since boot; IR holds keyboard scan codes"
+      },
+      {
+        "id": "C",
+        "text": "PC stores ALU arithmetic results; IR stores base address of hardware stack"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "PC points to the next instruction in memory (auto-incrementing after fetch), while IR holds the fetched instruction word for the decoder.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q15",
+    "question": "How do 'Memory-Mapped I/O' and 'Isolated (I/O-Mapped) I/O' differ in microprocessor interfacing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Memory-Mapped requires dedicated `IN`/`OUT` pins; Isolated I/O bans peripherals"
+      },
+      {
+        "id": "B",
+        "text": "Memory-Mapped shares memory address space; Isolated I/O uses separate `IN`/`OUT` space"
+      },
+      {
+        "id": "C",
+        "text": "Memory-Mapped works only with 4-bit CPUs; Isolated I/O works only with fiber cables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Memory-Mapped I/O treats device registers like RAM locations (`LDA`/`STA`), whereas Isolated I/O uses separate `IO/M` control signals and `IN`/`OUT` instructions (256 ports in 8085).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q16",
+    "question": "In Intel 8085, how are the six 8-bit general-purpose registers (`B, C, D, E, H, L`) paired for 16-bit operations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AB, CD, and EF (with AB acting as the hardware stack pointer)"
+      },
+      {
+        "id": "B",
+        "text": "BH, CL, and DE (with CL acting as the instruction program counter)"
+      },
+      {
+        "id": "C",
+        "text": "BC, DE, and HL (with HL acting as default memory pointer `M`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "8085 pairs B-C, D-E, and H-L for 16-bit instructions (`LXI`, `DAD`, `INX`, `DCX`), where `HL` points to memory operand `M`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q17",
+    "question": "What are the three instruction length formats in the 'Intel 8085' instruction set?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1-Byte, 2-Byte, and 3-Byte instructions"
+      },
+      {
+        "id": "B",
+        "text": "4-Byte, 8-Byte, and 16-Byte fixed instructions"
+      },
+      {
+        "id": "C",
+        "text": "1-Bit, 2-Bit, and 4-Bit instructions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "8085 instructions are 1 byte (opcode only, e.g., `MOV A, B`), 2 bytes (opcode + 8-bit data/port, e.g., `MVI A, 32H`), or 3 bytes (opcode + 16-bit address/data, e.g., `LDA 2050H`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q18",
+    "question": "Which Addressing Mode is used in the Intel 8085 instructions `MVI A, 45H` and `LXI H, 2500H`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Direct Addressing Mode"
+      },
+      {
+        "id": "B",
+        "text": "Register Indirect Addressing Mode"
+      },
+      {
+        "id": "C",
+        "text": "Immediate Addressing Mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Immediate Addressing, the operand data itself (`45H` or `2500H`) is embedded directly inside the instruction bytes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q19",
+    "question": "Which Addressing Mode is used in `LDA 3050H` and `ADD X Y` (where `X` and `Y` are direct memory addresses)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Direct (Absolute) Addressing Mode"
+      },
+      {
+        "id": "B",
+        "text": "Implied (Implicit) Addressing Mode"
+      },
+      {
+        "id": "C",
+        "text": "Immediate Addressing Mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Direct/Absolute addressing specifies the effective memory address (`3050H`, `X`, `Y`) directly in the instruction operand field.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q20",
+    "question": "Which Addressing Mode is used in the Intel 8085 instructions `MOV A, M` and `LDAX B`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediate Addressing Mode"
+      },
+      {
+        "id": "B",
+        "text": "Register Indirect Addressing Mode"
+      },
+      {
+        "id": "C",
+        "text": "Indexed Addressing Mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In `MOV A, M` (using `HL`) and `LDAX B` (using `BC`), the register pair holds the memory address of the operand rather than the operand itself.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q21",
+    "question": "Which Addressing Mode is used in single-byte instructions like `CMA` (Complement Accumulator), `RAL`, and `STC`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Implied (Implicit) Addressing Mode"
+      },
+      {
+        "id": "B",
+        "text": "Base-Register Addressing Mode"
+      },
+      {
+        "id": "C",
+        "text": "Direct Addressing Mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Implied instructions operate on a fixed default register (the Accumulator or Carry flag) without explicitly naming an operand.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q22",
+    "question": "In Intel 8085, how do `JMP 2050H` and `CALL 2050H` differ in their execution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`JMP` jumps without saving return address; `CALL` pushes `PC` onto stack first"
+      },
+      {
+        "id": "B",
+        "text": "`JMP` pops the stack pointer; `CALL` halts the microprocessor permanently"
+      },
+      {
+        "id": "C",
+        "text": "`JMP` works only for backward loops; `CALL` clears all CPU registers to zero"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`CALL` saves the return address (`PC`) onto the stack (decrementing `SP` by 2) so a subsequent `RET` instruction resumes execution cleanly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q23",
+    "question": "How do a 'T-State' and a 'Machine Cycle' differ in microprocessor timing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "T-state is ten seconds; Machine Cycle is one complete operating system reboot"
+      },
+      {
+        "id": "B",
+        "text": "T-state applies only to 64-bit CPUs; Machine Cycle applies only to printers"
+      },
+      {
+        "id": "C",
+        "text": "T-state is one clock period; Machine Cycle (3–6 T-states) is one bus operation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An Instruction Cycle consists of 1 to 5 Machine Cycles, and each Machine Cycle consists of 3 to 6 clock cycles (T-states).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q24",
+    "question": "What does an 'Assembler' do when translating an Assembly Language program?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Executes Python bytecode line-by-line without producing an object file"
+      },
+      {
+        "id": "B",
+        "text": "Translates high-level C++ classes into SQL relational database queries"
+      },
+      {
+        "id": "C",
+        "text": "Translates mnemonic assembly instructions (`MOV`, `ADD`, `JMP`) into machine code"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An assembler converts human-readable low-level assembly mnemonics and symbolic labels into machine language object code.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q25",
+    "question": "What are 'Assembler Directives (Pseudo-ops)' such as `ORG`, `DB`, `DW`, `EQU`, and `END`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High-speed ALU arithmetic operations for IEEE 754 floating-point division"
+      },
+      {
+        "id": "B",
+        "text": "Assembler commands for origin, data storage, and constants (no CPU machine opcodes)"
+      },
+      {
+        "id": "C",
+        "text": "Hardware interrupt signals sent by external keyboards to the microprocessor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Assembler directives guide the translation and memory layout process at assembly time rather than executing on the microprocessor at runtime.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q26",
+    "question": "In Intel 8085, what does the instruction `XCHG` do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exchanges the 16-bit contents of register pair `HL` with register pair `DE`"
+      },
+      {
+        "id": "B",
+        "text": "Exchanges the Accumulator register with the 16-bit Program Counter"
+      },
+      {
+        "id": "C",
+        "text": "Clears the Stack Pointer and resets all status flags to zero"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`XCHG` swaps `H <-> D` and `L <-> E` in a single 1-byte, 4-T-state instruction.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q27",
+    "question": "How do 'Exhaustive (Full) Address Decoding' and 'Partial Address Decoding' differ in memory interfacing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Full decodes all upper lines (unique addresses); Partial ignores lines (foldback)"
+      },
+      {
+        "id": "B",
+        "text": "Full decoding uses zero logic gates; Partial requires 64-bit floating-point ALUs"
+      },
+      {
+        "id": "C",
+        "text": "Full decoding works only for RAM; Partial decoding works only for printers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Full decoding (using all upper address bits via decoders like 74LS138) prevents address aliasing, whereas partial decoding saves gates at the cost of duplicate addresses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q28",
+    "question": "How many `4K x 8` RAM chips are needed to build a `16K x 8` memory system, and how many address lines select among those chips?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 RAM chips, selected using 2 address lines"
+      },
+      {
+        "id": "B",
+        "text": "2 RAM chips, selected using 4 address lines"
+      },
+      {
+        "id": "C",
+        "text": "8 RAM chips, selected using 3 address lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`16K / 4K = 4` chips; each `4K` chip uses `12` address lines (`A0–A11`), while `A12` and `A13` feed a 2-to-4 decoder to assert each chip's `CS` pin.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q29",
+    "question": "What is the role of a 'Cache Controller' in a microprocessor memory subsystem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Manages tag lookup, hit/miss detection, line replacement, and write coherence"
+      },
+      {
+        "id": "B",
+        "text": "Controls stepper motors inside mechanical dot-matrix impact printers"
+      },
+      {
+        "id": "C",
+        "text": "Converts analog microphone audio signals into digital MP3 audio files"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The cache controller intercepts CPU memory addresses, checks tag SRAM for hits, stalls the CPU on misses to fetch cache lines from DRAM, and enforces coherence.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q30",
+    "question": "What are the 'Chip Select (`CS`)' and 'Output Enable (`OE`)' control pins on a memory IC used for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`CS` connects the chip to Wi-Fi; `OE` formats the memory chip as NTFS"
+      },
+      {
+        "id": "B",
+        "text": "`CS` erases all stored bytes to zero; `OE` doubles the CPU clock frequency"
+      },
+      {
+        "id": "C",
+        "text": "`CS` activates the selected chip; `OE` gates its tri-state outputs onto data bus"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Asserting `CS` wakes the target IC, while `OE` (during read) gates data onto the shared data bus without bus contention.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q31",
+    "question": "What is the function of the 'Intel 8255 PPI (Programmable Peripheral Interface)' IC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Provides three 8-bit programmable parallel I/O ports (`Port A`, `Port B`, `Port C`)"
+      },
+      {
+        "id": "B",
+        "text": "Performs high-speed IEEE 754 double-precision floating-point multiplication"
+      },
+      {
+        "id": "C",
+        "text": "Converts serial telephone audio tones into Ethernet local network frames"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Intel 8255A is the classic 24-pin parallel I/O controller offering Mode 0 (Simple I/O), Mode 1 (Strobed I/O), and Mode 2 (Bidirectional Bus) plus BSR mode.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q32",
+    "question": "What is the primary purpose of the 'Intel 8259A PIC (Programmable Interrupt Controller)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Generates baud-rate clocks for asynchronous RS-232 serial communication"
+      },
+      {
+        "id": "B",
+        "text": "Refreshes dynamic RAM capacitors every 2 milliseconds automatically"
+      },
+      {
+        "id": "C",
+        "text": "Manages 8 vectored priority interrupts (`IR0–IR7`), expandable to 64 via cascading"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The 8259A prioritizes external hardware interrupts, masks/unmasks individual IR lines, and supplies the interrupt vector address to the microprocessor.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q33",
+    "question": "In the 'Intel 8085' microprocessor, which hardware interrupt is 'Non-Maskable (NMI)' and has the highest priority?",
+    "options": [
+      {
+        "id": "A",
+        "text": "INTR (non-vectored interrupt)"
+      },
+      {
+        "id": "B",
+        "text": "RST 5.5 (maskable interrupt)"
+      },
+      {
+        "id": "C",
+        "text": "TRAP (vectored to `0024H`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "8085 has 5 hardware interrupts in priority order: `TRAP` (highest, NMI, `0024H`) > `RST 7.5` (`003CH`) > `RST 6.5` (`0034H`) > `RST 5.5` (`002CH`) > `INTR` (lowest).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q34",
+    "question": "How many 'Software Interrupts (`RST 0` to `RST 7`)' exist in the Intel 8085 instruction set?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 software interrupts (`RST 0` through `RST 7`)"
+      },
+      {
+        "id": "B",
+        "text": "2 software interrupts (`TRAP` and `INTR`)"
+      },
+      {
+        "id": "C",
+        "text": "16 software interrupts (`INT 00H` through `INT 0FH`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "8085 provides 8 1-byte `RST n` instructions jumping to vector address `n * 8` (`0000H, 0008H, ..., 0038H`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q35",
+    "question": "What is the function of the 'Intel 8237 / 8257 DMA Controller' in a microprocessor system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decodes 7-segment LED display digits for railway station digital clocks"
+      },
+      {
+        "id": "B",
+        "text": "Transfers bulk data directly between I/O and memory without continuous CPU control"
+      },
+      {
+        "id": "C",
+        "text": "Compiles assembly language source files into hexadecimal object binaries"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The DMA controller asserts `HOLD` to request bus mastership; once the CPU responds with `HLDA`, DMA drives address/control buses directly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q36",
+    "question": "Which pair of handshaking pins on the Intel 8085/8086 is used for 'DMA (Direct Memory Access)' bus arbitration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`SID` and `SOD`"
+      },
+      {
+        "id": "B",
+        "text": "`INTR` and `INTA`"
+      },
+      {
+        "id": "C",
+        "text": "`HOLD` and `HLDA`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "DMA requests bus control via `HOLD`, and the microprocessor floats its address/data/control buses to tri-state and asserts `HLDA`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q37",
+    "question": "What is the function of the 'Intel 8253 / 8254 PIT (Programmable Interval Timer)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stores BIOS boot firmware permanently across system power-off cycles"
+      },
+      {
+        "id": "B",
+        "text": "Translates virtual memory addresses into physical RAM frame numbers"
+      },
+      {
+        "id": "C",
+        "text": "Generates accurate delays, square waves, and event counts via three 16-bit counters"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The 8253/8254 provides three 16-bit programmable counters supporting 6 operating modes for delays, rate generation, and waveform synthesis.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q38",
+    "question": "What is the function of the 'Intel 8279 Programmable Keyboard/Display Interface'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scans matrix keyboards (with debouncing) and refreshes multiplexed 7-segment displays"
+      },
+      {
+        "id": "B",
+        "text": "Controls high-speed gigabit Ethernet optical fiber transceivers"
+      },
+      {
+        "id": "C",
+        "text": "Manages multi-core cache coherence snooping protocols"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The 8279 offloads key-matrix scanning, N-key rollover/2-key lockout debouncing, and display multiplexing from the main microprocessor.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q39",
+    "question": "What is 'Key Debouncing' in a microprocessor keyboard interface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increasing keyboard typing speed by doubling the CPU clock frequency"
+      },
+      {
+        "id": "B",
+        "text": "Encrypting typed passwords before sending them to the arithmetic unit"
+      },
+      {
+        "id": "C",
+        "text": "Filtering mechanical switch bounce (10–20 ms) so one press registers once"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Mechanical switches bounce open/closed for several milliseconds upon press/release; debouncing ensures a single clean keystroke event.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q40",
+    "question": "Which digital/interface circuit converts a 4-bit BCD digit into seven control signals to illuminate numeric digits on a display?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4-bit Binary Full Adder"
+      },
+      {
+        "id": "B",
+        "text": "BCD-to-Seven-Segment Decoder (7447 / 7448)"
+      },
+      {
+        "id": "C",
+        "text": "8-to-3 Priority Encoder"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A 7-segment decoder drives segments `a–g` of Common-Anode or Common-Cathode LED displays to render digits `0–9`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q41",
+    "question": "What is the primary role of a 'CRT / Video Display Controller' (such as Motorola 6845 / VGA)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Executes operating system preemptive process scheduling algorithms"
+      },
+      {
+        "id": "B",
+        "text": "Compresses relational database tables into B+ tree index pages"
+      },
+      {
+        "id": "C",
+        "text": "Reads frame buffer Video RAM and generates `HSYNC`, `VSYNC`, and pixel signals"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Video controllers continuously scan the frame buffer at refresh rates (e.g., 60 Hz) and generate raster synchronization pulses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q42",
+    "question": "What is the function of a 'USART / UART (such as Intel 8251A)' in microprocessor communication interfaces?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decodes 32-bit virtual memory page directory tables"
+      },
+      {
+        "id": "B",
+        "text": "Amplifies analog audio signals for external stereo speakers"
+      },
+      {
+        "id": "C",
+        "text": "Converts parallel CPU bytes to serial bit streams and vice versa"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Intel 8251A USART (Universal Synchronous/Asynchronous Receiver/Transmitter) bridges the microprocessor's parallel data bus with serial links.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q43",
+    "question": "What is the 'RS-232C' standard used for in serial communication interfacing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defines wireless Bluetooth Low Energy packet framing and pairing"
+      },
+      {
+        "id": "B",
+        "text": "Defines SQL relational database transaction isolation levels"
+      },
+      {
+        "id": "C",
+        "text": "Defines voltage levels, signal pins, and DB-9/DB-25 connectors for DTE/DCE"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "RS-232C (often paired with MAX232 level shifters converting TTL 0/+5V to RS-232 ±12V) is the classic serial interface standard.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q44",
+    "question": "What is 'Baud Rate' in a serial communication interface (such as 8251A UART)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clock frequency of the CPU's internal ALU in gigahertz"
+      },
+      {
+        "id": "B",
+        "text": "Number of signal elements (symbols) transmitted per second"
+      },
+      {
+        "id": "C",
+        "text": "Total number of bytes stored inside the microprocessor's ROM"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In standard binary UART serial communication (1 bit per symbol), baud rate numerically equals bits per second (bps).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q45",
+    "question": "Which two pins on the Intel 8085 provide built-in single-bit serial I/O controlled by `RIM` and `SIM` instructions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`RD` and `WR`"
+      },
+      {
+        "id": "B",
+        "text": "`SID` (Serial Input Data) and `SOD` (Serial Output Data)"
+      },
+      {
+        "id": "C",
+        "text": "`HOLD` and `HLDA`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`RIM` (Read Interrupt Mask) reads `SID` and interrupt masks, while `SIM` (Set Interrupt Mask) outputs bit 7 to `SOD` and configures `RST 5.5/6.5/7.5` masks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q46",
+    "question": "What does the `READY` pin on a microprocessor (8085/8086) accomplish when interfacing slow memory or I/O devices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Switches the microprocessor from 16-bit mode to 4-bit nibble mode"
+      },
+      {
+        "id": "B",
+        "text": "Inserts Wait States (`T_wait`) until the slow peripheral asserts `READY = 1`"
+      },
+      {
+        "id": "C",
+        "text": "Resets the Program Counter to `0000H` immediately upon clock edge"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If `READY` is low, the CPU inserts wait clock cycles so slow EPROMs or peripherals have sufficient access time to place valid data on the bus.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q47",
+    "question": "How do 'I2C (Inter-Integrated Circuit)' and 'SPI (Serial Peripheral Interface)' differ in on-board peripheral interfacing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "I2C uses 2 bidirectional wires (`SDA`, `SCL`) with addressing; SPI uses 4 wires (`MOSI`, `MISO`, `SCLK`, `SS`)"
+      },
+      {
+        "id": "B",
+        "text": "I2C is used only for external CRT monitors; SPI is used only for satellites"
+      },
+      {
+        "id": "C",
+        "text": "I2C uses 32 parallel ribbon wires; SPI uses wireless infrared optical beams"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "I2C and SPI are the two most ubiquitous on-board serial peripheral buses connecting CPUs to sensors, EEPROMs, RTCs, and displays.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q48",
+    "question": "In Intel 8085, what happens when the `RESET IN` pin is activated (pulled low)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erases all external RAM contents permanently to `FFH`"
+      },
+      {
+        "id": "B",
+        "text": "Clears `PC` to `0000H`, resets `INTE` and `HLDA`, and tri-states buses"
+      },
+      {
+        "id": "C",
+        "text": "Jumps immediately to memory address `FFFFH` and halts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Resetting 8085 clears `PC = 0000H` so execution begins from memory address `0000H` once `RESET IN` goes high.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q49",
+    "question": "What is a 'Watchdog Timer (WDT)' in microprocessor and embedded systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Software stopwatch utility measuring user typing speed on a matrix keyboard"
+      },
+      {
+        "id": "B",
+        "text": "Hardware countdown timer that resets the CPU if hung software fails to refresh it"
+      },
+      {
+        "id": "C",
+        "text": "Clock divider circuit slowing down Ethernet packets during network congestion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Watchdog Timer recovers unattended microprocessor/embedded systems from infinite loops or deadlocks by triggering a hardware reset on timeout.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M12_ALL_Q50",
+    "question": "Why is a 'Tri-State Buffer (74LS244 / 74LS245)' essential when multiple memory and I/O devices connect to a shared Data Bus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doubles the voltage of every logic `1` bit from +5V to +10V"
+      },
+      {
+        "id": "B",
+        "text": "Places unselected devices in High-Impedance (`Hi-Z`), preventing bus contention"
+      },
+      {
+        "id": "C",
+        "text": "Converts binary numbers directly into unit-distance Gray code"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tri-state outputs (`0`, `1`, and `High-Impedance`) ensure only one enabled device drives the shared bus at any instant.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "M16_C03_Q01",
+    "question": "Which architectural challenges make 'Web Application Testing' distinct from standalone desktop application testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Single-user local execution, fixed viewport size, and direct hardware registers"
+      },
+      {
+        "id": "B",
+        "text": "Stateless HTTP protocol, browser diversity, and concurrent multi-user sessions"
+      },
+      {
+        "id": "C",
+        "text": "Offline magnetic tape storage, static compilation, and single-threaded execution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Web apps must handle stateless HTTP requests, varied browsers/devices, network latency, and high concurrency.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q02",
+    "question": "What is 'Gray-Box Testing' in Web Application Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Combining black-box functional testing with partial internal architecture knowledge"
+      },
+      {
+        "id": "B",
+        "text": "Executing static compiler syntax checks without running the web application"
+      },
+      {
+        "id": "C",
+        "text": "Testing web user interfaces exclusively in monochrome grayscale display mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Gray-box testers use knowledge of database schemas, APIs, session cookies, and architecture to design targeted functional/security tests.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q03",
+    "question": "Why is 'Gray-Box Testing' particularly effective for testing multi-tier Web Applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Automatically modifies backend server source code without developer reviews"
+      },
+      {
+        "id": "B",
+        "text": "Eliminates the need to execute test suites inside real web browsers or devices"
+      },
+      {
+        "id": "C",
+        "text": "Allows inspecting HTTP traffic, cookies, and database state alongside UI behavior"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Gray-box testing validates end-to-end data flow from the UI through REST APIs down to the database.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q04",
+    "question": "What is 'Cross-Browser Compatibility Testing' in Web Application Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measuring database query execution plans across relational SQL server engines"
+      },
+      {
+        "id": "B",
+        "text": "Testing firewall packet filtering rules across wired and wireless LAN routers"
+      },
+      {
+        "id": "C",
+        "text": "Verifying consistent layout, JavaScript behavior, and features across browsers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Different rendering engines (Blink, Gecko, WebKit) interpret HTML, CSS, and JS slightly differently, requiring cross-browser checks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q05",
+    "question": "What is 'Responsive Web Design (Viewport) Testing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Validating XML document schema syntax against external W3C DTD definitions"
+      },
+      {
+        "id": "B",
+        "text": "Checking UI adaptation across varying screen resolutions, orientations, and devices"
+      },
+      {
+        "id": "C",
+        "text": "Measuring backend server response times under ten thousand concurrent users"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Responsive testing ensures layouts, menus, and media scale cleanly across mobile, tablet, and desktop viewports.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q06",
+    "question": "Which checks belong to 'Link & Navigation Testing' on a Web Application?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measuring CPU instruction cache hit ratios and virtual memory page offsets"
+      },
+      {
+        "id": "B",
+        "text": "Detecting broken links (404), orphan pages, redirect loops, and anchor targets"
+      },
+      {
+        "id": "C",
+        "text": "Verifying cryptographic RSA key lengths inside X.509 root CA certificates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Navigation testing ensures every internal, external, mailto, and anchor link resolves cleanly without dead ends.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q07",
+    "question": "What is 'Cookie and Session Management Testing' in Web Applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measuring optical fiber signal attenuation across submarine network cables"
+      },
+      {
+        "id": "B",
+        "text": "Testing physical hard disk sector alignment and RAID controller parity blocks"
+      },
+      {
+        "id": "C",
+        "text": "Verifying session expiration, logout invalidation, `HttpOnly`/`Secure` flags, and state"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Proper session testing prevents session fixation, unauthorized replay after logout, and XSS cookie theft.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q08",
+    "question": "Which security vulnerabilities are primary targets during 'Web Application Security Testing' (OWASP Top 10)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Token Ring Collision, Belady's Anomaly, and Dining Philosophers Deadlock"
+      },
+      {
+        "id": "B",
+        "text": "SQL Injection (SQLi), Cross-Site Scripting (XSS), and Request Forgery (CSRF)"
+      },
+      {
+        "id": "C",
+        "text": "BIOS ROM Buffer Overflow, Magnetic Tape Skew, and CRT Phosphor Burn-in"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Web security testing probes input sanitization, authentication, authorization, and session protections against OWASP threats.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q09",
+    "question": "What are 'Net Research Tools' (Web Crawlers/Spiders, Link Checkers, HTTP Proxies, and Browser DevTools) used for in Web Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partitioning solid-state drives and configuring OS virtual memory page sizes"
+      },
+      {
+        "id": "B",
+        "text": "Mapping site structure, inspecting HTTP headers/DOM, and finding broken links"
+      },
+      {
+        "id": "C",
+        "text": "Compiling C++ source files into native x86-64 machine object executables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Net research and inspection tools (like Chrome DevTools, link crawlers, and intercepting proxies) analyze live web resources and traffic.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q10",
+    "question": "How do 'Web Usability Testing' and 'Web Accessibility Testing (WCAG)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Usability tests database throughput; Accessibility tests network bandwidth limits"
+      },
+      {
+        "id": "B",
+        "text": "Usability evaluates ease of use; Accessibility ensures access with disabilities"
+      },
+      {
+        "id": "C",
+        "text": "Usability checks HTML markup syntax; Accessibility checks SSL certificate expiry"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Accessibility testing verifies screen-reader compatibility, keyboard navigation, alt text, and color contrast under WCAG guidelines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q11",
+    "question": "What is 'API / Web Services Testing' (REST / SOAP) in modern multi-tier web applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measuring monitor refresh rates and GPU 3D polygon rasterization throughput"
+      },
+      {
+        "id": "B",
+        "text": "Inspecting physical Ethernet patch cables and network switch LED indicators"
+      },
+      {
+        "id": "C",
+        "text": "Validating HTTP status codes, JSON/XML payloads, headers, and service auth"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "API testing isolates business logic and data exchange before or alongside UI testing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q12",
+    "question": "What is 'Client-Side vs Server-Side Validation Testing' in Web Forms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ensuring both instant browser UX checks AND mandatory backend server validation"
+      },
+      {
+        "id": "B",
+        "text": "Ensuring validation runs solely in browser JS while disabling backend checks"
+      },
+      {
+        "id": "C",
+        "text": "Ensuring HTML forms submit credentials using unencrypted HTTP `GET` queries"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because client-side JS checks can be bypassed via proxies, servers must always re-validate every form field.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q13",
+    "question": "What is 'Endurance (Soak) Testing' in Web Performance Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Testing a single user login workflow on a local laptop without network lag"
+      },
+      {
+        "id": "B",
+        "text": "Sending a sudden traffic burst for ten seconds to test auto-scaling limits"
+      },
+      {
+        "id": "C",
+        "text": "Running sustained normal load over extended hours to detect memory leaks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Soak testing uncovers gradual resource exhaustion, connection pool leaks, and disk-full issues over hours or days.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q14",
+    "question": "What is 'Spike Testing' in Web Performance Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluating system behavior and recovery under sudden extreme traffic surges"
+      },
+      {
+        "id": "B",
+        "text": "Measuring average page load time when one user browses static web pages"
+      },
+      {
+        "id": "C",
+        "text": "Checking spelling and grammar across static footer copyright notices"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Spike testing simulates flash sales or viral traffic bursts to verify auto-scaling and graceful degradation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q15",
+    "question": "What is 'Localization (L10n) and Internationalization (I18n) Testing' for global Web Applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "I18n verifies multi-locale readiness; L10n verifies region language and formats"
+      },
+      {
+        "id": "B",
+        "text": "I18n tests local LAN throughput; L10n tests international submarine fiber links"
+      },
+      {
+        "id": "C",
+        "text": "I18n compresses CSS stylesheets; L10n minifies JavaScript bundle archives"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Internationalization enables multi-locale support in code, while localization adapts content for specific target regions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q16",
+    "question": "What is 'Page Load Time / Core Web Vitals' testing in Web Application Performance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measuring browser rendering metrics (LCP, INP, CLS) and asset download speed"
+      },
+      {
+        "id": "B",
+        "text": "Counting total relational database tables inside the backend SQL server"
+      },
+      {
+        "id": "C",
+        "text": "Checking CPU arithmetic register bit widths on the developer workstation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Frontend web performance directly impacts user experience and SEO rankings.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q17",
+    "question": "What is the primary purpose of 'Test Management Tools' (such as Jira/Xray, TestRail, or HP ALM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Managing test plans, traceability, test cases, execution status, and defects"
+      },
+      {
+        "id": "B",
+        "text": "Performing static data-flow analysis on compiled C++ binary executables"
+      },
+      {
+        "id": "C",
+        "text": "Simulating ten thousand concurrent virtual HTTP users against a web server"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Test management tools centralize testware versioning, scheduling, coverage reporting, and defect lifecycle tracking.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q18",
+    "question": "Which category of test tools includes 'Selenium, Cypress, Playwright, JUnit, and Appium'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Test Execution (Functional Automation) Tools and Unit Test Frameworks"
+      },
+      {
+        "id": "B",
+        "text": "Static Code Analysis and Cyclomatic Complexity Measurement Tools"
+      },
+      {
+        "id": "C",
+        "text": "Network Packet Sniffers and Firewall Intrusion Detection Tools"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "These tools automate functional UI/API test execution and developer unit-level assertions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q19",
+    "question": "Which category of test tools includes 'Apache JMeter, LoadRunner, Gatling, and k6'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Performance and Load Testing Tools"
+      },
+      {
+        "id": "B",
+        "text": "Test Data Masking and Schema Tools"
+      },
+      {
+        "id": "C",
+        "text": "Static Review and Inspection Tools"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Performance tools generate virtual user workloads to measure throughput, response time, and resource bottlenecks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q20",
+    "question": "What is the role of 'Test Harnesses (Drivers and Stubs) and Mocking Frameworks' (such as Mockito)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monitoring live production server CPU temperatures and cooling fan speeds"
+      },
+      {
+        "id": "B",
+        "text": "Generating HTML user documentation automatically from source code comments"
+      },
+      {
+        "id": "C",
+        "text": "Simulating missing caller/callee modules or external APIs to test in isolation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Test harnesses and mocks isolate the component under test from unavailable or slow external dependencies.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q21",
+    "question": "What is the primary function of 'Code Coverage Measurement Tools' (such as JaCoCo or Istanbul)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capturing browser screenshots during manual exploratory testing sessions"
+      },
+      {
+        "id": "B",
+        "text": "Generating random valid and invalid equivalence partition input values"
+      },
+      {
+        "id": "C",
+        "text": "Instrumenting code to report percentage of statements and branches executed"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Coverage tools highlight untested code paths during white-box unit and integration testing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q22",
+    "question": "What is the purpose of 'Dynamic Analysis Tools' (such as Valgrind or AddressSanitizer)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Detecting runtime memory leaks, dangling pointers, and race conditions"
+      },
+      {
+        "id": "B",
+        "text": "Tracking project sprint burn-down velocity and QA team staffing budgets"
+      },
+      {
+        "id": "C",
+        "text": "Checking source code indentation and naming rules without running code"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dynamic analysis instruments running programs to catch runtime resource and concurrency defects.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q23",
+    "question": "What is the role of 'Test Logging and Monitoring Tools' during test execution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypting test plans with asymmetric keys before emailing stakeholders"
+      },
+      {
+        "id": "B",
+        "text": "Recording execution traces, timestamps, screenshots, and system metrics"
+      },
+      {
+        "id": "C",
+        "text": "Automatically fixing failing assertions inside production source code files"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Execution logs and system monitors capture the exact evidence needed to reproduce and diagnose failures.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q24",
+    "question": "How do 'Record-and-Playback' scripts differ from 'Data-Driven' and 'Keyword-Driven' automation frameworks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Record-Playback runs on mainframes; Data-Driven runs on SQL tables; Keyword-Driven runs on routers"
+      },
+      {
+        "id": "B",
+        "text": "Record-Playback hardcodes actions/data; Data-Driven separates data; Keyword-Driven separates actions"
+      },
+      {
+        "id": "C",
+        "text": "Record-Playback needs zero maintenance; Data-Driven forbids CSV files; Keyword-Driven tests hardware"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Separating test data and reusable business keywords dramatically reduces script maintenance costs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q25",
+    "question": "What are the primary 'Potential Benefits' of introducing Test Automation and Test Tools?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Complete elimination of human testers, test planning, and exploratory tests"
+      },
+      {
+        "id": "B",
+        "text": "Faster repetitive regression runs, repeatability, and objective test metrics"
+      },
+      {
+        "id": "C",
+        "text": "Automatic generation of bug-free requirements without stakeholder input"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Test tools excel at repetitive regression runs, load simulation, and static checks, freeing humans for analytical and exploratory work.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q26",
+    "question": "Which of the following are major 'Potential Risks' of adopting Test Automation Tools?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unrealistic expectations and high ongoing script maintenance effort"
+      },
+      {
+        "id": "B",
+        "text": "Underestimating initial setup, training, and test-data preparation costs"
+      },
+      {
+        "id": "C",
+        "text": "Over-reliance on tools while neglecting manual exploratory testing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All listed pitfalls—unrealistic expectations, maintenance overhead, hidden setup/training costs, and over-reliance—are classic tool adoption risks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q27",
+    "question": "Which test cases are the BEST candidates for Test Automation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One-time ad-hoc exploratory tests on rapidly changing experimental UI screens"
+      },
+      {
+        "id": "B",
+        "text": "Subjective visual aesthetics evaluations requiring human artistic judgment"
+      },
+      {
+        "id": "C",
+        "text": "High-frequency regression tests, data-driven checks, and multi-user load tests"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Automating stable, repetitive, high-risk regression flows yields the strongest return on investment (ROI).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q28",
+    "question": "What is the primary purpose of running a 'Pilot Project (Proof of Concept)' before rolling out a test tool organization-wide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluating tool fit, estimating maintenance costs, and defining usage guidelines"
+      },
+      {
+        "id": "B",
+        "text": "Deploying untested beta scripts directly onto customer-facing production servers"
+      },
+      {
+        "id": "C",
+        "text": "Replacing all existing manual QA engineers before evaluating tool compatibility"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A small pilot validates compatibility, uncovers hidden integration hurdles, and establishes best practices before full-scale adoption.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q29",
+    "question": "Which test tool type inspects source code or models WITHOUT executing the software to enforce coding standards and compute complexity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static Analysis Tools (Linters / SAST)"
+      },
+      {
+        "id": "B",
+        "text": "Performance Load Generators"
+      },
+      {
+        "id": "C",
+        "text": "Capture-Playback UI Runners"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Static analysis tools identify syntax flaws, security vulnerabilities, and maintainability metrics pre-execution.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q30",
+    "question": "What is 'Continuous Testing' in a CI/CD (Continuous Integration / Continuous Delivery) pipeline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hiring human testers to click through the website manually twenty-four hours"
+      },
+      {
+        "id": "B",
+        "text": "Disabling all automated tests so builds deploy faster to production servers"
+      },
+      {
+        "id": "C",
+        "text": "Running automated unit, API, and regression suites on every code commit"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI) run automated test suites continuously for rapid feedback.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q31",
+    "question": "What is a 'Comparator (Test Comparator)' tool in Automated Test Execution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Balances incoming HTTP user requests across multiple backend web servers"
+      },
+      {
+        "id": "B",
+        "text": "Compiles Java source code into optimized platform-independent bytecode"
+      },
+      {
+        "id": "C",
+        "text": "Automatically compares actual outputs against expected baseline results"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Comparators automate pass/fail oracle verification across large outputs, ignoring benign differences like timestamps.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q32",
+    "question": "What is 'Test Data Preparation Tools' functionality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measuring network latency and packet loss between browsers and web servers"
+      },
+      {
+        "id": "B",
+        "text": "Generating synthetic records, extracting subsets, and masking sensitive PII"
+      },
+      {
+        "id": "C",
+        "text": "Drawing UML use-case diagrams and sequence charts during requirements analysis"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Test data tools populate databases with realistic, privacy-compliant data sets before test execution.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q33",
+    "question": "Which factor is a 'Critical Success Factor' for long-term Test Tool deployment in an organization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Purchasing the most expensive commercial license without consulting QA staff"
+      },
+      {
+        "id": "B",
+        "text": "Automating unstable, unfinished features during initial UI prototyping"
+      },
+      {
+        "id": "C",
+        "text": "Incremental rollout, staff training, coaching, and adapting team processes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Tools succeed when supported by training, standardized guidelines, and ongoing maintenance practices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q34",
+    "question": "What are 'Incident (Defect) Management Tools' (such as Bugzilla, Jira, or Mantis) primarily used for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Logging, tracking, prioritizing, assigning, and reporting defects across states"
+      },
+      {
+        "id": "B",
+        "text": "Generating virtual user HTTP traffic to stress-test web server throughput"
+      },
+      {
+        "id": "C",
+        "text": "Analyzing source code branches to compute cyclomatic complexity metrics"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Defect tracking tools maintain audit trails, workflow states, attachments, and defect trend metrics.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C03_Q35",
+    "question": "Which test tool classification distinguishes tools primarily used by 'Developers' (unit frameworks, static analyzers) from those used by 'Testers'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Classification by Network Topology (Star vs Mesh LANs)"
+      },
+      {
+        "id": "B",
+        "text": "Classification by Hardware Voltage (5V TTL vs 3.3V CMOS)"
+      },
+      {
+        "id": "C",
+        "text": "Classification by Role / User (Developer vs Tester tools)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ISTQB classifies test tools by supported activity and primary user role (developers vs independent testers).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "M17_C02_Q01",
+    "question": "How does 'First-Order Predicate Logic (FOL)' extend 'Propositional Logic' in Knowledge Representation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Introduces Primary Keys, Foreign Keys, Normal Forms, and SQL Cursors"
+      },
+      {
+        "id": "B",
+        "text": "Introduces Objects, Predicates, Functions, Variables, and Quantifiers"
+      },
+      {
+        "id": "C",
+        "text": "Introduces Truth Tables, Boolean Gates, Karnaugh Maps, and Flip-Flops"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "FOL represents internal structure of facts using terms (constants, variables, functions), predicates, and universal/existential quantifiers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q02",
+    "question": "In First-Order Logic (FOL), which connective pairs naturally with the 'Universal Quantifier (`forall`)' versus the 'Existential Quantifier (`exists`)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Negation (`~`) with `forall`; Equivalence (`<->`) with `exists`"
+      },
+      {
+        "id": "B",
+        "text": "Implication (`->`) with `forall`; Conjunction (`&&`) with `exists`"
+      },
+      {
+        "id": "C",
+        "text": "Conjunction (`&&`) with `forall`; Implication (`->`) with `exists`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`forall x (Man(x) -> Mortal(x))` restricts the rule to men, whereas `exists x (King(x) && Wise(x))` asserts an instance satisfies both.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q03",
+    "question": "Which FOL formula correctly translates: 'Every student loves some book'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`exists y (Book(y) && forall x (Student(x) -> Loves(x, y)))`"
+      },
+      {
+        "id": "B",
+        "text": "`forall x forall y (Student(x) && Book(y) -> Loves(x, y))`"
+      },
+      {
+        "id": "C",
+        "text": "`forall x (Student(x) -> exists y (Book(y) && Loves(x, y)))`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`forall x ... exists y` allows each student `x` to love a potentially different book `y`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q04",
+    "question": "What are the correct 'Quantifier Negation Equivalences' in First-Order Logic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`~forall x P(x) == exists x ~P(x)` and `~exists x P(x) == forall x ~P(x)`"
+      },
+      {
+        "id": "B",
+        "text": "`~forall x P(x) == exists x P(x)` and `~exists x P(x) == forall x P(x)`"
+      },
+      {
+        "id": "C",
+        "text": "`~forall x P(x) == forall x ~P(x)` and `~exists x P(x) == exists x ~P(x)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Pushing negation inward across a quantifier flips `forall` to `exists` and `exists` to `forall`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q05",
+    "question": "What is 'Skolemization' when converting an FOL sentence into Conjunctive Normal Form (CNF) for Resolution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting binary machine instructions into assembly mnemonic opcodes"
+      },
+      {
+        "id": "B",
+        "text": "Eliminating universal quantifiers (`forall`) by deleting all bound variables"
+      },
+      {
+        "id": "C",
+        "text": "Eliminating existential quantifiers (`exists`) via Skolem constants/functions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Skolemization replaces existentially quantified variables with fresh Skolem constants or functions of enclosing universal variables.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q06",
+    "question": "How does the 'Resolution Principle' (by J.A. Robinson) prove a query `alpha` from a Knowledge Base `KB`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proof by exhaustion: evaluates every possible truth assignment in truth tables"
+      },
+      {
+        "id": "B",
+        "text": "Proof by refutation: converts `KB && ~alpha` to CNF and derives empty clause"
+      },
+      {
+        "id": "C",
+        "text": "Proof by induction: tests base case `n = 0` and assumes `n = k` holds true"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Resolution is a sound and refutation-complete inference rule that derives contradiction (empty clause `[]`) from `KB && ~alpha`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q07",
+    "question": "Applying the Propositional Resolution Rule to the two clauses `(P || Q)` and `(~P || R)` produces which resolvent clause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`(Q || R)`"
+      },
+      {
+        "id": "B",
+        "text": "`(Q && R)`"
+      },
+      {
+        "id": "C",
+        "text": "`(P || ~P)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Complementary literals `P` and `~P` cancel out, leaving the disjunction `(Q || R)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q08",
+    "question": "What is 'Unification' in First-Order Logic Inference and PROLOG?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Combining multiple database tables using a relational natural join operator"
+      },
+      {
+        "id": "B",
+        "text": "Finding variable substitutions `theta` making two logical expressions identical"
+      },
+      {
+        "id": "C",
+        "text": "Merging two sorted linked lists into a single ascending array in linear time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For example, `UNIFY(Knows(John, x), Knows(y, Bill))` returns the unifier `{x/Bill, y/John}`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q09",
+    "question": "What is the 'Most General Unifier (MGU)' in First-Order Logic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unifier that always fails whenever two predicates share the same argument"
+      },
+      {
+        "id": "B",
+        "text": "Unifier replacing every free variable with a hardcoded constant integer"
+      },
+      {
+        "id": "C",
+        "text": "Unifier placing minimal variable constraints so others are its instances"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The MGU avoids over-committing variables prematurely during resolution or PROLOG goal matching.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q10",
+    "question": "What is the purpose of the 'Occurs Check' during Unification (e.g., unifying `x` with `f(x)`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Checks whether a variable name starts with an uppercase ASCII character"
+      },
+      {
+        "id": "B",
+        "text": "Counts how many times a predicate appears inside the knowledge base"
+      },
+      {
+        "id": "C",
+        "text": "Prevents binding variable `x` to a term containing `x` (infinite loop)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Without an occurs check, unifying `x` with `f(x)` creates an infinite cyclic structure `f(f(f(...)))`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q11",
+    "question": "What is a 'Horn Clause' in First-Order Logic and Logic Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Conjunction of literals containing AT LEAST THREE negative literals"
+      },
+      {
+        "id": "B",
+        "text": "Disjunction of literals containing AT MOST ONE positive literal"
+      },
+      {
+        "id": "C",
+        "text": "Implication formula containing ZERO variables and ZERO predicates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Definite clauses (`~P1 || ~P2 || Q`, equivalent to `P1 && P2 -> Q`) have exactly one positive literal and enable efficient linear inference.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q12",
+    "question": "How do 'Forward Chaining' and 'Backward Chaining' differ as inference strategies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Forward is goal-driven (goal -> facts); Backward is data-driven (facts -> goal)"
+      },
+      {
+        "id": "B",
+        "text": "Forward uses LIFO stacks only; Backward uses FIFO queues only"
+      },
+      {
+        "id": "C",
+        "text": "Forward is data-driven (facts -> goal); Backward is goal-driven (goal -> facts)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Forward chaining fires rules from known facts to derive new conclusions; backward chaining works backward from a query goal to find supporting facts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q13",
+    "question": "How do 'Soundness' and 'Completeness' differ for a logical inference algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Soundness derives ONLY entailed truths; Completeness derives ALL entailed truths"
+      },
+      {
+        "id": "B",
+        "text": "Soundness derives ALL entailed truths; Completeness derives ONLY entailed truths"
+      },
+      {
+        "id": "C",
+        "text": "Soundness measures execution speed; Completeness measures memory consumption"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A sound inference procedure never produces false conclusions; a complete procedure never misses a valid logical consequence.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q14",
+    "question": "What is 'Modus Ponens' in logical inference?",
+    "options": [
+      {
+        "id": "A",
+        "text": "From `~Q` and `P -> Q`, infer `~P`"
+      },
+      {
+        "id": "B",
+        "text": "From `P` and `P -> Q`, infer `Q`"
+      },
+      {
+        "id": "C",
+        "text": "From `P -> Q` and `Q -> R`, infer `P -> R`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Generalized Modus Ponens combines unification with `P1' && ... && Pn'` and `P1 && ... && Pn -> Q` to infer `SUBST(theta, Q)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q15",
+    "question": "How does a 'Semantic Network (Semantic Net)' represent knowledge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Directed graph where Nodes represent concepts and Edges represent relations"
+      },
+      {
+        "id": "B",
+        "text": "Two-dimensional relational table storing tuples indexed by primary keys"
+      },
+      {
+        "id": "C",
+        "text": "Multi-layer perceptron neural network storing floating-point weight matrices"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Semantic nets (Quillian) represent knowledge visually and support inheritance through `IS-A` and `INSTANCE-OF` links.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q16",
+    "question": "Which two fundamental links provide 'Property Inheritance' in Semantic Networks and Frames?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`SYN` and `ACK`"
+      },
+      {
+        "id": "B",
+        "text": "`PRIMARY-KEY` and `FOREIGN-KEY`"
+      },
+      {
+        "id": "C",
+        "text": "`IS-A` (subclass-to-class) and `INSTANCE-OF` (individual-to-class)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "If `Sparrow IS-A Bird` and `Bird has Wings`, inheritance allows `Sparrow` to inherit `has Wings` automatically without duplication.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q17",
+    "question": "Who introduced 'Frames' in 1975 as structured record-like objects with Slots and Fillers for stereotypical knowledge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "John Sowa"
+      },
+      {
+        "id": "B",
+        "text": "Roger Schank"
+      },
+      {
+        "id": "C",
+        "text": "Marvin Minsky"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Minsky's Frames organize knowledge into modular data structures containing Slots (attributes), Fillers (values/defaults), and Procedural Attachments (Demons).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q18",
+    "question": "In Frame-based Knowledge Representation, what are 'Procedural Attachments (Demons such as `IF-NEEDED` / `IF-ADDED`)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical hardware pins on an 8085 microprocessor interrupt controller"
+      },
+      {
+        "id": "B",
+        "text": "Procedures attached to slots triggered automatically on slot access/update"
+      },
+      {
+        "id": "C",
+        "text": "Lexical tokens generated during C++ source code preprocessing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Demons attach active behavior to frame slots—e.g., `IF-NEEDED` computes a value dynamically when a slot is empty.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q19",
+    "question": "Who developed 'Scripts' and 'Conceptual Dependency (CD) Theory' to represent stereotypical event sequences and language-independent meaning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Claude Shannon (with Warren Weaver)"
+      },
+      {
+        "id": "B",
+        "text": "Alan Turing (with Alonzo Church)"
+      },
+      {
+        "id": "C",
+        "text": "Roger Schank (with Robert Abelson)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Schank introduced Conceptual Dependency for deep semantic representation and Scripts (e.g., the Restaurant Script) for stereotyped event sequences.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q20",
+    "question": "What are the standard components of a 'Script' (such as the classic Restaurant Script)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Entry Conditions, Props, Roles, Tracks, Scenes, and Results"
+      },
+      {
+        "id": "B",
+        "text": "Variables, Domains, Constraints, Heuristics, and Pruning Bounds"
+      },
+      {
+        "id": "C",
+        "text": "Registers, Buses, Opcodes, Addressing Modes, and Flag Bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Scripts capture expected causal sequences (Scenes) involving specific objects (Props) and participants (Roles) under Entry Conditions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q21",
+    "question": "What is the core principle of Roger Schank's 'Conceptual Dependency (CD) Theory'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every English word maps to a unique binary Huffman prefix tree code"
+      },
+      {
+        "id": "B",
+        "text": "Paraphrases with identical meaning map to one canonical form via primitives"
+      },
+      {
+        "id": "C",
+        "text": "All knowledge must be stored strictly as unindexed flat text documents"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "CD theory decomposes actions into ~11 language-independent primitive acts (such as `ATRANS`, `PTRANS`, `MTRANS`, `INGEST`, `PROPEL`) so paraphrases share one canonical structure.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q22",
+    "question": "In Conceptual Dependency (CD) primitives, what do `ATRANS`, `PTRANS`, and `MTRANS` represent respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Asynchronous transmission, Parallel transmission, Multiplexed transmission"
+      },
+      {
+        "id": "B",
+        "text": "Arithmetic addition, Pointer dereferencing, and Memory block allocation"
+      },
+      {
+        "id": "C",
+        "text": "Abstract transfer (ownership), Physical location transfer, Mental info transfer"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For example, 'giving a book' is `ATRANS`, 'walking to school' is `PTRANS`, and 'telling a story' is `MTRANS`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q23",
+    "question": "How do 'Production Rules' represent knowledge in Rule-Based Expert Systems (such as MYCIN)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Modular `IF <antecedent condition> THEN <consequent action>` rules"
+      },
+      {
+        "id": "B",
+        "text": "Undirected cyclic graphs weighted by Euclidean shortest-path distances"
+      },
+      {
+        "id": "C",
+        "text": "Context-free grammar productions generating balanced parentheses strings"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Production rules separate domain knowledge (rule base) from control flow (inference engine) and support human-readable explanations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q24",
+    "question": "Who introduced 'Conceptual Graphs (CGs)' as a bipartite graphical notation logically equivalent to First-Order Logic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "John F. Sowa"
+      },
+      {
+        "id": "B",
+        "text": "Marvin Minsky"
+      },
+      {
+        "id": "C",
+        "text": "Edsger Dijkstra"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Sowa's Conceptual Graphs are finite, connected, bipartite graphs containing Concept nodes `[Concept]` and Conceptual Relation nodes `(Relation)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q25",
+    "question": "What makes a 'Conceptual Graph' a 'Bipartite Graph'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edges connect ONLY Concept nodes to Relation nodes (never Concept-to-Concept)"
+      },
+      {
+        "id": "B",
+        "text": "Every edge carries a binary weight of either zero or one"
+      },
+      {
+        "id": "C",
+        "text": "Every node has an in-degree equal to two and an out-degree equal to two"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Conceptual Graphs, arcs alternate strictly between `[Concept]` boxes and `(Relation)` ovals.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q26",
+    "question": "How do 'Declarative Knowledge' and 'Procedural Knowledge' differ in AI Knowledge Representation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Declarative runs solely on GPUs; Procedural runs solely on network switches"
+      },
+      {
+        "id": "B",
+        "text": "Declarative specifies HOW to do tasks; Procedural states WHAT facts are true"
+      },
+      {
+        "id": "C",
+        "text": "Declarative states WHAT facts are true; Procedural specifies HOW to do tasks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "FOL and Semantic Nets emphasize declarative knowledge ('knowing that'), whereas procedures/scripts emphasize procedural knowledge ('knowing how').",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q27",
+    "question": "What is an 'Ontology' in Knowledge Representation and the Semantic Web (RDF / OWL)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formal specification of shared domain concepts, classes, properties, and relations"
+      },
+      {
+        "id": "B",
+        "text": "Network routing protocol for exchanging autonomous system BGP prefixes"
+      },
+      {
+        "id": "C",
+        "text": "Low-level assembly language debugger for inspecting CPU stack frames"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Ontologies standardize domain vocabularies so software agents can share and reason over structured knowledge.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q28",
+    "question": "What is the 'Frame Problem' in AI Knowledge Representation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Representing what remains UNCHANGED after an action without listing non-effects"
+      },
+      {
+        "id": "B",
+        "text": "Detecting Ethernet frame collisions on a shared coaxial bus cable"
+      },
+      {
+        "id": "C",
+        "text": "Calculating the exact memory size of a 24-bit RGB display frame buffer"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When an action changes one fact, a reasoning system must infer that unrelated world facts persist without explicitly writing frame axioms for every pair.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q29",
+    "question": "What does 'PROLOG' stand for, and what programming paradigm does it represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PROgramming in LOGic — a declarative Logic Programming paradigm"
+      },
+      {
+        "id": "B",
+        "text": "PROtocol LOGging — a low-level network packet capture scripting tool"
+      },
+      {
+        "id": "C",
+        "text": "PROcedural LOGarithms — an imperative numerical scientific language"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Created by Alain Colmerauer and Robert Kowalski in 1972, PROLOG expresses programs as logical facts and rules rather than step-by-step control instructions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q30",
+    "question": "What are the three fundamental constructs of a PROLOG program?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Classes, Objects, and Virtual Destructors"
+      },
+      {
+        "id": "B",
+        "text": "Tables, Views, and Stored Triggers"
+      },
+      {
+        "id": "C",
+        "text": "Facts, Rules, and Queries (Goals)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A PROLOG knowledge base consists of Facts (unconditional truths), Rules (`Head :- Body.`), and Queries (`?- Goal.`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q31",
+    "question": "In PROLOG syntax, how are 'Variables' distinguished from 'Atoms (Constants)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Variables start with a dollar sign (`$x`); Atoms start with a hash (`#x`)"
+      },
+      {
+        "id": "B",
+        "text": "Variables start with uppercase or underscore (`X`, `_`); Atoms start lowercase"
+      },
+      {
+        "id": "C",
+        "text": "Variables are enclosed in double quotes; Atoms are enclosed in curly braces"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For example, `parent(john, X).` treats `john` as a constant atom and `X` as a logical variable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q32",
+    "question": "In a PROLOG rule `ancestor(X, Y) :- parent(X, Z), ancestor(Z, Y).`, what do the symbols `:-` and `,` mean?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`:-` means 'ASSIGN'; `,` means logical 'OR' (disjunction)"
+      },
+      {
+        "id": "B",
+        "text": "`:-` means 'IF' (reverse implication); `,` means logical 'AND' (conjunction)"
+      },
+      {
+        "id": "C",
+        "text": "`:-` means 'NOT EQUAL'; `,` means bitwise 'XOR'"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The rule reads: '`ancestor(X, Y)` is true IF `parent(X, Z)` is true AND `ancestor(Z, Y)` is true' (semicolon `;` denotes logical OR).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q33",
+    "question": "Which inference strategy and search mechanism does the PROLOG interpreter use to answer queries?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Backward Chaining with Depth-First Search (DFS) and chronological Backtracking"
+      },
+      {
+        "id": "B",
+        "text": "Simulated Annealing with Hill Climbing and Dynamic Programming tables"
+      },
+      {
+        "id": "C",
+        "text": "Forward Chaining with Breadth-First Search (BFS) and Alpha-Beta Pruning"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "PROLOG resolves goals top-down (SLD-resolution) left-to-right, backtracking automatically whenever a subgoal fails or `;` requests more solutions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q34",
+    "question": "What is the purpose of the 'Cut (`!`)' operator in PROLOG?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Negates a boolean predicate by reversing True into False"
+      },
+      {
+        "id": "B",
+        "text": "Terminates the entire PROLOG interpreter and shuts down the OS"
+      },
+      {
+        "id": "C",
+        "text": "Prunes backtracking choices made before the cut to improve efficiency"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Once execution passes `!`, PROLOG commits to all variable bindings and clause choices made since entering the parent goal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q35",
+    "question": "What is the 'Closed-World Assumption (CWA)' and 'Negation as Failure (`\\+` or `not`)' in PROLOG?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any statement not provable from the knowledge base is assumed False"
+      },
+      {
+        "id": "B",
+        "text": "Any statement not listed in the database is assumed True by default"
+      },
+      {
+        "id": "C",
+        "text": "Every predicate must be proven both True and False simultaneously"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "PROLOG's `\\+ Goal` succeeds if `Goal` fails to be proven from current facts and rules.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q36",
+    "question": "In PROLOG, how do the operators `=`, `==`, and `is` differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`=` tests identity; `==` evaluates arithmetic; `is` performs unification"
+      },
+      {
+        "id": "B",
+        "text": "`=` evaluates arithmetic; `==` performs unification; `is` tests string length"
+      },
+      {
+        "id": "C",
+        "text": "`=` performs unification; `==` tests term identity; `is` evaluates arithmetic"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`X = 2 + 3` binds `X` to the structure `2+3`, whereas `X is 2 + 3` evaluates the math expression and binds `X` to `5`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q37",
+    "question": "In PROLOG list notation `[H | T]`, what do `H` and `T` match when unified with the list `[a, b, c]`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`H = a` (head element) and `T = [b, c]` (tail sublist)"
+      },
+      {
+        "id": "B",
+        "text": "`H = [a, b]` (prefix list) and `T = c` (last element)"
+      },
+      {
+        "id": "C",
+        "text": "`H = 3` (list length) and `T = [a, b, c]` (full list)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "PROLOG lists decompose recursively into `[Head | Tail]`, where `[a]` matches `H = a, T = []`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q38",
+    "question": "What is the role of the 'Anonymous Variable (`_`)' in PROLOG?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Matches any term as a wildcard without binding or reporting its value"
+      },
+      {
+        "id": "B",
+        "text": "Forces the interpreter to halt immediately with a syntax error"
+      },
+      {
+        "id": "C",
+        "text": "Declares a global constant integer shared across all rule modules"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Each occurrence of `_` is an independent don't-care variable—useful when checking `parent(X, _)` ('X is a parent of someone').",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q39",
+    "question": "Why can left-recursive PROLOG rules (such as `path(X, Y) :- path(X, Z), edge(Z, Y).` placed first) cause infinite recursion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PROLOG prohibits rules from calling predicates with the same name"
+      },
+      {
+        "id": "B",
+        "text": "PROLOG's left-to-right DFS keeps expanding the leftmost subgoal infinitely"
+      },
+      {
+        "id": "C",
+        "text": "PROLOG evaluates all clauses in reverse bottom-to-top file order"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because PROLOG uses depth-first search without cycle detection, base clauses must precede recursive clauses and right-recursion is preferred.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C02_Q40",
+    "question": "Which logical theorem-proving rule forms the theoretical foundation of PROLOG's execution engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SLD-Resolution (Linear Resolution for Definite Clauses)"
+      },
+      {
+        "id": "B",
+        "text": "Bayes' Conditional Probability Theorem"
+      },
+      {
+        "id": "C",
+        "text": "Shannon-Hartley Channel Capacity Theorem"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "PROLOG executes SLD-resolution on Horn/definite clauses using unification and depth-first backtracking.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

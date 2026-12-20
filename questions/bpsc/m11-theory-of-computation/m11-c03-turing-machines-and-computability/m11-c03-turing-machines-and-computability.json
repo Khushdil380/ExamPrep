@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M11_C03_Q01",
+    "question": "Who introduced the mathematical model of computation known as the 'Turing Machine' in 1936?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alan Turing"
+      },
+      {
+        "id": "B",
+        "text": "Noam Chomsky"
+      },
+      {
+        "id": "C",
+        "text": "John von Neumann"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Alan Turing proposed the Turing Machine in 1936 ('On Computable Numbers') to formalize the notion of an effective algorithm.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q02",
+    "question": "How is a deterministic single-tape 'Turing Machine (TM)' formally defined as a 7-tuple?",
+    "options": [
+      {
+        "id": "A",
+        "text": "M = (Q, Sigma, Gamma, delta, q0, B, F)"
+      },
+      {
+        "id": "B",
+        "text": "M = (Q, Sigma, delta, q0, F)"
+      },
+      {
+        "id": "C",
+        "text": "M = (V, T, P, S, B)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Turing Machine 7-tuple comprises finite states Q, input alphabet Sigma, tape alphabet Gamma (Sigma subset Gamma), transition delta, start state q0, blank symbol B, and final states F.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q03",
+    "question": "Which of the following is NOT an actual structural component of a standard single-tape 'Turing Machine'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Infinite Read/Write Tape divided into cells"
+      },
+      {
+        "id": "B",
+        "text": "Finite Control Unit and Read/Write Head"
+      },
+      {
+        "id": "C",
+        "text": "Separate Input Tape and Output Tape"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A standard Turing Machine uses a single unified infinite Read/Write Tape (not separate read-only input and write-only output tapes) controlled by a Finite Control Unit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q04",
+    "question": "What three actions does a Turing Machine perform on a single transition step `delta(q, X) = (p, Y, D)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pushes symbol `Y` onto a LIFO stack, increments program counter, and halts"
+      },
+      {
+        "id": "B",
+        "text": "Deletes the entire tape contents, resets to `q0`, and outputs a checksum"
+      },
+      {
+        "id": "C",
+        "text": "Changes state to `p`, overwrites `X` with `Y`, and moves head Left or Right"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In one step, a TM transitions state, writes a tape symbol `Y in Gamma` at the current cell, and shifts the tape head one cell Left or Right.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q05",
+    "question": "How do 'Deterministic Turing Machines (DTM)' and 'Non-Deterministic Turing Machines (NTM)' compare in computational power?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DTMs can solve the Halting Problem while NTMs cannot"
+      },
+      {
+        "id": "B",
+        "text": "NTMs recognize strictly more languages than DTMs"
+      },
+      {
+        "id": "C",
+        "text": "Equal computational power (every NTM can be simulated by a DTM)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Unlike PDAs (where NPDA > DPDA), DTMs and NTMs recognize the exact same class of Recursively Enumerable languages (though NTMs may run exponentially faster).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q06",
+    "question": "How do 'Multi-Tape Turing Machines' compare in language recognition power to standard 'Single-Tape Turing Machines'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exact same computational power (a 1-tape TM simulates any k-tape TM)"
+      },
+      {
+        "id": "B",
+        "text": "A 2-tape TM recognizes strictly more languages than a 1-tape TM"
+      },
+      {
+        "id": "C",
+        "text": "A 1-tape TM recognizes only CFLs while a 2-tape TM is universal"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A single-tape TM can simulate `k` tapes using `2k` tracks (with virtual head markers) in `O(T(n)^2)` time, recognizing the exact same languages.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q07",
+    "question": "What is a 'Linear Bounded Automaton (LBA)' in the Chomsky Hierarchy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A restricted Non-Deterministic TM whose tape head stays within the input span"
+      },
+      {
+        "id": "B",
+        "text": "A Finite Automaton equipped with two unbounded FIFO queues"
+      },
+      {
+        "id": "C",
+        "text": "A Turing Machine that halts in at most 10 steps on every input"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An LBA is a Turing Machine whose tape space is linearly bounded (`O(n)`) by the input length, recognizing Type-1 Context-Sensitive Languages.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q08",
+    "question": "Which classic language is accepted by a 'Turing Machine' (and LBA) but CANNOT be accepted by any Finite Automaton or Pushdown Automaton?",
+    "options": [
+      {
+        "id": "A",
+        "text": "L = { w w^R | w in {a, b}* }"
+      },
+      {
+        "id": "B",
+        "text": "L = { a^n b^n | n >= 1 }"
+      },
+      {
+        "id": "C",
+        "text": "L = { a^n b^n c^n | n >= 1 }"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A TM can scan back and forth marking off matching `a`, `b`, and `c` symbols on its read/write tape, recognizing `{a^n b^n c^n}`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q09",
+    "question": "What is a 'Universal Turing Machine (UTM)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A Turing Machine that halts and accepts every possible string in `Sigma*`"
+      },
+      {
+        "id": "B",
+        "text": "A single TM `U` that takes `<M, w>` and simulates any TM `M` on input `w`"
+      },
+      {
+        "id": "C",
+        "text": "A hardware RAM chip with infinite gigabytes of physical DDR5 memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Universal Turing Machine is the theoretical blueprint for stored-program general-purpose computers, interpreting any encoded program `<M>` on input `w`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q10",
+    "question": "How does the 'Random Access Machine (RAM) Model' of computation compare in computability power to a 'Turing Machine'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polynomial-time equivalent in computability (compute identical functions)"
+      },
+      {
+        "id": "B",
+        "text": "RAM is strictly more powerful and can solve undecidable problems"
+      },
+      {
+        "id": "C",
+        "text": "RAM is strictly weaker and can only recognize Regular Languages"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The RAM model (with registers and indirect addressing, modeling real CPUs) and Turing Machines are polynomially equivalent in computational power.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q11",
+    "question": "What does the 'Church-Turing Thesis' state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every Context-Free Grammar can be converted into a Deterministic Automaton"
+      },
+      {
+        "id": "B",
+        "text": "Every problem in NP can be solved in polynomial time by a Deterministic TM"
+      },
+      {
+        "id": "C",
+        "text": "Any intuitively computable function can be computed by a Turing Machine"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Formulated by Alonzo Church (Lambda Calculus) and Alan Turing (Turing Machines), the thesis asserts that all reasonable models of computation are equivalent to TMs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q12",
+    "question": "What is a 'Turing-Complete' programming language or computational system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A system capable of simulating any Universal Turing Machine given memory/time"
+      },
+      {
+        "id": "B",
+        "text": "A markup language like HTML that lacks loops and conditional branching"
+      },
+      {
+        "id": "C",
+        "text": "A language guaranteed to terminate on every program without infinite loops"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Languages like C, C++, Python, Java, and Lambda Calculus are Turing-complete, whereas pure HTML or Regular Expressions are not.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q13",
+    "question": "How do 'Finite Automata', 'Pushdown Automata', 'Linear Bounded Automata', and 'Turing Machines' rank in increasing order of language recognition power?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PDA < FA < TM < LBA"
+      },
+      {
+        "id": "B",
+        "text": "FA < PDA < LBA < TM"
+      },
+      {
+        "id": "C",
+        "text": "LBA < TM < PDA < FA"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Matching Chomsky Types 3, 2, 1, and 0: Finite Automata (Regular) < PDA (Context-Free) < LBA (Context-Sensitive) < Turing Machine (Recursively Enumerable).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q14",
+    "question": "What are the three possible outcomes when a Turing Machine `M` runs on an arbitrary input string `w`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Halt and Accept, Halt and Reject, or Syntax Error"
+      },
+      {
+        "id": "B",
+        "text": "Halt and Accept, Halt and Reject, or Loop Forever"
+      },
+      {
+        "id": "C",
+        "text": "Always Halt and Accept within `|w|` steps"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Unlike DFAs (which always halt after reading `w`), a Turing Machine may enter an infinite loop and never halt on certain inputs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q15",
+    "question": "How does a 'Turing Machine as a Transducer (Function Computer)' represent output after halting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Leaves the computed output string written on the tape upon halting"
+      },
+      {
+        "id": "B",
+        "text": "Prints the output using an external HTTP POST network request"
+      },
+      {
+        "id": "C",
+        "text": "Pushes the output onto an external read-only punch card reader"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When computing a function `f(w)`, the TM starts with `w` on its tape and halts with `f(w)` remaining on the tape.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q16",
+    "question": "What is the difference between a Turing Machine that 'Recognizes' a language versus one that 'Decides' a language?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A Recognizer uses two tapes; a Decider uses zero read/write tape memory"
+      },
+      {
+        "id": "B",
+        "text": "A Recognizer halts-accepts strings in `L` (may loop outside); a Decider ALWAYS halts"
+      },
+      {
+        "id": "C",
+        "text": "A Recognizer always halts on every input; a Decider loops forever on strings in `L`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Decider (Total Turing Machine) halts in either Accept or Reject on all inputs in `Sigma*`, whereas a Recognizer is only required to halt-accept when `w in L`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q17",
+    "question": "What is the 'Halting Problem' in Computability Theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Determining whether an arbitrary TM `M` halts or loops forever on input `w`"
+      },
+      {
+        "id": "B",
+        "text": "Finding the shortest path between two vertices in a weighted graph"
+      },
+      {
+        "id": "C",
+        "text": "Checking whether a binary number is divisible by 3 using a DFA"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Halting Problem `HALT_TM = { <M, w> | M halts on input w }` asks for a general algorithm predicting termination for all program-input pairs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q18",
+    "question": "What is the computational complexity / decidability status of the 'Halting Problem'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Solvable in `O(1)` time"
+      },
+      {
+        "id": "B",
+        "text": "Solvable in `O(n)` time"
+      },
+      {
+        "id": "C",
+        "text": "Undecidable (Not computable)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Alan Turing proved in 1936 using Diagonalization that no general Turing Machine can decide the Halting Problem (it is undecidable / not computable).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q19",
+    "question": "Which proof technique did Alan Turing use to prove that the 'Halting Problem' is undecidable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagonalization (self-referential contradiction)"
+      },
+      {
+        "id": "B",
+        "text": "Mathematical Induction on string length"
+      },
+      {
+        "id": "C",
+        "text": "Kruskal's Greedy Spanning Tree proof"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Turing constructed a paradoxical machine `D` that runs `H(<M, M>)` and does the opposite (loops if `M` halts, halts if `M` loops), yielding a contradiction when fed `<D>`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q20",
+    "question": "Is the Halting Problem `HALT_TM = { <M, w> | M halts on w }` 'Turing-Recognizable (Recursively Enumerable)' even though it is 'Undecidable'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, and its complement `co-HALT_TM` is also Recursively Enumerable"
+      },
+      {
+        "id": "B",
+        "text": "Yes, it is Recursively Enumerable (though its complement is not)"
+      },
+      {
+        "id": "C",
+        "text": "No, it is neither Recursive nor Recursively Enumerable"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`HALT_TM` is Recursively Enumerable (semi-decidable) via UTM simulation, whereas its complement `non-HALT_TM` is NOT even Recursively Enumerable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q21",
+    "question": "What does 'Rice's Theorem' state about properties of Turing Machines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every syntactic property of a TM's transition table is undecidable"
+      },
+      {
+        "id": "B",
+        "text": "Every non-trivial semantic property of `L(M)` is UNDECIDABLE"
+      },
+      {
+        "id": "C",
+        "text": "Every problem in NP reduces to the Halting Problem in O(1) time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Rice's Theorem states that any property of `L(M)` that holds for some RE languages and fails for others (e.g., `'Is L(M) empty?'`, `'Is L(M) regular?'`) is undecidable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q22",
+    "question": "Which of the following questions about an arbitrary Turing Machine `M` is DECIDABLE (syntactic rather than semantic)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is the language `L(M)` accepted by `M` empty (`L(M) == phi`)?"
+      },
+      {
+        "id": "B",
+        "text": "Is the language `L(M)` accepted by `M` a Regular Language?"
+      },
+      {
+        "id": "C",
+        "text": "Does `M` have at least 10 states in its transition table?"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Counting states in `<M>` inspects `M`'s syntactic encoding (decidable), whereas emptiness and regularity of `L(M)` are non-trivial semantic properties (undecidable by Rice's Theorem).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q23",
+    "question": "How does 'Mapping Reducibility (`A <=_m B`)' help prove that a new problem `B` is undecidable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If `A` is decidable and `A <=_m B`, then `B` must be undecidable"
+      },
+      {
+        "id": "B",
+        "text": "If `A` is undecidable and `A <=_m B`, then `B` must also be undecidable"
+      },
+      {
+        "id": "C",
+        "text": "If `B` is undecidable and `A <=_m B`, then `A` is solvable in O(n) time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If `B` were decidable, composing the computable reduction `f` with `B`'s decider would decide `A`—contradicting `A`'s undecidability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q24",
+    "question": "What is the 'Acceptance Problem for Turing Machines' (`A_TM = { <M, w> | M accepts w }`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Undecidable, but Turing-Recognizable (Recursively Enumerable)"
+      },
+      {
+        "id": "B",
+        "text": "Not even Turing-Recognizable (non-RE language)"
+      },
+      {
+        "id": "C",
+        "text": "Decidable in polynomial time by a Deterministic TM"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`A_TM` is the classic undecidable RE language: a UTM accepts `<M, w>` whenever `M` accepts `w`, but cannot detect when `M` loops forever.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q25",
+    "question": "How do 'Decidability' and 'Tractability (P vs NP)' differ in Computer Science?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every decidable problem is guaranteed to run in O(n log n) time on all inputs"
+      },
+      {
+        "id": "B",
+        "text": "Decidability asks if ANY halting algorithm exists; Tractability asks if a polynomial-time one exists"
+      },
+      {
+        "id": "C",
+        "text": "Decidability applies only to sorting arrays; Tractability applies only to hardware circuits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Some decidable problems require exponential/super-exponential time (decidable yet intractable), while undecidable problems have NO algorithm at all.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q26",
+    "question": "How do 'Recursive Languages (Decidable)' and 'Recursively Enumerable Languages (Turing-Recognizable)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recursive languages are a proper superset of Recursively Enumerable languages"
+      },
+      {
+        "id": "B",
+        "text": "Recursive languages require infinite loops; RE languages always halt in O(1) time"
+      },
+      {
+        "id": "C",
+        "text": "Recursive has a TM that ALWAYS halts; RE has a TM that halts-accepts `L` (may loop outside)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Every Recursive language is Recursively Enumerable (`REC subset RE`), because a decider is automatically a recognizer.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q27",
+    "question": "What fundamental theorem links 'Recursive Languages', 'Recursively Enumerable (RE)', and 'Co-Recursively Enumerable (co-RE)' languages?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every Recursively Enumerable language has a Recursively Enumerable complement"
+      },
+      {
+        "id": "B",
+        "text": "A language `L` is Recursive iff BOTH `L` and its complement `L_bar` are RE"
+      },
+      {
+        "id": "C",
+        "text": "A language `L` is Recursive iff `L` contains a finite number of strings"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Running two recognizers (for `L` and `L_bar`) in parallel guarantees one of them halts and accepts every `w in Sigma*`, yielding a decider for `L`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q28",
+    "question": "Under which operations are 'Recursive (Decidable) Languages' CLOSED?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Union, Intersection, and Complementation"
+      },
+      {
+        "id": "B",
+        "text": "Concatenation and Kleene Star (*)"
+      },
+      {
+        "id": "C",
+        "text": "Set Difference (`L1 - L2`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Recursive languages are closed under ALL standard operations: Union, Intersection, Complement, Difference, Concatenation, and Kleene Star.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q29",
+    "question": "Under which standard set operation are 'Recursively Enumerable (RE) Languages' NOT CLOSED?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intersection (`L1 intersect L2`)"
+      },
+      {
+        "id": "B",
+        "text": "Complementation (`Sigma* - L`)"
+      },
+      {
+        "id": "C",
+        "text": "Union (`L1 U L2`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If RE were closed under complement, every RE language (including the Halting Problem) would be Recursive—which is false. RE IS closed under Union, Intersection, Concatenation, and Star.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q30",
+    "question": "In the 'Chomsky Hierarchy' of Formal Languages, which grammar type generates the class of 'Recursively Enumerable Languages'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Type-2 Grammar (Context-Free Grammar)"
+      },
+      {
+        "id": "B",
+        "text": "Type-1 Grammar (Context-Sensitive Grammar)"
+      },
+      {
+        "id": "C",
+        "text": "Type-0 Grammar (Unrestricted Grammar)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Unrestricted (Type-0) grammars have the exact same generative power as Turing Machines, producing all Recursively Enumerable languages.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q31",
+    "question": "What is the proper inclusion hierarchy of language classes from smallest to largest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RE subset Recursive subset CSL subset CFL subset Regular"
+      },
+      {
+        "id": "B",
+        "text": "Regular subset DCFL subset CFL subset CSL subset Recursive subset RE"
+      },
+      {
+        "id": "C",
+        "text": "CFL subset Regular subset Recursive subset CSL subset RE"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Strict hierarchy: `REG < DCFL < CFL < CSL (Type-1) < Recursive < RE (Type-0) < All Languages`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q32",
+    "question": "Why do 'Non-Recursively Enumerable (Unrecognizable) Languages' exist mathematically?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TMs are countably infinite while all languages `2^(Sigma*)` are uncountably infinite"
+      },
+      {
+        "id": "B",
+        "text": "Every language over `{0, 1}` is finite and therefore unrecognizable by TMs"
+      },
+      {
+        "id": "C",
+        "text": "Turing Machines are forbidden from reading strings longer than 1,000 characters"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since TMs can be enumerated (`aleph_0`) while `P(Sigma*)` has cardinality `2^(aleph_0)`, almost all formal languages have no Turing Machine at all.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q33",
+    "question": "What is the 'Diagonalization Language (`L_d`)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Strings `w_i` such that the `i`-th TM `M_i` does NOT accept `w_i` (non-RE)"
+      },
+      {
+        "id": "B",
+        "text": "All valid C++ programs that compile without syntax warnings"
+      },
+      {
+        "id": "C",
+        "text": "All binary strings containing equal numbers of 0s and 1s"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`L_d` differs from every `L(M_i)` on string `w_i`, proving `L_d` is not even Recursively Enumerable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q34",
+    "question": "What is the 'Post Correspondence Problem (PCP)' (proposed by Emil Post in 1946)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A decidable problem checking if two DFAs accept the same finite language"
+      },
+      {
+        "id": "B",
+        "text": "An undecidable domino-matching problem seeking identical top and bottom concatenations"
+      },
+      {
+        "id": "C",
+        "text": "A polynomial-time shortest-path routing protocol for postal mail servers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "PCP is a famous combinatorial undecidable problem over alphabets with `|Sigma| >= 2` (though PCP IS decidable over a unary 1-letter alphabet).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q35",
+    "question": "What is the 'Busy Beaver Function `BB(n)`' in Computability Theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A polynomial sorting algorithm that runs in `O(n log n)` worst-case time"
+      },
+      {
+        "id": "B",
+        "text": "An uncomputable function giving max 1s written by a halting `n`-state TM on blank tape"
+      },
+      {
+        "id": "C",
+        "text": "A memory paging policy that evicts the least recently used RAM page frame"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because `BB(n)` grows faster than every computable function, computing `BB(n)` for arbitrary `n` would solve the Halting Problem—making `BB(n)` uncomputable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q36",
+    "question": "Which of the following is an 'Unsolvable / Undecidable Problem'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Determining whether two arbitrary CFGs generate the same language (`L(G1) = L(G2)`)"
+      },
+      {
+        "id": "B",
+        "text": "Determining whether an arbitrary TM halts on empty input (`HALT_epsilon`)"
+      },
+      {
+        "id": "C",
+        "text": "Determining whether a program satisfies any non-trivial behavioral property"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—CFG equivalence, TM halting on blank tape, and general semantic program verification (Rice's Theorem)—are classic undecidable problems.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q37",
+    "question": "Why is a language called 'Recursively Enumerable'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The language `L` contains at most `n` finite strings"
+      },
+      {
+        "id": "B",
+        "text": "An Enumerator Turing Machine can print out all strings of `L` in some order"
+      },
+      {
+        "id": "C",
+        "text": "Every string in `L` must represent a recursive C++ function call"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Turing Machine with an attached printer (Enumerator) lists all elements of `L` (possibly repeating strings, running forever if `L` is infinite) iff `L` is Turing-recognizable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q38",
+    "question": "If a Turing Machine Enumerator prints all strings of a language `L` in 'Lexicographical (Canonical) Order', what class must `L` belong to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`L` must be Non-Recursively Enumerable"
+      },
+      {
+        "id": "B",
+        "text": "`L` must be a Finite Language only"
+      },
+      {
+        "id": "C",
+        "text": "`L` must be Recursive (Decidable)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "If `L` is enumerated in increasing length/lexicographical order, to test `w in L` we simply run the enumerator until `w` appears (accept) or a string longer than `w` appears (reject)—always halting.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q39",
+    "question": "What does 'Godel's First Incompleteness Theorem' establish for any consistent formal system capable of basic arithmetic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every Context-Free Language is closed under intersection and complement"
+      },
+      {
+        "id": "B",
+        "text": "Every Boolean formula in 3-CNF can be satisfied in polynomial time"
+      },
+      {
+        "id": "C",
+        "text": "There exist true arithmetic statements that cannot be proved within the system"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Godel's Incompleteness Theorem (1931) is closely tied to Turing's undecidability results, showing fundamental limits of formal proof and computation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q40",
+    "question": "In Computational Complexity Theory, how do complexity classes 'P' and 'NP' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`P` uses infinite memory; `NP` uses zero tape memory"
+      },
+      {
+        "id": "B",
+        "text": "`P` is undecidable problems; `NP` is finite regular languages"
+      },
+      {
+        "id": "C",
+        "text": "`P` is solvable in polynomial time by DTM; `NP` is verifiable in polynomial time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Every problem in `P` is in `NP` (`P subseteq NP`), while whether `P = NP` remains the most famous open question in computer science.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q41",
+    "question": "What defines an 'NP-Complete' problem (such as SAT or Traveling Salesman Decision Problem)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Completely undecidable even with infinite time and memory"
+      },
+      {
+        "id": "B",
+        "text": "Belongs to `NP` AND every problem in `NP` is polynomial-time reducible to it"
+      },
+      {
+        "id": "C",
+        "text": "Can be solved in `O(1)` time by a Deterministic Finite Automaton"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cook-Levin Theorem proved Boolean Satisfiability (SAT) is NP-Complete; finding a polynomial-time algorithm for any single NP-Complete problem would prove `P = NP`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q42",
+    "question": "Which of the following is a polynomial-time solvable (`P`) problem rather than an NP-Complete problem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boolean Satisfiability Problem (SAT)"
+      },
+      {
+        "id": "B",
+        "text": "Single-Source Shortest Path Problem"
+      },
+      {
+        "id": "C",
+        "text": "Traveling Salesman Decision Problem"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Shortest Path is solvable in polynomial time (`P`), whereas TSP, SAT, Hamiltonian Cycle, Vertex Cover, and Graph 3-Coloring are classic NP-Complete problems.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q43",
+    "question": "What is the 'Universal Language (`L_u`)' in Theory of Computation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The set of all valid English and Hindi dictionary words"
+      },
+      {
+        "id": "B",
+        "text": "The set of all strings accepted by a 1-state Finite Automaton"
+      },
+      {
+        "id": "C",
+        "text": "Encodings `<M, w>` such that Turing Machine `M` accepts string `w`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`L_u` is recognized by the Universal Turing Machine, making `L_u` Recursively Enumerable but NOT Recursive (undecidable).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q44",
+    "question": "Which of the following problems is DECIDABLE for Turing Machines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Does a Turing Machine `M` accept at least one string (`L(M) != phi`)?"
+      },
+      {
+        "id": "B",
+        "text": "Does a Turing Machine `M` halt on input `w` within `100` steps?"
+      },
+      {
+        "id": "C",
+        "text": "Does a Turing Machine `M` ever halt on input `w` (unbounded steps)?"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Simulating `M` on `w` for a fixed finite bound of 100 steps always terminates (if it hasn't halted by step 100, reject), whereas unbounded halting is undecidable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q45",
+    "question": "What is the 'Totality Problem (`TOTAL_TM`)' for Turing Machines (asking whether `M` halts on EVERY input `w in Sigma*`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decidable in polynomial time"
+      },
+      {
+        "id": "B",
+        "text": "Neither Recursive nor Recursively Enumerable"
+      },
+      {
+        "id": "C",
+        "text": "A Regular Language"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`TOTAL_TM` sits higher in the Arithmetic Hierarchy (`Pi_2`-complete): neither `TOTAL_TM` nor its complement is Turing-recognizable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q46",
+    "question": "How does 'Turing-Completeness' relate to 'Computer Virus Detection' (Fred Cohen's Theorem)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 5-state DFA can detect every future computer virus in O(1) time"
+      },
+      {
+        "id": "B",
+        "text": "Computer viruses can only exist on systems with less than 4 GB of RAM"
+      },
+      {
+        "id": "C",
+        "text": "No general algorithm can perfectly detect all possible computer viruses (undecidable)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Determining whether an arbitrary program exhibits malicious viral behavior is a non-trivial semantic property, hence undecidable in general.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q47",
+    "question": "What is 'Context-Sensitive Grammar (Type-1)' structural rule in the Chomsky Hierarchy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every production has an empty left-hand side"
+      },
+      {
+        "id": "B",
+        "text": "Every production has a single variable on LHS and single terminal on RHS"
+      },
+      {
+        "id": "C",
+        "text": "Every production `alpha -> beta` satisfies `|alpha| <= |beta|` (non-contracting)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Type-1 grammars never shrink string length (`|alpha| <= |beta|`), ensuring membership `w in L(G)` is decidable by an LBA.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q48",
+    "question": "What is the 'Emptiness Problem for Turing Machines (`E_TM = { <M> | L(M) = phi }`)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Undecidable and NOT Recursively Enumerable"
+      },
+      {
+        "id": "B",
+        "text": "Recursive and solvable in O(n) linear time"
+      },
+      {
+        "id": "C",
+        "text": "Decidable via Breadth-First Search on the state diagram"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "You can recognize `NE_TM` (`L(M) != phi`) by dovetailing `M` on all strings until one accepts, so `E_TM` cannot be RE (else both would be decidable).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q49",
+    "question": "What is 'Dovetailing' in Computability Theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interleaving execution steps across infinitely many computations so none starves"
+      },
+      {
+        "id": "B",
+        "text": "Joining two wooden cabinet boards using interlocking triangular teeth"
+      },
+      {
+        "id": "C",
+        "text": "Sorting an array from both ends simultaneously using Bubble Sort"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dovetailing allows a Turing Machine to simulate infinitely many inputs or branches in parallel without getting stuck on the first non-halting branch.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C03_Q50",
+    "question": "Which statement accurately summarizes the relationship between 'Context-Sensitive Languages (CSL)' and 'Recursive Languages'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every CSL is Recursive (`CSL subset Recursive`), and some Recursive languages are not CSL"
+      },
+      {
+        "id": "B",
+        "text": "Every Recursive Language is Context-Sensitive (`CSL == Recursive`)"
+      },
+      {
+        "id": "C",
+        "text": "Context-Sensitive Languages are undecidable by any Turing Machine"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because an LBA has a finite number of configurations (`|Q| * n * |Gamma|^n`) on input length `n`, any loop can be detected, making every CSL decidable (Recursive).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

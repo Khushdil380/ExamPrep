@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "M19_C02_Q01",
+    "question": "In Association Rule Mining (`X -> Y`), what do 'Support' and 'Confidence' measure respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Support measures conditional `P(Y | X)`; Confidence measures joint frequency `P(X U Y)`"
+      },
+      {
+        "id": "B",
+        "text": "Support measures total database rows; Confidence measures column primary key counts"
+      },
+      {
+        "id": "C",
+        "text": "Support measures joint frequency `P(X U Y)`; Confidence measures conditional `P(Y | X)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Support = `count(X U Y) / N` shows rule applicability across transactions, while Confidence = `Support(X U Y) / Support(X)` shows rule reliability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q02",
+    "question": "What are the two sequential steps used by standard Association Rule Mining algorithms like 'Apriori'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1) Find Frequent Itemsets (`>= min_sup`), 2) Generate Strong Rules (`>= min_conf`)"
+      },
+      {
+        "id": "B",
+        "text": "1) Build a binary search tree, 2) Compute Euclidean distance between centroids"
+      },
+      {
+        "id": "C",
+        "text": "1) Sort transactions alphabetically, 2) Delete all items below average price"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Mining frequent itemsets is the computationally expensive step; generating rules from frequent itemsets is straightforward.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q03",
+    "question": "What is the 'Apriori Property' (Anti-Monotonicity Principle) that prunes candidate itemsets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every frequent itemset must contain at least five distinct items"
+      },
+      {
+        "id": "B",
+        "text": "All supersets of an infrequent itemset must also be strictly frequent"
+      },
+      {
+        "id": "C",
+        "text": "All non-empty subsets of a frequent itemset must also be frequent"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Equivalently, if an itemset is infrequent, none of its supersets can ever be frequent, drastically shrinking the search space.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q04",
+    "question": "How does the 'FP-Growth (Frequent Pattern Growth)' algorithm improve upon the 'Apriori' algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Requires labeled class targets and computes linear regression line slopes"
+      },
+      {
+        "id": "B",
+        "text": "Performs `k` full database scans while generating exponential candidate sets"
+      },
+      {
+        "id": "C",
+        "text": "Compresses database into an FP-Tree in two scans without candidate generation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "FP-Growth avoids costly candidate generation and repeated database scans by mining frequent patterns directly from a compact prefix tree.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q05",
+    "question": "In Association Rule evaluation, how are 'Lift(X -> Y)' values interpreted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`Lift > 1`: independent; `Lift = 1`: negative correlation; `Lift < 1`: positive"
+      },
+      {
+        "id": "B",
+        "text": "`Lift > 1`: invalid rule; `Lift = 1`: perfect causation; `Lift < 1`: zero support"
+      },
+      {
+        "id": "C",
+        "text": "`Lift > 1`: positive correlation; `Lift = 1`: independent; `Lift < 1`: negative"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`Lift(X -> Y) = Confidence(X -> Y) / Support(Y) = P(X U Y) / [P(X)*P(Y)]` corrects for misleadingly high confidence when `Y` is already very common.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q06",
+    "question": "How do 'Closed Frequent Itemsets' and 'Maximal Frequent Itemsets' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Closed drops subset support counts; Maximal preserves exact support counts"
+      },
+      {
+        "id": "B",
+        "text": "Closed preserves exact support counts; Maximal drops subset support counts"
+      },
+      {
+        "id": "C",
+        "text": "Closed contains only 1-itemsets; Maximal contains only infrequent itemsets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A frequent itemset is maximal if no immediate superset is frequent, and closed if no immediate superset has the exact same support count.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q07",
+    "question": "How does the 'ECLAT' algorithm represent transactional data differently from horizontal 'Apriori'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uses vertical TID-list format (`Item -> {TIDs}`) and set intersections"
+      },
+      {
+        "id": "B",
+        "text": "Uses SQL relational views joined across distributed cloud database nodes"
+      },
+      {
+        "id": "C",
+        "text": "Uses adjacency matrices weighted by shortest-path network link delays"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Vertical TID-list intersections compute itemset support counts rapidly in memory without scanning raw horizontal transactions repeatedly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q08",
+    "question": "If 100 transactions contain 40 with `{Milk}`, 30 with `{Bread}`, and 20 with `{Milk, Bread}`, what are `Support` and `Confidence` of `Milk -> Bread`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`Support = 20%` and `Confidence = 50%`"
+      },
+      {
+        "id": "B",
+        "text": "`Support = 50%` and `Confidence = 20%`"
+      },
+      {
+        "id": "C",
+        "text": "`Support = 20%` and `Confidence = 66.7%`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`Support = 20/100 = 0.20` (20%) and `Confidence = 20/40 = 0.50` (50%).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q09",
+    "question": "In Decision Tree induction, what do 'Internal Nodes', 'Branches', and 'Leaf Nodes' represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Internal nodes test attributes, branches show outcomes, leaves hold class labels"
+      },
+      {
+        "id": "B",
+        "text": "Internal nodes store SQL tables, branches hold foreign keys, leaves hold indexes"
+      },
+      {
+        "id": "C",
+        "text": "Internal nodes hold class labels, branches store weights, leaves test attributes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Decision trees classify instances by routing them from the root node down attribute-test branches to a terminal class leaf.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q10",
+    "question": "Which attribute-selection splitting criteria are used by 'ID3', 'C4.5', and 'CART' Decision Trees respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ID3: Information Gain; C4.5: Gain Ratio; CART: Gini Index"
+      },
+      {
+        "id": "B",
+        "text": "ID3: Chi-Square; C4.5: Cosine Similarity; CART: Manhattan Distance"
+      },
+      {
+        "id": "C",
+        "text": "ID3: Gini Index; C4.5: Euclidean Distance; CART: Information Gain"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "C4.5 introduced Gain Ratio to fix Information Gain's bias toward attributes with many distinct values (like Transaction ID), while CART builds binary trees using Gini.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q11",
+    "question": "For a binary classification node where 50% of samples are Positive and 50% are Negative, what are 'Entropy' and 'Gini Index'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`Entropy = 1.0` (maximum impurity) and `Gini Index = 0.5`"
+      },
+      {
+        "id": "B",
+        "text": "`Entropy = 0.0` (pure node) and `Gini Index = 0.0`"
+      },
+      {
+        "id": "C",
+        "text": "`Entropy = 0.5` and `Gini Index = 1.0`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Maximum impurity occurs at an equal 50-50 split (`Entropy = 1`, `Gini = 0.5`), whereas a completely pure node has `Entropy = 0` and `Gini = 0`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q12",
+    "question": "How do 'Pre-Pruning' and 'Post-Pruning' prevent 'Overfitting' in Decision Trees?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pre-pruning deletes all training rows; Post-pruning duplicates noisy leaf nodes"
+      },
+      {
+        "id": "B",
+        "text": "Pre-pruning halts tree growth early; Post-pruning trims branches from full tree"
+      },
+      {
+        "id": "C",
+        "text": "Pre-pruning converts trees to neural nets; Post-pruning converts trees to SQL"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Post-pruning (e.g., cost-complexity pruning) often outperforms pre-pruning because it avoids the horizon effect of stopping too early.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q13",
+    "question": "Why is 'K-Nearest Neighbors (KNN)' called a 'Lazy Learner' (Instance-Based Learner)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trains for hours upfront and discards all training tuples before testing"
+      },
+      {
+        "id": "B",
+        "text": "Stores training data without building a model, deferring work until query time"
+      },
+      {
+        "id": "C",
+        "text": "Uses greedy hill climbing to prune 99% of features during initialization"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Eager learners (Decision Trees, SVM, Naive Bayes) construct an explicit model during training; KNN computes distances only at prediction time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q14",
+    "question": "In 'K-Nearest Neighbors (KNN)', what happens when `k` is chosen too small (`k = 1`) versus too large (`k = N`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Small `k` underfits data (high bias); Large `k` memorizes every noise point"
+      },
+      {
+        "id": "B",
+        "text": "Small `k` overfits noise (high variance); Large `k` over-smooths (high bias)"
+      },
+      {
+        "id": "C",
+        "text": "Small `k` requires zero distance math; Large `k` predicts exact regression slopes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Choosing an odd `k` (e.g., `k = 3, 5, 7`) via cross-validation also avoids tie votes in binary classification.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q15",
+    "question": "What is the core geometric objective of a 'Support Vector Machine (SVM)' classifier?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Finding the optimal hyperplane that maximizes the margin between classes"
+      },
+      {
+        "id": "B",
+        "text": "Partitioning attributes greedily using highest Shannon information gain"
+      },
+      {
+        "id": "C",
+        "text": "Finding the single centroid with minimum average Euclidean distance to points"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Only the boundary-closest training points—called Support Vectors—determine the position of the maximum-margin hyperplane.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q16",
+    "question": "What is the purpose of the 'Kernel Trick' (RBF, Polynomial, Sigmoid) in Support Vector Machines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduces multi-class classification problems into unsorted binary hash tables"
+      },
+      {
+        "id": "B",
+        "text": "Maps non-linear data into higher dimensions to find a linear separator"
+      },
+      {
+        "id": "C",
+        "text": "Replaces missing categorical attributes with modal frequency counts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Kernels compute inner products in high-dimensional feature spaces without explicitly computing expensive coordinate transformations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q17",
+    "question": "How do 'Linear Regression' and 'Logistic Regression' differ despite their similar names?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linear predicts continuous values; Logistic predicts class probabilities via Sigmoid"
+      },
+      {
+        "id": "B",
+        "text": "Linear is unsupervised clustering; Logistic is association rule mining"
+      },
+      {
+        "id": "C",
+        "text": "Linear predicts binary classes; Logistic predicts continuous stock prices"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Logistic regression passes a linear combination through the Sigmoid (`1 / (1 + e^-z)`) function to output probabilities in `(0, 1)` for classification.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q18",
+    "question": "How do 'Bagging (Bootstrap Aggregating)' and 'Boosting' differ as Ensemble Learning methods?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bagging trains models in parallel on subsets; Boosting trains sequentially on errors"
+      },
+      {
+        "id": "B",
+        "text": "Bagging uses a single decision stump; Boosting uses zero training class labels"
+      },
+      {
+        "id": "C",
+        "text": "Bagging trains sequentially on errors; Boosting trains independently in parallel"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Random Forest exemplifies Bagging (reducing variance), whereas AdaBoost, Gradient Boosting, and XGBoost exemplify Boosting (reducing bias).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q19",
+    "question": "What two sources of randomness make 'Random Forest' stronger than a single Decision Tree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Randomly flipping target class labels plus deleting validation test sets"
+      },
+      {
+        "id": "B",
+        "text": "Randomly shuffling column names plus sorting rows by primary key"
+      },
+      {
+        "id": "C",
+        "text": "Bootstrap row sampling (Bagging) plus random feature subsets at splits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Selecting a random subset of `m` features at each split decorrelates individual trees and dramatically reduces variance.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q20",
+    "question": "In a binary classification 'Confusion Matrix', what are the formulas for 'Precision' and 'Recall (Sensitivity)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`Precision = TP / (TP + FN)` and `Recall = TP / (TP + FP)`"
+      },
+      {
+        "id": "B",
+        "text": "`Precision = TP / (TP + FP)` and `Recall = TP / (TP + FN)`"
+      },
+      {
+        "id": "C",
+        "text": "`Precision = (TP + TN) / Total` and `Recall = FP / (FP + TN)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Precision measures exactness among predicted positives, whereas Recall measures completeness among all actual positives.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q21",
+    "question": "What is the 'F1-Score' in classifier evaluation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ratio of True Negatives to total dataset instances: `TN / Total`"
+      },
+      {
+        "id": "B",
+        "text": "Arithmetic average of True Positives and False Negatives: `(TP + FN) / 2`"
+      },
+      {
+        "id": "C",
+        "text": "Harmonic mean of Precision and Recall: `2 * (P * R) / (P + R)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The harmonic mean penalizes extreme imbalances between Precision and Recall, making F1-Score ideal for imbalanced classes (e.g., fraud or disease detection).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q22",
+    "question": "What axes are plotted on an 'ROC (Receiver Operating Characteristic) Curve', and what does `AUC = 0.5` signify?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Train Error vs Depth; `AUC = 0.5` indicates zero variance"
+      },
+      {
+        "id": "B",
+        "text": "TPR vs FPR; `AUC = 0.5` indicates random guessing"
+      },
+      {
+        "id": "C",
+        "text": "Precision vs Recall; `AUC = 0.5` indicates 100% accuracy"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An ideal classifier hugs the top-left corner (`TPR = 1, FPR = 0`, `AUC = 1.0`), whereas `AUC = 0.5` corresponds to the diagonal random-guess line.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q23",
+    "question": "What is the fundamental goal of 'Clustering' in Unsupervised Data Mining?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maximizing inter-cluster similarity while minimizing intra-cluster similarity"
+      },
+      {
+        "id": "B",
+        "text": "Predicting discrete target class labels using labeled training examples"
+      },
+      {
+        "id": "C",
+        "text": "Maximizing intra-cluster similarity while minimizing inter-cluster similarity"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Good clusters group tightly cohesive points together while keeping distinct clusters well separated.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q24",
+    "question": "How does the 'K-Means Clustering' algorithm iteratively update clusters?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alternates assigning points to nearest centroid and recomputing means"
+      },
+      {
+        "id": "B",
+        "text": "Builds a binary tree by splitting attributes on highest information gain"
+      },
+      {
+        "id": "C",
+        "text": "Connects every pair of points with edges below minimum support threshold"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "K-Means minimizes Within-Cluster Sum of Squares (WCSS / inertia) in `O(t * k * n * d)` linear time per iteration.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q25",
+    "question": "What are the major limitations of the standard 'K-Means Clustering' algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Needs labeled targets, runs in `O(n^4)` time, and fails on numeric features"
+      },
+      {
+        "id": "B",
+        "text": "Handles at most two dimensions and prohibits Euclidean distance metrics"
+      },
+      {
+        "id": "C",
+        "text": "Needs pre-set `k`, sensitive to outliers/init, assumes spherical clusters"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "K-Means++ improves centroid initialization, while K-Medoids (PAM) uses actual data points (medoids) to resist outlier distortion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q26",
+    "question": "How is the 'Elbow Method' used in K-Means Clustering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Computes precision and recall across confusion matrices to pick thresholds"
+      },
+      {
+        "id": "B",
+        "text": "Prunes decision tree leaf nodes that fail Chi-Square significance tests"
+      },
+      {
+        "id": "C",
+        "text": "Plots WCSS (inertia) vs `k` to pick the bend where marginal gain drops"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Silhouette Score (`[-1, +1]`) is also commonly paired with the Elbow Method to validate optimal cluster count `k`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q27",
+    "question": "How do 'Agglomerative (AGNES)' and 'Divisive (DIANA)' Hierarchical Clustering differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Agglomerative needs pre-set `k`; Divisive needs labeled target classes"
+      },
+      {
+        "id": "B",
+        "text": "Agglomerative is top-down (splits); Divisive is bottom-up (merges)"
+      },
+      {
+        "id": "C",
+        "text": "Agglomerative is bottom-up (merges); Divisive is top-down (splits)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Hierarchical clustering produces a tree-like 'Dendrogram' that can be cut at any desired level without pre-choosing `k`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q28",
+    "question": "How do 'Single-Linkage', 'Complete-Linkage', and 'Average-Linkage' measure inter-cluster distance in Hierarchical Clustering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Single: Manhattan distance; Complete: Cosine similarity; Average: Hamming"
+      },
+      {
+        "id": "B",
+        "text": "Single: max pair distance; Complete: min pair distance; Average: median"
+      },
+      {
+        "id": "C",
+        "text": "Single: min pair distance; Complete: max pair distance; Average: mean distance"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Single-linkage handles non-elliptical shapes but suffers from the 'chaining effect', whereas complete-linkage yields compact spherical clusters.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q29",
+    "question": "What are the key advantages of density-based 'DBSCAN' over 'K-Means Clustering'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Builds dendrogram trees and enforces strict spherical cluster boundaries"
+      },
+      {
+        "id": "B",
+        "text": "Finds arbitrary-shaped clusters, handles outliers, and needs no pre-set `k`"
+      },
+      {
+        "id": "C",
+        "text": "Guarantees equal cluster sizes, runs in `O(1)` time, and uses class labels"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Using `Eps` (neighborhood radius) and `MinPts`, DBSCAN classifies points as Core, Border, or Noise points.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q30",
+    "question": "How do 'Hard (Exclusive) Clustering' and 'Soft (Fuzzy C-Means) Clustering' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hard uses density thresholds; Soft uses depth-first search tree traversal"
+      },
+      {
+        "id": "B",
+        "text": "Hard assigns one cluster per point; Soft assigns membership degrees across clusters"
+      },
+      {
+        "id": "C",
+        "text": "Hard requires categorical text; Soft requires relational foreign key constraints"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In Fuzzy C-Means (FCM) and Gaussian Mixture Models (GMM), each point belongs to multiple clusters with probabilities/weights summing to `1`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q31",
+    "question": "Why do classical in-memory Data Mining algorithms struggle with 'Scalability' on Big Data?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Relational databases prohibit storing more than ten thousand rows per table"
+      },
+      {
+        "id": "B",
+        "text": "Datasets exceed RAM, causing costly disk I/O thrashing and `O(n^2)` bottlenecks"
+      },
+      {
+        "id": "C",
+        "text": "CPU registers cannot perform floating-point multiplication on large numbers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Scalable algorithms (like BIRCH, CURE, CLARA/CLARANS, and FP-Growth) minimize disk passes and use summary structures like CF-Trees.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q32",
+    "question": "How do 'BIRCH' and 'CLARA / CLARANS' achieve scalability for massive datasets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "BIRCH runs `O(n^3)` pairwise comparisons; CLARA sorts rows on magnetic tape"
+      },
+      {
+        "id": "B",
+        "text": "BIRCH requires manual class labels; CLARA deletes all numerical attributes"
+      },
+      {
+        "id": "C",
+        "text": "BIRCH summarizes via height-balanced CF-Tree; CLARA clusters sampled subsets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "BIRCH (Balanced Iterative Reducing and Clustering using Hierarchies) scans large databases incrementally in a single I/O pass.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q33",
+    "question": "Which paradigms enable 'Parallel and Distributed Data Mining' across clusters of commodity machines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Token Ring bus arbitration and Half-Duplex RS-232 serial polling"
+      },
+      {
+        "id": "B",
+        "text": "Single-threaded MS-DOS batch scripts and floppy disk swapping"
+      },
+      {
+        "id": "C",
+        "text": "MapReduce / Apache Spark, Data Parallelism, and Model Parallelism"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Apache Spark (MLlib) caches distributed RDDs/DataFrames in memory across worker nodes to scale iterative mining algorithms.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q34",
+    "question": "What is 'Incremental (Online / Stream) Data Mining'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Updating patterns continuously on new data without reprocessing past records"
+      },
+      {
+        "id": "B",
+        "text": "Deleting incoming sensor streams whenever memory exceeds 50% capacity"
+      },
+      {
+        "id": "C",
+        "text": "Waiting five years to collect all records before running a single batch job"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Stream mining algorithms (e.g., Hoeffding Trees) use sliding windows and single-pass sketches to handle high-velocity data and Concept Drift.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q35",
+    "question": "What is 'Concept Drift' in streaming and dynamic Data Mining environments?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Statistical properties of target variable change over time, degrading models"
+      },
+      {
+        "id": "B",
+        "text": "Cluster centroids converge to zero after two iterations of K-Means"
+      },
+      {
+        "id": "C",
+        "text": "Database primary keys shift automatically from integers to Unicode strings"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Customer buying habits or spam tactics evolve over time, requiring periodic retraining or adaptive drift-aware models.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q36",
+    "question": "Why are 'Measures of Interestingness' essential after mining thousands of patterns/rules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Most generated patterns are trivial/redundant; interestingness filters insights"
+      },
+      {
+        "id": "B",
+        "text": "SQL engines reject queries that return fewer than ten thousand association rules"
+      },
+      {
+        "id": "C",
+        "text": "Data mining algorithms fail to compile unless every pattern has 100% support"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A mining run can easily output millions of rules; interestingness measures separate genuinely useful discoveries from noise.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q37",
+    "question": "How do 'Objective' and 'Subjective' Measures of Interestingness differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Objective uses data statistics (Support, Lift); Subjective uses domain beliefs"
+      },
+      {
+        "id": "B",
+        "text": "Objective relies on user intuition; Subjective relies strictly on row counts"
+      },
+      {
+        "id": "C",
+        "text": "Objective applies only to images; Subjective applies only to numeric arrays"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Objective metrics are data-driven statistical formulas, whereas subjective metrics evaluate whether a pattern is unexpected or actionable to a specific user.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q38",
+    "question": "Which four key criteria define whether a mined pattern is truly 'Interesting' (Han & Kamber)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypted, Proprietary, Compressed, and Normalized to BCNF"
+      },
+      {
+        "id": "B",
+        "text": "Sorted, Indexed, Partitioned, and Replicated across three servers"
+      },
+      {
+        "id": "C",
+        "text": "Easily understood, Valid on new data, Potentially useful, and Novel"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A pattern must be comprehensible, statistically valid with certainty, novel, and actionable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q39",
+    "question": "What is a 'Null-Invariant' interestingness measure (such as 'Kulczynski', 'Cosine', or 'Jaccard')?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measure that crashes whenever a database column contains a `NULL` entry"
+      },
+      {
+        "id": "B",
+        "text": "Measure unaffected by transactions containing NEITHER itemset (`null-transactions`)"
+      },
+      {
+        "id": "C",
+        "text": "Measure that equals zero whenever two items are purchased together"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In large retail datasets, most baskets contain neither item `X` nor `Y`; null-invariant measures avoid distortion from huge `null-transaction` counts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C02_Q40",
+    "question": "What is 'Privacy-Preserving Data Mining (PPDM)' in Data Management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Disabling database authentication logs during ETL warehouse loading"
+      },
+      {
+        "id": "B",
+        "text": "Extracting valid patterns while protecting sensitive data (k-anonymity/DP)"
+      },
+      {
+        "id": "C",
+        "text": "Publishing raw unmasked medical records publicly to maximize mining speed"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Techniques like k-anonymity, data perturbation, and differential privacy balance analytical utility with individual privacy.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

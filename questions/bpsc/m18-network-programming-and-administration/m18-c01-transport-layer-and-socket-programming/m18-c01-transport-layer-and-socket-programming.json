@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "M18_C01_Q01",
+    "question": "How do 'TCP', 'UDP', and 'SCTP' differ in their core transport-layer delivery semantics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP is connectionless; UDP is multi-homed; SCTP is unacknowledged"
+      },
+      {
+        "id": "B",
+        "text": "TCP is datagram; UDP is byte-stream; SCTP is circuit-switched"
+      },
+      {
+        "id": "C",
+        "text": "TCP is byte-stream; UDP is datagram; SCTP is message-oriented"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "TCP provides a reliable unstructured byte stream, UDP sends independent unreliable datagrams, and SCTP preserves message boundaries reliably.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q02",
+    "question": "What is the 'Head-of-Line (HOL) Blocking' limitation in TCP, and how does 'SCTP' solve it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP uses 8-byte fixed headers; SCTP omits all checksum verification"
+      },
+      {
+        "id": "B",
+        "text": "TCP drops duplicate packets silently; SCTP disables sequence numbers"
+      },
+      {
+        "id": "C",
+        "text": "TCP blocks all bytes on one lost segment; SCTP uses independent streams"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "SCTP supports Multi-Streaming within a single association so packet loss in one logical stream does not stall other independent streams.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q03",
+    "question": "What does 'Multi-Homing' in 'SCTP (Stream Control Transmission Protocol)' enable for fault tolerance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A client bypasses transport port numbers using raw MAC addresses"
+      },
+      {
+        "id": "B",
+        "text": "An association binds multiple IP addresses per endpoint for failover"
+      },
+      {
+        "id": "C",
+        "text": "A single UDP datagram broadcasts simultaneously to every internet router"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "SCTP multi-homing allows seamless path failover across secondary network interfaces without tearing down the active connection.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q04",
+    "question": "How do 'TCP' and 'SCTP' differ during connection establishment to prevent SYN-Flood Denial-of-Service attacks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP uses a 3-Way Handshake; SCTP uses a 4-Way Handshake with a signed Cookie"
+      },
+      {
+        "id": "B",
+        "text": "TCP uses a 4-Way Handshake; SCTP uses a 2-Way Handshake without sequence IDs"
+      },
+      {
+        "id": "C",
+        "text": "TCP allocates no server state; SCTP transmits plaintext user passwords"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "SCTP's 4-way handshake (`INIT`, `INIT-ACK` with state cookie, `COOKIE-ECHO`, `COOKIE-ACK`) defers server resource allocation until the client proves reachability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q05",
+    "question": "What are the standard minimum header sizes of 'UDP', 'TCP', and 'SCTP'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "UDP: 12 bytes; TCP: 16 bytes; SCTP: 64-byte Ethernet frame header"
+      },
+      {
+        "id": "B",
+        "text": "UDP: 20 bytes; TCP: 8 bytes; SCTP: 40-byte fixed header without chunks"
+      },
+      {
+        "id": "C",
+        "text": "UDP: 8 bytes; TCP: 20 bytes; SCTP: 12-byte common header plus chunks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "UDP has an 8-byte header (4 fields x 2 bytes), TCP has a 20-byte base header (up to 60 bytes with options), and SCTP uses a 12-byte common header + TLV chunks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q06",
+    "question": "Which TCP state occurs when a server closes first and waits `2 * MSL` (Maximum Segment Lifetime) before releasing the socket?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`CLOSE_WAIT`"
+      },
+      {
+        "id": "B",
+        "text": "`TIME_WAIT`"
+      },
+      {
+        "id": "C",
+        "text": "`SYN_RCVD`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`TIME_WAIT` ensures delayed duplicate segments expire in the network and lets the final `ACK` be retransmitted if lost.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q07",
+    "question": "In TCP, what does the `CLOSE_WAIT` state indicate on an endpoint?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Local side sent `FIN` first and is waiting `2 * MSL` for stray packets"
+      },
+      {
+        "id": "B",
+        "text": "Local side sent `SYN` and is waiting for the remote peer's `SYN-ACK`"
+      },
+      {
+        "id": "C",
+        "text": "Local side received `FIN` and sent `ACK`, awaiting local `close()` call"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Lingering `CLOSE_WAIT` sockets typically indicate an application bug where the program forgot to call `close()` after reading EOF.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q08",
+    "question": "Why is 'UDP' preferred over 'TCP' for real-time VoIP, live video streaming, and DNS lookups?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uses larger 60-byte headers to carry multimedia frame timestamps"
+      },
+      {
+        "id": "B",
+        "text": "Provides built-in automatic packet encryption and guaranteed ordering"
+      },
+      {
+        "id": "C",
+        "text": "Avoids handshake latency, retransmission stalls, and congestion backoffs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Real-time audio/video prefers timely delivery over late retransmissions, and single-packet DNS queries avoid 3-way handshake overhead.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q09",
+    "question": "How are 'Port Numbers' partitioned by IANA across the 16-bit range (`0` to `65535`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Well-Known (`0-1023`), Registered (`1024-49151`), and Ephemeral (`49152-65535`)"
+      },
+      {
+        "id": "B",
+        "text": "System (`1-100`), Kernel (`101-1000`), and User (`1001-65535`)"
+      },
+      {
+        "id": "C",
+        "text": "Private (`0-255`), Public (`256-4095`), and Multicast (`4096-65535`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Clients typically bind dynamically to ephemeral ports (`49152–65535`) while servers listen on well-known or registered ports.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q10",
+    "question": "What 5-tuple uniquely identifies an active 'TCP Connection' across the internet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`{MAC Address, Subnet Mask, Default Gateway, TTL, Window Size}`"
+      },
+      {
+        "id": "B",
+        "text": "`{Protocol, Source IP, Source Port, Destination IP, Destination Port}`"
+      },
+      {
+        "id": "C",
+        "text": "`{Hostname, Domain Suffix, DNS Server IP, MTU, Checksum}`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because of this 5-tuple, a web server on port 443 can concurrently serve thousands of distinct client IP/port pairs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q11",
+    "question": "What is a 'Network Socket' in Berkeley/POSIX Socket Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A physical RJ-45 copper connector crimped onto a Cat-6 Ethernet cable"
+      },
+      {
+        "id": "B",
+        "text": "An OS endpoint (file descriptor) for bidirectional IPC over a network"
+      },
+      {
+        "id": "C",
+        "text": "A hardware CPU register storing the base address of a memory segment"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In Unix/POSIX systems, sockets are accessed via integer file descriptors returned by the `socket()` system call.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q12",
+    "question": "Which socket types correspond to 'TCP' and 'UDP' respectively in `socket(domain, type, protocol)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`SOCK_RAW` for TCP; `SOCK_SEQPACKET` for UDP"
+      },
+      {
+        "id": "B",
+        "text": "`SOCK_DGRAM` for TCP; `SOCK_STREAM` for UDP"
+      },
+      {
+        "id": "C",
+        "text": "`SOCK_STREAM` for TCP; `SOCK_DGRAM` for UDP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`AF_INET` (IPv4) or `AF_INET6` (IPv6) combined with `SOCK_STREAM` creates a TCP socket, while `SOCK_DGRAM` creates a UDP socket.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q13",
+    "question": "What is the exact sequence of system calls executed by a standard iterative 'TCP Server'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`bind() -> accept() -> socket() -> connect() -> listen() -> close()`"
+      },
+      {
+        "id": "B",
+        "text": "`socket() -> connect() -> listen() -> sendto() -> recvfrom() -> close()`"
+      },
+      {
+        "id": "C",
+        "text": "`socket() -> bind() -> listen() -> accept() -> read()/write() -> close()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A TCP server creates a socket, binds a local IP/port, marks it passive with `listen()`, accepts clients via `accept()`, exchanges data, and closes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q14",
+    "question": "What is the exact sequence of system calls executed by a standard 'TCP Client'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`socket() -> bind() -> listen() -> accept() -> close()`"
+      },
+      {
+        "id": "B",
+        "text": "`socket() -> connect() -> write()/read() -> close()`"
+      },
+      {
+        "id": "C",
+        "text": "`listen() -> socket() -> accept() -> connect() -> close()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A TCP client creates a socket, initiates the 3-way handshake with `connect()` (kernel assigns an ephemeral port), communicates, and closes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q15",
+    "question": "What does `accept()` return on a TCP Server when a client completes the 3-way handshake?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The exact same listening socket descriptor with its port overwritten"
+      },
+      {
+        "id": "B",
+        "text": "The client's private RSA encryption key and local filesystem path"
+      },
+      {
+        "id": "C",
+        "text": "A NEW connected socket descriptor for that specific client session"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Keeping the original listening socket separate from the newly returned connected socket lets the server continue accepting new clients.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q16",
+    "question": "What does the `backlog` parameter in `listen(int sockfd, int backlog)` specify?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maximum payload size in bytes allowed inside a single TCP segment"
+      },
+      {
+        "id": "B",
+        "text": "Maximum timeout in seconds before an idle client socket is terminated"
+      },
+      {
+        "id": "C",
+        "text": "Maximum queue length for pending incoming connections awaiting `accept()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The kernel maintains incomplete (`SYN_RCVD`) and completed (`ESTABLISHED`) connection queues bounded by `backlog`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q17",
+    "question": "Why do 'UDP Client/Server' programs use `sendto()` and `recvfrom()` instead of `read()` and `write()` by default?",
+    "options": [
+      {
+        "id": "A",
+        "text": "UDP disables kernel buffers and writes directly to Ethernet NIC pins"
+      },
+      {
+        "id": "B",
+        "text": "UDP forbids transferring more than one byte per system call invocation"
+      },
+      {
+        "id": "C",
+        "text": "UDP is connectionless, so each datagram carries peer address metadata"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Because a UDP socket is not bound to a single remote peer, `sendto()` specifies the destination `sockaddr` and `recvfrom()` captures the sender's `sockaddr`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q18",
+    "question": "What happens when a UDP client calls `connect()` on a `SOCK_DGRAM` socket?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converts the UDP socket permanently into a reliable byte-stream socket"
+      },
+      {
+        "id": "B",
+        "text": "Records default peer IP/port in kernel so `send()`/`recv()` work"
+      },
+      {
+        "id": "C",
+        "text": "Triggers a TCP 3-way handshake (`SYN`, `SYN-ACK`, `ACK`) over UDP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A connected UDP socket sends no packets on `connect()`, enables `send()`/`recv()`, and delivers asynchronous ICMP Port Unreachable errors to the app.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q19",
+    "question": "Why are byte-ordering functions `htons()`, `htonl()`, `ntohs()`, and `ntohl()` mandatory in Socket Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compress ASCII domain names into binary DNS wire-format labels"
+      },
+      {
+        "id": "B",
+        "text": "Convert between host byte order (often Little-Endian) and Big-Endian network order"
+      },
+      {
+        "id": "C",
+        "text": "Encrypt 16-bit port numbers and 32-bit IPv4 addresses against packet sniffers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Network protocols standardize on Big-Endian ('network byte order'), whereas x86 CPUs store multi-byte integers in Little-Endian format.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q20",
+    "question": "How do `close(sockfd)` and `shutdown(sockfd, SHUT_WR)` differ on a TCP socket?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`close()` sends no packets ever; `shutdown(SHUT_WR)` deletes the IP interface"
+      },
+      {
+        "id": "B",
+        "text": "`close()` decrements descriptor refcount; `shutdown(SHUT_WR)` sends `FIN` immediately"
+      },
+      {
+        "id": "C",
+        "text": "`close()` blocks incoming reads only; `shutdown(SHUT_WR)` restarts the handshake"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`shutdown(SHUT_WR)` enables TCP half-close (signaling EOF to the peer while still allowing the local side to read remaining responses).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q21",
+    "question": "What happens when a process writes to a TCP socket after receiving an `RST` (Reset) segment from the peer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kernel automatically re-opens a fresh TCP connection to the remote peer"
+      },
+      {
+        "id": "B",
+        "text": "Kernel delivers `SIGPIPE` signal (default terminates process) or returns `EPIPE`"
+      },
+      {
+        "id": "C",
+        "text": "Kernel silently buffers the bytes forever without notifying the application"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Network servers routinely ignore `SIGPIPE` (`signal(SIGPIPE, SIG_IGN)`) so writing to a disconnected client returns `-1` (`EPIPE`) instead of crashing the server.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q22",
+    "question": "In a concurrent TCP server using `fork()`, why must the parent process install a `SIGCHLD` signal handler calling `waitpid(-1, &status, WNOHANG)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Forces all child processes to share the exact same stack memory frames"
+      },
+      {
+        "id": "B",
+        "text": "Prevents terminated child processes from becoming Zombie (`<defunct>`) processes"
+      },
+      {
+        "id": "C",
+        "text": "Prevents the listening socket from accepting more than one client per hour"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Looping with `WNOHANG` reaps all terminated children asynchronously without blocking the parent server.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q23",
+    "question": "What error (`errno`) occurs when a blocking system call like `accept()` or `read()` is interrupted by a caught signal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`EADDRINUSE` (Address already in use)"
+      },
+      {
+        "id": "B",
+        "text": "`ECONNREFUSED` (Connection refused)"
+      },
+      {
+        "id": "C",
+        "text": "`EINTR` (Interrupted system call)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Portable socket programs either handle `EINTR` by restarting the call or set the `SA_RESTART` flag in `sigaction()`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q24",
+    "question": "What is 'I/O Multiplexing' (`select()`, `poll()`, `epoll`) in Socket Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Combines multiple physical Ethernet cables into one optical fiber channel"
+      },
+      {
+        "id": "B",
+        "text": "Splits one large TCP byte stream across multiple distinct client IP addresses"
+      },
+      {
+        "id": "C",
+        "text": "Allows a single thread to monitor multiple socket descriptors for readiness"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "I/O multiplexing notifies the process whenever any monitored descriptor becomes readable, writable, or has an exceptional condition.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q25",
+    "question": "What is the primary limitation of `select()` compared to `poll()` and Linux `epoll()`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Requirement to spawn a separate kernel thread for every single descriptor"
+      },
+      {
+        "id": "B",
+        "text": "Fixed `FD_SETSIZE` limit (typically 1024) and `O(N)` bitmask scanning"
+      },
+      {
+        "id": "C",
+        "text": "Inability to monitor TCP sockets or detect incoming client connections"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`select()` copies fixed-size `fd_set` bitmasks (capped at `FD_SETSIZE`) and scans up to `maxfd + 1` on every call.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q26",
+    "question": "Why does Linux `epoll()` scale far better than `select()` and `poll()` for 100,000+ concurrent connections (C10K problem)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allocates one dedicated physical CPU core per active client socket"
+      },
+      {
+        "id": "B",
+        "text": "Maintains interest list in kernel and returns only ready FDs in `O(1)`"
+      },
+      {
+        "id": "C",
+        "text": "Eliminates TCP headers and sends raw Ethernet frames directly from user space"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`epoll_wait()` avoids copying and linearly scanning thousands of idle descriptors on every iteration.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q27",
+    "question": "How do 'Level-Triggered (LT)' and 'Edge-Triggered (ET)' modes differ in `epoll`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LT works only with UDP sockets; ET works only with local Unix domain sockets"
+      },
+      {
+        "id": "B",
+        "text": "LT blocks forever without timeouts; ET closes sockets automatically after read"
+      },
+      {
+        "id": "C",
+        "text": "LT notifies while buffer remains ready; ET notifies once on state transition"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Edge-triggered mode requires non-blocking sockets drained until `EAGAIN`/`EWOULDBLOCK` so unread data is not missed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q28",
+    "question": "Which system calls are used to inspect and modify 'Socket Options' in POSIX Socket Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`getpeername()` and `getsockname()`"
+      },
+      {
+        "id": "B",
+        "text": "`getsockopt()` and `setsockopt()`"
+      },
+      {
+        "id": "C",
+        "text": "`htons()` and `inet_pton()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Socket options operate at levels such as `SOL_SOCKET` (generic), `IPPROTO_IP`, `IPPROTO_IPV6`, and `IPPROTO_TCP`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q29",
+    "question": "Why do TCP servers almost universally enable the `SO_REUSEADDR` socket option before calling `bind()`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allows multiple independent servers to steal encrypted TLS private keys"
+      },
+      {
+        "id": "B",
+        "text": "Disables TCP checksum validation to double Ethernet throughput speed"
+      },
+      {
+        "id": "C",
+        "text": "Allows immediate restart and rebinding even if prior sockets are in `TIME_WAIT`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Without `SO_REUSEADDR`, restarting a server fails with `EADDRINUSE` while previous connections remain in `TIME_WAIT`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q30",
+    "question": "What does enabling the `TCP_NODELAY` socket option (`IPPROTO_TCP`) do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Disables Nagle's algorithm to send small packets immediately without delay"
+      },
+      {
+        "id": "B",
+        "text": "Disables the 3-way handshake and transmits data inside the initial `SYN`"
+      },
+      {
+        "id": "C",
+        "text": "Disables TCP flow control so senders ignore receiver window advertisements"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Nagle's algorithm coalesces small writes to reduce tinygrams; disabling it via `TCP_NODELAY` cuts latency for interactive SSH/gaming apps.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q31",
+    "question": "What is the purpose of the `SO_KEEPALIVE` socket option on a TCP connection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sends periodic probes after idle periods to detect dead or crashed peers"
+      },
+      {
+        "id": "B",
+        "text": "Keeps a closed socket descriptor open permanently after process exit"
+      },
+      {
+        "id": "C",
+        "text": "Prevents routers from decrementing the IPv4 Time-To-Live (TTL) header field"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If an idle peer crashes or loses network connectivity without sending `FIN`, `SO_KEEPALIVE` probes detect the broken link.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q32",
+    "question": "What do `SO_RCVBUF` and `SO_SNDBUF` socket options control?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Timeout duration in milliseconds for DNS hostname resolution queries"
+      },
+      {
+        "id": "B",
+        "text": "Maximum number of concurrent threads spawned by the server process"
+      },
+      {
+        "id": "C",
+        "text": "Sizes of kernel receive and send socket buffers (affecting TCP window scale)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For TCP, `SO_RCVBUF` bounds the advertised receive window (`rwnd`) and must be set before `connect()`/`listen()` for window scaling.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q33",
+    "question": "Which modern, protocol-independent, thread-safe POSIX function translates hostnames and service names into `sockaddr` structures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`getaddrinfo()` (paired with `freeaddrinfo()`)"
+      },
+      {
+        "id": "B",
+        "text": "`inet_addr()` (returning 32-bit IPv4 integers)"
+      },
+      {
+        "id": "C",
+        "text": "`gethostbyname()` (with static `hostent` pointer)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`getaddrinfo()` supports both IPv4 and IPv6 seamlessly and is reentrant/thread-safe, replacing legacy `gethostbyname()`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q34",
+    "question": "Which POSIX function performs reverse lookup from a binary `sockaddr` structure to a human-readable hostname and service port?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`getaddrinfo()`"
+      },
+      {
+        "id": "B",
+        "text": "`getnameinfo()`"
+      },
+      {
+        "id": "C",
+        "text": "`getpeername()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`getnameinfo()` is the protocol-independent inverse of `getaddrinfo()`, replacing legacy `gethostbyaddr()`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q35",
+    "question": "How do `inet_pton()` and `inet_ntop()` operate in Socket Address Conversion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`inet_pton()` resolves DNS domain names; `inet_ntop()` opens raw sockets"
+      },
+      {
+        "id": "B",
+        "text": "`inet_pton()` converts text IP to binary; `inet_ntop()` converts binary to text"
+      },
+      {
+        "id": "C",
+        "text": "`inet_pton()` converts host byte order; `inet_ntop()` binds local ports"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "'p' stands for presentation (ASCII string like `'192.168.1.1'` or `'2001:db8::1'`) and 'n' stands for numeric (network-byte-order binary).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q36",
+    "question": "How do `getsockname()` and `getpeername()` differ on a connected socket?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`getsockname()` returns DNS domain name; `getpeername()` returns MAC address"
+      },
+      {
+        "id": "B",
+        "text": "`getsockname()` returns remote peer IP/port; `getpeername()` returns local IP/port"
+      },
+      {
+        "id": "C",
+        "text": "`getsockname()` returns local IP/port; `getpeername()` returns remote peer IP/port"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`getsockname()` is useful to discover the ephemeral port assigned by the kernel, while `getpeername()` retrieves the remote client's address.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q37",
+    "question": "Why is TCP described as a 'Byte-Stream' protocol without message boundaries in Socket Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Multiple `write()` calls may coalesce into one `read()`, or split across reads"
+      },
+      {
+        "id": "B",
+        "text": "TCP prohibits sending strings longer than 64 ASCII characters per packet"
+      },
+      {
+        "id": "C",
+        "text": "Every single `write()` call is guaranteed to arrive in one exact `read()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Applications using TCP must implement explicit framing (such as length prefixes or delimiters like `\\r\\n`) to separate messages.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q38",
+    "question": "How do 'Blocking' and 'Non-Blocking' sockets (`O_NONBLOCK`) behave when `recv()` is called with an empty receive buffer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blocking returns `0` immediately; Non-blocking crashes with segmentation fault"
+      },
+      {
+        "id": "B",
+        "text": "Blocking suspends the thread until data arrives; Non-blocking returns `-1` (`EAGAIN`)"
+      },
+      {
+        "id": "C",
+        "text": "Blocking drops incoming packets; Non-blocking switches automatically to UDP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Non-blocking sockets are paired with `select`/`poll`/`epoll` in event-driven servers (such as Nginx or Node.js).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q39",
+    "question": "What does a return value of `0` from `read()` or `recv()` on a connected TCP stream socket indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remote peer closed its write side gracefully (`FIN` / End-of-File)"
+      },
+      {
+        "id": "B",
+        "text": "Receive buffer is temporarily empty on a non-blocking socket"
+      },
+      {
+        "id": "C",
+        "text": "Local network interface card was physically unplugged from the switch"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A `0` byte count signals clean EOF on TCP, whereas `-1` indicates an error (e.g., `EAGAIN` or `ECONNRESET`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M18_C01_Q40",
+    "question": "Which wildcard IPv4 and IPv6 addresses instruct `bind()` to accept connections on ALL local network interfaces?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`INADDR_LOOPBACK` (`127.0.0.1`) for IPv4; `::1` for IPv6"
+      },
+      {
+        "id": "B",
+        "text": "`INADDR_BROADCAST` (`255.255.255.255`) for IPv4; `ff02::1` for IPv6"
+      },
+      {
+        "id": "C",
+        "text": "`INADDR_ANY` (`0.0.0.0`) for IPv4; `in6addr_any` (`::`) for IPv6"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Binding to `0.0.0.0` or `::` lets a server receive traffic arriving on Ethernet, Wi-Fi, and loopback interfaces simultaneously.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

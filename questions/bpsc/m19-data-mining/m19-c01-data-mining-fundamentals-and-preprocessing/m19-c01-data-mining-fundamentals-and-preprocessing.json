@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "M19_C01_Q01",
+    "question": "What is the core objective of 'Data Mining' in large databases and data warehouses?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formatting SQL database schemas into third normal form (3NF) tables"
+      },
+      {
+        "id": "B",
+        "text": "Discovering valid, novel, potentially useful, and understandable patterns in data"
+      },
+      {
+        "id": "C",
+        "text": "Encrypting historical transaction backups onto magnetic tape archives"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Data mining extracts non-trivial, previously unknown, and actionable knowledge from large datasets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q02",
+    "question": "How do 'Predictive Data Mining' and 'Descriptive Data Mining' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Predictive forecasts unknown target values; Descriptive characterizes general patterns"
+      },
+      {
+        "id": "B",
+        "text": "Predictive works only on unlabeled text; Descriptive works only on binary images"
+      },
+      {
+        "id": "C",
+        "text": "Predictive summarizes past groupings; Descriptive enforces database primary keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Predictive tasks (classification, regression, time-series forecasting) predict future/unknown values, whereas descriptive tasks (clustering, association rules, summarization) uncover hidden structure.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q03",
+    "question": "Which of the following are classic 'Predictive Data Mining' tasks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Classification and Regression"
+      },
+      {
+        "id": "B",
+        "text": "Time-Series Analysis and Prediction"
+      },
+      {
+        "id": "C",
+        "text": "Clustering and Association Rule Mining"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Both A (Classification, Regression) and B (Time-Series Analysis, Prediction) are predictive tasks, whereas Clustering and Association Rules are descriptive.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q04",
+    "question": "Which of the following are classic 'Descriptive Data Mining' tasks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clustering and Association Rule Mining"
+      },
+      {
+        "id": "B",
+        "text": "Summarization and Sequence Discovery"
+      },
+      {
+        "id": "C",
+        "text": "Decision Tree Classification and Linear Regression"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Clustering, Association Rules, Summarization, and Sequence Discovery describe inherent patterns without predicting a target label.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q05",
+    "question": "How do 'Supervised Learning' and 'Unsupervised Learning' differ fundamentally?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supervised uses labeled training pairs `(X, y)`; Unsupervised uses unlabeled data `X`"
+      },
+      {
+        "id": "B",
+        "text": "Supervised uses unlabeled data `X`; Unsupervised uses labeled training pairs `(X, y)`"
+      },
+      {
+        "id": "C",
+        "text": "Supervised requires zero training examples; Unsupervised requires manual class labels"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Supervised learning maps inputs to known target outputs, while unsupervised learning discovers intrinsic structure without target labels.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q06",
+    "question": "How do 'Classification' and 'Regression' differ within Supervised Learning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Classification predicts continuous numbers; Regression predicts discrete class labels"
+      },
+      {
+        "id": "B",
+        "text": "Classification predicts discrete categorical labels; Regression predicts continuous values"
+      },
+      {
+        "id": "C",
+        "text": "Classification uses unlabeled clusters; Regression uses boolean truth tables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Predicting 'Spam vs Not Spam' is classification, whereas predicting 'House Price in Rupees' is regression.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q07",
+    "question": "Which algorithm is an 'Unsupervised Learning' technique rather than a Supervised Learning algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Support Vector Machine (SVM)"
+      },
+      {
+        "id": "B",
+        "text": "K-Means Clustering"
+      },
+      {
+        "id": "C",
+        "text": "Decision Tree (ID3 / C4.5)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "K-Means partitions unlabeled data into `k` clusters based on similarity, whereas Decision Trees, SVMs, Naive Bayes, and Logistic Regression are supervised.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q08",
+    "question": "What is 'Semi-Supervised Learning' in Data Mining and Machine Learning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Training with a small labeled dataset combined with a large unlabeled dataset"
+      },
+      {
+        "id": "B",
+        "text": "Training two identical models on the exact same fully labeled spreadsheet"
+      },
+      {
+        "id": "C",
+        "text": "Training an agent solely through trial-and-error rewards and penalties"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Semi-supervised learning leverages abundant unlabeled data alongside scarce expensive labels (e.g., medical imaging or web classification).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q09",
+    "question": "How does 'Reinforcement Learning' differ from Supervised and Unsupervised Learning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A model fits a straight regression line across labeled `(x, y)` coordinates"
+      },
+      {
+        "id": "B",
+        "text": "An algorithm groups customer transactions into frequent itemset baskets"
+      },
+      {
+        "id": "C",
+        "text": "An agent learns optimal actions by interacting with an environment for rewards"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Reinforcement learning optimizes cumulative reward via actions and feedback without static labeled input-output pairs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q10",
+    "question": "What is 'Outlier (Anomaly) Detection' in Data Mining?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Identifying rare data objects deviating significantly from normal behavior"
+      },
+      {
+        "id": "B",
+        "text": "Removing all duplicate primary keys from a relational warehouse table"
+      },
+      {
+        "id": "C",
+        "text": "Sorting numerical attribute columns into ascending alphabetical order"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Anomaly detection is vital in credit-card fraud detection, network intrusion detection, and fault monitoring.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q11",
+    "question": "What are the four standard 'Attribute (Data) Types' in Data Mining datasets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Integer, Float, Character, and Pointer"
+      },
+      {
+        "id": "B",
+        "text": "Primary, Foreign, Candidate, and Super"
+      },
+      {
+        "id": "C",
+        "text": "Nominal, Ordinal, Interval, and Ratio"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Nominal (names/categories), Ordinal (ranked order), Interval (equal differences, no true zero like Celsius), and Ratio (true zero like height/weight).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q12",
+    "question": "Which attribute type has a meaningful 'True Zero Point' allowing ratio comparisons (e.g., 'twice as heavy')?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ordinal attribute (such as Customer Satisfaction Grade A/B/C)"
+      },
+      {
+        "id": "B",
+        "text": "Interval attribute (such as Calendar Year or Celsius Temperature)"
+      },
+      {
+        "id": "C",
+        "text": "Ratio attribute (such as Age, Salary, or Weight)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Ratio scales support all arithmetic operations including ratios (`20 kg` is twice `10 kg`), unlike Interval scales (`20°C` is not twice as hot as `10°C`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q13",
+    "question": "How do 'OLTP (Online Transaction Processing)' and 'OLAP (Online Analytical Processing)' differ in Data Warehousing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "OLTP uses star/snowflake schemas; OLAP prohibits concurrent user updates"
+      },
+      {
+        "id": "B",
+        "text": "OLTP runs complex multi-year aggregations; OLAP processes live ATM withdrawals"
+      },
+      {
+        "id": "C",
+        "text": "OLTP handles day-to-day normalized transactions; OLAP handles historical analysis"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Data warehouses store subject-oriented, integrated, time-variant, non-volatile data optimized for OLAP and Data Mining.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q14",
+    "question": "Which four key properties define a 'Data Warehouse' according to Bill Inmon?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normalized, Volatile, Real-Time, and Application-Specific"
+      },
+      {
+        "id": "B",
+        "text": "Subject-Oriented, Integrated, Time-Variant, and Non-Volatile"
+      },
+      {
+        "id": "C",
+        "text": "Atomic, Consistent, Isolated, and Durable"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Unlike volatile operational OLTP databases, a data warehouse preserves historical snapshots without routine overwrites.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q15",
+    "question": "What is 'Overfitting' when building a predictive Data Mining model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Model achieves 100% accuracy on unseen test data using zero training samples"
+      },
+      {
+        "id": "B",
+        "text": "Model memorizes training noise, achieving high train accuracy but poor test accuracy"
+      },
+      {
+        "id": "C",
+        "text": "Model is too simple to capture underlying patterns, failing on both train and test"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Overfitting occurs when overly complex decision trees or polynomials fit noise rather than generalizable trends.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q16",
+    "question": "What is 'Cross-Validation (k-Fold Cross-Validation)' used for in predictive modeling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partitioning data into `k` folds to evaluate model generalization reliably"
+      },
+      {
+        "id": "B",
+        "text": "Compressing high-dimensional feature columns into two principal axes"
+      },
+      {
+        "id": "C",
+        "text": "Replacing missing numeric values with the arithmetic column median"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In k-fold CV, each fold serves once as validation while `k - 1` folds train the model, averaging performance across all `k` runs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q17",
+    "question": "What is 'Market Basket Analysis' a classic real-world application of?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hierarchical Agglomerative Clustering (Supervised Learning)"
+      },
+      {
+        "id": "B",
+        "text": "Linear Regression Forecasting (Predictive Data Mining)"
+      },
+      {
+        "id": "C",
+        "text": "Association Rule Mining (Descriptive Data Mining)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Market basket analysis discovers co-occurrence rules such as `{Bread, Butter} -> {Milk}` from point-of-sale transaction logs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q18",
+    "question": "Which Data Mining task discovers recurring trends or cyclic patterns ordered across time intervals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Relational Referential Integrity Checking"
+      },
+      {
+        "id": "B",
+        "text": "Static Spatial Polygon Clipping"
+      },
+      {
+        "id": "C",
+        "text": "Time-Series / Sequential Pattern Mining"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Time-series analysis models trend, seasonal, cyclic, and irregular components in stock prices, weather, or sensor streams.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q19",
+    "question": "How does 'Data Mining' relate to the broader 'Knowledge Discovery in Databases (KDD)' process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data Mining and KDD are completely unrelated fields with no shared stages"
+      },
+      {
+        "id": "B",
+        "text": "KDD is a small preprocessing subroutine executed inside a SQL `WHERE` clause"
+      },
+      {
+        "id": "C",
+        "text": "Data Mining is one core pattern-extraction step inside the end-to-end KDD pipeline"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "KDD encompasses the entire workflow from raw data selection and cleaning through data mining to pattern evaluation and knowledge presentation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q20",
+    "question": "What is the correct sequential order of steps in the 'KDD (Knowledge Discovery in Databases)' process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data Mining -> Presentation -> Cleaning -> Integration -> Transformation -> Selection -> Evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Evaluation -> Selection -> Data Mining -> Cleaning -> Presentation -> Integration -> Transformation"
+      },
+      {
+        "id": "C",
+        "text": "Cleaning -> Integration -> Selection -> Transformation -> Data Mining -> Evaluation -> Presentation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Raw noisy data is first cleaned and integrated, task-relevant data is selected and transformed, patterns are mined, and valid patterns are evaluated and visualized.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q21",
+    "question": "Why is 'Data Pre-processing' considered the most time-consuming and critical phase in KDD?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Real-world data is incomplete, noisy, and inconsistent ('Garbage In, Garbage Out')"
+      },
+      {
+        "id": "B",
+        "text": "Data mining algorithms prohibit reading datasets larger than 100 rows"
+      },
+      {
+        "id": "C",
+        "text": "SQL databases automatically delete all numeric attributes during export"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "High-quality mining results require resolving missing values, outliers, duplicates, and format discrepancies beforehand.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q22",
+    "question": "What are the four major pillars of 'Data Pre-processing' in Data Mining (Han & Kamber)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data Cleaning, Data Integration, Data Transformation, and Data Reduction"
+      },
+      {
+        "id": "B",
+        "text": "Data Compilation, Data Linking, Data Loading, and Data Execution"
+      },
+      {
+        "id": "C",
+        "text": "Data Encryption, Data Compression, Data Routing, and Data Packetization"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "These four complementary stages prepare raw multi-source operational data for accurate and efficient mining.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q23",
+    "question": "Which techniques are standard for handling 'Missing Values' during 'Data Cleaning'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting all text strings into hexadecimal ASCII memory addresses"
+      },
+      {
+        "id": "B",
+        "text": "Ignoring tuple, global constant fill, mean/median imputation, or model prediction"
+      },
+      {
+        "id": "C",
+        "text": "Multiplying every missing cell by zero and deleting the entire database"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Using attribute mean/median (or class-conditional mean/regression/decision-tree imputation) preserves sample size without distorting distributions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q24",
+    "question": "Which techniques are used for 'Noise Smoothing' on continuous numerical data during Data Cleaning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binning (Equal-Width / Equal-Frequency), Regression, and Clustering"
+      },
+      {
+        "id": "B",
+        "text": "Huffman Encoding, Run-Length Encoding, and LZW Compression"
+      },
+      {
+        "id": "C",
+        "text": "Round-Robin Scheduling, Banker's Algorithm, and Paging"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Binning sorts values into buckets and smooths by bin means, bin medians, or bin boundaries; clustering detects isolated noise outliers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q25",
+    "question": "How do 'Equal-Width (Distance) Binning' and 'Equal-Frequency (Depth) Binning' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equal-Width works only on nominal text; Equal-Frequency works only on boolean bits"
+      },
+      {
+        "id": "B",
+        "text": "Equal-Width divides range into equal intervals; Equal-Frequency puts equal counts per bin"
+      },
+      {
+        "id": "C",
+        "text": "Equal-Width puts equal counts per bin; Equal-Frequency divides range into equal intervals"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Equal-width bins have interval width `W = (Max - Min) / N`, whereas equal-depth bins each contain approximately `Total_Records / N` items.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q26",
+    "question": "What is the 'Entity Identification Problem' during 'Data Integration'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sorting relational tuples into ascending alphabetical order by last name"
+      },
+      {
+        "id": "B",
+        "text": "Matching equivalent real-world entities across schemas (e.g., `cust_id` vs `customer_no`)"
+      },
+      {
+        "id": "C",
+        "text": "Encrypting primary keys before transmitting tables across public routers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Data integration merges multiple databases/files, requiring schema matching, unit harmonization, and redundancy detection.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q27",
+    "question": "Which statistical tests detect 'Redundant Attributes' during Data Integration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hamming Distance for nominal data; Cyclomatic Complexity for numeric data"
+      },
+      {
+        "id": "B",
+        "text": "Turing Test for nominal data; Alpha-Beta Pruning for numeric data"
+      },
+      {
+        "id": "C",
+        "text": "Chi-Square (`chi^2`) test for nominal data; Correlation (`r`) & Covariance for numeric data"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Strong correlation (`r` near `+1` or `-1`) or high `chi^2` indicates one attribute can be derived from another, causing redundancy.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q28",
+    "question": "What does 'Min-Max Normalization' map a numerical attribute value `v` in `[min_A, max_A]` to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`v' = [(v - min_A) / (max_A - min_A)] * (new_max - new_min) + new_min` (typically `[0, 1]`)"
+      },
+      {
+        "id": "B",
+        "text": "`v' = v / 10^j` where `j` is the smallest integer making `|v'| < 1`"
+      },
+      {
+        "id": "C",
+        "text": "`v' = (v - mean_A) / std_dev_A` with mean `0` and standard deviation `1`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Min-Max normalization preserves exact linear relationships within fixed bounds (such as `[0.0, 1.0]`), though it is sensitive to extreme outliers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q29",
+    "question": "What is the formula and key advantage of 'Z-Score (Zero-Mean) Normalization'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`v' = (v - min_A) / (max_A - min_A)` — guarantees all outputs lie strictly inside `[0, 1]`"
+      },
+      {
+        "id": "B",
+        "text": "`v' = (v - mean_A) / std_dev_A` — robust when min/max bounds are unknown or outliers exist"
+      },
+      {
+        "id": "C",
+        "text": "`v' = log10(v)` — converts every negative integer into a positive prime number"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Z-score standardization centers data at mean `0` with unit variance `1`, making it essential for K-Means, KNN, SVM, and PCA.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q30",
+    "question": "How does 'Decimal Scaling Normalization' transform an attribute value `v`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subtracts the median value and divides by the interquartile range"
+      },
+      {
+        "id": "B",
+        "text": "Divides `v` by `10^j` where `j` is the smallest integer such that `max(|v'|) < 1`"
+      },
+      {
+        "id": "C",
+        "text": "Replaces every numeric digit with its 4-bit Binary-Coded Decimal nibble"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For example, if values range from `-986` to `917`, `j = 3` (`10^3 = 1000`), mapping `-986` to `-0.986` and `917` to `0.917`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q31",
+    "question": "Why is 'Feature Scaling (Normalization)' critical for distance-based algorithms like 'K-Means' and 'K-Nearest Neighbors (KNN)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevents large-scale features (e.g., Salary) from dominating small-scale ones (e.g., Age)"
+      },
+      {
+        "id": "B",
+        "text": "Eliminates the need to store training data points in memory during testing"
+      },
+      {
+        "id": "C",
+        "text": "Converts unsupervised clustering algorithms into supervised decision trees"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Euclidean distance is dominated by attributes with larger numeric ranges unless features are normalized onto a comparable scale.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q32",
+    "question": "What is 'One-Hot Encoding' in Data Transformation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replacing missing numeric entries with the hottest outlier in the column"
+      },
+      {
+        "id": "B",
+        "text": "Converting a nominal categorical attribute with `k` categories into `k` binary `{0, 1}` columns"
+      },
+      {
+        "id": "C",
+        "text": "Sorting continuous floating-point numbers into descending Z-score order"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "One-hot encoding prevents models from assuming a false numerical ordering among nominal categories like `{Red, Green, Blue}`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q33",
+    "question": "What is the 'Curse of Dimensionality' that motivates 'Data Reduction'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As dimensions grow, data becomes sparse and distance metrics lose discriminative power"
+      },
+      {
+        "id": "B",
+        "text": "As rows increase, SQL databases refuse to execute `SELECT` queries"
+      },
+      {
+        "id": "C",
+        "text": "As attributes decrease, storage space grows exponentially toward infinity"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "High dimensionality increases computation cost, overfitting risk, and data sparsity, requiring dimensionality reduction.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q34",
+    "question": "How does 'Principal Component Analysis (PCA)' reduce dataset dimensionality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deletes columns randomly until fewer than five attributes remain"
+      },
+      {
+        "id": "B",
+        "text": "Projects data orthogonally onto top eigenvectors capturing maximum variance"
+      },
+      {
+        "id": "C",
+        "text": "Groups rows into balanced binary search trees sorted by primary key"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "PCA is an unsupervised linear transformation that creates uncorrelated orthogonal principal components ordered by explained variance.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q35",
+    "question": "How do 'Filter', 'Wrapper', and 'Embedded' methods differ in 'Attribute Subset Selection (Feature Selection)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Filter uses statistical scores; Wrapper searches via model accuracy; Embedded selects during training"
+      },
+      {
+        "id": "B",
+        "text": "Filter trains deep neural nets; Wrapper deletes rows; Embedded encrypts labels"
+      },
+      {
+        "id": "C",
+        "text": "Filter runs only on GPUs; Wrapper runs only on SQL views; Embedded runs offline"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Filter methods (Information Gain, Chi-Square) are fast and model-agnostic; Wrapper methods (Forward/Backward selection) evaluate actual classifier subsets; Embedded (L1 Lasso, Decision Trees) select features internally.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q36",
+    "question": "What are the main strategies for 'Numerosity Reduction' in Data Pre-processing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting normalized 3NF tables back into unnormalized flat spreadsheets"
+      },
+      {
+        "id": "B",
+        "text": "Increasing tuple counts by duplicating minority records ten thousand times"
+      },
+      {
+        "id": "C",
+        "text": "Parametric regression/log-linear models and Non-parametric histograms, clustering, sampling"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Numerosity reduction replaces original volume with smaller representations (models, histograms, clusters, or stratified samples).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q37",
+    "question": "How do 'Simple Random Sampling Without Replacement (SRSWOR)', 'With Replacement (SRSWR)', and 'Stratified Sampling' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SRSWOR draws distinct items; SRSWR allows duplicates; Stratified preserves class ratios"
+      },
+      {
+        "id": "B",
+        "text": "SRSWOR sorts rows alphabetically; SRSWR encrypts columns; Stratified builds indexes"
+      },
+      {
+        "id": "C",
+        "text": "SRSWOR allows duplicates; SRSWR forbids duplicates; Stratified deletes minority classes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Stratified sampling is essential for imbalanced datasets so rare classes are proportionally represented in every sample.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q38",
+    "question": "What is 'Data Discretization' in Data Pre-processing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transforming continuous numerical attributes into a finite set of categorical intervals"
+      },
+      {
+        "id": "B",
+        "text": "Deleting all categorical string attributes from a relational data warehouse"
+      },
+      {
+        "id": "C",
+        "text": "Converting discrete boolean flags into continuous complex floating-point numbers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Discretization (via binning, histograms, or entropy-based splitting) is required by algorithms like Naive Bayes or Apriori that operate on discrete intervals.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q39",
+    "question": "What is a 'Concept Hierarchy' in Data Discretization and OLAP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mapping low-level concepts (e.g., `City`) to higher-level abstractions (`State -> Country`)"
+      },
+      {
+        "id": "B",
+        "text": "Sorting CPU instructions from highest clock cycle latency to lowest"
+      },
+      {
+        "id": "C",
+        "text": "Ranking network protocols from Layer 7 Application down to Layer 1 Physical"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Concept hierarchies enable multi-level data mining (roll-up and drill-down) across granularities.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q40",
+    "question": "In Data Cleaning, how do 'Mean', 'Median', and 'Mode' behave in the presence of extreme numerical outliers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Median is robust to extreme outliers; Mean is heavily skewed by outliers"
+      },
+      {
+        "id": "B",
+        "text": "Mean is completely unaffected by outliers; Median shifts dramatically with one outlier"
+      },
+      {
+        "id": "C",
+        "text": "Mode can only be computed for continuous irrational numbers without ties"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because the median depends only on middle rank order, median imputation is preferred over mean imputation for skewed data with outliers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q41",
+    "question": "What is the 'Interquartile Range (IQR)' rule commonly used for 'Outlier Detection' in Boxplots?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Values below `Q1 - 1.5 * IQR` or above `Q3 + 1.5 * IQR` are flagged as outliers"
+      },
+      {
+        "id": "B",
+        "text": "Values equal to the arithmetic mean are flagged as extreme anomalies"
+      },
+      {
+        "id": "C",
+        "text": "Values between `Q1` and `Q3` are deleted as invalid noisy outliers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`IQR = Q3 - Q1` measures the middle 50% spread; points beyond `1.5 * IQR` whiskers are standard statistical outliers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q42",
+    "question": "What is 'Data Aggregation' as a Data Transformation operation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Summarizing granular records (e.g., daily sales) into higher-level totals (monthly/annual)"
+      },
+      {
+        "id": "B",
+        "text": "Randomly shuffling column names so machine learning models cannot read headers"
+      },
+      {
+        "id": "C",
+        "text": "Splitting a single relational table into twenty separate unlinked CSV files"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Aggregation reduces data volume and stabilizes variance across broader temporal or spatial scales.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q43",
+    "question": "What is 'Feature Construction (Feature Engineering)' in Data Transformation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compressing database log files using lossless gzip archive utilities"
+      },
+      {
+        "id": "B",
+        "text": "Deleting all primary keys and foreign keys from a relational database schema"
+      },
+      {
+        "id": "C",
+        "text": "Deriving new informative attributes from existing ones (e.g., `BMI = Weight / Height^2`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Constructing domain-specific features (such as `Area = Length * Width` or `Profit_Margin`) often boosts model accuracy far more than algorithm tuning.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q44",
+    "question": "What is 'Data Cube Aggregation' in Data Warehousing and Data Reduction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypting network packets using three-dimensional transposition ciphers"
+      },
+      {
+        "id": "B",
+        "text": "Pre-computing multi-dimensional summaries (`SUM`, `COUNT`, `AVG`) across dimension hierarchies"
+      },
+      {
+        "id": "C",
+        "text": "Storing 3D computer graphics polygon meshes inside relational SQL blobs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Data cubes (base cuboid to apex cuboid) accelerate OLAP queries and provide pre-aggregated views for data mining.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M19_C01_Q45",
+    "question": "How does 'Wavelet Transform (DWT)' compare to 'Principal Component Analysis (PCA)' for Data Reduction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DWT projects data onto orthonormal wavelet basis vectors and works well on sparse/high-D data"
+      },
+      {
+        "id": "B",
+        "text": "DWT increases feature count exponentially whereas PCA deletes all numeric columns"
+      },
+      {
+        "id": "C",
+        "text": "DWT requires labeled class targets whereas PCA requires relational foreign keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Discrete Wavelet Transform compresses signals and multidimensional data cleanly while retaining dominant coefficients.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

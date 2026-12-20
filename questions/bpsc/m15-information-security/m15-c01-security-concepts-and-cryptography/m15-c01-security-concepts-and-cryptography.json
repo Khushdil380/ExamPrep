@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "M15_C01_Q01",
+    "question": "What are the three core pillars of the 'CIA Triad' in Information Security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compilation, Interpretation, and Assembly"
+      },
+      {
+        "id": "B",
+        "text": "Confidentiality, Integrity, and Availability"
+      },
+      {
+        "id": "C",
+        "text": "Connectivity, Interoperability, and Addressing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The CIA Triad forms the foundation of information security: Confidentiality (secrecy), Integrity (trustworthy unmodified data), and Availability (accessible when needed).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q02",
+    "question": "How do 'Passive Attacks' and 'Active Attacks' differ in Network & Information Security (ITU-T X.800)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passive uses asymmetric RSA keys; Active uses symmetric DES block ciphers"
+      },
+      {
+        "id": "B",
+        "text": "Passive monitors traffic silently; Active modifies data streams or disrupts systems"
+      },
+      {
+        "id": "C",
+        "text": "Passive destroys server hard drives; Active only reads public web pages"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Passive attacks (release of message contents, traffic analysis) breach confidentiality silently, whereas active attacks (masquerade, replay, modification, DoS) alter system state.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q03",
+    "question": "Which of the following are classified as 'Active Security Attacks'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Masquerade (impersonation) and Replay attacks"
+      },
+      {
+        "id": "B",
+        "text": "Modification of messages in transit"
+      },
+      {
+        "id": "C",
+        "text": "Denial of Service (DoS) flooding attacks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All four—Masquerade, Replay, Modification of messages, and Denial of Service—actively alter data or disrupt resources, making them Active Attacks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q04",
+    "question": "Which security pillar of the CIA Triad is directly breached if an unauthorized user is granted full write/modify access rights to critical system files?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Non-repudiation"
+      },
+      {
+        "id": "B",
+        "text": "Availability"
+      },
+      {
+        "id": "C",
+        "text": "Integrity"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Granting unrestricted write/access rights allows unauthorized modification or corruption of data, directly breaching system Integrity.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q05",
+    "question": "How do 'White Hat', 'Black Hat', and 'Gray Hat' hackers differ among computer security actors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "White Hat tests ethically with permission; Black Hat breaks in maliciously; Gray Hat probes without permission"
+      },
+      {
+        "id": "B",
+        "text": "All three hacker categories refer exclusively to government network administrators"
+      },
+      {
+        "id": "C",
+        "text": "White Hat writes computer viruses; Black Hat designs CPUs; Gray Hat manages SQL database backups"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Computer security classifies actors by authorization and intent: White Hat (ethical penetration testers), Black Hat (crackers/malicious), and Gray Hat.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q06",
+    "question": "Which ITU-T X.800 'Security Service' ensures that neither the sender nor the receiver can falsely deny having sent or received a transmitted message?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Access Control"
+      },
+      {
+        "id": "B",
+        "text": "Traffic Padding"
+      },
+      {
+        "id": "C",
+        "text": "Non-repudiation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Non-repudiation (typically achieved via Digital Signatures) provides undeniable cryptographic proof of origin and delivery.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q07",
+    "question": "How do 'Authentication' and 'Authorization' differ as security services?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Authentication verifies user identity (WHO); Authorization determines allowed actions (WHAT)"
+      },
+      {
+        "id": "B",
+        "text": "Authentication occurs after logout; Authorization occurs before powering on the computer"
+      },
+      {
+        "id": "C",
+        "text": "Authentication encrypts network cables; Authorization compresses relational database tables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Authentication (passwords, biometrics, tokens) establishes identity, whereas Authorization (ACLs, RBAC) enforces permissions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q08",
+    "question": "Which X.800 'Pervasive Security Mechanism' inserts dummy/bogus traffic into network streams to defeat 'Traffic Analysis' passive attacks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Notarization"
+      },
+      {
+        "id": "B",
+        "text": "Traffic Padding"
+      },
+      {
+        "id": "C",
+        "text": "Digital Signature"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Traffic padding disguises message lengths and transmission patterns so eavesdroppers cannot infer communication frequency or volume.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q09",
+    "question": "What is a 'Man-in-the-Middle (MitM) Attack'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Firewall filtering rule that blocks outgoing unsolicited spam emails"
+      },
+      {
+        "id": "B",
+        "text": "Attacker secretly intercepts and alters communication between two unsuspecting parties"
+      },
+      {
+        "id": "C",
+        "text": "Hardware failure inside the central CPU arithmetic and logic unit"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MitM attacks exploit unauthenticated key exchanges or unsecured Wi-Fi to eavesdrop on or tamper with live sessions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q10",
+    "question": "What is a 'Replay Attack' and which security mechanism prevents it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flooding a router with ICMP pings; prevented using larger hard disk drives"
+      },
+      {
+        "id": "B",
+        "text": "Guessing every possible password from a dictionary; prevented using LCD monitors"
+      },
+      {
+        "id": "C",
+        "text": "Resending captured valid messages later; prevented using timestamps or nonces"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Adding fresh nonces or synchronized timestamps ensures each signed message is valid only once.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q11",
+    "question": "How do 'Cryptography', 'Cryptanalysis', and 'Cryptology' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cryptography applies only to images; Cryptanalysis applies only to audio files"
+      },
+      {
+        "id": "B",
+        "text": "Cryptography designs ciphers; Cryptanalysis breaks ciphers; Cryptology covers both"
+      },
+      {
+        "id": "C",
+        "text": "Cryptography deletes files; Cryptanalysis recovers deleted RAM; Cryptology builds monitors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cryptology = Cryptography (code making) + Cryptanalysis (code breaking).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q12",
+    "question": "How do 'Substitution Ciphers' and 'Transposition Ciphers' transform plaintext differently?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both classical cipher types compress plaintext into shorter binary strings"
+      },
+      {
+        "id": "B",
+        "text": "Substitution rearranges letter positions; Transposition replaces letters with numbers"
+      },
+      {
+        "id": "C",
+        "text": "Substitution replaces symbols keeping order; Transposition permutes symbol positions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Caesar and Vigenere are substitution ciphers, whereas Rail Fence and Columnar Transposition are transposition ciphers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q13",
+    "question": "In the classic 'Caesar Cipher' with shift key `k = 3`, what ciphertext is produced for the plaintext `'BPSC'`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`'YMPZ'`"
+      },
+      {
+        "id": "B",
+        "text": "`'CSPB'`"
+      },
+      {
+        "id": "C",
+        "text": "`'ESVF'`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Shifting each letter forward by 3 positions modulo 26: `B -> E`, `P -> S`, `S -> V`, `C -> F`, producing `'ESVF'`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q14",
+    "question": "Why is a simple 'Monoalphabetic Substitution Cipher' (with `26!` possible keys) easily broken despite its huge key space?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because it uses only 2 possible secret keys (`0` and `1`)"
+      },
+      {
+        "id": "B",
+        "text": "Because it transmits the secret key inside the email subject line"
+      },
+      {
+        "id": "C",
+        "text": "Vulnerable to Letter Frequency Analysis since character frequencies stay preserved"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Frequency analysis maps the most common ciphertext characters to the most frequent language letters, breaking monoalphabetic ciphers effortlessly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q15",
+    "question": "How do 'Polyalphabetic Ciphers' (Vigenere) and 'Playfair Cipher' resist single-letter frequency analysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vigenere rotates multiple shift alphabets via keyword; Playfair encrypts letter pairs"
+      },
+      {
+        "id": "B",
+        "text": "Both rearrange columns alphabetically without altering any plaintext letters"
+      },
+      {
+        "id": "C",
+        "text": "Both convert text into MP3 audio waves before network transmission"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Encrypting digrams (Playfair) or rotating multiple substitution alphabets (Vigenere) flattens single-letter frequency distributions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q16",
+    "question": "What conditions make the 'Vernam Cipher (One-Time Pad)' mathematically proven to achieve 'Perfect Secrecy' by Claude Shannon?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 4-digit numeric PIN repeated across every transmitted email"
+      },
+      {
+        "id": "B",
+        "text": "Encrypting plaintext twice with the exact same Caesar shift key"
+      },
+      {
+        "id": "C",
+        "text": "Truly random key at least as long as plaintext and NEVER reused"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A true One-Time Pad (`C = P XOR K`) yields every possible plaintext with equal probability, making brute-force or statistical cryptanalysis impossible.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q17",
+    "question": "In Claude Shannon's cryptographic design principles, how do 'Confusion' and 'Diffusion' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Confusion uses asymmetric RSA keys; Diffusion uses symmetric DES keys"
+      },
+      {
+        "id": "B",
+        "text": "Confusion scrambles pixel colors; Diffusion compresses ZIP archive files"
+      },
+      {
+        "id": "C",
+        "text": "Confusion hides key-ciphertext link (Substitution); Diffusion spreads bit influence (Permutation)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Modern block ciphers (like DES and AES) alternate Confusion (non-linear S-boxes) and Diffusion (permutations/mix columns) across multiple rounds.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q18",
+    "question": "What is the 'Avalanche Effect' in modern block ciphers and cryptographic hash functions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypting a 1 KB text file produces a 10 GB ciphertext file"
+      },
+      {
+        "id": "B",
+        "text": "Flipping 1 input/key bit flips roughly 50% of output ciphertext/digest bits"
+      },
+      {
+        "id": "C",
+        "text": "Crashing the web server when too many users log in simultaneously"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A strong avalanche effect prevents attackers from deducing key or plaintext patterns from small input perturbations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q19",
+    "question": "How does 'Steganography' differ from 'Cryptography'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Steganography uses prime numbers; Cryptography uses invisible ink only"
+      },
+      {
+        "id": "B",
+        "text": "Steganography is used for network routing; Cryptography is used for disk partitioning"
+      },
+      {
+        "id": "C",
+        "text": "Steganography hides message EXISTENCE in cover media; Cryptography scrambles message content"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In cryptography, an observer sees scrambled ciphertext; in steganography (e.g., LSB image hiding), an observer does not even suspect a hidden message exists.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q20",
+    "question": "How do 'Symmetric-Key Cryptography' and 'Asymmetric-Key (Public-Key) Cryptography' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Symmetric uses ONE shared key (fast); Asymmetric uses Public/Private key pair (solves key exchange)"
+      },
+      {
+        "id": "B",
+        "text": "Symmetric uses two different keys; Asymmetric uses a single shared password"
+      },
+      {
+        "id": "C",
+        "text": "Symmetric works only for digital signatures; Asymmetric works only for disk formatting"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Symmetric ciphers (AES, DES) are orders of magnitude faster for bulk encryption, whereas Asymmetric ciphers (RSA, ECC) solve key exchange and digital signatures.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q21",
+    "question": "In Asymmetric (Public-Key) Cryptography, if Alice wants to send a 'Confidential' encrypted message to Bob, which key does Alice encrypt with, and who holds the decryption key?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alice encrypts with Alice's Private Key; anyone decrypts with Bob's Public Key"
+      },
+      {
+        "id": "B",
+        "text": "Alice encrypts with BOB'S Public Key; BOB decrypts using BOB'S Private Key"
+      },
+      {
+        "id": "C",
+        "text": "Both Alice and Bob share the exact same symmetric private key"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For confidentiality, encrypt with the recipient's Public Key so only the recipient's closely guarded Private Key can decrypt it.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q22",
+    "question": "If `n` users need to communicate pairwise confidentially using 'Symmetric Encryption' versus 'Asymmetric Encryption', how many total keys are required in each system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`n` keys for Symmetric; `n^2` keys for Asymmetric"
+      },
+      {
+        "id": "B",
+        "text": "`n(n - 1) / 2` keys for Symmetric; `2n` keys for Asymmetric"
+      },
+      {
+        "id": "C",
+        "text": "`2n` keys for Symmetric; `n(n - 1) / 2` keys for Asymmetric"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Asymmetric cryptography scales linearly (`2n` keys), avoiding the `O(n^2)` key-management explosion of symmetric pairwise keys.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q23",
+    "question": "What are the exact 'Block Size', 'Effective Key Length', and 'Number of Feistel Rounds' in the classic 'DES (Data Encryption Standard)' algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "128-bit block size, 256-bit key length, and 10 rounds"
+      },
+      {
+        "id": "B",
+        "text": "32-bit block size, 16-bit key length, and 4 rounds"
+      },
+      {
+        "id": "C",
+        "text": "64-bit block size, 56-bit effective key length, and 16 Feistel rounds"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "DES operates on 64-bit blocks via a 16-round Feistel network using a 56-bit key; Triple-DES (3DES) applies DES three times to counter 56-bit brute-force attacks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q24",
+    "question": "What are the standard 'Block Size' and 'Key Lengths' of 'AES (Advanced Encryption Standard / Rijndael)', which replaced DES?",
+    "options": [
+      {
+        "id": "A",
+        "text": "64-bit block size, with a fixed 56-bit key length"
+      },
+      {
+        "id": "B",
+        "text": "128-bit block size, with 128, 192, or 256-bit key lengths"
+      },
+      {
+        "id": "C",
+        "text": "512-bit block size, with a fixed 1024-bit key length"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "AES uses a Substitution-Permutation Network (SPN) on 128-bit blocks with 128/192/256-bit keys (10, 12, or 14 rounds).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q25",
+    "question": "What are the five standard 'Modes of Operation' for block ciphers like DES and AES?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FIFO, LIFO, LRU, OPT, and SJF"
+      },
+      {
+        "id": "B",
+        "text": "ECB, CBC, CFB, OFB, and CTR"
+      },
+      {
+        "id": "C",
+        "text": "TCP, UDP, ICMP, ARP, and DHCP"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Electronic Codebook (ECB), Cipher Block Chaining (CBC), Cipher Feedback (CFB), Output Feedback (OFB), and Counter (CTR) define how multi-block messages are encrypted.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q26",
+    "question": "Why is 'ECB (Electronic Codebook) Mode' considered insecure for encrypting structured images or repetitive data?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Identical plaintext blocks produce identical ciphertext blocks, leaking patterns"
+      },
+      {
+        "id": "B",
+        "text": "ECB mode deletes every second block of the input file"
+      },
+      {
+        "id": "C",
+        "text": "ECB mode cannot encrypt files larger than 8 bytes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because ECB encrypts each block independently without chaining or an IV, identical blocks produce identical ciphertext (famous 'ECB penguin' pattern leak).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q27",
+    "question": "How does 'CBC (Cipher Block Chaining) Mode' eliminate identical ciphertext blocks, and what is the role of the 'Initialization Vector (IV)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compresses all input blocks into a single 8-bit parity checksum"
+      },
+      {
+        "id": "B",
+        "text": "XORs each plaintext block with prior ciphertext; random IV chains first block"
+      },
+      {
+        "id": "C",
+        "text": "Transmits the plaintext unencrypted alongside a shared password"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "CBC chains blocks sequentially (`C_i = E_K(P_i XOR C_{i-1})`, `C_0 = IV`), requiring a fresh unpredictable IV per message.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q28",
+    "question": "Which block cipher modes turn a block cipher (DES/AES) into a 'Stream Cipher' without padding, with CTR mode also allowing parallel execution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ECB mode only"
+      },
+      {
+        "id": "B",
+        "text": "CFB, OFB, and CTR modes"
+      },
+      {
+        "id": "C",
+        "text": "RSA and Diffie-Hellman modes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "CFB, OFB, and CTR generate keystreams XORed with plaintext; Counter (CTR) mode increments a nonce+counter per block, enabling high-speed parallel execution.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q29",
+    "question": "Upon which hard mathematical problems do 'RSA' and 'Elliptic Curve Cryptography (ECC)' rely respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RSA relies on Bubble Sort; ECC relies on Binary Search"
+      },
+      {
+        "id": "B",
+        "text": "Both algorithms rely on sorting ASCII strings alphabetically"
+      },
+      {
+        "id": "C",
+        "text": "RSA relies on Prime Factorization; ECC relies on Elliptic Curve Discrete Logarithms"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A 256-bit ECC key provides security comparable to a 3072-bit RSA key, making ECC ideal for mobile devices and TLS.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q30",
+    "question": "How do modern protocols like 'TLS/HTTPS' and 'PGP' combine Symmetric and Asymmetric encryption ('Hybrid Cryptography')?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypt every single byte of a 10 GB video separately using 4096-bit RSA"
+      },
+      {
+        "id": "B",
+        "text": "Send the AES session key in plaintext inside the HTTP URL query string"
+      },
+      {
+        "id": "C",
+        "text": "Asymmetric crypto exchanges a random Symmetric Session Key; Symmetric encrypts bulk data"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Hybrid cryptography combines the key-exchange convenience of public-key crypto with the high throughput of symmetric block ciphers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q31",
+    "question": "What are the three defining security properties of a 'Cryptographic Hash Function' (such as SHA-256)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lossless video compression, SQL query indexing, and IPv4 subnetting"
+      },
+      {
+        "id": "B",
+        "text": "Reversibility with private key, Infinite output length, and Linear predictability"
+      },
+      {
+        "id": "C",
+        "text": "Preimage Resistance, Second-Preimage Resistance, and Strong Collision Resistance"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Cryptographic hashes map arbitrary-length input to a fixed-size digest (`256 bits` in SHA-256) such that inverting or finding collisions is computationally infeasible.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q32",
+    "question": "What are the fixed output digest sizes of 'MD5', 'SHA-1', and 'SHA-256' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MD5 = 128 bits, SHA-1 = 160 bits, and SHA-256 = 256 bits"
+      },
+      {
+        "id": "B",
+        "text": "MD5 = 64 bits, SHA-1 = 128 bits, and SHA-256 = 512 bits"
+      },
+      {
+        "id": "C",
+        "text": "MD5 = 256 bits, SHA-1 = 512 bits, and SHA-256 = 1024 bits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "MD5 (128-bit) and SHA-1 (160-bit) are now cryptographically broken against collision attacks, whereas SHA-2 (SHA-256/512) and SHA-3 are modern standards.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q33",
+    "question": "How does an 'HMAC (Hash-based Message Authentication Code)' differ from a plain unkeyed hash like `SHA-256(M)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HMAC incorporates a secret key into hashing, providing Integrity AND Authentication"
+      },
+      {
+        "id": "B",
+        "text": "HMAC produces a variable-length plaintext user password"
+      },
+      {
+        "id": "C",
+        "text": "HMAC requires an X.509 certificate authority for every network packet"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Anyone can recompute a plain hash `H(M)`, whereas only parties possessing the secret key `K` can generate or verify a valid HMAC tag.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q34",
+    "question": "What is the 'Birthday Paradox / Birthday Attack' in Cryptographic Hash Functions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Guessing a user's date of birth from their email username"
+      },
+      {
+        "id": "B",
+        "text": "Finding any hash collision `H(x) == H(y)` takes roughly `2^(n/2)` operations"
+      },
+      {
+        "id": "C",
+        "text": "Crashing a web server on January 1st every calendar year"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because of the birthday bound `O(2^(n/2))`, a 128-bit hash offers at most 64-bit collision resistance, which is why 256-bit hashes are standard.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q35",
+    "question": "What is the 'Diffie-Hellman Key Exchange Protocol' used for, and what is its classic vulnerability if unauthenticated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compresses HTML files before sending them over HTTP connections"
+      },
+      {
+        "id": "B",
+        "text": "Establishes a shared secret key over public channels; vulnerable to MitM without auth"
+      },
+      {
+        "id": "C",
+        "text": "Encrypts bulk hard drive partitions using 56-bit symmetric keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Diffie-Hellman (`g^(ab) mod p`) negotiates a shared secret without transmitting it, but must be authenticated (e.g., via digital signatures in TLS) to prevent MitM.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q36",
+    "question": "What is the 'Kerberos' authentication protocol in network security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Database normalization algorithm for removing transitive dependencies"
+      },
+      {
+        "id": "B",
+        "text": "Wireless Bluetooth pairing protocol for stereo audio headphones"
+      },
+      {
+        "id": "C",
+        "text": "Trusted third-party symmetric-key protocol using a KDC and time-stamped Tickets for SSO"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Kerberos avoids sending passwords repeatedly over the network by issuing short-lived Ticket-Granting Tickets (TGT) and Service Tickets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q37",
+    "question": "How is a 'Digital Signature' created by the sender and verified by the receiver?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sender appends their plaintext password at the bottom of the PDF file"
+      },
+      {
+        "id": "B",
+        "text": "Sender signs `H(M)` with SENDER'S Private Key; Receiver verifies with SENDER'S Public Key"
+      },
+      {
+        "id": "C",
+        "text": "Sender encrypts `M` with Receiver's Public Key; Receiver decrypts with Receiver's Private Key"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Signing the hash with the sender's Private Key ensures Authentication, Data Integrity, and Non-Repudiation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q38",
+    "question": "Why is a cryptographic hash digest `H(M)` signed instead of encrypting the entire raw document `M` directly when creating a Digital Signature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because hashing automatically translates the document into Hindi"
+      },
+      {
+        "id": "B",
+        "text": "Because asymmetric keys cannot encrypt numbers or punctuation marks"
+      },
+      {
+        "id": "C",
+        "text": "Asymmetric signing is slow on large files; hashing `M` into a compact digest is fast"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Hash-then-sign (`Sign(Priv_A, H(M))`) handles arbitrary document sizes rapidly while binding every single bit of `M`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q39",
+    "question": "Which security services are provided by a 'Digital Signature', and which CIA pillar does a Digital Signature by itself NOT provide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Provides Confidentiality only; does NOT provide Integrity or Authentication"
+      },
+      {
+        "id": "B",
+        "text": "Provides Authentication, Integrity, Non-repudiation; does NOT provide Confidentiality"
+      },
+      {
+        "id": "C",
+        "text": "Provides Availability only; prevents all distributed DoS network attacks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A digital signature proves who signed an unaltered message, but the message itself remains readable unless also encrypted.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q40",
+    "question": "What is a 'Digital Certificate' (standard format `ITU-T X.509`) and what problem does it solve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CA-signed credential binding an identity to its Public Key, preventing key spoofing"
+      },
+      {
+        "id": "B",
+        "text": "Firewall configuration file blocking incoming port 23 Telnet"
+      },
+      {
+        "id": "C",
+        "text": "Scanned PDF copy of a university degree mark sheet certificate"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Without X.509 Digital Certificates, an attacker could publish a fake public key claiming to be `bank.com`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q41",
+    "question": "What are the essential fields contained inside an 'X.509 Digital Certificate'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "User's plaintext login password, home street address, and ATM PIN"
+      },
+      {
+        "id": "B",
+        "text": "Subject Name, Public Key, Issuer CA, Validity Period, Serial Number, and CA Signature"
+      },
+      {
+        "id": "C",
+        "text": "CPU clock frequency, physical RAM size, and hard disk partition table"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Browsers verify an X.509 certificate by checking its validity dates, revocation status, domain match, and cryptographic signature chain up to a trusted Root CA.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q42",
+    "question": "What is 'PKI (Public Key Infrastructure)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hardware local area network twisted-pair cable continuity tester"
+      },
+      {
+        "id": "B",
+        "text": "Single symmetric block cipher algorithm using a 56-bit secret key"
+      },
+      {
+        "id": "C",
+        "text": "Framework of CAs, RAs, policies, and CRL/OCSP to issue, manage, and revoke certificates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "PKI establishes trust at Internet scale for HTTPS/TLS, S/MIME email, and code signing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q43",
+    "question": "How do 'CRL (Certificate Revocation List)' and 'OCSP (Online Certificate Status Protocol)' differ in PKI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CRL is a periodic signed list of revoked serials; OCSP checks status in real time"
+      },
+      {
+        "id": "B",
+        "text": "Both protocols are used exclusively to assign IPv4 addresses via DHCP"
+      },
+      {
+        "id": "C",
+        "text": "CRL generates new RSA key pairs; OCSP formats web pages in CSS"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If a private key is compromised before expiration, the CA revokes the certificate immediately via CRL/OCSP.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q44",
+    "question": "What is 'Salting' when storing user passwords as cryptographic hashes in a database?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adding unique random data per password before hashing to defeat Rainbow Tables"
+      },
+      {
+        "id": "B",
+        "text": "Storing passwords in alphabetical order inside a public text file"
+      },
+      {
+        "id": "C",
+        "text": "Encrypting all passwords with the Caesar cipher shift `k = 1`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unique per-user salts (combined with slow key-stretching hashes like bcrypt/Argon2) prevent rainbow-table lookups and identical-password detection.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C01_Q45",
+    "question": "What is 'Perfect Forward Secrecy (PFS)' in modern TLS/HTTPS key exchange (such as `ECDHE`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Guarantees that network packets never experience routing latency"
+      },
+      {
+        "id": "B",
+        "text": "Compromising a server's long-term key cannot decrypt past ephemeral session traffic"
+      },
+      {
+        "id": "C",
+        "text": "Ensures that every user shares the exact same session key forever"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Ephemeral Diffie-Hellman (`DHE`/`ECDHE`) generates fresh temporary keys for every handshake, protecting past communications retroactively.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

@@ -1,0 +1,727 @@
+[
+  {
+    "id": "M20_C02_Q01",
+    "question": "In Combinatorial Optimization, how can the 'Single-Source Shortest Path Problem' be formulated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As a Maximum-Clique NP-Complete problem over unweighted undirected trees"
+      },
+      {
+        "id": "B",
+        "text": "As a Minimum-Cost Flow LP sending 1 unit of flow from source to sink"
+      },
+      {
+        "id": "C",
+        "text": "As a Non-Linear Quadratic Program maximizing cyclic edge path weights"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Sending 1 unit of flow from source `s` to sink `t` with edge costs `w(u, v)` models shortest path as a Linear Program whose dual variables are node potentials `d(v)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q02",
+    "question": "In the Primal-Dual view of Shortest Paths, what do the 'Dual Variables `y_v`' represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shortest-path distance potentials satisfying `y_v - y_u <= w(u, v)`"
+      },
+      {
+        "id": "B",
+        "text": "Maximum capacity bottlenecks along disjoint spanning tree branches"
+      },
+      {
+        "id": "C",
+        "text": "Total count of negative-weight cycles reachable from the sink node"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Complementary slackness states that an edge `(u, v)` lies on a shortest path only when the dual constraint holds with equality: `y_v - y_u = w(u, v)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q03",
+    "question": "Which algorithmic paradigm does 'Dijkstra's Shortest Path Algorithm' follow, and what data structure optimizes it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Divide and Conquer paradigm; optimized using a LIFO Recursion Stack"
+      },
+      {
+        "id": "B",
+        "text": "Greedy paradigm; optimized using a Binary Min-Heap or Fibonacci Heap"
+      },
+      {
+        "id": "C",
+        "text": "Dynamic Programming paradigm; optimized using a 3D Adjacency Matrix"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Dijkstra's algorithm greedily extracts the unvisited vertex with minimum tentative distance and relaxes its outgoing edges.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q04",
+    "question": "What is the time complexity of 'Dijkstra's Algorithm' using an Adjacency Matrix versus a Binary Min-Heap?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`O(V^2)` with Adjacency Matrix; `O((V + E) log V)` with Binary Min-Heap"
+      },
+      {
+        "id": "B",
+        "text": "`O(E log E)` with Adjacency Matrix; `O(1)` with Binary Min-Heap"
+      },
+      {
+        "id": "C",
+        "text": "`O(V + E)` with Adjacency Matrix; `O(V^3)` with Binary Min-Heap"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Using a Fibonacci Heap reduces Dijkstra's time complexity further to `O(E + V log V)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q05",
+    "question": "Which critical restriction applies to 'Dijkstra's Shortest Path Algorithm'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The input graph must be a Directed Acyclic Graph (DAG) only"
+      },
+      {
+        "id": "B",
+        "text": "All edge weights must be non-negative (`w(u, v) >= 0`)"
+      },
+      {
+        "id": "C",
+        "text": "All edge weights must be strictly distinct prime integers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If negative edge weights exist, a finalized vertex might later be reached via a shorter negative path, breaking Dijkstra's greedy invariant.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q06",
+    "question": "Which shortest-path algorithm handles 'Negative Edge Weights' and detects 'Negative-Weight Cycles' in `O(V * E)` time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kruskal's Spanning Tree Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Dijkstra's Greedy Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Bellman-Ford Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Bellman-Ford relaxes all `E` edges `V - 1` times; if any edge still relaxes on the `V`-th pass, a negative cycle exists.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q07",
+    "question": "Which algorithm computes 'All-Pairs Shortest Paths (APSP)' in `O(V^3)` time using Dynamic Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Floyd-Warshall Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Prim's MST Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Ford-Fulkerson Max-Flow Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Floyd-Warshall iteratively updates `dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j])` over intermediate vertices `k`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q08",
+    "question": "Which shortest-path algorithm runs fastest (`O(V + E)`) on a 'Directed Acyclic Graph (DAG)' even with negative weights?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Floyd-Warshall `O(V^3)` triple-nested matrix loop"
+      },
+      {
+        "id": "B",
+        "text": "Iterative Deepening Depth-First Search (IDDFS)"
+      },
+      {
+        "id": "C",
+        "text": "Topological Sort followed by single-pass edge relaxation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Relaxing vertices in topological order guarantees every predecessor is finalized before its successors in linear time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q09",
+    "question": "In Shortest Path algorithms, what does the 'Edge Relaxation' step `if d[u] + w(u, v) < d[v]` perform?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Updates `d[v] = d[u] + w(u, v)` and sets predecessor `pi[v] = u`"
+      },
+      {
+        "id": "B",
+        "text": "Swaps the source vertex `s` with the destination vertex `t`"
+      },
+      {
+        "id": "C",
+        "text": "Deletes edge `(u, v)` from the graph and increments vertex degree"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Relaxation tests whether traveling through vertex `u` improves the best known path to vertex `v`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q10",
+    "question": "What is the core idea of the general 'Primal-Dual Algorithm' in Combinatorial Optimization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enumerates every Hamiltonian cycle exhaustively before checking capacities"
+      },
+      {
+        "id": "B",
+        "text": "Starts with feasible dual solution and improves primal feasibility via slackness"
+      },
+      {
+        "id": "C",
+        "text": "Ignores all dual constraints and rounds fractional variables randomly"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Classic algorithms—including Dijkstra's, Ford-Fulkerson, and the Hungarian Method—are special instances of the Primal-Dual framework.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q11",
+    "question": "What are the three fundamental constraints in a 'Maximum Flow Network' with source `s` and sink `t`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mutual Exclusion, Hold-and-Wait, and Circular Wait Prevention"
+      },
+      {
+        "id": "B",
+        "text": "Capacity (`0 <= f <= c`), Skew Symmetry, and Flow Conservation (`In = Out`)"
+      },
+      {
+        "id": "C",
+        "text": "Triangle Inequality, Non-Negative Cycles, and Acyclic Topological Order"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every intermediate vertex `v != s, t` must conserve flow (total incoming flow equals total outgoing flow) without exceeding edge capacities.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q12",
+    "question": "What does the 'Max-Flow Min-Cut Theorem' (by Ford and Fulkerson) state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minimum `s-t` cut capacity always exceeds sum of all edge capacities"
+      },
+      {
+        "id": "B",
+        "text": "Maximum `s-t` flow value equals longest simple path length in network"
+      },
+      {
+        "id": "C",
+        "text": "Maximum `s-t` flow value equals minimum capacity over all `s-t` cuts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Max-Flow and Min-Cut are primal-dual problems with zero duality gap.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q13",
+    "question": "In the 'Ford-Fulkerson Method', what is the purpose of 'Backward (Reverse) Edges' in the 'Residual Graph `G_f`'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allows pushing flow back to undo suboptimal augmenting path choices"
+      },
+      {
+        "id": "B",
+        "text": "Converts directed network edges into undirected spanning trees"
+      },
+      {
+        "id": "C",
+        "text": "Prevents flow from ever leaving source vertex `s` toward sink `t`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Residual capacity `c_f(u, v) = c(u, v) - f(u, v)` tracks remaining forward capacity, while reverse edge `(v, u)` has residual capacity `f(u, v)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q14",
+    "question": "How does the 'Edmonds-Karp Algorithm' improve upon generic 'Ford-Fulkerson' for Maximum Flow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Selects longest cyclic path via DFS in exponential `O(2^V)` runtime"
+      },
+      {
+        "id": "B",
+        "text": "Selects shortest augmenting path via BFS in `O(V * E^2)` polynomial time"
+      },
+      {
+        "id": "C",
+        "text": "Replaces residual networks with greedy Kruskal sorting in `O(E log V)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Using BFS guarantees strongly polynomial `O(V * E^2)` runtime independent of maximum capacity values `U`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q15",
+    "question": "What is 'Dinic's Algorithm' known for in Maximum Flow computation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Finds minimum spanning forests on disconnected planar graphs in `O(V)`"
+      },
+      {
+        "id": "B",
+        "text": "Uses BFS Level Graphs and Blocking Flows to achieve `O(V^2 * E)` runtime"
+      },
+      {
+        "id": "C",
+        "text": "Solves all-pairs shortest paths on negative-weight graphs in `O(V^3)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Dinic's algorithm improves further to `O(E * sqrt(V))` on unit-capacity networks such as Bipartite Matching.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q16",
+    "question": "What is the 'Minimum-Cost Flow Problem (MCFP)' in Network Flow Optimization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sends required flow from supply to demand nodes at minimum total cost"
+      },
+      {
+        "id": "B",
+        "text": "Maximizes count of disconnected components in a bipartite graph"
+      },
+      {
+        "id": "C",
+        "text": "Finds single edge with smallest capacity across an undirected tree"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Min-Cost Flow generalizes both Shortest Path (`flow = 1`) and Maximum Flow (`edge costs = 0`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q17",
+    "question": "How does 'Multi-Commodity Flow' differ from standard Single-Commodity Max-Flow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routes multiple origin-destination commodities sharing edge capacities"
+      },
+      {
+        "id": "B",
+        "text": "Routes a single water commodity through an uncapacitated infinite pipe"
+      },
+      {
+        "id": "C",
+        "text": "Restricts every graph vertex to have maximum degree equal to one"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unlike single-commodity flow, integer Multi-Commodity Flow is NP-Complete because constraint matrices lose Total Unimodularity.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q18",
+    "question": "What defines a 'Matching `M`' in an undirected graph `G = (V, E)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subset of edges visiting every vertex in `V` in a single closed cycle"
+      },
+      {
+        "id": "B",
+        "text": "Subset of edges such that no two edges in `M` share a common vertex"
+      },
+      {
+        "id": "C",
+        "text": "Spanning subgraph containing `V - 1` edges with minimum total weight"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every vertex is incident to at most one edge in `M`; a 'Perfect Matching' covers all `|V|` vertices (`|M| = |V|/2`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q19",
+    "question": "How do a 'Maximal Matching' and a 'Maximum Matching' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maximal cannot add any edge; Maximum has largest possible cardinality"
+      },
+      {
+        "id": "B",
+        "text": "Maximal covers all vertices always; Maximum contains zero edges always"
+      },
+      {
+        "id": "C",
+        "text": "Maximal applies only to trees; Maximum applies only to complete graphs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Every maximum matching is maximal, but a greedy maximal matching can have as few as half (`1/2`) the edges of a maximum matching.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q20",
+    "question": "According to 'Berge's Theorem', when is a matching `M` in a graph `G` a 'Maximum Matching'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If and only if `G` contains NO `M`-augmenting path"
+      },
+      {
+        "id": "B",
+        "text": "If and only if every vertex in `G` has even degree"
+      },
+      {
+        "id": "C",
+        "text": "If and only if `G` contains at least one Eulerian circuit"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Flipping matched and unmatched edges along an `M`-augmenting path increases the matching size `|M|` by `1`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q21",
+    "question": "How is 'Maximum Cardinality Bipartite Matching' reduced to a 'Maximum Flow' problem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Connect source `s` to `U` and `W` to sink `t` with unit capacities (`1`)"
+      },
+      {
+        "id": "B",
+        "text": "Delete all vertices in `W` and compute Dijkstra shortest paths from `s`"
+      },
+      {
+        "id": "C",
+        "text": "Assign infinite capacities to all edges and reverse left-to-right arcs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By integrality of Max-Flow with unit capacities, a max flow of value `k` yields a bipartite matching of exact size `k`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q22",
+    "question": "What does 'Hall's Marriage Theorem' state for a Bipartite Graph `G = (U U W, E)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perfect matching exists iff `G` contains an odd-length cycle"
+      },
+      {
+        "id": "B",
+        "text": "Matching covering `U` exists iff `|N(S)| >= |S|` for every `S <= U`"
+      },
+      {
+        "id": "C",
+        "text": "Matching exists iff edge count is strictly less than `|U|`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every subset `S` of applicants must collectively be adjacent to at least `|S|` distinct jobs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q23",
+    "question": "What does 'Konig's Theorem' state about 'Maximum Matching' and 'Minimum Vertex Cover' in any Bipartite Graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minimum Vertex Cover size equals zero in every bipartite graph"
+      },
+      {
+        "id": "B",
+        "text": "Maximum Matching size equals total number of edges in the graph"
+      },
+      {
+        "id": "C",
+        "text": "Maximum Matching size equals Minimum Vertex Cover size (`|M*| = |VC*|`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "This min-max duality holds specifically in bipartite graphs (and fails in general graphs with odd cycles like `K_3`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q24",
+    "question": "Which algorithms solve 'Maximum Cardinality Bipartite Matching' and 'Minimum-Weight Bipartite Matching (Assignment Problem)' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hopcroft-Karp (`O(E * sqrt(V))`) and Hungarian Method (`O(V^3)`)"
+      },
+      {
+        "id": "B",
+        "text": "Bellman-Ford (`O(V * E)`) and Floyd-Warshall (`O(V^3)`)"
+      },
+      {
+        "id": "C",
+        "text": "Kruskal's (`O(E log V)`) and Prim's (`O(E log V)`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hopcroft-Karp finds multiple shortest augmenting paths per phase, while the Hungarian method uses primal-dual potentials for weighted assignment.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C02_Q25",
+    "question": "Why is 'Non-Bipartite (General Graph) Matching' harder than Bipartite Matching, and which algorithm solves it in polynomial time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Odd cycles ('Blossoms') complicate paths; solved by Edmonds' Blossom Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "General graphs have no vertices; solved by Bellman-Ford cycle detection"
+      },
+      {
+        "id": "C",
+        "text": "Even cycles forbid residual edges; solved by Simple Greedy Edge Sorting"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Jack Edmonds' Blossom Algorithm contracts odd-length alternating cycles ('blossoms') into single super-vertices to find augmenting paths in polynomial time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

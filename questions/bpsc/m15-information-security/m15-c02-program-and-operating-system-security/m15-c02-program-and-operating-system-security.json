@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "M15_C02_Q01",
+    "question": "What defines a 'Secure Program' in software and system security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Runs exclusively in single-user MS-DOS mode without network connectivity"
+      },
+      {
+        "id": "B",
+        "text": "Compiled without any comments or whitespace characters in its source code"
+      },
+      {
+        "id": "C",
+        "text": "Enforces Confidentiality, Integrity, and Availability under malicious input"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A secure program maintains CIA guarantees, validates all external inputs, follows least privilege, and resists exploitation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q02",
+    "question": "What are the three classic 'Non-Malicious Program Errors' (unintentional software flaws) in Program Security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Buffer Overflows, Incomplete Mediation, and TOCTOU Race Conditions"
+      },
+      {
+        "id": "B",
+        "text": "Phishing Emails, Ransomware Encryption, and Salami Financial Siphoning"
+      },
+      {
+        "id": "C",
+        "text": "Computer Viruses, Trojan Horses, and Self-Replicating Network Worms"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Pfleeger's classic taxonomy classifies Buffer Overflows, Incomplete Mediation, and TOCTOU as accidental coding bugs that attackers exploit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q03",
+    "question": "How does a 'Buffer Overflow' vulnerability occur in unsafe languages like C/C++?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Writing past a fixed buffer boundary, overwriting adjacent stack/heap data"
+      },
+      {
+        "id": "B",
+        "text": "Running out of free hard disk space while saving a large MP4 video"
+      },
+      {
+        "id": "C",
+        "text": "Dividing an integer by zero inside an SQL `SELECT` database query"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unchecked functions like `strcpy()` or `gets()` can overwrite the stack return address, hijacking program control flow.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q04",
+    "question": "Which modern OS and compiler defenses mitigate 'Buffer Overflow' code-execution exploits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defragmenting the hard drive and lowering monitor screen brightness"
+      },
+      {
+        "id": "B",
+        "text": "ASLR, DEP/NX (Non-Executable Stack), and Stack Canaries"
+      },
+      {
+        "id": "C",
+        "text": "Using `FAT32` file formatting and disabling keyboard repeat delay"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Stack canaries detect stack corruption before `ret`, NX/DEP prevents executing shellcode on the stack, and ASLR randomizes memory locations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q05",
+    "question": "What is 'Incomplete Mediation' in web and application security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Failing to validate user-supplied input data on the server before processing"
+      },
+      {
+        "id": "B",
+        "text": "Forgetting to install an antivirus scanner on an offline laser printer"
+      },
+      {
+        "id": "C",
+        "text": "Compressing a JPEG image twice with different quality percentages"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "When client-side checks are bypassed and the server fails to mediate/validate inputs (e.g., modified price or SQL injection), incomplete mediation occurs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q06",
+    "question": "What is a 'TOCTOU (Time-of-Check to Time-of-Use)' vulnerability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compiler syntax error caused by missing semicolons in a JavaScript loop"
+      },
+      {
+        "id": "B",
+        "text": "Race condition where an attacker alters a resource between check and use"
+      },
+      {
+        "id": "C",
+        "text": "System clock error lagging behind UTC time by more than five minutes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "TOCTOU occurs when checking access permissions and using the resource are not performed atomically.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q07",
+    "question": "How do a 'Computer Virus' and a 'Computer Worm' differ in their propagation mechanism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Virus needs a host file and user action; Worm self-replicates over networks"
+      },
+      {
+        "id": "B",
+        "text": "Virus spreads only over Wi-Fi; Worm infects only physical monitor screens"
+      },
+      {
+        "id": "C",
+        "text": "Virus boosts CPU clock speed; Worm cleans temporary browser cache files"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Viruses need a host program/document and user action to execute, whereas Worms self-propagate independently over network vulnerabilities.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q08",
+    "question": "Which partition/disk structure, when corrupted by a boot/partition virus, makes an entire hard disk inaccessible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monitor EDID display resolution lookup table"
+      },
+      {
+        "id": "B",
+        "text": "Partition Table (MBR/GPT) or File Allocation Table (FAT)"
+      },
+      {
+        "id": "C",
+        "text": "CPU Arithmetic Logic Unit (ALU) binary instruction decoder"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Corrupting the Partition Table or File Allocation Table prevents the OS from locating volumes or files on the drive.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q09",
+    "question": "What is a 'Trojan Horse' in malicious software?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Automated password generator utility built into modern web browsers"
+      },
+      {
+        "id": "B",
+        "text": "Malware disguised as legitimate software performing hidden actions (non-replicating)"
+      },
+      {
+        "id": "C",
+        "text": "Network firewall software blocking unauthorized incoming SSH connections"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Named after the Greek wooden horse, a Trojan tricks users into installing it by masquerading as benign software.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q10",
+    "question": "What is a 'Trap Door (Backdoor)' in Program Security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Secret undocumented entry point in a program bypassing normal authentication"
+      },
+      {
+        "id": "B",
+        "text": "Physical emergency exit door inside a university data center server room"
+      },
+      {
+        "id": "C",
+        "text": "Hardware electrical fuse disconnecting power during voltage surges"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Trap doors may be left intentionally by developers for debugging or planted by attackers for persistent unauthorized access.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q11",
+    "question": "What is a 'Logic Bomb' in malicious code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boolean logic gate error inside a binary half-adder circuit"
+      },
+      {
+        "id": "B",
+        "text": "Electrical power surge caused by lightning hitting a data center"
+      },
+      {
+        "id": "C",
+        "text": "Dormant malicious code triggered when a specific date or event occurs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Logic bombs detonate upon a trigger condition (e.g., 'time bomb' on a specific date or when a programmer's payroll ID is deleted).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q12",
+    "question": "What is a 'Salami Attack (Salami Slicing)' in financial and computer security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypting an entire hospital database and demanding Bitcoin ransom"
+      },
+      {
+        "id": "B",
+        "text": "Stealing tiny unnoticeable fractions repeatedly across many accounts"
+      },
+      {
+        "id": "C",
+        "text": "Flooding a web server with millions of HTTP GET requests per second"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Like slicing thin pieces off a salami, tiny deductions per transaction go unnoticed by individual victims while accumulating huge illicit profits.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q13",
+    "question": "What is a 'Covert Channel' in Operating System and Program Security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unintended path leaking secret data via shared system state instead of I/O"
+      },
+      {
+        "id": "B",
+        "text": "Dedicated fiber-optic submarine cable connecting two continents"
+      },
+      {
+        "id": "C",
+        "text": "Encrypted HTTPS VPN tunnel approved by corporate security policy"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Covert channels leak secret data from high-security processes to low-security processes by modulating shared system state (violating confidentiality).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q14",
+    "question": "How do 'Covert Storage Channels' and 'Covert Timing Channels' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Storage channels work only at night; Timing channels work only by day"
+      },
+      {
+        "id": "B",
+        "text": "Storage leaks via shared attributes/flags; Timing leaks via execution delays"
+      },
+      {
+        "id": "C",
+        "text": "Storage channels use Wi-Fi; Timing channels use Bluetooth wireless"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Storage channels use shared state flags/counters, while timing channels encode binary 0s and 1s as fast vs slow execution intervals.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q15",
+    "question": "What is 'Ransomware' in modern malware?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Free open-source antivirus software distributed by public universities"
+      },
+      {
+        "id": "B",
+        "text": "Malware that encrypts victim files and demands payment for decryption"
+      },
+      {
+        "id": "C",
+        "text": "Small browser cookie file storing online shopping cart items"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Ransomware denies Availability (and often threatens Confidentiality via double extortion) until a ransom is paid; offline backups are the primary defense.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q16",
+    "question": "What is a 'Rootkit'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linux shell utility command used to format USB flash memory drives"
+      },
+      {
+        "id": "B",
+        "text": "Hardware screwdriver toolkit used to assemble desktop personal computers"
+      },
+      {
+        "id": "C",
+        "text": "Stealthy privileged malware that hides its files and processes from OS tools"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Rootkits hook system calls or kernel modules so tools like `ps` or Task Manager fail to display the attacker's malicious processes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q17",
+    "question": "How do 'Signature-Based Detection' and 'Heuristic/Behavior-Based Detection' differ in Antivirus systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Signature matches known byte patterns; Heuristic detects suspicious behavior/zero-days"
+      },
+      {
+        "id": "B",
+        "text": "Signature checks handwritten user signatures; Heuristic checks typing speed"
+      },
+      {
+        "id": "C",
+        "text": "Both detection methods work only when the PC is unplugged from power"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Signature scanning catches known threats accurately, whereas heuristic/behavioral monitoring flags unknown zero-day malware acting suspiciously.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q18",
+    "question": "What is 'Software Piracy'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Writing open-source software released under the MIT or GNU GPL license"
+      },
+      {
+        "id": "B",
+        "text": "Unauthorized copying or distribution of copyrighted software without permission"
+      },
+      {
+        "id": "C",
+        "text": "Backing up personal family photos onto an external USB hard drive"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Software piracy violates software licensing agreements and copyright law.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q19",
+    "question": "How do 'Protection' and 'Security' differ in Operating System design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protection controls internal resource access; Security defends against external threats"
+      },
+      {
+        "id": "B",
+        "text": "Protection applies only to routers; Security applies only to CPU registers"
+      },
+      {
+        "id": "C",
+        "text": "Protection is physical network cabling; Security is monitor screen resolution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Protection enforces internal rules (memory bounds, file permissions), while Security encompasses external threats, authentication, and physical/network defenses.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q20",
+    "question": "What is the 'Principle of Least Privilege' in OS Protection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Programs/users receive only the minimum privileges needed for their task"
+      },
+      {
+        "id": "B",
+        "text": "Every user is granted full administrator/root privileges by default"
+      },
+      {
+        "id": "C",
+        "text": "No user is ever permitted to read or write any file on the system"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Least privilege limits the 'blast radius' if a program has a bug or an account is compromised.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q21",
+    "question": "How does the OS hardware enforce 'Memory & Address Protection' between concurrent processes using 'Base and Limit Registers'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "OS stores every active process on a separate physical floppy disk"
+      },
+      {
+        "id": "B",
+        "text": "CPU hardware erases all physical RAM frames every 10 milliseconds"
+      },
+      {
+        "id": "C",
+        "text": "Hardware checks `Base <= Address < Base + Limit`, trapping on invalid access"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Base and limit registers (and page-table R/W/X protection bits in MMU) prevent one user process from reading or corrupting another process or the OS kernel.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q22",
+    "question": "Why can ONLY the Operating System Kernel modify the 'Base and Limit Registers' or 'Page Tables'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Base and Limit hardware registers are stored inside the keyboard"
+      },
+      {
+        "id": "B",
+        "text": "User programs are written in Python instead of compiled C language"
+      },
+      {
+        "id": "C",
+        "text": "Loading protection registers requires Privileged Instructions in Kernel Mode"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Dual-mode CPU execution (User Mode vs Kernel Mode) prevents user processes from altering their own memory boundaries.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q23",
+    "question": "What are the rows, columns, and cells of Lampson's 'Access Control Matrix' in OS Protection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rows = IPv4 Addresses; Columns = MAC Addresses; Cells = Subnet Masks"
+      },
+      {
+        "id": "B",
+        "text": "Rows = CPU Clock Cycles; Columns = Disk Sectors; Cells = Cache Lines"
+      },
+      {
+        "id": "C",
+        "text": "Rows = Protection Domains; Columns = Objects; Cells = Access Rights (R, W, X)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Access Control Matrix models who (domain) can perform what operations (rights) on which resource (object).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q24",
+    "question": "How do 'Access Control Lists (ACLs)' and 'Capability Lists' implement the Access Control Matrix differently?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both ACLs and Capability Lists store only encrypted user passwords"
+      },
+      {
+        "id": "B",
+        "text": "ACLs are stored inside CPU registers; Capability Lists are printed on paper"
+      },
+      {
+        "id": "C",
+        "text": "ACLs attach permissions per Object (column); Capabilities attach tokens per Subject (row)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An ACL is attached to the resource/object, whereas a Capability List is held by the subject/process.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q25",
+    "question": "How do 'Discretionary Access Control (DAC)', 'Mandatory Access Control (MAC)', and 'Role-Based Access Control (RBAC)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All three access control models grant full access to every guest user"
+      },
+      {
+        "id": "B",
+        "text": "DAC uses fingerprint biometrics; MAC uses Ethernet cables; RBAC uses SQL views"
+      },
+      {
+        "id": "C",
+        "text": "DAC = owner sets rights; MAC = system clearance labels; RBAC = job role rights"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Unix file `chmod` is DAC, military Multi-Level Security (Bell-LaPadula) is MAC, and enterprise job-title permissions are RBAC.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q26",
+    "question": "What are the two famous security rules of the 'Bell-LaPadula Confidentiality Model' in Mandatory Access Control (MAC)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simple Security Property ('No Read Down') and `*-Property` ('No Write Up')"
+      },
+      {
+        "id": "B",
+        "text": "FIFO ('First In First Out') and LIFO ('Last In First Out')"
+      },
+      {
+        "id": "C",
+        "text": "Simple Security Property ('No Read Up') and `*-Property` ('No Write Down')"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Bell-LaPadula preserves Confidentiality by forbidding low-clearance users from reading Top-Secret files ('no read up') and preventing Top-Secret processes from leaking data to public files ('no write down').",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q27",
+    "question": "In Unix/Linux File Protection, what permissions does the octal mode `chmod 640 report.txt` grant to Owner, Group, and Others respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Owner: Read + Execute (`6`), Group: Write only (`4`), Others: Full (`0`)"
+      },
+      {
+        "id": "B",
+        "text": "Owner: No access (`6`), Group: Full access (`4`), Others: Read + Write (`0`)"
+      },
+      {
+        "id": "C",
+        "text": "Owner: Read + Write (`6`), Group: Read only (`4`), Others: No access (`0`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In Unix octal permissions, `Read = 4`, `Write = 2`, `Execute = 1`, so `640` (`rw-r-----`) grants `rw-` to owner, `r--` to group, and `---` to others.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q28",
+    "question": "What are the three classic 'User Authentication Factors' used to verify identity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Something you KNOW (password), Something you HAVE (token), Something you ARE (biometrics)"
+      },
+      {
+        "id": "B",
+        "text": "Something you BUY, Something you PRINT, and Something you DELETE"
+      },
+      {
+        "id": "C",
+        "text": "Processor clock speed, physical RAM capacity, and hard disk storage size"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Multi-Factor Authentication (MFA) requires combining credentials from at least two distinct factor categories.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q29",
+    "question": "Why is using a 'Password + PIN' NOT considered true 'Multi-Factor Authentication (MFA)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both password and PIN belong to the same factor ('Something you KNOW')"
+      },
+      {
+        "id": "B",
+        "text": "Passwords are stored inside the physical LCD monitor firmware"
+      },
+      {
+        "id": "C",
+        "text": "Numeric PINs are forbidden from containing more than two digits"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "True MFA requires independent factors (e.g., Password [Knowledge] + Mobile Authenticator OTP [Possession] or Fingerprint [Inherence]).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q30",
+    "question": "In Biometric User Authentication, how do 'FAR (False Acceptance Rate)' and 'FRR (False Rejection Rate)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FAR measures CPU temperature; FRR measures network packet loss rate"
+      },
+      {
+        "id": "B",
+        "text": "FAR = impostors wrongly accepted; FRR = valid users wrongly rejected"
+      },
+      {
+        "id": "C",
+        "text": "FAR is fingerprint scan speed; FRR is output bitmap file size"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tightening biometric thresholds lowers FAR (stronger security) while raising FRR (more user inconvenience); where `FAR == FRR` is the Crossover Error Rate (CER).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q31",
+    "question": "What is 'Sandboxing' in Operating System and Application Security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formatting a solid-state drive using zero-fill disk sector passes"
+      },
+      {
+        "id": "B",
+        "text": "Running untrusted code in an isolated environment with restricted resource access"
+      },
+      {
+        "id": "C",
+        "text": "Overclocking the processor frequency to run 3D video games faster"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Web browsers, mobile OSs (Android/iOS), and malware analyzers isolate untrusted apps inside sandboxes to prevent system-wide compromise.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q32",
+    "question": "What are the three required properties of a 'Reference Monitor' in Operating System Security Architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Written in Assembly, Over 10 million lines long, and Optional at boot"
+      },
+      {
+        "id": "B",
+        "text": "Tamper-proof, Always invoked (complete mediation), and Small enough to verify"
+      },
+      {
+        "id": "C",
+        "text": "Encrypted with RSA, Connected to Wi-Fi, and Stored in browser cookies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A Reference Monitor mediates every subject-to-object access against the security policy.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q33",
+    "question": "How do 'Two-Factor Authentication (2FA)' and 'Single Sign-On (SSO)' differ in purpose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2FA works only offline; SSO works only on legacy floppy disk drives"
+      },
+      {
+        "id": "B",
+        "text": "2FA requires two auth factors for security; SSO lets one login access multiple apps"
+      },
+      {
+        "id": "C",
+        "text": "2FA disables passwords permanently; SSO shares one password across all users"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Organizations routinely combine SSO (SAML/OAuth/OIDC/Kerberos) with 2FA/MFA for both convenience and strong security.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q34",
+    "question": "What is 'Privilege Escalation' in Operating System Security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Logging out of an administrator account to switch to a guest account"
+      },
+      {
+        "id": "B",
+        "text": "Upgrading a desktop computer's physical RAM from 8 GB to 16 GB"
+      },
+      {
+        "id": "C",
+        "text": "Exploiting a flaw to gain higher access rights (e.g., `root`) than authorized"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Vertical privilege escalation elevates a standard user to admin/root, whereas horizontal privilege escalation accesses another peer user's account.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C02_Q35",
+    "question": "What is 'Security Auditing and Logging' in OS Protection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypting keyboard strokes so the user cannot read what they type"
+      },
+      {
+        "id": "B",
+        "text": "Recording security events (logins, privilege/file changes) for detection & accountability"
+      },
+      {
+        "id": "C",
+        "text": "Deleting all system event logs every hour to free up hard disk space"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Audit trails support intrusion detection, forensic investigation, and non-repudiation accountability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "M17_C03_Q01",
+    "question": "Why do classical First-Order Logic (FOL) systems fail to handle real-world AI uncertainty on their own?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Classical FOL is monotonic and assumes complete binary truth values"
+      },
+      {
+        "id": "B",
+        "text": "Classical FOL cannot represent universal quantifiers or binary predicates"
+      },
+      {
+        "id": "C",
+        "text": "Classical FOL requires continuous floating-point tensor multiplications"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Real-world domains involve partial observability, noisy sensors, and exceptions where strict True/False monotonic logic breaks down.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q02",
+    "question": "How do 'Monotonic Reasoning' and 'Non-Monotonic Reasoning' differ when new facts are added to a Knowledge Base?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monotonic uses Bayesian probabilities; Non-monotonic uses binary truth tables"
+      },
+      {
+        "id": "B",
+        "text": "Monotonic keeps prior conclusions; Non-monotonic can retract conclusions"
+      },
+      {
+        "id": "C",
+        "text": "Monotonic retracts prior conclusions; Non-monotonic keeps all conclusions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In non-monotonic reasoning (e.g., learning 'Tweety is a penguin'), a previously derived default conclusion ('Tweety can fly') is retracted.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q03",
+    "question": "What is the primary role of a 'Truth Maintenance System (TMS)' in AI reasoning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Translates context-free grammar productions into bottom-up syntax trees"
+      },
+      {
+        "id": "B",
+        "text": "Computes conditional probability tables across directed acyclic graphs"
+      },
+      {
+        "id": "C",
+        "text": "Tracks dependency justifications so beliefs retract when premises change"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A TMS separates the Inference Engine (which derives conclusions) from dependency tracking (which maintains consistency when assumptions change).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q04",
+    "question": "How do 'JTMS (Justification-Based TMS)' and 'ATMS (Assumption-Based TMS)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "JTMS forbids belief retraction; ATMS evaluates only propositional clauses"
+      },
+      {
+        "id": "B",
+        "text": "JTMS tracks one active belief state; ATMS maintains multiple contexts"
+      },
+      {
+        "id": "C",
+        "text": "JTMS maintains multiple contexts; ATMS tracks one active belief state"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "JTMS labels nodes IN/OUT for a single current context, whereas ATMS labels nodes with sets of assumptions to switch contexts without backtracking.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q05",
+    "question": "Who formalized 'Default Logic' (using rules like `Bird(x) : Flies(x) / Flies(x)`) for 'Default Reasoning'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Noam Chomsky"
+      },
+      {
+        "id": "B",
+        "text": "Raymond Reiter"
+      },
+      {
+        "id": "C",
+        "text": "Lotfi Zadeh"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Reiter's Default Logic allows jumping to plausible default conclusions unless contradicted by known exceptions (such as `Penguin(x) -> ~Flies(x)`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q06",
+    "question": "What is 'Circumscription' (proposed by John McCarthy) in Non-Monotonic Reasoning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminating existential quantifiers using fresh Skolem function symbols"
+      },
+      {
+        "id": "B",
+        "text": "Minimizing abnormal exceptions so objects satisfy normal rules by default"
+      },
+      {
+        "id": "C",
+        "text": "Maximizing posterior likelihoods across independent random variables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Circumscription restricts the extension of `Abnormal(x)` predicates to the smallest set required by known facts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q07",
+    "question": "What are the three 'Kolmogorov Axioms' of Probability Theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`-1 <= P(A) <= 1`, `P(S) = 1`, and `P(A U B) = P(A) * P(B)` always"
+      },
+      {
+        "id": "B",
+        "text": "`0 <= P(A) <= 1`, `P(S) = 1`, and `P(A U B) = P(A) + P(B)` if disjoint"
+      },
+      {
+        "id": "C",
+        "text": "`P(A) >= 1`, `P(S) = 0`, and `P(A && B) = P(A) + P(B)` for all events"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "All probabilistic reasoning formulas—including Bayes' theorem and marginalization—follow directly from Kolmogorov's three axioms.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q08",
+    "question": "What is the formula for 'Conditional Probability `P(A | B)`' (given `P(B) > 0`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`P(A | B) = P(A) * P(B)`"
+      },
+      {
+        "id": "B",
+        "text": "`P(A | B) = P(A && B) / P(B)`"
+      },
+      {
+        "id": "C",
+        "text": "`P(A | B) = P(A || B) / P(A)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Conditional probability updates the belief in `A` once evidence `B` is observed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q09",
+    "question": "Which formula expresses 'Bayes' Theorem' for updating the posterior probability `P(H | E)` of hypothesis `H` given evidence `E`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`P(H | E) = [P(E) + P(H)] / P(E && H)`"
+      },
+      {
+        "id": "B",
+        "text": "`P(H | E) = [P(H | E) * P(E)] / P(H)`"
+      },
+      {
+        "id": "C",
+        "text": "`P(H | E) = [P(E | H) * P(H)] / P(E)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Bayes' rule combines the Prior `P(H)` and Likelihood `P(E | H)` normalized by Evidence `P(E)` to yield Posterior `P(H | E)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q10",
+    "question": "In Bayes' Theorem `P(H | E) = [P(E | H) * P(H)] / P(E)`, what are `P(H)`, `P(E | H)`, and `P(H | E)` called respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Likelihood, Posterior probability, and Conditional entropy"
+      },
+      {
+        "id": "B",
+        "text": "Prior probability, Likelihood, and Posterior probability"
+      },
+      {
+        "id": "C",
+        "text": "Posterior probability, Marginal evidence, and Prior probability"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Bayesian inference transforms a prior belief `P(H)` into an updated posterior belief `P(H | E)` after observing evidence `E`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q11",
+    "question": "What is a 'Bayesian Network (Belief Network)' in Probabilistic AI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Undirected cyclic graph storing shortest-path Euclidean road distances"
+      },
+      {
+        "id": "B",
+        "text": "Directed Acyclic Graph (DAG) encoding conditional dependencies via CPTs"
+      },
+      {
+        "id": "C",
+        "text": "Deterministic finite automaton accepting regular expressions over alphabets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Introduced by Judea Pearl, a Bayesian Network uses a DAG where each node stores a Conditional Probability Table (CPT) given its parents.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q12",
+    "question": "What simplifying assumption allows a 'Naive Bayes Classifier' to scale efficiently to many features?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Class labels follow a uniform distribution with zero prior weight"
+      },
+      {
+        "id": "B",
+        "text": "Features are mutually exclusive and sum to zero across every class"
+      },
+      {
+        "id": "C",
+        "text": "Features are conditionally independent given the target class label"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Conditional independence factorizes `P(x1, ..., xn | C)` into `Product P(xi | C)`, making Naive Bayes fast and effective for spam filtering and text classification.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q13",
+    "question": "How does 'Fuzzy Logic' (introduced by Lotfi Zadeh) differ from 'Probability Theory'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fuzzy Logic models degree of vagueness `[0, 1]`; Probability models likelihood"
+      },
+      {
+        "id": "B",
+        "text": "Fuzzy Logic uses strictly `{0, 1}` crisp bits; Probability uses negative numbers"
+      },
+      {
+        "id": "C",
+        "text": "Fuzzy Logic models event likelihood; Probability models degree of vagueness"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Saying 'water is 0.7 hot' expresses fuzzy set membership (partial truth), whereas '0.7 chance of rain' expresses uncertainty of occurrence.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q14",
+    "question": "In Fuzzy Set Theory, if `mu_A(x) = 0.6` and `mu_B(x) = 0.4`, what are standard Zadeh 'Fuzzy Union (`A U B`)' and 'Fuzzy Intersection (`A && B`)' values?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Union = `min(0.6, 0.4) = 0.4`; Intersection = `max(0.6, 0.4) = 0.6`"
+      },
+      {
+        "id": "B",
+        "text": "Union = `max(0.6, 0.4) = 0.6`; Intersection = `min(0.6, 0.4) = 0.4`"
+      },
+      {
+        "id": "C",
+        "text": "Union = `0.6 + 0.4 = 1.0`; Intersection = `0.6 * 0.4 = 0.24`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Standard Zadeh fuzzy operators use `max` for OR/Union, `min` for AND/Intersection, and `1 - mu_A(x)` for NOT/Complement.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q15",
+    "question": "What are 'Certainty Factors (CF)' (introduced in the MYCIN medical expert system)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exact probability ratios in `[0, 1]` derived from Bayesian network tables"
+      },
+      {
+        "id": "B",
+        "text": "Heuristic numbers in `[-1, +1]` combining measure of belief and disbelief"
+      },
+      {
+        "id": "C",
+        "text": "Binary truth assignments in `{0, 1}` generated by propositional resolution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MYCIN used `CF = MB - MD` (`-1` = definitely false, `0` = unknown, `+1` = definitely true) as a practical alternative to full joint probability tables.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q16",
+    "question": "How does 'Dempster-Shafer Theory' improve upon standard Bayesian probability for ignorance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distinguishes lack of evidence (`Belief`) from refuting evidence (`Plausibility`)"
+      },
+      {
+        "id": "B",
+        "text": "Eliminates all probability intervals in favor of crisp binary truth tables"
+      },
+      {
+        "id": "C",
+        "text": "Requires assigning exact prior probabilities to every unknown hypothesis"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dempster-Shafer assigns belief masses to sets of hypotheses, representing ignorance as the interval `[Belief(A), Plausibility(A)]`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q17",
+    "question": "In 'Possible World Semantics' (Kripke Semantics / Modal Logic), what does it mean for a proposition `P` to be 'Necessary (`[]P`)' versus 'Possible (`<>P`)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`[]P` is true in AT LEAST ONE world; `<>P` is true in ALL accessible worlds"
+      },
+      {
+        "id": "B",
+        "text": "`[]P` is true in ALL accessible worlds; `<>P` is true in AT LEAST ONE"
+      },
+      {
+        "id": "C",
+        "text": "`[]P` is false in every world; `<>P` is undefined across all worlds"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Possible world semantics models epistemic logic ('agent knows P'), temporal logic, and probabilistic weighted worlds.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q18",
+    "question": "In 'Possible World Representations' of probability, how is the probability `P(alpha)` of a logical sentence `alpha` computed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Summing probabilities of all possible worlds where `alpha` is True"
+      },
+      {
+        "id": "B",
+        "text": "Multiplying probabilities of all worlds where `alpha` is False"
+      },
+      {
+        "id": "C",
+        "text": "Averaging probabilities of all worlds containing variables from `alpha`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Each complete truth assignment represents a mutually exclusive possible world `w`, and `P(alpha) = Sum_{w |= alpha} P(w)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q19",
+    "question": "What is the correct sequence of processing stages in 'Natural Language Processing (NLP)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Morphological -> Lexical -> Syntactic -> Semantic -> Discourse -> Pragmatic"
+      },
+      {
+        "id": "B",
+        "text": "Syntactic -> Morphological -> Pragmatic -> Lexical -> Semantic -> Discourse"
+      },
+      {
+        "id": "C",
+        "text": "Pragmatic -> Discourse -> Semantic -> Syntactic -> Lexical -> Morphological"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "NLP moves from word structure (morphology) and POS tagging (lexical) to grammar trees (syntax), literal meaning (semantics), and context (discourse/pragmatics).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q20",
+    "question": "What is 'Syntactic Analysis (Parsing)' in Natural Language Understanding?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Disambiguating multiple dictionary meanings of a word using context"
+      },
+      {
+        "id": "B",
+        "text": "Analyzing sentence word order against a grammar to build a parse tree"
+      },
+      {
+        "id": "C",
+        "text": "Resolving pronoun references across consecutive sentences in a paragraph"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Parsing checks grammaticality and uncovers hierarchical phrase structure (`S -> NP VP`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q21",
+    "question": "How do 'Top-Down Parsing' and 'Bottom-Up Parsing' differ in NLP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Top-Down starts from start symbol `S` to words; Bottom-Up starts from words to `S`"
+      },
+      {
+        "id": "B",
+        "text": "Top-Down starts from leaf words to `S`; Bottom-Up starts from start symbol `S` to words"
+      },
+      {
+        "id": "C",
+        "text": "Top-Down uses shift-reduce reductions; Bottom-Up uses goal-driven expansions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Top-down parsing is goal-driven (expanding `S -> NP VP`), whereas bottom-up (shift-reduce) is data-driven (reducing tokens into phrases).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q22",
+    "question": "Which dynamic programming parsing algorithm parses arbitrary Context-Free Grammars in CNF in `O(n^3)` time without exponential backtracking?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha-Beta Minimax Pruning Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "CYK (Cocke-Younger-Kasami) Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Dijkstra's Shortest-Path Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Chart parsers like CYK (bottom-up) and Earley (top-down) memoize sub-constituents in a chart table to avoid redundant exponential re-parsing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q23",
+    "question": "What is 'Structural (Syntactic) Ambiguity' in Natural Language sentences (e.g., 'I saw the man with the telescope')?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A pronoun refers to two different entities mentioned in prior sentences"
+      },
+      {
+        "id": "B",
+        "text": "A single word has multiple unrelated entries inside a bilingual lexicon"
+      },
+      {
+        "id": "C",
+        "text": "A sentence admits two or more valid parse trees with distinct meanings"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Prepositional phrase attachment ambiguity (`saw [the man with the telescope]` vs `saw [the man] [with the telescope]`) yields distinct parse trees.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q24",
+    "question": "Why are 'Context-Free Grammars (CFGs)' widely used for modeling basic natural language phrase structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rules enforce subject-verb number agreement across long-distance clauses"
+      },
+      {
+        "id": "B",
+        "text": "Rules restrict sentences strictly to regular finite-state expressions"
+      },
+      {
+        "id": "C",
+        "text": "Rules like `S -> NP VP` naturally capture recursive nested phrase hierarchies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "CFGs cleanly express constituent structure (`NP -> Det Adj* Noun PP*`), though pure CFGs struggle with long-distance agreement and movement.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q25",
+    "question": "Who introduced 'Transformational Grammar (Transformational-Generative Grammar)' distinguishing 'Deep Structure' from 'Surface Structure'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Noam Chomsky"
+      },
+      {
+        "id": "B",
+        "text": "Marvin Minsky"
+      },
+      {
+        "id": "C",
+        "text": "John McCarthy"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Chomsky showed that active/passive pairs ('John ate the apple' vs 'The apple was eaten by John') share a common semantic Deep Structure mapped via transformation rules to different Surface Structures.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q26",
+    "question": "In Chomsky's 'Transformational Grammar', how do 'Deep Structure' and 'Surface Structure' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deep Structure captures core semantic relations; Surface Structure is final form"
+      },
+      {
+        "id": "B",
+        "text": "Deep Structure is final spoken form; Surface Structure captures core semantics"
+      },
+      {
+        "id": "C",
+        "text": "Deep Structure lists lexical POS tags; Surface Structure lists word stems"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Transformational rules (such as passivization, question movement, and wh-fronting) map abstract Deep Structures into observed Surface Structures.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q27",
+    "question": "How does a 'Recursive Transition Network (RTN)' extend a basic Finite-State Transition Network?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adds state registers and condition tests to achieve Turing completeness"
+      },
+      {
+        "id": "B",
+        "text": "Allows arc labels to call sub-networks recursively (matching CFG power)"
+      },
+      {
+        "id": "C",
+        "text": "Replaces all transition arcs with conditional Bayesian probability tables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In an RTN, an arc labeled `NP` pushes the current state onto a call stack and invokes the `NP` sub-network, giving RTNs full Context-Free Grammar power.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q28",
+    "question": "Who introduced 'Augmented Transition Networks (ATNs)' in 1970 to handle context-sensitive features in NLP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "William A. Woods"
+      },
+      {
+        "id": "B",
+        "text": "Raymond Reiter"
+      },
+      {
+        "id": "C",
+        "text": "Judea Pearl"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Woods extended RTNs into ATNs by adding registers, arbitrary arc condition tests, and structure-building actions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q29",
+    "question": "What three key enhancements turn a 'Recursive Transition Network (RTN)' into an 'Augmented Transition Network (ATN)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Production Rules, Working Memory, and Conflict Resolution"
+      },
+      {
+        "id": "B",
+        "text": "Registers, Arc Condition Tests, and Structure-Building Actions"
+      },
+      {
+        "id": "C",
+        "text": "Prior Probabilities, Likelihood Tables, and Bayes Normalization"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ATN registers store grammatical features (number, tense, subject), allowing ATNs to enforce subject-verb agreement and achieve Turing-equivalent power.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q30",
+    "question": "What is 'Lemmatization' versus 'Stemming' in NLP text preprocessing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lemmatization tags parts of speech; Stemming resolves pronoun references"
+      },
+      {
+        "id": "B",
+        "text": "Lemmatization chops word affixes; Stemming returns valid dictionary root"
+      },
+      {
+        "id": "C",
+        "text": "Lemmatization returns valid dictionary root; Stemming chops word affixes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Stemming (e.g., Porter Stemmer) uses heuristic suffix stripping (`studies -> studi`), whereas lemmatization uses vocabulary and morphological analysis (`studies -> study`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q31",
+    "question": "What is 'Word Sense Disambiguation (WSD)' in Semantic NLP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Identifying which meaning of a polysemous word applies in context"
+      },
+      {
+        "id": "B",
+        "text": "Segmenting continuous text into individual words and punctuation tokens"
+      },
+      {
+        "id": "C",
+        "text": "Determining which earlier noun a pronoun refers to in discourse"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "WSD resolves lexical ambiguity (e.g., 'river bank' vs 'money bank') using surrounding context words and knowledge bases like WordNet.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q32",
+    "question": "What is 'Pragmatics' in Natural Language Understanding?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constructing hierarchical phrase-structure parse trees from grammar rules"
+      },
+      {
+        "id": "B",
+        "text": "Analyzing internal root and affix structure of individual dictionary words"
+      },
+      {
+        "id": "C",
+        "text": "Interpreting intended speaker meaning in context (implicature, speech acts)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For example, pragmatics recognizes that 'Can you pass the salt?' is a polite request rather than a literal question about physical ability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q33",
+    "question": "What is 'Anaphora Resolution' in Discourse Processing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stripping common high-frequency stop words from search index queries"
+      },
+      {
+        "id": "B",
+        "text": "Determining which earlier antecedent entity a pronoun refers to"
+      },
+      {
+        "id": "C",
+        "text": "Assigning grammatical part-of-speech tags to unknown vocabulary words"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In 'Ravi bought a laptop because it was fast', anaphora resolution links 'it' to 'a laptop'.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q34",
+    "question": "What is a 'Probabilistic Context-Free Grammar (PCFG)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CFG that eliminates all non-terminal symbols in favor of terminal words"
+      },
+      {
+        "id": "B",
+        "text": "CFG where each rule `A -> beta` has a probability summing to `1` per LHS"
+      },
+      {
+        "id": "C",
+        "text": "CFG that restricts all derivations strictly to rightmost linear form"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "PCFGs rank competing parse trees by multiplying rule probabilities, resolving syntactic ambiguity statistically.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C03_Q35",
+    "question": "What are 'Part-of-Speech (POS) Tagging' and 'Named Entity Recognition (NER)' in NLP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "POS builds deep semantic graphs; NER performs morphological suffix stemming"
+      },
+      {
+        "id": "B",
+        "text": "POS labels grammatical roles (Noun, Verb); NER extracts entities (Person, Org)"
+      },
+      {
+        "id": "C",
+        "text": "POS extracts entities (Person, Org); NER labels grammatical roles (Noun, Verb)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "POS tagging assigns syntactic categories to every token, while NER extracts structured entities such as names, dates, and locations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

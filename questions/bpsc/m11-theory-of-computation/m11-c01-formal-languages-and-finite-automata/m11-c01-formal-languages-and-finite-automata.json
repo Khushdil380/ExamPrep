@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "M11_C01_Q01",
+    "question": "In Formal Language Theory, what is an 'Alphabet (Sigma)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A finite, non-empty set of indivisible symbols"
+      },
+      {
+        "id": "B",
+        "text": "A single empty character with zero string length"
+      },
+      {
+        "id": "C",
+        "text": "An infinite set of variable-length binary programs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An alphabet Sigma is always a finite, non-empty set of symbols (e.g., Sigma = {0, 1} or {a, b}).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q02",
+    "question": "What is the length of the 'Empty String (epsilon / lambda)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Undefined"
+      },
+      {
+        "id": "B",
+        "text": "0"
+      },
+      {
+        "id": "C",
+        "text": "1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The empty string epsilon contains zero symbols, so |epsilon| = 0.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q03",
+    "question": "How do the 'Empty Language (phi)' and `{epsilon}` differ in cardinality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "phi has 1 string, whereas {epsilon} has 0 strings"
+      },
+      {
+        "id": "B",
+        "text": "Both phi and {epsilon} have identical cardinality 1"
+      },
+      {
+        "id": "C",
+        "text": "phi has 0 strings, whereas {epsilon} has 1 string"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The empty set phi contains zero strings (|phi| = 0), while {epsilon} contains one string of length zero (|{epsilon}| = 1).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q04",
+    "question": "If an alphabet Sigma has `k` symbols (`|Sigma| = k`), how many distinct strings of exact length `n` (`|Sigma^n|`) can be formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^k"
+      },
+      {
+        "id": "B",
+        "text": "k * n"
+      },
+      {
+        "id": "C",
+        "text": "k^n"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Each of the `n` positions in the string can independently take any of the `k` symbols, yielding `k^n` strings.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q05",
+    "question": "What is the 'Kleene Star (Sigma*)' of an alphabet Sigma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All finite strings over Sigma, including epsilon"
+      },
+      {
+        "id": "B",
+        "text": "All non-empty strings over Sigma, excluding epsilon"
+      },
+      {
+        "id": "C",
+        "text": "All infinitely long streams over Sigma without bound"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Sigma* = Sigma^0 U Sigma^1 U Sigma^2 U ..., containing epsilon and every finite string over Sigma.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q06",
+    "question": "How does 'Positive Closure (Sigma+)' differ from 'Kleene Star (Sigma*)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sigma+ contains only epsilon, whereas Sigma* excludes epsilon"
+      },
+      {
+        "id": "B",
+        "text": "Sigma+ applies to finite sets, whereas Sigma* applies to infinite sets"
+      },
+      {
+        "id": "C",
+        "text": "Sigma+ = Sigma* - {epsilon}, whereas Sigma* includes epsilon"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Positive closure Sigma+ = Sigma^1 U Sigma^2 U ... excludes epsilon (unless epsilon was already in L).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q07",
+    "question": "What is the Kleene Star closure `phi*` of the 'Empty Language (phi)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sigma*"
+      },
+      {
+        "id": "B",
+        "text": "{epsilon}"
+      },
+      {
+        "id": "C",
+        "text": "phi (the empty set)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By definition, L* = L^0 U L^1 U ..., and L^0 = {epsilon} for every language L, so phi* = {epsilon}.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q08",
+    "question": "What is the Positive Closure `phi+` of the 'Empty Language (phi)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "phi (the empty set)"
+      },
+      {
+        "id": "B",
+        "text": "Sigma+"
+      },
+      {
+        "id": "C",
+        "text": "{epsilon}"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since phi+ = phi^1 U phi^2 U ... and phi^k = phi for all k >= 1, phi+ = phi.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q09",
+    "question": "What is the 'Identity Element' for String Concatenation and for Language Concatenation respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "phi for string concatenation, and Sigma* for language concatenation"
+      },
+      {
+        "id": "B",
+        "text": "epsilon for string concatenation, and {epsilon} for language concatenation"
+      },
+      {
+        "id": "C",
+        "text": "0 for string concatenation, and 1 for language concatenation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For any string w, w . epsilon = epsilon . w = w; for any language L, L . {epsilon} = {epsilon} . L = L.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q10",
+    "question": "Which algebraic properties hold for 'String Concatenation' over an alphabet Sigma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both associative and commutative for every pair of strings"
+      },
+      {
+        "id": "B",
+        "text": "Commutative (`uv = vu`), but NOT associative (`(uv)w != u(vw)`)"
+      },
+      {
+        "id": "C",
+        "text": "Associative (`(uv)w = u(vw)`), but NOT commutative (`uv != vu`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Concatenating 'ab' and 'cd' gives 'abcd' != 'cdab', so concatenation is associative but non-commutative.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q11",
+    "question": "For a string `w` of length `n` (`|w| = n`) with all distinct symbols, how many total 'Substrings' and 'Prefixes' does `w` have respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^2 substrings and n - 1 prefixes"
+      },
+      {
+        "id": "B",
+        "text": "2^n substrings and n prefixes"
+      },
+      {
+        "id": "C",
+        "text": "n(n + 1)/2 + 1 substrings and n + 1 prefixes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A string of length n has n + 1 prefixes (lengths 0 to n) and 1 + n(n + 1)/2 distinct substrings (including epsilon).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q12",
+    "question": "For two strings `u` and `v`, what is the 'Reversal' of their concatenation `(u . v)^R`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(u . v)"
+      },
+      {
+        "id": "B",
+        "text": "u^R . v^R"
+      },
+      {
+        "id": "C",
+        "text": "v^R . u^R"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Reversing a concatenated string reverses both parts and swaps their order: (uv)^R = v^R u^R.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q13",
+    "question": "What is a 'Formal Language L' over an alphabet Sigma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any finite sequence of C++ compiler error messages"
+      },
+      {
+        "id": "B",
+        "text": "Any subset of Sigma* (`L subseteq Sigma*`)"
+      },
+      {
+        "id": "C",
+        "text": "Any hardware circuit built exclusively from NAND gates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A formal language is simply a (finite or countably infinite) set of strings chosen from Sigma*.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q14",
+    "question": "What is the 'Complement' of a formal language `L` over an alphabet Sigma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sigma* - L (all strings in Sigma* not in L)"
+      },
+      {
+        "id": "B",
+        "text": "L - Sigma* (all symbols in L not in Sigma)"
+      },
+      {
+        "id": "C",
+        "text": "L* - L+ (only the empty string epsilon)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The complement L_bar contains every finite string over Sigma that is absent from L.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q15",
+    "question": "If language `L1 = {a, ab}` and `L2 = {b, bb}`, what is the cardinality `|L1 . L2|` of their concatenation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "L1 . L2 = {ab, abb, abbb}; since 'a'+'bb' and 'ab'+'b' both yield 'abb', there are 3 distinct strings.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q16",
+    "question": "What are the three fundamental operators used to build 'Regular Expressions'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AND, OR, and XOR bitwise shifts"
+      },
+      {
+        "id": "B",
+        "text": "Selection, Projection, and Natural Join"
+      },
+      {
+        "id": "C",
+        "text": "Union (+ or |), Concatenation (.), and Kleene Closure (*)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Regular expressions are inductively constructed from primitive symbols, epsilon, and phi using Union, Concatenation, and Kleene Star.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q17",
+    "question": "What is the standard operator precedence order (from highest to lowest) in 'Regular Expressions'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concatenation (.) > Union (+) > Kleene Star (*)"
+      },
+      {
+        "id": "B",
+        "text": "Union (+) > Concatenation (.) > Kleene Star (*)"
+      },
+      {
+        "id": "C",
+        "text": "Kleene Star (*) > Concatenation (.) > Union (+)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Parentheses bind tightest, followed by Kleene Star (*), then Concatenation (.), and finally Union (+).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q18",
+    "question": "Which regular expression denotes the set of all binary strings over `{0, 1}` that 'start with 0 and end with 1'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0*1*"
+      },
+      {
+        "id": "B",
+        "text": "0(0 + 1)*1"
+      },
+      {
+        "id": "C",
+        "text": "(0 + 1)*01"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`0(0 + 1)*1` fixes the first symbol as `0`, allows any sequence of `0`s and `1`s in between, and fixes the last symbol as `1`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q19",
+    "question": "Which regular expression represents all strings over `{a, b}` containing 'at least two a's'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "b*ab*ab*"
+      },
+      {
+        "id": "B",
+        "text": "(a + b)*aa(a + b)*"
+      },
+      {
+        "id": "C",
+        "text": "b*ab*a(a + b)*"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`b*ab*a(a + b)*` captures any number of b's before the first `a`, between the first and second `a`, and any characters afterward.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q20",
+    "question": "Which regular expression identity is TRUE for all regular expressions `R` and `S`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "R + phi = phi"
+      },
+      {
+        "id": "B",
+        "text": "(R + S)* = R* + S*"
+      },
+      {
+        "id": "C",
+        "text": "(R*)* = R*"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Applying Kleene star twice adds no new strings (`(R*)* = R*`), whereas `(R + S)* = (R*S*)*` and `R + phi = R`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q21",
+    "question": "What is 'Arden's Theorem' used for in Finite Automata theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Solving `R = Q + RP` to convert a Finite Automaton into a Regular Expression"
+      },
+      {
+        "id": "B",
+        "text": "Finding the shortest path in a weighted directed network graph"
+      },
+      {
+        "id": "C",
+        "text": "Determining whether a Context-Free Grammar is inherently ambiguous"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Arden's Lemma states that if `P` does not contain epsilon, `R = Q + RP` has the unique solution `R = QP*`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q22",
+    "question": "In a 'Transition Diagram (Transition Graph)', how are the 'Start State' and 'Accepting States' visually denoted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start is drawn as a diamond; Accepting states are dashed triangles"
+      },
+      {
+        "id": "B",
+        "text": "Start has a self-loop labeled phi; Accepting states have no edges"
+      },
+      {
+        "id": "C",
+        "text": "Start has an incoming arrow; Accepting states have double circles"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Standard state diagrams mark the initial state with an incoming arrow and final/accepting states with double concentric circles.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q23",
+    "question": "What is a 'Dead State (Trap State)' in a Deterministic Finite Automaton (DFA)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The initial state of an automaton before any input character is read"
+      },
+      {
+        "id": "B",
+        "text": "An accepting state that outputs a 1 whenever the input buffer is empty"
+      },
+      {
+        "id": "C",
+        "text": "A non-accepting state from which all transitions loop back to itself"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Once a DFA enters a dead/trap state, it can never reach an accepting state regardless of remaining input symbols.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q24",
+    "question": "How do 'Moore Machines' and 'Mealy Machines' differ as Finite State Machines with Output?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moore output depends ONLY on state; Mealy output depends on state AND input"
+      },
+      {
+        "id": "B",
+        "text": "Moore accepts Context-Free Languages; Mealy solves the Halting Problem"
+      },
+      {
+        "id": "C",
+        "text": "Moore machine has no states; Mealy machine has an infinite read/write tape"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In a Moore machine, outputs sit on states (`n + 1` outputs for length `n`), whereas Mealy outputs sit on transitions (`n` outputs).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q25",
+    "question": "What does 'Kleene's Theorem' establish in Formal Language Theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regular Expressions, DFAs, and NFAs all recognize Regular Languages"
+      },
+      {
+        "id": "B",
+        "text": "Turing Machines are strictly weaker than Pushdown Automata"
+      },
+      {
+        "id": "C",
+        "text": "Every Context-Free Language is recognized by a Deterministic Automaton"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Kleene's theorem proves the complete equivalence in expressive power among Regular Expressions, DFAs, NFAs, and epsilon-NFAs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q26",
+    "question": "How is a 'Deterministic Finite Automaton (DFA)' formally defined as a 5-tuple?",
+    "options": [
+      {
+        "id": "A",
+        "text": "M = (Q, Sigma, delta, q0, F)"
+      },
+      {
+        "id": "B",
+        "text": "M = (Q, Sigma, Gamma, delta, q0)"
+      },
+      {
+        "id": "C",
+        "text": "M = (V, T, P, S, F)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A DFA is a 5-tuple: finite states Q, input alphabet Sigma, transition delta: Q x Sigma -> Q, start state q0, and accepting states F subseteq Q.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q27",
+    "question": "What is the key difference between the transition functions of a 'DFA' and an 'NFA'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DFA uses a stack memory; NFA uses two infinite read/write tapes"
+      },
+      {
+        "id": "B",
+        "text": "DFA maps `(Q x Sigma) -> Q`; NFA maps `(Q x Sigma) -> 2^Q`"
+      },
+      {
+        "id": "C",
+        "text": "DFA allows epsilon transitions; NFA forbids multiple edges on one symbol"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a DFA, every state has a unique deterministic transition per symbol, whereas an NFA branches to zero, one, or many states.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q28",
+    "question": "When does a 'Non-Deterministic Finite Automaton (NFA)' accept an input string `w`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If AT LEAST ONE path on `w` ends in an accepting state in F"
+      },
+      {
+        "id": "B",
+        "text": "If the NFA visits every state in Q twice while reading `w`"
+      },
+      {
+        "id": "C",
+        "text": "Only if EVERY possible path on `w` ends in an accepting state in F"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An NFA accepts `w` if there exists at least one valid transition sequence from `q0` to any state in `F` upon consuming `w`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q29",
+    "question": "What is an 'epsilon-NFA (NFA with epsilon-transitions)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An NFA permitted to change states without consuming any input symbol"
+      },
+      {
+        "id": "B",
+        "text": "A DFA that accepts only strings of even length over `{0, 1}`"
+      },
+      {
+        "id": "C",
+        "text": "A Turing machine that halts immediately on reading a blank symbol"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Epsilon-transitions allow an NFA to jump between states on the empty string epsilon (`delta: Q x (Sigma U {epsilon}) -> 2^Q`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q30",
+    "question": "What is the 'epsilon-closure (ECLOSE(q))' of a state `q` in an epsilon-NFA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All states reachable from `q` (including `q`) using zero or more epsilon moves"
+      },
+      {
+        "id": "B",
+        "text": "All final accepting states unreachable from the initial start state"
+      },
+      {
+        "id": "C",
+        "text": "All binary strings rejected by the finite automaton"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`ECLOSE(q)` always includes `q` itself (0 epsilon steps) plus every state reachable solely along epsilon edges.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q31",
+    "question": "Which standard algorithm converts an 'NFA' into an equivalent 'DFA'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dijkstra's Shortest Path Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Subset Construction (Powerset Construction) Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "CYK (Cocke-Younger-Kasami) Dynamic Programming Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Subset construction treats each reachable subset of NFA states as a single composite state in the equivalent DFA.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q32",
+    "question": "If an NFA has `n` states, what is the maximum possible number of states in the equivalent DFA produced by Subset Construction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^n"
+      },
+      {
+        "id": "B",
+        "text": "2n"
+      },
+      {
+        "id": "C",
+        "text": "n^2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because each DFA state corresponds to a subset of the `n` NFA states, there are at most `|2^Q| = 2^n` DFA states.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q33",
+    "question": "What is the minimum number of states in a DFA accepting all binary strings over `{0, 1}` that 'end with 01'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 states"
+      },
+      {
+        "id": "B",
+        "text": "3 states"
+      },
+      {
+        "id": "C",
+        "text": "4 states"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The DFA tracks suffix progress: `q0` (start/other), `q1` (last char `0`), and `q2` (accepting, last two chars `01`)—3 states total.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q34",
+    "question": "What is the minimum number of states in a DFA accepting all binary strings over `{0, 1}` whose 'length is divisible by 3' (`|w| mod 3 == 0`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 states"
+      },
+      {
+        "id": "B",
+        "text": "4 states"
+      },
+      {
+        "id": "C",
+        "text": "6 states"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Tracking length modulo 3 requires 3 states (`r=0` start & accepting, `r=1`, `r=2`), advancing cyclically on every symbol.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q35",
+    "question": "What is the minimum number of states in a DFA accepting all binary strings over `{0, 1}` whose 'k-th symbol from the right end is 1'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2k states"
+      },
+      {
+        "id": "B",
+        "text": "2^k states"
+      },
+      {
+        "id": "C",
+        "text": "k + 1 states"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A DFA must remember the last `k` symbols seen (`2^k` combinations), whereas an NFA guesses the k-th-from-last position using only `k + 1` states.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q36",
+    "question": "How do 'DFA' and 'NFA' compare in 'Language Recognition Power' versus 'State Count'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equal recognition power, but NFAs often need exponentially fewer states"
+      },
+      {
+        "id": "B",
+        "text": "DFAs always have fewer states than any equivalent NFA"
+      },
+      {
+        "id": "C",
+        "text": "NFAs recognize Context-Free Languages that DFAs cannot recognize"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "DFAs and NFAs have identical computational power (Regular Languages), though NFAs allow compact designs before conversion to fast O(n)-time DFAs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q37",
+    "question": "How is 'DFA State Minimization' (Table-Filling Algorithm) performed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converts every transition arrow into an epsilon-transition"
+      },
+      {
+        "id": "B",
+        "text": "Adds extra dead states until the DFA has exactly `2^n` states"
+      },
+      {
+        "id": "C",
+        "text": "Removes unreachable states and merges indistinguishable states"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Table-Filling algorithm partitions states by distinguishability; states behaving identically on all future suffixes merge into the unique minimal DFA.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q38",
+    "question": "To construct the DFA for the 'Complement' `L_bar` of a regular language `L` from a complete DFA `M = (Q, Sigma, delta, q0, F)`, what change is made?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Delete all self-loops from the state transition diagram"
+      },
+      {
+        "id": "B",
+        "text": "Reverse all transition arrows and swap start and final states"
+      },
+      {
+        "id": "C",
+        "text": "Swap accepting and non-accepting states (`F_new = Q - F`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a complete DFA (including any dead state), flipping `F` to `Q - F` accepts exactly those strings rejected by `M`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q39",
+    "question": "What is the 'Product Construction' of two DFAs `M1` (`n1` states) and `M2` (`n2` states) used for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proving via contradiction that a given language is non-regular"
+      },
+      {
+        "id": "B",
+        "text": "Building a DFA for `L1 U L2` or `L1 intersect L2` with at most `n1 * n2` states"
+      },
+      {
+        "id": "C",
+        "text": "Converting a Turing machine into an equivalent regular expression"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Running M1 and M2 in parallel on state pairs `(q1, q2)` yields a DFA of size `n1 * n2` for union, intersection, or set difference.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q40",
+    "question": "Why do lexical analyzers (scanners like `Lex`/`Flex`) in compilers convert Regular Expressions into DFAs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scans input tokens in deterministic O(n) linear time without backtracking"
+      },
+      {
+        "id": "B",
+        "text": "Requires zero memory transition tables during program compilation"
+      },
+      {
+        "id": "C",
+        "text": "Parses nested matching parentheses of arbitrary recursion depth"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Lexers compile token regexes into minimized DFAs for ultra-fast, single-pass O(n) tokenization.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q41",
+    "question": "In the 'Chomsky Hierarchy' of Formal Languages, which type corresponds to 'Regular Languages' and 'Finite Automata'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Type-3 Grammar (Regular Grammar)"
+      },
+      {
+        "id": "B",
+        "text": "Type-0 Grammar (Unrestricted Grammar)"
+      },
+      {
+        "id": "C",
+        "text": "Type-2 Grammar (Context-Free Grammar)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Chomsky Hierarchy: Type-3 = Regular (Finite Automata), Type-2 = Context-Free (PDA), Type-1 = Context-Sensitive (LBA), Type-0 = Recursively Enumerable (Turing Machine).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q42",
+    "question": "How are 'Right-Linear' and 'Left-Linear' Regular Grammars structured?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Right-Linear uses `A -> wB | w`; Left-Linear uses `A -> Bw | w` (unmixed)"
+      },
+      {
+        "id": "B",
+        "text": "Right-Linear allows multiple non-terminals on LHS; Left-Linear allows empty LHS"
+      },
+      {
+        "id": "C",
+        "text": "Right-Linear generates only infinite sets; Left-Linear generates only finite sets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A grammar is Regular (Type-3) if all rules are strictly right-linear OR strictly left-linear; mixing both can generate non-regular languages.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q43",
+    "question": "Is EVERY 'Finite Language' (containing a finite number of strings) guaranteed to be a 'Regular Language'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No, finite languages require a Turing Machine"
+      },
+      {
+        "id": "B",
+        "text": "Only if every string has length less than 2"
+      },
+      {
+        "id": "C",
+        "text": "Yes, every finite language is always regular"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Any finite language `{w1, w2, ..., wk}` can be written as the regular expression `w1 + w2 + ... + wk`, so it is always regular.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q44",
+    "question": "Which of the following classic languages is the canonical example of a 'Non-Regular Language'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "L = { a^n b^m | n, m >= 0 }"
+      },
+      {
+        "id": "B",
+        "text": "L = { w in {0, 1}* | w has an even number of 1s }"
+      },
+      {
+        "id": "C",
+        "text": "L = { a^n b^n | n >= 0 }"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Finite Automaton has finite memory (states) and cannot count unbounded `n` a's to match them against an equal `n` b's.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q45",
+    "question": "Which of the following languages are 'NOT Regular'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "L1 = { a^n b^n | n >= 1 }"
+      },
+      {
+        "id": "B",
+        "text": "L2 = { w w^R | w in {a, b}* }"
+      },
+      {
+        "id": "C",
+        "text": "L3 = { a^p | p is a prime number }"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All three—`a^n b^n`, palindromes `ww^R`, and prime-length strings `a^p`—require unbounded memory/counting and are non-regular.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q46",
+    "question": "What is the 'Pumping Lemma for Regular Languages' primarily used for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting a CFG into Chomsky Normal Form"
+      },
+      {
+        "id": "B",
+        "text": "Proving that a given language is NOT regular"
+      },
+      {
+        "id": "C",
+        "text": "Proving that a given language IS regular"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Pumping Lemma gives a necessary (not sufficient) condition for regularity, so violating it proves a language is non-regular.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q47",
+    "question": "According to the 'Pumping Lemma for Regular Languages', if `L` is regular with pumping length `p`, any `s in L` with `|s| >= p` splits into `s = xyz` satisfying:",
+    "options": [
+      {
+        "id": "A",
+        "text": "|x| = |y| = |z| and x y z in L only for i = 1"
+      },
+      {
+        "id": "B",
+        "text": "|xy| <= p, |y| >= 1, and x y^i z in L for all i >= 0"
+      },
+      {
+        "id": "C",
+        "text": "|yz| <= p, |x| >= 1, and x^i y z^i in L for all i >= 1"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By the Pigeonhole Principle on a `p`-state DFA, a path of length >= `p` repeats a state within `p` symbols (`|xy| <= p`), creating a non-empty pumpable loop `y`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q48",
+    "question": "What does the 'Myhill-Nerode Theorem' state about a language `L`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every regular language is inherently ambiguous"
+      },
+      {
+        "id": "B",
+        "text": "L is regular iff L contains a finite number of strings"
+      },
+      {
+        "id": "C",
+        "text": "L is regular iff R_L has FINITE equivalence classes (minimal DFA states)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Myhill-Nerode provides an exact necessary AND sufficient characterization of regularity and defines the exact state count of the minimal DFA.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q49",
+    "question": "Under which set and string operations are 'Regular Languages' CLOSED?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Union, Intersection, and Complementation"
+      },
+      {
+        "id": "B",
+        "text": "Concatenation, Kleene Star, and Reversal"
+      },
+      {
+        "id": "C",
+        "text": "Set Difference, Homomorphism, and Inverse Homomorphism"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Regular languages are closed under ALL standard operations: Union, Intersection, Complement, Difference, Concatenation, Kleene Star, Reversal, Homomorphism, and Inverse Homomorphism.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q50",
+    "question": "If `L1` is a Regular Language and `L2` is a Finite Language, what can be said about `L1 U L2` and `L1 - L2`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`L1 U L2` is Context-Sensitive, while `L1 - L2` is Undecidable"
+      },
+      {
+        "id": "B",
+        "text": "Both `L1 U L2` and `L1 - L2` are always Regular"
+      },
+      {
+        "id": "C",
+        "text": "Neither `L1 U L2` nor `L1 - L2` can ever be Regular"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Since every finite language `L2` is regular, and regular languages are closed under union and set difference, both results are regular.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q51",
+    "question": "Are 'Regular Languages' closed under 'Infinite Union' of regular languages?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No, an infinite union of regular languages can be non-regular"
+      },
+      {
+        "id": "B",
+        "text": "Yes, provided every language in the union has at least two states"
+      },
+      {
+        "id": "C",
+        "text": "Yes, any countable union of regular languages is always regular"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For example, each single-string language `{a^n b^n}` is finite (regular), yet their infinite union `U_{n>=0} {a^n b^n}` is non-regular.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q52",
+    "question": "What happens to the language accepted by a DFA when all states unreachable from `q0` are removed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The accepted language `L(M)` remains completely unchanged"
+      },
+      {
+        "id": "B",
+        "text": "The DFA becomes non-deterministic with epsilon transitions"
+      },
+      {
+        "id": "C",
+        "text": "The DFA now accepts the complement language `Sigma* - L(M)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unreachable states can never be visited on any computation starting at `q0`, so deleting them preserves `L(M)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q53",
+    "question": "How can we decide whether a DFA `M` accepts an 'Empty Language' (`L(M) == phi`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Check via BFS/DFS whether any state in `F` is reachable from `q0`"
+      },
+      {
+        "id": "B",
+        "text": "Check whether the input alphabet `Sigma` has more than two symbols"
+      },
+      {
+        "id": "C",
+        "text": "Check whether the total number of states in `Q` is an even integer"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`L(M) = phi` if and only if no final state is reachable from `q0` in the transition graph (decidable in O(|Q| + |delta|) time).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q54",
+    "question": "How can we decide whether a DFA `M` with `n` states accepts an 'Infinite Language'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The infiniteness problem for DFAs is undecidable (Halting Problem)"
+      },
+      {
+        "id": "B",
+        "text": "Check if `M` has at least one self-loop on its dead trap state"
+      },
+      {
+        "id": "C",
+        "text": "Check if `M` accepts any string of length `l` with `n <= l < 2n`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By the Pumping Lemma, a DFA with `n` states accepts infinitely many strings iff it accepts a string of length between `n` and `2n - 1`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q55",
+    "question": "Are 'Membership (`w in L`)', 'Emptiness (`L = phi`)', 'Finiteness', and 'Equivalence (`L1 = L2`)' ALL decidable for Regular Languages (DFAs)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No, equivalence of two DFAs is undecidable"
+      },
+      {
+        "id": "B",
+        "text": "Yes, all four decision problems are decidable for DFAs"
+      },
+      {
+        "id": "C",
+        "text": "Only membership is decidable; emptiness is undecidable"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every standard decision problem for DFAs—membership, emptiness, finiteness, and equivalence—is decidable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q56",
+    "question": "What does the regular expression `(0 + 1)*00(0 + 1)*` represent over `Sigma = {0, 1}`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All binary strings starting and ending with `00`"
+      },
+      {
+        "id": "B",
+        "text": "All binary strings containing substring `00`"
+      },
+      {
+        "id": "C",
+        "text": "All binary strings containing no `1`s at all"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`(0 + 1)*` before and after `00` allows any prefix and suffix, matching every string with `00` as a substring.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q57",
+    "question": "Which regular expression represents all strings of 'even length' over `Sigma = {a, b}`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(aa + bb)*"
+      },
+      {
+        "id": "B",
+        "text": "((a + b)(a + b))*"
+      },
+      {
+        "id": "C",
+        "text": "(a + b)(a + b)*"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each `(a + b)(a + b)` matches any 2-symbol block (`aa, ab, ba, bb`), so repeating it zero or more times matches all strings of length `0, 2, 4, ...`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q58",
+    "question": "If a DFA has `n` states and accepts a non-empty language, what is the maximum length of the 'shortest string' accepted by this DFA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At most `n - 1`"
+      },
+      {
+        "id": "B",
+        "text": "At least `2^n`"
+      },
+      {
+        "id": "C",
+        "text": "Exactly `n + 1`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A shortest path from `q0` to an accepting state in an `n`-state graph visits no state twice, so it uses at most `n - 1` transitions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q59",
+    "question": "What is the 'Reversal' `L^R` of a Regular Language `L`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Always a Context-Sensitive Language"
+      },
+      {
+        "id": "B",
+        "text": "Always equal to `Sigma* - L`"
+      },
+      {
+        "id": "C",
+        "text": "Always a Regular Language"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Regular languages are closed under reversal: reversing the regular expression or NFA arrows constructs an automaton for `L^R`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M11_C01_Q60",
+    "question": "Which of the following is TRUE about the 'Minimal DFA' for any given Regular Language `L`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Can have multiple different minimal state counts"
+      },
+      {
+        "id": "B",
+        "text": "Unique up to state renaming (isomorphic)"
+      },
+      {
+        "id": "C",
+        "text": "Impossible to compute algorithmically"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By the Myhill-Nerode theorem, every regular language has a unique minimal DFA up to isomorphism.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

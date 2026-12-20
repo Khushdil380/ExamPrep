@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M14_C03_Q01",
+    "question": "Why are 'Parametric Equations' (`x = x(u), y = y(u), z = z(u)` for `0 <= u <= 1`) preferred over explicit functions `y = f(x)` in 3D Geometric Modeling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parametric curves handle vertical tangents, closed loops, and multi-valued shapes without division-by-zero issues"
+      },
+      {
+        "id": "B",
+        "text": "Explicit functions `y = f(x)` cannot represent straight horizontal lines"
+      },
+      {
+        "id": "C",
+        "text": "Parametric equations require zero floating-point storage in computer memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Explicit `y = f(x)` fails for vertical lines (`infinite slope`) and closed curves like circles, whereas parametric forms represent any 3D curve cleanly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q02",
+    "question": "How do 'Interpolation Splines' and 'Approximation Splines' differ with respect to their Control Points?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interpolation splines ignore all control points; Approximation splines form only straight lines"
+      },
+      {
+        "id": "B",
+        "text": "Interpolation splines apply only to 2D text; Approximation splines apply only to audio files"
+      },
+      {
+        "id": "C",
+        "text": "Interpolation splines pass directly through EVERY control point; Approximation splines are guided by control points without necessarily passing through interior ones"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Natural cubic splines and Hermite curves interpolate control points, whereas Bezier and B-spline curves approximate interior control points smoothly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q03",
+    "question": "What are the three types of 'Parametric Continuity' (`C^0`, `C^1`, `C^2`) at the join point between two curve segments?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`C^0`: curves meet (positional continuity); `C^1`: first derivatives/tangent vectors match; `C^2`: second derivatives/curvature vectors match"
+      },
+      {
+        "id": "B",
+        "text": "`C^0`: zero vertices; `C^1`: one polygon; `C^2`: two monitors"
+      },
+      {
+        "id": "C",
+        "text": "`C^0`: red channel matches; `C^1`: green channel matches; `C^2`: blue channel matches"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Higher continuity (`C^1` smooth tangents, `C^2` smooth curvature) prevents visible kinks or specular reflection seams across joined surface patches.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q04",
+    "question": "Which polynomial blending functions define a 'Bezier Curve' of degree `n` with `n + 1` control points?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bernstein Polynomials `B_{i,n}(u) = C(n, i) * u^i * (1 - u)^(n - i)`"
+      },
+      {
+        "id": "B",
+        "text": "Fourier Sine and Cosine Series"
+      },
+      {
+        "id": "C",
+        "text": "Lagrange Interpolation Polynomials"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Pierre Bezier formulated Bezier curves using Bernstein basis functions, where `n + 1` control points produce a polynomial curve of degree `n`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q05",
+    "question": "Which key geometric properties hold for every 'Bezier Curve'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passes through the first and last control points (`P_0` and `P_n`), lies entirely inside the Convex Hull of its control points, and exhibits the Variation-Diminishing property"
+      },
+      {
+        "id": "B",
+        "text": "Changes shape unpredictably when rotated or translated (not affine-invariant)"
+      },
+      {
+        "id": "C",
+        "text": "Passes through every interior control point and ignores endpoint coordinates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because Bernstein polynomials are non-negative and sum to 1 (partition of unity), Bezier curves stay inside their control polygon's convex hull and are affine-invariant.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q06",
+    "question": "What is the major advantage of 'B-Spline Curves' (and NURBS) over standard 'Bezier Curves'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "B-splines provide Local Control (moving one control point modifies only a local neighborhood) and decouple polynomial degree from the number of control points"
+      },
+      {
+        "id": "B",
+        "text": "B-splines require only 1 control point to draw a 3D sphere"
+      },
+      {
+        "id": "C",
+        "text": "B-splines never use floating-point arithmetic"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In a Bezier curve, moving a single control point alters the entire curve (global control) and 20 points force degree 19; B-splines solve both limitations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q07",
+    "question": "What does 'NURBS' stand for in 3D CAD and Geometric Modeling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Networked Universal Rendering Buffer Standard"
+      },
+      {
+        "id": "B",
+        "text": "Non-Uniform Rational B-Splines (capable of representing both free-form surfaces and exact conic sections like circles and ellipses)"
+      },
+      {
+        "id": "C",
+        "text": "Normalized Uniform Raster Bitmap System"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Standard polynomial Bezier/B-splines can only approximate circles, whereas rational NURBS (using homogeneous weights) represent exact circles, cylinders, and spheres.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q08",
+    "question": "What are the three primary solid modeling representations in 3D Computer Graphics (`B-Rep`, `CSG`, and `Sweep Representations`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ASCII Text Representation, CSV Spreadsheet Representation, and HTML DOM Representation"
+      },
+      {
+        "id": "B",
+        "text": "Boundary Representation (vertices/edges/faces), Constructive Solid Geometry (Boolean Union/Intersection/Difference on primitives), and Translational/Rotational Sweeps"
+      },
+      {
+        "id": "C",
+        "text": "Paging Representation, Segmentation Representation, and Virtual Memory Representation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Solid modelers combine simple primitives (cubes, cylinders, spheres) via CSG Boolean trees or store enclosing surface meshes via B-Rep.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q09",
+    "question": "In 'Boundary Representation (B-Rep)' of a closed polyhedron, what is 'Euler's Polyhedron Formula' relating Vertices (`V`), Edges (`E`), and Faces (`F`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "V - E + F = 2"
+      },
+      {
+        "id": "B",
+        "text": "V + E + F = 2"
+      },
+      {
+        "id": "C",
+        "text": "V * E - F = 0"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "For any simple closed polyhedron topologically equivalent to a sphere (e.g., cube: `8 - 12 + 6 = 2`), Euler's formula `V - E + F = 2` validates mesh integrity.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q10",
+    "question": "What is a 'Polygon Mesh' (specifically a Triangle Mesh) in 3D surface modeling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 1D linked list of audio frequency samples"
+      },
+      {
+        "id": "B",
+        "text": "A collection of vertices, edges, and flat polygonal faces approximating a 3D object's surface for fast GPU hardware rendering"
+      },
+      {
+        "id": "C",
+        "text": "A network topology connecting router switches in a ring"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "GPUs are hardware-optimized to rasterize triangles rapidly, making triangle meshes the universal runtime representation for 3D games and CAD.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q11",
+    "question": "How are 'Quadtrees' and 'Octrees' used in spatial/geometric modeling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary search trees used for sorting SQL database primary keys"
+      },
+      {
+        "id": "B",
+        "text": "Hierarchical tree structures that recursively subdivide 2D space into 4 quadrants (Quadtree) and 3D space into 8 octants (Octree)"
+      },
+      {
+        "id": "C",
+        "text": "Routing tables used by Ethernet switches to forward MAC frames"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Octrees efficiently represent complex 3D volumetric objects, collision detection, and medical voxel scans.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q12",
+    "question": "What is 'Fractal Geometry' (introduced by Benoit Mandelbrot) used for in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Generating natural irregular objects (mountains, clouds, coastlines, trees, lightning) via self-similar recursive subdivision and fractional dimensions"
+      },
+      {
+        "id": "B",
+        "text": "Compressing SQL database logs into fixed-size blocks"
+      },
+      {
+        "id": "C",
+        "text": "Drawing strictly straight horizontal and vertical CAD circuit lines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unlike smooth Euclidean primitives, fractals exhibit self-similarity across scales to model natural terrain and organic textures.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q13",
+    "question": "What is the goal of 'Visible Surface Determination (Hidden-Surface Elimination)' in 3D Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deleting all 3D models from the scene so only the background color remains"
+      },
+      {
+        "id": "B",
+        "text": "Identifying which surfaces or surface parts of 3D objects are visible from the camera's viewpoint and discarding occluded surfaces behind them"
+      },
+      {
+        "id": "C",
+        "text": "Converting color 3D scenes into black-and-white wireframe outlines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Without hidden-surface removal, distant objects drawn later would overwrite closer objects, breaking depth realism.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q14",
+    "question": "How do 'Object-Space Methods' and 'Image-Space Methods' differ in Visible Surface Determination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Object-space compares 3D objects/faces geometrically against each other (`O(n^2)`); Image-space determines visibility pixel-by-pixel on the 2D screen (`O(pixels * n)`)"
+      },
+      {
+        "id": "B",
+        "text": "Object-space runs on the GPU; Image-space runs without a display monitor"
+      },
+      {
+        "id": "C",
+        "text": "Object-space works only on printed paper; Image-space works only on audio speakers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Back-Face Culling is an object-space method, whereas Z-Buffer, Ray Casting, and Scan-Line Z-buffer are image-space methods.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q15",
+    "question": "What is 'Back-Face Detection (Back-Face Culling)' and what is its main limitation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Removes all front-facing surfaces; works perfectly for every complex overlapping scene"
+      },
+      {
+        "id": "B",
+        "text": "Requires sorting every pixel individually using a 64-bit depth buffer"
+      },
+      {
+        "id": "C",
+        "text": "Removes faces pointing away from the camera (`N . V < 0`), eliminating ~50% of faces; however, it alone cannot handle overlapping/occluding front-facing surfaces"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Back-face culling is a fast preprocessing filter for closed polyhedra, but still requires Z-buffer or depth sorting when multiple front faces overlap.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q16",
+    "question": "How does the 'Z-Buffer (Depth-Buffer) Algorithm' resolve visibility at each screen pixel `(x, y)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maintains a 2D Depth Buffer initialized to max depth (`z_far`) alongside the Frame Buffer, updating pixel color and depth only when a new fragment has smaller depth `z < z_buf[x][y]`"
+      },
+      {
+        "id": "B",
+        "text": "Sorts all triangles alphabetically by vertex label before drawing"
+      },
+      {
+        "id": "C",
+        "text": "Draws only the edges of polygons and leaves interiors transparent"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Implemented directly in modern GPU hardware, the Z-buffer handles arbitrary intersecting polygons in `O(1)` per fragment without sorting.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q17",
+    "question": "What is a drawback of the 'Z-Buffer Algorithm'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cannot render more than 10 triangles in a single frame"
+      },
+      {
+        "id": "B",
+        "text": "Requires extra memory for the depth buffer and cannot directly render transparent/translucent surfaces without depth sorting"
+      },
+      {
+        "id": "C",
+        "text": "Fails whenever two polygons share a common vertex"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Alpha-blended transparent objects must still be sorted back-to-front after opaque Z-buffer rendering.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q18",
+    "question": "How does the 'Painter's Algorithm (Depth-Sorting Method)' render visible surfaces, and when does it fail?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sorts pixels from brightest to darkest; fails on monochrome displays"
+      },
+      {
+        "id": "B",
+        "text": "Sorts polygons from farthest to nearest depth and paints them back-to-front; fails on cyclically overlapping or mutually intersecting polygons (requiring polygon splitting)"
+      },
+      {
+        "id": "C",
+        "text": "Fires light rays from the sun to the camera; fails on flat squares"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When three triangles overlap cyclically (A overlaps B, B overlaps C, C overlaps A), no global depth order exists without splitting polygons.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q19",
+    "question": "Which visible-surface algorithm recursively subdivides the 2D screen window into four quadrants until each region contains at most one simple visible surface (Warnock's Algorithm)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Area-Subdivision (Warnock's) Algorithm"
+      },
+      {
+        "id": "B",
+        "text": "DDA Circle Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Bresenham's Line Algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Warnock's algorithm exploits area coherence by subdividing view windows into quadtree regions until visibility is trivial.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q20",
+    "question": "How does a 'BSP (Binary Space Partitioning) Tree' assist in visible-surface determination for static 3D scenes (such as classic 3D games)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compresses 2D PNG textures into MP3 audio files"
+      },
+      {
+        "id": "B",
+        "text": "Pre-partitions 3D space using hyperplanes so polygons can be traversed in exact back-to-front or front-to-back visibility order from any camera position"
+      },
+      {
+        "id": "C",
+        "text": "Calculates floating-point square roots in hardware"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "BSP trees (famous in Doom/Quake engines) allow rapid Painter's-order traversal without runtime sorting.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q21",
+    "question": "How does 'Ray Casting / Ray Tracing' determine visible surfaces?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sweeps an electron beam across horizontal CRT scan lines without checking depth"
+      },
+      {
+        "id": "B",
+        "text": "Casts a ray from the camera eye through each screen pixel into the 3D scene and finds the closest surface intersection along that ray"
+      },
+      {
+        "id": "C",
+        "text": "Fills polygon interiors using a 4-connected recursive flood fill"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Ray casting naturally handles curved surfaces, reflections, refractions, and shadows via ray-object intersection tests.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q22",
+    "question": "What are the three basic light-reflection components in the 'Phong Illumination (Reflection) Model'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Red Reflection, Green Reflection, and Blue Reflection"
+      },
+      {
+        "id": "B",
+        "text": "Ambient Reflection, Diffuse (Lambertian) Reflection, and Specular Reflection"
+      },
+      {
+        "id": "C",
+        "text": "Translational Reflection, Rotational Reflection, and Scaling Reflection"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Local illumination sums uniform background Ambient light, matte direction-independent Diffuse reflection, and shiny view-dependent Specular highlights.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q23",
+    "question": "How do 'Diffuse Reflection' and 'Specular Reflection' differ visually on a 3D surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diffuse scatters light equally in all directions (matte surfaces like chalk, governed by Lambert's Cosine Law `N . L`); Specular reflects light strongly around the mirror angle (shiny highlights on metal/plastic)"
+      },
+      {
+        "id": "B",
+        "text": "Diffuse produces bright mirror highlights; Specular makes every surface look dull and flat"
+      },
+      {
+        "id": "C",
+        "text": "Diffuse works only in complete darkness; Specular works only on 2D text"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Diffuse intensity depends on surface normal `N` and light vector `L` (`cos theta`), whereas Specular intensity depends on view vector `V` and reflection vector `R` (`(R . V)^n_s`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q24",
+    "question": "What does 'Lambert's Cosine Law' state for ideal Diffuse Reflection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reflected light intensity is always constant regardless of light angle"
+      },
+      {
+        "id": "B",
+        "text": "Reflected light intensity is inversely proportional to the square of screen resolution"
+      },
+      {
+        "id": "C",
+        "text": "Reflected diffuse light intensity is directly proportional to the cosine of the angle `theta` between the surface normal `N` and the light source direction `L` (`I_d = I_l * k_d * max(0, N . L)`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Surfaces facing directly toward the light (`theta = 0°, cos 0° = 1`) receive maximum diffuse illumination, falling off as `cos theta`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q25",
+    "question": "In the Phong Specular Reflection term `I_s = I_l * k_s * (R . V)^n_s`, what does the 'Specular Reflection Exponent (`n_s`, shininess)' control?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Higher `n_s` turns the object completely transparent"
+      },
+      {
+        "id": "B",
+        "text": "Higher `n_s` doubles the polygon's triangle count"
+      },
+      {
+        "id": "C",
+        "text": "Higher `n_s` produces a smaller, sharper, more focused mirror-like highlight (polished metal); lower `n_s` produces a wider, softer highlight (dull plastic)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Increasing shininess `n_s` narrows the `(cos phi)^n_s` lobe tightly around the mirror reflection vector `R`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q26",
+    "question": "How do 'Flat (Constant) Shading', 'Gouraud Shading', and 'Phong Shading' compare in computational cost and visual quality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flat (1 color per polygon, faceted look) < Gouraud (interpolates vertex colors, smooth diffuse) < Phong (interpolates vertex normals per pixel, accurate specular highlights)"
+      },
+      {
+        "id": "B",
+        "text": "All three shading models produce identical pixel colors on curved spheres"
+      },
+      {
+        "id": "C",
+        "text": "Phong < Gouraud < Flat in both cost and visual realism"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Flat shading reveals polygonal facets (`Mach bands`), Gouraud smooths diffuse transitions via bilinear color interpolation, and Phong computes per-pixel normals for crisp highlights.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q27",
+    "question": "What is the 'Mach Band Effect' observed in Flat Shading and Gouraud Shading?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A compression artifact in MP3 audio files"
+      },
+      {
+        "id": "B",
+        "text": "A hardware failure in CRT vertical deflection coils"
+      },
+      {
+        "id": "C",
+        "text": "An optical illusion where the human eye exaggerates intensity contrast along polygon edges where color gradient changes abruptly"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Discontinuities in intensity derivatives across adjacent polygon edges create artificial bright/dark Mach bands, reduced significantly by Phong shading.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q28",
+    "question": "How do 'Local Illumination Models' (such as Phong) differ from 'Global Illumination Models' (such as Ray Tracing and Radiosity)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Local illumination considers only direct light from light sources; Global illumination also models indirect light bouncing between surfaces (reflections, refractions, shadows, color bleeding)"
+      },
+      {
+        "id": "B",
+        "text": "Local illumination requires supercomputers; Global illumination runs on 8-bit calculators"
+      },
+      {
+        "id": "C",
+        "text": "Local illumination works only outdoors; Global illumination works only indoors"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Ray tracing captures sharp specular reflections/refractions, while Radiosity models soft diffuse inter-reflections between matte surfaces.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q29",
+    "question": "What is 'Texture Mapping' in 3D Surface Rendering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sorting database records by primary key"
+      },
+      {
+        "id": "B",
+        "text": "Wrapping a 2D image (texture) onto a 3D polygon surface using `(u, v)` texture coordinates to add fine surface detail without adding extra geometry"
+      },
+      {
+        "id": "C",
+        "text": "Converting 3D triangles into 1D audio waveforms"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Texture mapping maps `(u, v)` texel coordinates onto 3D vertices, giving realistic brick, wood, or skin detail at low polygon cost.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q30",
+    "question": "How does 'Bump Mapping' differ from standard 'Texture Mapping'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bump mapping perturbs surface normal vectors using a height/normal map to simulate small wrinkles/dents under lighting without altering actual vertex geometry"
+      },
+      {
+        "id": "B",
+        "text": "Bump mapping removes all lighting and shadows from a 3D scene"
+      },
+      {
+        "id": "C",
+        "text": "Bump mapping physically subdivides triangles into millions of tiny cubes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Bump mapping creates the visual illusion of surface roughness (like orange peel) by modifying normal directions during per-pixel shading.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q31",
+    "question": "What are the three perceptual attributes of color in the 'HSV / HSB (Hue, Saturation, Value/Brightness)' Color Model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Horizontal, Scanline, and Vector"
+      },
+      {
+        "id": "B",
+        "text": "Height, Speed, and Volume"
+      },
+      {
+        "id": "C",
+        "text": "Hue (dominant wavelength/color type 0°–360°), Saturation (color purity/vividness vs gray), and Value/Brightness (light intensity)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Unlike hardware-oriented RGB/CMYK, HSV aligns intuitively with how artists mix tints, shades, and tones.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q32",
+    "question": "In the 'RGB Color Cube' (normalized `[0, 1]^3`), what colors correspond to `(0, 0, 0)`, `(1, 1, 1)`, and `(1, 1, 0)` respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "White `(0,0,0)`, Black `(1,1,1)`, and Cyan `(1,1,0)`"
+      },
+      {
+        "id": "B",
+        "text": "Black `(0,0,0)`, White `(1,1,1)`, and Yellow `(1,1,0)`"
+      },
+      {
+        "id": "C",
+        "text": "Red `(0,0,0)`, Blue `(1,1,1)`, and Magenta `(1,1,0)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In additive RGB, absence of light `(0,0,0)` is Black, full R+G+B `(1,1,1)` is White, and Red + Green `(1,1,0)` produces Yellow.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q33",
+    "question": "What is the 'CIE XYZ Color Model' used for in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A device-independent international standard color space encompassing all colors visible to the human eye, used as a reference for color calibration"
+      },
+      {
+        "id": "B",
+        "text": "A proprietary printer ink cartridge serial number"
+      },
+      {
+        "id": "C",
+        "text": "A 3D coordinate system for positioning keyboard keys"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Defined by the Commission Internationale de l'Eclairage (CIE), CIE XYZ and CIE Lab serve as device-independent color bridges.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q34",
+    "question": "What is 'YIQ / YCbCr' color model primarily used for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Television broadcasting and video/image compression (JPEG/MPEG), separating Luminance (`Y`, brightness) from Chrominance (`I/Q` or `Cb/Cr`, color) for backward compatibility and chroma subsampling"
+      },
+      {
+        "id": "B",
+        "text": "3D CAD wireframe stress analysis"
+      },
+      {
+        "id": "C",
+        "text": "Compiling Java bytecode into native machine instructions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Separating luminance `Y` from color difference channels preserves grayscale compatibility and exploits lower human acuity for color detail.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q35",
+    "question": "What is 'Gamma Correction' in digital displays and Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deleting every alternate scan line on an LCD monitor"
+      },
+      {
+        "id": "B",
+        "text": "Increasing CPU clock speed by 50% during video games"
+      },
+      {
+        "id": "C",
+        "text": "Applying a non-linear power-law curve (`V_out = V_in^gamma`) to compensate for non-linear display luminance response and human brightness perception"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Gamma correction prevents mid-tone images from appearing overly dark or washed out across different monitors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q36",
+    "question": "What is 'Computer Animation' fundamentally based on?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Printing 1,000 paper pages per minute on a laser printer"
+      },
+      {
+        "id": "B",
+        "text": "Displaying a rapid sequence of slightly changing still frames (typically 24, 30, or 60 frames per second) to create the illusion of continuous motion via Persistence of Vision"
+      },
+      {
+        "id": "C",
+        "text": "Moving the physical monitor back and forth on the user's desk"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Rapid sequential frame updates exploit human visual persistence and the phi phenomenon to perceive smooth motion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q37",
+    "question": "What are 'Keyframes' and 'In-Betweening (Tweening)' in Computer Animation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Keyframes are keyboard shortcuts; Tweening is compressing audio files"
+      },
+      {
+        "id": "B",
+        "text": "Keyframes define major start/end poses at critical timestamps; Tweening automatically interpolates intermediate frames between keyframes"
+      },
+      {
+        "id": "C",
+        "text": "Keyframes are database primary keys; Tweening is SQL table joining"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Animators specify key poses, and the animation software computes smooth in-between frames via linear or spline interpolation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q38",
+    "question": "What is 'Morphing (Metamorphosis)' in Computer Graphics and Animation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compressing a BMP image into a grayscale GIF"
+      },
+      {
+        "id": "B",
+        "text": "Smoothly transforming one 2D image or 3D shape into another by simultaneously warping geometric feature points/meshes and cross-dissolving colors"
+      },
+      {
+        "id": "C",
+        "text": "Rotating a 2D square by 90 degrees about the origin"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Morphing combines geometric coordinate interpolation (warping) with color intensity blending between source and target objects.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q39",
+    "question": "How do 'Forward Kinematics (FK)' and 'Inverse Kinematics (IK)' differ in articulated character animation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Forward Kinematics works only on 2D circles; Inverse Kinematics works only on text"
+      },
+      {
+        "id": "B",
+        "text": "Forward Kinematics moves characters forward; Inverse Kinematics moves characters backward"
+      },
+      {
+        "id": "C",
+        "text": "Forward Kinematics computes end-effector (hand/foot) position from specified joint angles; Inverse Kinematics computes required joint angles to place the end-effector at a desired target position"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "IK allows animators to position a character's hand on a doorknob while the software automatically solves the elbow and shoulder joint angles.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q40",
+    "question": "What is 'Motion Capture (MoCap)' in 3D Computer Animation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recording real human/animal movement trajectories using optical markers or inertial sensors and mapping that motion data onto a 3D digital skeleton"
+      },
+      {
+        "id": "B",
+        "text": "Taking a static screenshot of a desktop wallpaper"
+      },
+      {
+        "id": "C",
+        "text": "Capturing network packets using Wireshark"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "MoCap transfers nuanced real-world actor motion directly onto rigged 3D characters in films and video games.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q41",
+    "question": "What is 'Linear Interpolation (LERP)' versus 'Ease-In / Ease-Out (Slow-In / Slow-Out)' timing in animation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linear interpolation works only in 3D; Ease-In/Ease-Out works only in 1D"
+      },
+      {
+        "id": "B",
+        "text": "Linear interpolation deletes intermediate frames; Ease-In/Ease-Out duplicates the first frame"
+      },
+      {
+        "id": "C",
+        "text": "Linear interpolation moves at constant velocity (mechanical feel); Ease-In/Ease-Out accelerates smoothly at start and decelerates smoothly at stop (natural physics)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Real physical objects accelerate and decelerate due to inertia; spline-based ease-in/ease-out curves make animated motion feel lifelike.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q42",
+    "question": "What is 'Cel Animation' (and its digital 2D/3D layer equivalent) in animation production?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Animating spreadsheets inside Microsoft Excel cells"
+      },
+      {
+        "id": "B",
+        "text": "Rendering 3D fractals using monochrome dot-matrix printers"
+      },
+      {
+        "id": "C",
+        "text": "Drawing moving foreground characters on transparent sheets ('cels') layered over a static painted background so the background need not be redrawn every frame"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Traditional celluloid layering inspired modern multi-layer compositing in digital 2D/3D animation pipelines.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q43",
+    "question": "What are the four main stages of a standard 'Computer Animation Pipeline'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Storyboard/Layout -> Object Modeling & Rigging -> Keyframe/Motion Specification -> Shading, Lighting & Rendering"
+      },
+      {
+        "id": "B",
+        "text": "Fetch -> Decode -> Execute -> Writeback"
+      },
+      {
+        "id": "C",
+        "text": "Lexical Analysis -> Syntax Parsing -> Semantic Checking -> Code Generation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Production follows storyboarding, 3D modeling/rigging, motion/keyframe animation, and final lighting/rendering.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q44",
+    "question": "What is 'Rigging (Skeletal Animation / Skinning)' in 3D character animation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypting 3D model files with a password"
+      },
+      {
+        "id": "B",
+        "text": "Building an internal hierarchical bone/joint skeleton inside a 3D mesh and binding surface vertices to bones so moving joints deforms the character naturally"
+      },
+      {
+        "id": "C",
+        "text": "Connecting Ethernet cables to a server rack"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Rigging creates the digital puppet controls (bones, joints, IK handles) used by animators to pose a 3D model.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q45",
+    "question": "What is 'Frame Rate (FPS - Frames Per Second)' in cinema and interactive video games?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FPS measures the number of colors in a pixel"
+      },
+      {
+        "id": "B",
+        "text": "Standard cinema uses 24 FPS, while interactive video games target 60 FPS or higher for smooth, low-latency visual responsiveness"
+      },
+      {
+        "id": "C",
+        "text": "Standard cinema uses 1 FPS, while video games use 2 FPS"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "24 FPS is the classic film standard, whereas 60–144 FPS provides crisp, low-lag motion in interactive graphics.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q46",
+    "question": "What is 'Dithering (Halftoning)' in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doubling the resolution of a 4K monitor"
+      },
+      {
+        "id": "B",
+        "text": "Rotating a 3D polygon around the Z-axis"
+      },
+      {
+        "id": "C",
+        "text": "Creating the illusion of intermediate colors or gray shades on a limited-palette display or binary printer by arranging patterns of available color dots"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Dithering trades spatial resolution for perceived tonal depth when a device supports fewer colors than the source image.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q47",
+    "question": "What is 'Alpha Compositing (RGBA)' in Computer Graphics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sorting RGB pixels in alphabetical order"
+      },
+      {
+        "id": "B",
+        "text": "Converting CMYK printer ink into grayscale text"
+      },
+      {
+        "id": "C",
+        "text": "Using a fourth channel (`Alpha`, `0.0` transparent to `1.0` opaque) to blend translucent foreground layers smoothly over background images"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Alpha blending computes `C_out = alpha * C_fg + (1 - alpha) * C_bg` for anti-aliased edges, glass, smoke, and UI overlays.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q48",
+    "question": "What is 'Ray Tracing' vs 'Rasterization' in modern real-time graphics rendering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rasterization projects 3D triangles onto a 2D pixel grid (ultra-fast); Ray Tracing simulates physical light rays bouncing across surfaces (photorealistic reflections/shadows/refractions)"
+      },
+      {
+        "id": "B",
+        "text": "Rasterization works only for audio; Ray Tracing works only for spreadsheets"
+      },
+      {
+        "id": "C",
+        "text": "Both terms refer to the exact same 2D line-drawing algorithm"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Modern GPUs combine fast rasterization with hardware-accelerated ray tracing for real-time global reflections and shadows.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q49",
+    "question": "What is 'Procedural Animation' (e.g., particle systems for fire, smoke, water, and cloth physics)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Storing pre-recorded MP4 videos inside SQL tables"
+      },
+      {
+        "id": "B",
+        "text": "Generating animation automatically via mathematical rules, physics simulations, and particle dynamics rather than manual keyframing"
+      },
+      {
+        "id": "C",
+        "text": "Drawing every single raindrop by hand on paper"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Particle systems and rigid/soft-body physics engines procedurally animate complex phenomena like explosions, hair, water, and cloth.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M14_C03_Q50",
+    "question": "In the 'CMYK' color model used in printing, why is 'K (Black / Key)' included alongside Cyan, Magenta, and Yellow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because Cyan, Magenta, and Yellow cannot print on white paper"
+      },
+      {
+        "id": "B",
+        "text": "Combining real C+M+Y inks produces a muddy dark brown rather than pure black, consumes excessive ink, and slows paper drying—so dedicated black (`K`) ink is used"
+      },
+      {
+        "id": "C",
+        "text": "Because `K` stands for Kelvin temperature of the monitor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Adding pure black (`K`) ink yields crisp text, deeper shadows, and lower ink cost in four-color printing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

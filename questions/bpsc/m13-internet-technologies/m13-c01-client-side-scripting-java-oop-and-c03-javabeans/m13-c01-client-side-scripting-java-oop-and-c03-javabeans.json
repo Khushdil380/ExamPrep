@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M13_C01_C03_Q01",
+    "question": "How many primitive data types exist in modern JavaScript (ES6+), and what are they?",
+    "options": [
+      {
+        "id": "A",
+        "text": "7 primitive types: String, Number, BigInt, Boolean, Undefined, Symbol, Null"
+      },
+      {
+        "id": "B",
+        "text": "4 primitive types: int, float, char, and double"
+      },
+      {
+        "id": "C",
+        "text": "3 primitive types: Array, Object, and Function"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "JavaScript has 7 primitive types (`string`, `number`, `bigint`, `boolean`, `undefined`, `symbol`, `null`) plus reference `Object` types.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q02",
+    "question": "What does the `typeof` operator return in JavaScript for `null` and for an array `[1, 2, 3]` respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`'undefined'` for `null` and `'list'` for an array"
+      },
+      {
+        "id": "B",
+        "text": "`'null'` for `null` and `'array'` for an array"
+      },
+      {
+        "id": "C",
+        "text": "`'object'` for `null` and `'object'` for an array"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Due to a legacy JavaScript quirk, `typeof null` returns `'object'`, and arrays are specialized objects so `typeof []` also returns `'object'` (use `Array.isArray()`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q03",
+    "question": "How do the equality operators `==` (loose equality) and `===` (strict equality) differ in JavaScript?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`==` performs type coercion first; `===` checks value and type without coercion"
+      },
+      {
+        "id": "B",
+        "text": "`==` works only on integers; `===` works only on boolean flag variables"
+      },
+      {
+        "id": "C",
+        "text": "`==` compares heap addresses; `===` compares character string lengths"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`5 == '5'` evaluates to `true` after type coercion, whereas `5 === '5'` evaluates to `false` because number !== string.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q04",
+    "question": "How do `var`, `let`, and `const` differ in JavaScript variable scoping and reassignment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`var` is function-scoped; `let` and `const` are block-scoped (`const` forbids reassignment)"
+      },
+      {
+        "id": "B",
+        "text": "`var` is block-scoped; `let` is global-only; `const` allows unlimited reassignment"
+      },
+      {
+        "id": "C",
+        "text": "All three keywords have identical scoping and reassignment rules"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`var` is function-scoped and hoisted with `undefined`, while ES6 `let` and `const` are block-scoped (`{}`) with Temporal Dead Zone.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q05",
+    "question": "What is `NaN` in JavaScript, and what does `NaN === NaN` evaluate to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Negative-Array-Node; `NaN === NaN` throws a SyntaxError"
+      },
+      {
+        "id": "B",
+        "text": "Not-a-Number (invalid numeric result); `NaN === NaN` evaluates to `false`"
+      },
+      {
+        "id": "C",
+        "text": "Null-and-None; `NaN === NaN` evaluates to `true`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Per IEEE 754 floating-point rules, `NaN` is never equal to anything including itself (`Number.isNaN()` is used to test for it).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q06",
+    "question": "What is a 'Closure' in JavaScript functions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A network method that closes an open HTTP socket connection"
+      },
+      {
+        "id": "B",
+        "text": "A syntax keyword used to terminate a `while` loop immediately"
+      },
+      {
+        "id": "C",
+        "text": "A function retaining lexical scope access even after its outer function returns"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Closures bundle a function together with references to its surrounding lexical environment, enabling private state and factory functions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q07",
+    "question": "How do `for...in` and `for...of` loops differ in JavaScript?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`for...in` works only on numbers; `for...of` works only on database tables"
+      },
+      {
+        "id": "B",
+        "text": "`for...in` runs backward; `for...of` skips every second array element"
+      },
+      {
+        "id": "C",
+        "text": "`for...in` iterates over enumerable property keys; `for...of` iterates over iterable values"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`for...in` enumerates object keys (or array index strings), whereas `for...of` iterates directly over values of Arrays, Strings, Maps, and Sets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q08",
+    "question": "How do 'Event Bubbling' and 'Event Capturing' differ in JavaScript DOM Event Propagation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bubbling propagates upward (target to root); Capturing propagates downward (root to target)"
+      },
+      {
+        "id": "B",
+        "text": "Bubbling deletes HTML tags; Capturing reloads the browser window"
+      },
+      {
+        "id": "C",
+        "text": "Bubbling runs only on keyboard presses; Capturing runs only on page load"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "DOM event flow has three phases: Capturing (top-down), Target, and Bubbling (bottom-up, default in `addEventListener`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q09",
+    "question": "What do `event.preventDefault()` and `event.stopPropagation()` do in JavaScript event handling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`preventDefault()` cancels browser default action; `stopPropagation()` halts DOM bubbling"
+      },
+      {
+        "id": "B",
+        "text": "Both methods delete the clicked DOM node from the HTML document"
+      },
+      {
+        "id": "C",
+        "text": "`preventDefault()` stops event bubbling; `stopPropagation()` submits the form twice"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`preventDefault()` suppresses built-in browser behavior (like link navigation), while `stopPropagation()` halts further traversal in the DOM tree.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q10",
+    "question": "What is 'Event Delegation' in JavaScript?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Attaching one listener to a parent element to handle child events via bubbling"
+      },
+      {
+        "id": "B",
+        "text": "Sending browser click coordinates to a backend SQL server over FTP"
+      },
+      {
+        "id": "C",
+        "text": "Assigning ten separate `onclick` listeners to every table cell manually"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Event delegation leverages event bubbling (`event.target`) to save memory and automatically handle dynamically added child elements.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q11",
+    "question": "Which JavaScript DOM method attaches an event handler without overwriting existing handlers on the same element?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`element.addEventListener('click', handler)`"
+      },
+      {
+        "id": "B",
+        "text": "`element.setAttribute('style', handler)`"
+      },
+      {
+        "id": "C",
+        "text": "`element.onclick = handler`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`addEventListener()` allows multiple independent listeners for the same event type and supports capturing/bubbling options.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q12",
+    "question": "What does `JSON.parse()` versus `JSON.stringify()` do in JavaScript?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`JSON.parse()` encrypts passwords; `JSON.stringify()` compiles C++ source code"
+      },
+      {
+        "id": "B",
+        "text": "`JSON.parse()` converts JSON string to object; `JSON.stringify()` converts object to string"
+      },
+      {
+        "id": "C",
+        "text": "`JSON.parse()` creates an HTML table; `JSON.stringify()` deletes browser cookies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`JSON.parse()` deserializes JSON text into native JavaScript values, whereas `JSON.stringify()` serializes objects for storage/network transmission.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q13",
+    "question": "What makes Java bytecode ('`.class`' files) platform-independent ('Write Once, Run Anywhere')?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Java source code runs directly on bare metal silicon without any runtime"
+      },
+      {
+        "id": "B",
+        "text": "`javac` compiles to bytecode executed by each OS's Java Virtual Machine (JVM)"
+      },
+      {
+        "id": "C",
+        "text": "Java converts every program into HTML and CSS files before execution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The JVM abstracts OS and CPU differences by interpreting/JIT-compiling standard `.class` bytecode on each target machine.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q14",
+    "question": "In Java, where are 'Objects' allocated in memory versus 'Local Primitive Variables'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Objects live in CPU registers; local primitives live on the Hard Disk"
+      },
+      {
+        "id": "B",
+        "text": "Objects live on the Heap; local primitives and references live on the Stack"
+      },
+      {
+        "id": "C",
+        "text": "Both objects and local variables are stored permanently inside ROM"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "All Java objects created with `new` reside on the Garbage-Collected Heap, while each thread's method stack holds local primitives and object references.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q15",
+    "question": "In Java, what is the default access level when no access modifier (`public`, `private`, `protected`) is specified on a class member?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Public (accessible from every class across all packages)"
+      },
+      {
+        "id": "B",
+        "text": "Private (accessible only inside the declaring class)"
+      },
+      {
+        "id": "C",
+        "text": "Package-private (accessible only within the same package)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Java's default (no-modifier) visibility is package-private, granting access to all classes in the same package.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q16",
+    "question": "How do a standard Java 'Array (`int[]`)' and an '`ArrayList<Integer>`' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Array has fixed size (primitives/objects); ArrayList resizes dynamically (objects only)"
+      },
+      {
+        "id": "B",
+        "text": "Array uses O(n) random index access; ArrayList forbids `get(index)` calls"
+      },
+      {
+        "id": "C",
+        "text": "Array resizes automatically; ArrayList has a fixed length set at compile time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Arrays have fixed `.length`, whereas `ArrayList` (in `java.util`) grows dynamically, provides `.size()`, `.add()`, `.remove()`, and requires wrapper types like `Integer`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q17",
+    "question": "Which Java keywords are used by a class to inherit from a superclass and to implement an interface respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`super` for class inheritance, and `import` for interfaces"
+      },
+      {
+        "id": "B",
+        "text": "`extends` for class inheritance, and `implements` for interfaces"
+      },
+      {
+        "id": "C",
+        "text": "`inherits` for class inheritance, and `uses` for interfaces"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In Java, `class Dog extends Animal implements Pet` expresses single class inheritance and multiple interface implementation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q18",
+    "question": "Why does Java forbid 'Multiple Inheritance of Classes' (`class C extends A, B`) while allowing 'Multiple Inheritance of Interfaces'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because Java compilers cannot parse more than one comma in a source file"
+      },
+      {
+        "id": "B",
+        "text": "Because interfaces are prohibited from declaring any method signatures"
+      },
+      {
+        "id": "C",
+        "text": "To avoid the 'Diamond Problem' ambiguity of conflicting state/methods in classes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Java avoids state/method ambiguity from multiple concrete superclasses while permitting a class to implement multiple interfaces.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q19",
+    "question": "What is the root superclass of EVERY class in Java (implicitly extended if no `extends` clause is written)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`java.io.Serializable`"
+      },
+      {
+        "id": "B",
+        "text": "`java.lang.Object`"
+      },
+      {
+        "id": "C",
+        "text": "`java.util.System`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every Java class inherits core methods like `equals()`, `hashCode()`, `toString()`, and `getClass()` from `java.lang.Object`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q20",
+    "question": "What are the effects of the `final` keyword when applied to a Java 'Variable', 'Method', and 'Class' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Variable becomes constant; Method cannot be overridden; Class cannot be subclassed"
+      },
+      {
+        "id": "B",
+        "text": "Variable is garbage-collected; Method is deleted; Class cannot create objects"
+      },
+      {
+        "id": "C",
+        "text": "Variable becomes global; Method runs asynchronously; Class becomes abstract"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`final` prevents reassignment (variables), overriding (methods, e.g., `Object.getClass()`), and inheritance (classes, e.g., `java.lang.String`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q21",
+    "question": "How do `this` and `super` keywords differ inside a Java subclass constructor or method?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`this` terminates the JVM; `super` allocates external disk files"
+      },
+      {
+        "id": "B",
+        "text": "`this` refers to current class instance; `super` refers to parent superclass members"
+      },
+      {
+        "id": "C",
+        "text": "`this` refers to static methods only; `super` refers to private local variables only"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`this()` invokes an overloaded constructor in the same class, while `super()` invokes a superclass constructor (must be first statement).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q22",
+    "question": "Why is the `String` class 'Immutable' in Java, and which classes provide mutable string manipulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`String` is mutable by default; `Integer` and `Double` provide mutable strings"
+      },
+      {
+        "id": "B",
+        "text": "Immutable `String` enables String Pool and thread safety; `StringBuilder`/`StringBuffer` are mutable"
+      },
+      {
+        "id": "C",
+        "text": "`String` cannot hold ASCII characters; `Scanner` provides mutable strings"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Modifying a `String` creates a new object; `StringBuilder` (fast, non-synchronized) and `StringBuffer` (thread-safe, synchronized) modify characters in place.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q23",
+    "question": "How do 'Byte Streams' and 'Character Streams' differ in the `java.io` package?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Byte streams work only with keyboards; Character streams work only with routers"
+      },
+      {
+        "id": "B",
+        "text": "Byte streams (`InputStream`/`OutputStream`) handle 8-bit binary; Character (`Reader`/`Writer`) handle 16-bit Unicode"
+      },
+      {
+        "id": "C",
+        "text": "Byte streams are deprecated in Java; Character streams handle only MP4 videos"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Use `FileInputStream`/`FileOutputStream` for binary files (images/PDFs) and `FileReader`/`FileWriter` or `BufferedReader` for text.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q24",
+    "question": "What is 'Object Serialization' in Java Input/Output?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting an object's state into a byte stream (`Serializable`) for storage/network"
+      },
+      {
+        "id": "B",
+        "text": "Sorting an `ArrayList` alphabetically using Bubble Sort"
+      },
+      {
+        "id": "C",
+        "text": "Compiling `.java` source files into `.jar` archives"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Implementing the marker interface `java.io.Serializable` allows `ObjectOutputStream` to serialize objects and `ObjectInputStream` to deserialize them.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q25",
+    "question": "How do 'Checked Exceptions' and 'Unchecked (Runtime) Exceptions' differ in Java Exception Handling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Checked (`IOException`, `SQLException`) are verified at compile time; Unchecked (`NullPointerException`) occur at runtime"
+      },
+      {
+        "id": "B",
+        "text": "Checked exceptions cannot be caught with `try-catch`; Unchecked require `throws`"
+      },
+      {
+        "id": "C",
+        "text": "Checked exceptions crash the CPU hardware; Unchecked exceptions are syntax typos"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Subclasses of `Exception` (excluding `RuntimeException`) are checked by the compiler and must be caught or declared via `throws`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q26",
+    "question": "How do `throw` and `throws` keywords differ in Java Exception Handling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`throw` catches exceptions; `throws` deletes the `finally` block"
+      },
+      {
+        "id": "B",
+        "text": "`throw` is used in class headers; `throws` is used inside `if` conditions"
+      },
+      {
+        "id": "C",
+        "text": "`throw` throws one exception instance in code; `throws` declares exceptions in signature"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Example: `void read() throws IOException { throw new IOException(\"error\"); }`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q27",
+    "question": "When does the `finally` block execute in a Java `try-catch-finally` construct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Always executes whether an exception occurs or not (unless JVM exits/crashes)"
+      },
+      {
+        "id": "B",
+        "text": "Executes ONLY when the `try` block finishes with zero exceptions"
+      },
+      {
+        "id": "C",
+        "text": "Executes ONLY when an uncaught exception crashes the program"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`finally` guarantees cleanup code (closing files/sockets) runs regardless of normal completion or caught/uncaught exceptions (or use `try-with-resources`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q28",
+    "question": "What is the root class of all exceptions and errors in Java (`java.lang` hierarchy)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`Throwable` (subclassed by `Exception` and `Error`)"
+      },
+      {
+        "id": "B",
+        "text": "`IOException`"
+      },
+      {
+        "id": "C",
+        "text": "`RuntimeException`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`java.lang.Throwable` is the superclass of both `Error` (serious JVM failures like `OutOfMemoryError`) and `Exception`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q29",
+    "question": "What is a 'JavaBean' in Java Component Architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A low-level C++ pointer wrapper for manual heap memory deallocation"
+      },
+      {
+        "id": "B",
+        "text": "A proprietary web browser plugin used exclusively to render Flash animations"
+      },
+      {
+        "id": "C",
+        "text": "A reusable, platform-independent Java software component following naming conventions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "JavaBeans are reusable Java classes that can be visually manipulated in builder tools and configured via properties, methods, and events.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q30",
+    "question": "Which three mandatory coding conventions must a valid 'JavaBean' class satisfy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Final class extending `Thread` with `main()` method and zero getter methods"
+      },
+      {
+        "id": "B",
+        "text": "Abstract class with only static methods, public fields, and no constructors"
+      },
+      {
+        "id": "C",
+        "text": "Public no-arg constructor, private fields with `get`/`set` methods, and `Serializable`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A standard JavaBean has a public no-arg constructor, private fields with `getX()`/`setX()` (`isX()` for boolean), and implements `java.io.Serializable`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q31",
+    "question": "Why MUST a JavaBean provide a 'public no-argument (default) constructor'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "So builder tools and JSP `<jsp:useBean>` can instantiate it dynamically via reflection"
+      },
+      {
+        "id": "B",
+        "text": "So the JVM can execute the bean without allocating heap memory"
+      },
+      {
+        "id": "C",
+        "text": "Because Java forbids parameterized constructors in any serializable class"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Containers and builder tools instantiate beans dynamically by class name using the no-arg constructor and then populate properties via setter methods.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q32",
+    "question": "In JavaBeans naming conventions, what is the standard getter method name for a boolean property named `active`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`public boolean checkActiveFlag()`"
+      },
+      {
+        "id": "B",
+        "text": "`public boolean isActive()` (or `getActive()`)"
+      },
+      {
+        "id": "C",
+        "text": "`public void setActive()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For boolean properties, JavaBeans allow `is<PropertyName>()` as the getter alongside `set<PropertyName>(boolean)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q33",
+    "question": "How are 'Simple', 'Indexed', 'Bound', and 'Constrained' properties distinguished in JavaBeans?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simple is read-only; Indexed is encrypted; Bound is stored in ROM; Constrained is static"
+      },
+      {
+        "id": "B",
+        "text": "All four property types are identical synonyms for `public static final` constants"
+      },
+      {
+        "id": "C",
+        "text": "Simple holds 1 value; Indexed holds array; Bound notifies changes; Constrained allows vetoes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "JavaBeans support single-value, array-indexed, change-notifying (`PropertyChangeEvent`), and vetoable (`PropertyVetoException`) properties.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q34",
+    "question": "What is 'Introspection' in the JavaBeans Component Architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Automatic analysis of a JavaBean class by builder tools to discover properties/methods/events"
+      },
+      {
+        "id": "B",
+        "text": "Manual debugging of syntax errors using `System.out.println()` print statements"
+      },
+      {
+        "id": "C",
+        "text": "Compressing `.java` source files into encrypted `.zip` archives"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The `java.beans.Introspector` class uses Reflection and design patterns (or explicit `BeanInfo` classes) to expose a bean's `BeanInfo`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q35",
+    "question": "Which interface allows a JavaBean developer to explicitly customize what properties, methods, and events are exposed during Introspection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`BeanInfo` (typically subclassing `SimpleBeanInfo`)"
+      },
+      {
+        "id": "B",
+        "text": "`Runnable` (typically subclassing `Thread`)"
+      },
+      {
+        "id": "C",
+        "text": "`Comparable` (typically subclassing `Number`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If a class `<BeanName>BeanInfo` exists, `Introspector` uses its `PropertyDescriptor`, `MethodDescriptor`, and `EventSetDescriptor` instead of default reflection.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q36",
+    "question": "What does 'JAR' stand for in Java, and what file format is a JAR file built upon?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Java Archive; built on ZIP format with `META-INF/MANIFEST.MF`"
+      },
+      {
+        "id": "B",
+        "text": "JavaScript Asynchronous Request; built on XML document schemas"
+      },
+      {
+        "id": "C",
+        "text": "Java Application Runtime; built on raw uncompressed assembly binary"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A JAR packages `.class` files, resources, and a `MANIFEST.MF` descriptor (marking `Java-Bean: True` for beans) into a compressed ZIP archive.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q37",
+    "question": "Which manifest attribute inside `META-INF/MANIFEST.MF` identifies a class inside a JAR archive as a JavaBean component?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`Main-Class: Bean`"
+      },
+      {
+        "id": "B",
+        "text": "`Java-Bean: True`"
+      },
+      {
+        "id": "C",
+        "text": "`Serializable-Bean: Enabled`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a JAR manifest, `Name: com/example/MyBean.class` followed by `Java-Bean: True` flags that class as a bean for builder tools.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q38",
+    "question": "Which command-line tool creates a JAR archive named `app.jar` containing all `.class` files in the current directory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`javac -o app.jar *.class`"
+      },
+      {
+        "id": "B",
+        "text": "`jar cvf app.jar *.class`"
+      },
+      {
+        "id": "C",
+        "text": "`java -jar app.jar *.class`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`jar cvf` creates (`c`) with verbose output (`v`) to file (`f`) `app.jar`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q39",
+    "question": "How are 'JavaBeans' and 'Enterprise JavaBeans (EJB)' fundamentally different?",
+    "options": [
+      {
+        "id": "A",
+        "text": "JavaBeans require SQL databases; EJBs are prohibited from accessing databases"
+      },
+      {
+        "id": "B",
+        "text": "JavaBeans are local reusable POJO components; EJBs are server-side distributed components"
+      },
+      {
+        "id": "C",
+        "text": "JavaBeans run only on Linux servers; EJBs run only inside web browser JS engines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Standard JavaBeans are lightweight reusable Java objects, whereas EJBs run inside a heavy J2EE/Jakarta EE container providing remote calls, pooling, and transactions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q40",
+    "question": "In JSP (JavaServer Pages), which standard action tags instantiate a JavaBean and read/write its properties?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`<jsp:useBean>`, `<jsp:getProperty>`, and `<jsp:setProperty>`"
+      },
+      {
+        "id": "B",
+        "text": "`<bean:sql>`, `<bean:connect>`, and `<bean:drop>`"
+      },
+      {
+        "id": "C",
+        "text": "`<jsp:include>`, `<jsp:forward>`, and `<jsp:param>`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "JSP integrates seamlessly with JavaBeans via `<jsp:useBean>`, `<jsp:setProperty>`, and `<jsp:getProperty>` to separate business logic from HTML presentation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q41",
+    "question": "How does a 'JavaBean' connect to and interact with a relational database in Java applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uses `Math.random()` to generate database records without any network connection"
+      },
+      {
+        "id": "B",
+        "text": "Directly executes raw SQL commands inside HTML `<script>` tags without drivers"
+      },
+      {
+        "id": "C",
+        "text": "Encapsulates JDBC (`Connection`, `PreparedStatement`, `ResultSet`) or acts as DAO/DTO"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Data-access beans wrap JDBC connection/query logic (or `JdbcRowSet`, which itself is a JavaBean wrapper around `ResultSet`) to keep UI/JSP layers clean.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q42",
+    "question": "Which `javax.sql.rowset` interface turns a JDBC `ResultSet` into a scrollable, updatable, serializable 'JavaBean' component?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`RowSet` (such as `JdbcRowSet` and `CachedRowSet`)"
+      },
+      {
+        "id": "B",
+        "text": "`DatabaseMetaData`"
+      },
+      {
+        "id": "C",
+        "text": "`DriverManager`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A JDBC `RowSet` extends `ResultSet` and follows the JavaBeans component model (properties, events, serializable `CachedRowSet` for disconnected operation).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q43",
+    "question": "What is the 'DAO (Data Access Object)' / 'DTO (Data Transfer Object)' design pattern role of a JavaBean in database applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DTO JavaBeans compile SQL queries into assembly; DAO beans render CSS animations"
+      },
+      {
+        "id": "B",
+        "text": "DTO JavaBeans format physical hard drives; DAO beans manage CPU page tables"
+      },
+      {
+        "id": "C",
+        "text": "DTO JavaBeans carry row data via getters/setters; DAO beans encapsulate SQL CRUD"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Separating data-carrier JavaBeans (DTOs) from persistence beans (DAOs) keeps database code decoupled from presentation views.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q44",
+    "question": "Which package in the Java Standard Library provides the core classes and interfaces for JavaBeans (`Introspector`, `PropertyChangeSupport`, `BeanInfo`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`java.awt.event`"
+      },
+      {
+        "id": "B",
+        "text": "`java.beans`"
+      },
+      {
+        "id": "C",
+        "text": "`java.net.http`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The `java.beans` package houses `Introspector`, `PropertyDescriptor`, `PropertyChangeEvent`, `VetoableChangeListener`, and `XMLEncoder`/`XMLDecoder`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q45",
+    "question": "What is 'Persistence' in JavaBeans architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preventing a JavaBean from ever accepting any external user input"
+      },
+      {
+        "id": "B",
+        "text": "Saving a bean's property state to storage (Serialization / `XMLEncoder`) and restoring it"
+      },
+      {
+        "id": "C",
+        "text": "Keeping a JavaBean running inside an infinite `while(true)` CPU loop"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "JavaBeans support long-term persistence via `java.io.Serializable` (binary) and `java.beans.XMLEncoder` / `XMLDecoder` (XML).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q46",
+    "question": "Which JavaBeans event model pattern is used for communication between a source bean and listener objects?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Delegation Event Model (`EventObject` and `EventListener` interfaces)"
+      },
+      {
+        "id": "B",
+        "text": "Broadcast ARP Model (flooding Ethernet frames to all MAC addresses)"
+      },
+      {
+        "id": "C",
+        "text": "Polling Loop Model (checking flags every nanosecond in a busy-wait loop)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "JavaBeans use the Delegation Event Model (`add<Event>Listener` / `remove<Event>Listener`) to notify registered listeners of state changes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q47",
+    "question": "Which helper class in `java.beans` simplifies firing bound property change notifications from inside a JavaBean setter method?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`BufferedInputStream`"
+      },
+      {
+        "id": "B",
+        "text": "`StringTokenizer`"
+      },
+      {
+        "id": "C",
+        "text": "`PropertyChangeSupport`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`PropertyChangeSupport` manages listener registration and fires `PropertyChangeEvent(this, propName, oldVal, newVal)` cleanly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q48",
+    "question": "In Java, what happens if a `transient` field is declared inside a `Serializable` JavaBean?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Causes a compile-time error in the `javac` bytecode compiler"
+      },
+      {
+        "id": "B",
+        "text": "Skipped during serialization and restored to default value (`null`/`0`/`false`)"
+      },
+      {
+        "id": "C",
+        "text": "Encrypted automatically with AES-256 before writing to disk storage"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`transient` prevents sensitive or non-serializable fields (such as open JDBC `Connection` objects or passwords) from being serialized.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q49",
+    "question": "Which Java keyword allows a subclass to access `protected` members of a superclass located in a DIFFERENT package?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inheritance (`extends`)"
+      },
+      {
+        "id": "B",
+        "text": "Instantiation via `new`"
+      },
+      {
+        "id": "C",
+        "text": "Importing `java.util.*`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`protected` members are accessible within the same package AND inside subclasses in other packages via inheritance.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C01_C03_Q50",
+    "question": "What is 'Autoboxing' and 'Unboxing' in Java when using `ArrayList<Integer>` with `int` primitives?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Automatic compression of `.java` files into `.jar` archive packages"
+      },
+      {
+        "id": "B",
+        "text": "Automatic closing of database connections after SQL queries finish"
+      },
+      {
+        "id": "C",
+        "text": "Automatic conversion between primitive `int` and wrapper object `Integer`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Java 5+ autoboxing converts `int -> Integer` when adding to `ArrayList<Integer>` and unboxes `Integer -> int` when retrieving.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

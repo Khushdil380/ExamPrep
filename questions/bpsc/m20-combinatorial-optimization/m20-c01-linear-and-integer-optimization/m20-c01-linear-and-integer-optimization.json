@@ -1,0 +1,872 @@
+[
+  {
+    "id": "M20_C01_Q01",
+    "question": "What are the three essential components that formally define any mathematical 'Optimization Problem'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary Keys, Foreign Keys, and Normalization Dependencies"
+      },
+      {
+        "id": "B",
+        "text": "Decision Variables, Objective Function, and Feasible Constraints"
+      },
+      {
+        "id": "C",
+        "text": "Program Counters, Instruction Registers, and Stack Pointers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An optimization problem seeks values for decision variables that maximize or minimize an objective function while satisfying all constraints.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q02",
+    "question": "How do a 'Feasible Solution' and an 'Optimal Solution' differ in constrained optimization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Feasible maximizes objective always; Optimal minimizes variable counts"
+      },
+      {
+        "id": "B",
+        "text": "Feasible satisfies constraints; Optimal is feasible and gives best value"
+      },
+      {
+        "id": "C",
+        "text": "Feasible violates inequality bounds; Optimal ignores objective values"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every optimal solution must first lie inside the feasible region defined by the problem constraints.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q03",
+    "question": "What defines a 'Neighborhood `N(x)`' in Discrete and Combinatorial Optimization (e.g., Local Search)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Infeasible solutions violating every linear equality constraint bound"
+      },
+      {
+        "id": "B",
+        "text": "Dual variables corresponding to unbounded objective direction rays"
+      },
+      {
+        "id": "C",
+        "text": "Candidate solutions reachable from `x` via one local move/perturbation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For example, in Traveling Salesman Problem (TSP), a 2-opt neighborhood consists of all tours obtained by swapping two edges.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q04",
+    "question": "How do a 'Local Optimum' and a 'Global Optimum' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Local is best across entire feasible region; Global is best inside `N(x)`"
+      },
+      {
+        "id": "B",
+        "text": "Local is best inside `N(x)`; Global is best across entire feasible region"
+      },
+      {
+        "id": "C",
+        "text": "Local violates constraints; Global satisfies only equality bounds"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Local search heuristics can get trapped in a local optimum that is inferior to the global optimum.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q05",
+    "question": "What geometric condition defines a 'Convex Set `S`'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Midpoint of segment `x` to `y` lies strictly outside `S` for any `x, y`"
+      },
+      {
+        "id": "B",
+        "text": "Line segment `lambda*x + (1-lambda)*y` lies in `S` for any `x, y` in `S`"
+      },
+      {
+        "id": "C",
+        "text": "Euclidean distance between any two points `x, y` in `S` equals zero"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Intersections of half-spaces (polyhedra in Linear Programming) always form convex sets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q06",
+    "question": "What inequality defines a 'Convex Function `f(x)`' over a convex domain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`f(lambda*x + (1-lambda)*y) <= lambda*f(x) + (1-lambda)*f(y)`"
+      },
+      {
+        "id": "B",
+        "text": "`f(lambda*x + (1-lambda)*y) == lambda*f(x) * (1-lambda)*f(y)`"
+      },
+      {
+        "id": "C",
+        "text": "`f(lambda*x + (1-lambda)*y) >= lambda*f(x) + (1-lambda)*f(y)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Geometrically, the chord connecting any two points on the graph of a convex function lies on or above the function curve.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q07",
+    "question": "What is the 'Fundamental Theorem of Convex Optimization' regarding Local and Global Optima?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every local minimum of a convex function is strictly worse than global"
+      },
+      {
+        "id": "B",
+        "text": "Convex optimization problems never possess a unique global optimal value"
+      },
+      {
+        "id": "C",
+        "text": "Every local minimum of a convex function over a convex set is global"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "This property guarantees that convex problems (including Linear Programming) have no suboptimal local traps.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q08",
+    "question": "What is an 'Extreme Point (Vertex / Corner Point)' of a convex polyhedron?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Point not expressible as a strict convex combination of two distinct points"
+      },
+      {
+        "id": "B",
+        "text": "Point located strictly at the geometric centroid of an unbounded region"
+      },
+      {
+        "id": "C",
+        "text": "Point where all decision variables take negative fractional values"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By the Fundamental Theorem of Linear Programming, if an optimal solution exists, at least one optimal solution occurs at a vertex (Basic Feasible Solution).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q09",
+    "question": "What distinguishes a 'Linear Programming (LP)' problem from a 'Non-Linear Programming (NLP)' problem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All decision variables must take binary `{0, 1}` boolean truth values"
+      },
+      {
+        "id": "B",
+        "text": "Objective function is quadratic while all constraints are discrete integers"
+      },
+      {
+        "id": "C",
+        "text": "Both objective function and all constraints are strictly linear expressions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Linear functions forbid variable products (`x1 * x2`), powers (`x^2`), or transcendental terms (`sin(x)`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q10",
+    "question": "In Standard Form of a Linear Program (`Ax = b, x >= 0`), how are `<=` and `>=` inequality constraints converted into equalities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Multiply both sides by `-1` and drop non-negativity bounds on variables"
+      },
+      {
+        "id": "B",
+        "text": "Subtract non-negative Slack from `<=`; add non-negative Surplus to `>=`"
+      },
+      {
+        "id": "C",
+        "text": "Add non-negative Slack to `<=`; subtract non-negative Surplus from `>=`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Slack and surplus variables carry zero cost coefficients in the objective function and measure unused resources or excess above minimums.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q11",
+    "question": "Who invented the 'Simplex Method' in 1947 for solving Linear Programming problems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "George B. Dantzig"
+      },
+      {
+        "id": "B",
+        "text": "Richard E. Bellman"
+      },
+      {
+        "id": "C",
+        "text": "Edsger W. Dijkstra"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dantzig's Simplex method moves systematically from one adjacent Basic Feasible Solution (vertex) to another improving the objective value.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q12",
+    "question": "In a Linear Program with `m` linearly independent equality constraints and `n` variables (`n > m`), how is a 'Basic Feasible Solution (BFS)' formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Set `n - m` non-basic variables to `0` and solve for `m` basic variables (`>= 0`)"
+      },
+      {
+        "id": "B",
+        "text": "Set `m` basic variables to `0` and assign negative values to `n - m` variables"
+      },
+      {
+        "id": "C",
+        "text": "Set all `n` variables to `1` and ignore all `m` linear equality constraints"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Algebraic Basic Feasible Solutions correspond 1-to-1 with geometric extreme points (vertices) of the feasible polytope.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q13",
+    "question": "In the Simplex Method (for maximization), how are the 'Entering Variable' and 'Leaving Variable' chosen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Entering: random non-basic column; Leaving: largest negative ratio"
+      },
+      {
+        "id": "B",
+        "text": "Entering: most improving reduced cost; Leaving: minimum ratio test"
+      },
+      {
+        "id": "C",
+        "text": "Entering: largest right-hand side `b_i`; Leaving: largest objective cost"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The minimum ratio test (`b_i / a_ik` for `a_ik > 0`) preserves non-negativity (`x >= 0`) of all basic variables when pivoting.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q14",
+    "question": "How do 'Unboundedness' and 'Infeasibility' appear during Simplex execution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unbounded: no positive pivot column entry; Infeasible: artificial variable > 0"
+      },
+      {
+        "id": "B",
+        "text": "Unbounded: slack variables equal zero; Infeasible: dual equals primal optimum"
+      },
+      {
+        "id": "C",
+        "text": "Unbounded: all reduced costs equal zero; Infeasible: ratio test ties at two rows"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In Two-Phase or Big-M Simplex, if artificial variables cannot be driven to zero in Phase I, the LP has no feasible region.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q15",
+    "question": "What is 'Degeneracy' in the Simplex Method, and what rare phenomenon can it cause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dual constraints exceed primal variables; causes negative slack bounds"
+      },
+      {
+        "id": "B",
+        "text": "Basic variable equals `0` (ratio tie); can cause infinite 'Cycling'"
+      },
+      {
+        "id": "C",
+        "text": "All objective coefficients equal `0`; causes immediate memory overflow"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Degeneracy leads to zero-step pivots where the vertex does not move; 'Bland's Rule' (smallest-index pivot rule) guarantees cycling never occurs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q16",
+    "question": "In Linear Programming 'Duality', how do the 'Primal' and 'Dual' problems relate in dimensions and sense?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primal max (`m` constraints, `n` vars) becomes Dual min (`n` constraints, `m` vars)"
+      },
+      {
+        "id": "B",
+        "text": "Primal min (`m` constraints, `n` vars) becomes Dual min (`n` constraints, `m` vars)"
+      },
+      {
+        "id": "C",
+        "text": "Primal max (`m` constraints, `n` vars) becomes Dual max (`m` constraints, `n` vars)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Taking the dual of the dual recovers the exact original primal problem (`Dual(Dual(P)) = P`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q17",
+    "question": "What do the 'Weak Duality Theorem' and 'Strong Duality Theorem' state for a Primal maximization (`c^T x`) and Dual minimization (`b^T y`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Weak: Primal is always infeasible; Strong: Dual objective is always infinite"
+      },
+      {
+        "id": "B",
+        "text": "Weak: `c^T x >= b^T y` for feasible pairs; Strong: `c^T x* < b^T y*` at optimum"
+      },
+      {
+        "id": "C",
+        "text": "Weak: `c^T x <= b^T y` for feasible pairs; Strong: `c^T x* = b^T y*` at optimum"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Strong Duality guarantees zero duality gap (`Primal Optimal = Dual Optimal`) whenever either problem has a finite optimal solution.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q18",
+    "question": "What is the economic interpretation of 'Dual Variables (Shadow Prices)' at optimality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Total count of pivot iterations required to reach the optimal tableau"
+      },
+      {
+        "id": "B",
+        "text": "Fixed setup cost incurred when shutting down a production facility"
+      },
+      {
+        "id": "C",
+        "text": "Marginal change in optimal objective per unit increase in RHS `b_i`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By Complementary Slackness, any non-binding constraint with positive slack (`s_i > 0`) has a shadow price `y_i = 0`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q19",
+    "question": "How does the 'Dual Simplex Algorithm' differ from the standard 'Primal Simplex Algorithm'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maintains primal feasibility while ignoring dual optimality conditions"
+      },
+      {
+        "id": "B",
+        "text": "Maintains dual feasibility while iteratively restoring primal feasibility"
+      },
+      {
+        "id": "C",
+        "text": "Solves only non-linear quadratic programs without tableau pivot steps"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Dual Simplex is especially valuable in post-optimality sensitivity analysis and Branch-and-Bound when adding a new cut makes the current solution primal-infeasible.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q20",
+    "question": "What is the 'Computational Complexity' contrast between the 'Simplex Method' and 'Interior-Point Methods (Karmarkar's Algorithm)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both algorithms run in `O(1)` constant time regardless of variable count"
+      },
+      {
+        "id": "B",
+        "text": "Simplex is exponential worst-case; Interior-Point is polynomial worst-case"
+      },
+      {
+        "id": "C",
+        "text": "Simplex is polynomial worst-case; Interior-Point is exponential worst-case"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Khachiyan's Ellipsoid method first proved LP is in `P`, and Karmarkar's Interior-Point method made polynomial-time LP competitive on massive sparse models.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q21",
+    "question": "Why is the 'Revised Simplex Method' used in practical solvers instead of updating the full Simplex tableau?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replaces floating-point arithmetic with random Monte Carlo coin sampling"
+      },
+      {
+        "id": "B",
+        "text": "Eliminates all slack variables and converts constraints into binary trees"
+      },
+      {
+        "id": "C",
+        "text": "Computes only basis inverse `B^-1` and pricing columns, saving sparse memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Real-world LPs have thousands of variables (`n >> m`) with sparse matrices; Revised Simplex exploits `B^-1` (via LU factorization) to avoid dense tableau updates.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q22",
+    "question": "What is the primary purpose of the 'Dantzig-Wolfe Decomposition Algorithm' in Large-Scale Linear Programming?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decomposes block-angular LPs into Master and Subproblems via Column Generation"
+      },
+      {
+        "id": "B",
+        "text": "Converts mixed-integer quadratic programs into single-variable truth tables"
+      },
+      {
+        "id": "C",
+        "text": "Solves shortest-path routing problems on unweighted undirected bipartite graphs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dantzig-Wolfe exploits block-diagonal constraint structures (e.g., multi-plant or multi-commodity networks) by dynamically generating extreme-point columns.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q23",
+    "question": "How do 'Pure Integer Linear Programming (ILP)', 'Mixed-Integer Linear Programming (MILP)', and '0-1 Binary ILP' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pure: all integer; Mixed: continuous + integer; 0-1: binary `{0, 1}` only"
+      },
+      {
+        "id": "B",
+        "text": "Pure: continuous only; Mixed: forbids binary `{0, 1}`; 0-1: negative reals"
+      },
+      {
+        "id": "C",
+        "text": "Pure: polynomial time; Mixed: constant time; 0-1: solved by rounding"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unlike continuous LP (which is in `P`), general Integer Linear Programming is NP-Hard.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q24",
+    "question": "Why does simply rounding the optimal continuous 'LP Relaxation' solution fail to solve an Integer Linear Program?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LP Relaxation always produces integer solutions automatically for all inputs"
+      },
+      {
+        "id": "B",
+        "text": "Rounded values can violate constraints or yield a suboptimal integer point"
+      },
+      {
+        "id": "C",
+        "text": "Rounding changes linear objective coefficients into exponential functions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "LP Relaxation drops integer requirements (`x in Z`), providing an upper bound (for maximization) on the true ILP optimum.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q25",
+    "question": "When is an Integer Linear Program guaranteed to yield naturally integer extreme points directly from its continuous LP Relaxation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the feasible region is unbounded along every coordinate axis"
+      },
+      {
+        "id": "B",
+        "text": "When objective function contains at least ten negative slack variables"
+      },
+      {
+        "id": "C",
+        "text": "When constraint matrix `A` is 'Totally Unimodular (TUM)' with integer RHS `b`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Every square submatrix of a Totally Unimodular matrix has determinant `0, +1, or -1` (true for Network Flow, Shortest Path, and Bipartite Matching).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q26",
+    "question": "How do 'Cutting Plane Algorithms' (such as 'Gomory's Fractional Cut') solve Integer Linear Programs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluates every possible integer lattice point using breadth-first search"
+      },
+      {
+        "id": "B",
+        "text": "Adds linear cuts slicing off fractional LP optima without removing integer points"
+      },
+      {
+        "id": "C",
+        "text": "Splits feasible region into subtrees by fixing one binary variable to `0` or `1`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Gomory cuts tighten the LP relaxation polyhedron until the optimal LP vertex becomes an all-integer point.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q27",
+    "question": "How does the 'Branch and Bound (B&B)' technique solve Integer Linear Programs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partitions fractional variables into subproblems and prunes via LP bounds"
+      },
+      {
+        "id": "B",
+        "text": "Converts integer variables into percentages and applies gradient descent"
+      },
+      {
+        "id": "C",
+        "text": "Sorts constraints by right-hand side magnitude and solves the first row"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Branch and Bound avoids enumerating all `2^n` combinations by pruning inferior or infeasible branches early.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q28",
+    "question": "In a Maximization 'Branch and Bound' search tree, what are the three exact conditions for 'Pruning (Fathoming)' a node?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1) Subproblem infeasible, 2) All-integer LP solution, 3) Upper bound `<=` incumbent"
+      },
+      {
+        "id": "B",
+        "text": "1) All variables fractional, 2) Dual variables zero, 3) Tree depth exceeds two"
+      },
+      {
+        "id": "C",
+        "text": "1) Slack variables positive, 2) Objective increases, 3) Matrix non-symmetric"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Once a node is fathomed by infeasibility, integrality, or bound dominance, none of its descendants need to be explored.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q29",
+    "question": "In Branch and Bound, if a fractional LP relaxation variable has value `x_2 = 3.7`, how are the two child subproblems branched?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Left branch adds `x_2 <= 3`; Right branch adds `x_2 >= 4`"
+      },
+      {
+        "id": "B",
+        "text": "Left branch adds `x_2 == 3.7`; Right branch deletes variable `x_2`"
+      },
+      {
+        "id": "C",
+        "text": "Left branch adds `x_2 <= 0`; Right branch adds `x_2 >= 10`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Branching on `x_j <= floor(x_j*)` and `x_j >= ceil(x_j*)` excludes the current fractional point `3.7` while preserving every valid integer solution.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M20_C01_Q30",
+    "question": "What is the 'Branch-and-Cut' method used by modern industrial MILP solvers (such as CPLEX and Gurobi)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Graph traversal method finding strongly connected components in linear time"
+      },
+      {
+        "id": "B",
+        "text": "Hybrid combining Branch-and-Bound tree search with Cutting Planes at nodes"
+      },
+      {
+        "id": "C",
+        "text": "Algorithm discarding LP relaxations in favor of random genetic mutations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Generating valid cuts at nodes of the Branch-and-Bound tree tightens bounds dramatically and shrinks the search tree size.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "M13_C02_Q01",
+    "question": "What does 'JDBC' stand for, and what is its core purpose in Java applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "JavaScript Dynamic Browser Cache; stores browser cookies inside local system RAM"
+      },
+      {
+        "id": "B",
+        "text": "Java Database Connectivity; standard Java API to execute SQL on relational databases"
+      },
+      {
+        "id": "C",
+        "text": "Java Document Binary Compiler; converts HTML pages into executable `.jar` files"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "JDBC (`java.sql` and `javax.sql`) provides a database-independent API so Java programs can interact with any RDBMS via a JDBC driver.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q02",
+    "question": "What are the four classic types of 'JDBC Drivers', and which type is the pure-Java Thin Driver recommended for production?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Type 1 (Bridge), Type 2 (Native-API), Type 3 (Network), Type 4 (Thin); Type 4"
+      },
+      {
+        "id": "B",
+        "text": "Type 1 (HTML), Type 2 (CSS), Type 3 (XML), Type 4 (BIOS); Type 1"
+      },
+      {
+        "id": "C",
+        "text": "Type 1 (TCP), Type 2 (UDP), Type 3 (ICMP), Type 4 (ARP); Type 2"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Type 4 (Thin Driver) converts JDBC calls directly into the vendor's native database network protocol in 100% pure Java without native client libraries.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q03",
+    "question": "What are the standard sequential steps to establish a database connection and fetch data in 'JDBC'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compile JSP -> Start DHCP -> Drop Database -> Print `ResultSet` -> Load Driver"
+      },
+      {
+        "id": "B",
+        "text": "Driver -> `getConnection()` -> Statement -> Execute Query -> `ResultSet` -> Close"
+      },
+      {
+        "id": "C",
+        "text": "`ResultSet` -> Close Connection -> Load Driver -> Execute Query -> Open Browser"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "JDBC follows the lifecycle: Driver registration (automatic in JDBC 4.0+ via SPI), `Connection`, `Statement`/`PreparedStatement`, `ResultSet`, and closing resources.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q04",
+    "question": "In JDBC 4.0 and later, how are Type-4 JDBC drivers registered automatically without explicitly calling `Class.forName(...)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By hardcoding database IP addresses inside the CPU BIOS boot firmware"
+      },
+      {
+        "id": "B",
+        "text": "Via Java SPI reading `META-INF/services/java.sql.Driver` inside the driver JAR"
+      },
+      {
+        "id": "C",
+        "text": "By converting SQL database tables into static HTML `<form>` elements"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "JDBC 4.0+ automatically discovers and registers drivers listed in `META-INF/services/java.sql.Driver` on the classpath.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q05",
+    "question": "What is the standard syntax format of a 'JDBC Connection URL' passed to `DriverManager.getConnection(url, user, pass)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`jdbc:<subprotocol>:<subname>` (e.g., `jdbc:mysql://localhost:3306/school_db`)"
+      },
+      {
+        "id": "B",
+        "text": "`http://<username>:<password>@localhost/index.jsp`"
+      },
+      {
+        "id": "C",
+        "text": "`ftp://driver.jar:8080/select_all_rows`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Every JDBC URL starts with `jdbc:`, followed by the vendor subprotocol (`mysql`, `postgresql`, `oracle:thin`) and database host/port/name.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q06",
+    "question": "How does the JDBC `Connection` interface manage 'Database Transactions' (`commit` and `rollback`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Auto-commit is `false` by default; `commit()` deletes the entire database schema"
+      },
+      {
+        "id": "B",
+        "text": "Auto-commit is `true` by default; `setAutoCommit(false)` groups SQL until `commit()`/`rollback()`"
+      },
+      {
+        "id": "C",
+        "text": "JDBC `Connection` prohibits transactions and executes every query asynchronously"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By default each SQL statement commits immediately; disabling auto-commit allows atomic multi-statement ACID transactions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q07",
+    "question": "How do `Statement`, `PreparedStatement`, and `CallableStatement` differ in JDBC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`Statement` invokes stored procedures; `PreparedStatement` creates HTML tags; `CallableStatement` formats hard disks"
+      },
+      {
+        "id": "B",
+        "text": "`Statement` runs static SQL; `PreparedStatement` runs precompiled SQL; `CallableStatement` calls stored procedures"
+      },
+      {
+        "id": "C",
+        "text": "All three JDBC interfaces are identical aliases for `ResultSet`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`Statement` is for static DDL/one-off SQL, `PreparedStatement` precompiles parameterized queries, and `CallableStatement` calls stored procedures (`{call proc(?)}`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q08",
+    "question": "Why is `PreparedStatement` strongly preferred over `Statement` for user-supplied query inputs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevents SQL Injection via parameter binding and precompiles the query plan"
+      },
+      {
+        "id": "B",
+        "text": "Eliminates the need for a database password or network socket connection"
+      },
+      {
+        "id": "C",
+        "text": "Automatically converts relational SQL tables into NoSQL JSON documents"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Parameterized `?` placeholders treat user input strictly as data rather than executable SQL syntax, blocking SQL injection and reusing compiled execution plans.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q09",
+    "question": "How do `executeQuery()`, `executeUpdate()`, and `execute()` differ on a JDBC `Statement`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`executeQuery()` closes connection; `executeUpdate()` starts Tomcat; `execute()` prints stack traces"
+      },
+      {
+        "id": "B",
+        "text": "`executeQuery()` returns `ResultSet`; `executeUpdate()` returns `int` rows; `execute()` returns `boolean`"
+      },
+      {
+        "id": "C",
+        "text": "`executeQuery()` returns `void`; `executeUpdate()` returns `String`; `execute()` compiles Java classes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Use `executeQuery()` for `SELECT` queries, `executeUpdate()` for DML/DDL modifications, and `execute()` when the SQL statement type is dynamic/unknown.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q10",
+    "question": "Where is the cursor of a JDBC `ResultSet` positioned immediately after `executeQuery()` returns, and how are rows read?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Positioned AT middle row; rows are read in random hash bucket order"
+      },
+      {
+        "id": "B",
+        "text": "Positioned BEFORE first row; `rs.next()` advances row-by-row until returning `false`"
+      },
+      {
+        "id": "C",
+        "text": "Positioned ON last row; calling `rs.previous()` deletes each row automatically"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A `ResultSet` cursor starts before row 1, so `while (rs.next())` is the standard idiom to iterate through all returned records.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q11",
+    "question": "In JDBC `ResultSet` column indexing, what index number corresponds to the FIRST column of a returned row (`rs.getString(index)`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0 (0-based indexing)"
+      },
+      {
+        "id": "B",
+        "text": "1 (1-based indexing)"
+      },
+      {
+        "id": "C",
+        "text": "-1 (negative indexing)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Unlike Java arrays (0-based), JDBC `ResultSet` and `PreparedStatement` parameter indices are strictly 1-based (`1, 2, 3...`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q12",
+    "question": "What are the three scrollability types of a JDBC `ResultSet`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`TYPE_PRIMARY`, `TYPE_FOREIGN`, and `TYPE_CANDIDATE`"
+      },
+      {
+        "id": "B",
+        "text": "`TYPE_FORWARD_ONLY`, `TYPE_SCROLL_INSENSITIVE`, and `TYPE_SCROLL_SENSITIVE`"
+      },
+      {
+        "id": "C",
+        "text": "`TYPE_READ_ONLY`, `TYPE_WRITE_ONLY`, and `TYPE_APPEND_ONLY`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Scrollable `ResultSet` types (`TYPE_SCROLL_INSENSITIVE` and `TYPE_SCROLL_SENSITIVE`) allow `first()`, `last()`, `previous()`, and `absolute(row)` navigation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q13",
+    "question": "How do `ResultSetMetaData` and `DatabaseMetaData` differ in JDBC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`ResultSetMetaData` manages HTTP cookies; `DatabaseMetaData` compiles JSP pages"
+      },
+      {
+        "id": "B",
+        "text": "`ResultSetMetaData` describes query columns/types; `DatabaseMetaData` describes overall RDBMS info"
+      },
+      {
+        "id": "C",
+        "text": "`ResultSetMetaData` drops database tables; `DatabaseMetaData` formats CSS stylesheets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`rs.getMetaData()` inspects column count/names/types of a `ResultSet`, whereas `conn.getMetaData()` inspects database product version, schemas, and supported SQL features.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q14",
+    "question": "Why is 'Connection Pooling' (via `javax.sql.DataSource`) preferred over `DriverManager.getConnection()` in web applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates SQL queries by storing all database tables inside browser cookies"
+      },
+      {
+        "id": "B",
+        "text": "Converts relational databases into static comma-separated text files"
+      },
+      {
+        "id": "C",
+        "text": "Reuses pre-established DB connections instead of paying TCP/auth overhead per request"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Opening a fresh DB connection per HTTP request is slow; a `DataSource` connection pool (e.g., HikariCP) lends and recycles open connections.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q15",
+    "question": "What is a 'Java Servlet' in server-side web architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Server-side Java class managed by a Web Container to handle HTTP requests/responses"
+      },
+      {
+        "id": "B",
+        "text": "Client-side JavaScript library that animates CSS buttons inside web browsers"
+      },
+      {
+        "id": "C",
+        "text": "Hardware network switch that routes Layer-2 Ethernet physical MAC frames"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Servlets extend `HttpServlet`, run inside a Servlet Container (like Apache Tomcat), and process HTTP `GET`/`POST` requests dynamically.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q16",
+    "question": "What are the three core lifecycle methods of a 'Java Servlet' (`javax.servlet.Servlet` / `jakarta.servlet.Servlet`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`open()`, `execute()`, and `commit()`"
+      },
+      {
+        "id": "B",
+        "text": "`start()`, `run()`, and `stop()`"
+      },
+      {
+        "id": "C",
+        "text": "`init()`, `service()`, and `destroy()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The container calls `init()` once upon loading, `service()` (dispatching to `doGet()`/`doPost()`) per client request, and `destroy()` once before unloading.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q17",
+    "question": "How do `doGet()` and `doPost()` in `HttpServlet` differ when handling HTML form submissions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`doGet()` encrypts payloads with RSA; `doPost()` sends parameters in URL query string"
+      },
+      {
+        "id": "B",
+        "text": "`doGet()` works only with FTP; `doPost()` works only with SMTP email servers"
+      },
+      {
+        "id": "C",
+        "text": "`doGet()` sends data in URL query string (limited, visible); `doPost()` sends in HTTP body (unlimited)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Use `doGet()` for bookmarkable read queries and `doPost()` for sensitive/large state-changing submissions (passwords, file uploads).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q18",
+    "question": "What was the primary 'Problem with Servlets' that motivated Sun Microsystems to introduce 'JavaServer Pages (JSP)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Servlets embed verbose HTML inside Java `out.println()`, mixing UI with code"
+      },
+      {
+        "id": "B",
+        "text": "Servlets cannot connect to relational databases or inspect HTTP headers"
+      },
+      {
+        "id": "C",
+        "text": "Servlets execute exclusively inside client browsers without a web server"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Writing hundreds of `out.println(\"<html>...\")` lines in Servlets is tedious and error-prone for web designers; JSP flips this by embedding Java tags inside HTML.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q19",
+    "question": "What is the fundamental relationship between a 'JSP Page' and a 'Servlet' at runtime?",
+    "options": [
+      {
+        "id": "A",
+        "text": "JSP pages are interpreted directly by the client browser's JavaScript engine"
+      },
+      {
+        "id": "B",
+        "text": "Every JSP page is translated into a Java Servlet, compiled to `.class`, and executed"
+      },
+      {
+        "id": "C",
+        "text": "JSP replaces the Java Virtual Machine with a standalone PHP interpreter"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "JSP is a high-level view abstraction over Servlets—under the hood, the JSP engine compiles `.jsp` into a subclass of `HttpJspBase` (a Servlet).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q20",
+    "question": "How do `RequestDispatcher.forward()` and `HttpServletResponse.sendRedirect()` differ in Servlet/JSP navigation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`forward()` is internal server dispatch (1 request, same URL); `sendRedirect()` sends 302 (2 requests, new URL)"
+      },
+      {
+        "id": "B",
+        "text": "`forward()` sends an HTTP 302 redirect to browser; `sendRedirect()` runs inside the database"
+      },
+      {
+        "id": "C",
+        "text": "Both navigation methods destroy the user's `HttpSession` immediately"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`forward()` is a fast server-side dispatch within the same web app, whereas `sendRedirect()` instructs the client browser to make a brand-new HTTP request (even to external domains).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q21",
+    "question": "What are the sequential phases of 'JSP Page Processing (Lifecycle)' handled by the JSP Container?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HTML Parsing -> CSS Rendering -> JavaScript Event Bubbling -> Garbage Collection"
+      },
+      {
+        "id": "B",
+        "text": "SQL Normalization -> Index Creation -> Query Optimization -> Transaction Commit"
+      },
+      {
+        "id": "C",
+        "text": "Translation -> Compilation -> Loading/Instantiation -> `jspInit()` -> `_jspService()` -> `jspDestroy()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Translation and compilation occur once on first request (or after `.jsp` modification); subsequent requests execute `_jspService()` directly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q22",
+    "question": "Which JSP lifecycle method CANNOT be overridden by a JSP author because it is auto-generated from the page body by the JSP container?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`jspInit()`"
+      },
+      {
+        "id": "B",
+        "text": "`_jspService()`"
+      },
+      {
+        "id": "C",
+        "text": "`jspDestroy()`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Authors can override `jspInit()` and `jspDestroy()` inside `<%! ... %>` declarations, whereas `_jspService()` is generated by the container from the JSP content.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q23",
+    "question": "What are the three types of 'JSP Directives' (`<%@ directive ... %>`) in JSP Page Anatomy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`scriptlet`, `expression`, and `declaration`"
+      },
+      {
+        "id": "B",
+        "text": "`page`, `include`, and `taglib`"
+      },
+      {
+        "id": "C",
+        "text": "`forward`, `useBean`, and `param`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "`<%@ page %>` sets page attributes (import, contentType, errorPage), `<%@ include %>` merges static content at translation time, and `<%@ taglib %>` imports custom tags like JSTL.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q24",
+    "question": "How do the 'Include Directive (`<%@ include file=\"header.jsp\" %>`)' and the 'Include Action (`<jsp:include page=\"header.jsp\" />`)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Include Directive merges source at translation time; `<jsp:include>` includes output at runtime"
+      },
+      {
+        "id": "B",
+        "text": "Both JSP include mechanisms behave identically in every scenario"
+      },
+      {
+        "id": "C",
+        "text": "Include Directive runs at runtime in browser; `<jsp:include>` runs only during SQL backup"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Static `<%@ include %>` merges files before compilation (great for static headers/footers), while `<jsp:include>` dynamically invokes the target resource on each request.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q25",
+    "question": "In 'JSP Model-2 (MVC) Architecture', which Java web technologies map to 'Model', 'View', and 'Controller' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Model = Web Browser; View = Apache Tomcat Server; Controller = Ethernet Cable"
+      },
+      {
+        "id": "B",
+        "text": "Model = JavaBeans / JDBC/DAO; View = JSP Pages; Controller = Java Servlet"
+      },
+      {
+        "id": "C",
+        "text": "Model = HTML Tags; View = SQL Database Tables; Controller = CSS Stylesheets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MVC Model-2 assigns request routing/control to a Servlet, business/database state to JavaBeans/DAOs, and HTML presentation to JSP.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q26",
+    "question": "How does 'JSP Model-1 Architecture' differ from 'JSP Model-2 (MVC) Architecture'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Model-1 runs on Linux servers; Model-2 runs only on standalone calculators"
+      },
+      {
+        "id": "B",
+        "text": "Model-1 routes directly to JSP pages (mixed logic/view); Model-2 routes via a Controller Servlet"
+      },
+      {
+        "id": "C",
+        "text": "Model-1 uses Servlets as controllers; Model-2 prohibits JavaBeans completely"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Model-1 is suitable only for tiny apps because JSP pages handle both flow control and presentation, whereas Model-2 (MVC) cleanly separates concerns for scalable web apps.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q27",
+    "question": "What is the standard directory structure of a Java Web Application (WAR) deployed on Apache Tomcat?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Root holds `.jsp`/`.html`, while private `WEB-INF/` contains `web.xml`, `classes/`, and `lib/`"
+      },
+      {
+        "id": "B",
+        "text": "Every JSP file must be stored inside a relational SQL database table"
+      },
+      {
+        "id": "C",
+        "text": "All `.java` and `.jar` files must be placed inside `C:\\Windows\\System32`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Files inside `WEB-INF/` (`web.xml`, `WEB-INF/classes`, `WEB-INF/lib`) are private to the container and cannot be fetched directly via browser URLs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q28",
+    "question": "How many 'Implicit Objects' are automatically provided by the JSP container inside `_jspService()`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9 implicit objects (`request`, `response`, `session`, `application`, `out`, `config`, `pageContext`, `page`, `exception`)"
+      },
+      {
+        "id": "B",
+        "text": "5 implicit objects (`SELECT`, `INSERT`, `UPDATE`, `DELETE`, and `DROP`)"
+      },
+      {
+        "id": "C",
+        "text": "3 implicit objects (`scanner`, `printer`, and `compiler`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "JSP predefines 9 implicit variables (`request`, `response`, `out`, `session`, `application`, `config`, `pageContext`, `page`, and `exception` on error pages).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q29",
+    "question": "Which JSP implicit object is available ONLY when the page directive includes `isErrorPage=\"true\"`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`application` (instance of `ServletContext`)"
+      },
+      {
+        "id": "B",
+        "text": "`exception` (instance of `java.lang.Throwable`)"
+      },
+      {
+        "id": "C",
+        "text": "`out` (instance of `JspWriter`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Only pages marked `<%@ page isErrorPage=\"true\" %>` receive the implicit `exception` object containing the uncaught error.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q30",
+    "question": "What are the three 'JSP Scripting Elements' and their exact tag syntax?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Directive (`<%@ ... %>`), Comment (`<%-- ... --%>`), and Action (`<jsp:... />`)"
+      },
+      {
+        "id": "B",
+        "text": "Header (`<head>`), Body (`<body>`), and Script (`<script>`)"
+      },
+      {
+        "id": "C",
+        "text": "Scriptlet (`<% ... %>`), Expression (`<%= ... %>`), and Declaration (`<%! ... %>`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Scripting elements embed Java code: `<% code %>` inside `_jspService()`, `<%= expr %>` evaluated and printed to `out`, and `<%! decl %>` at class member level.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q31",
+    "question": "Where are variables and methods declared inside a 'JSP Declaration Tag (`<%! int count = 0; %>`)' placed in the generated Servlet class?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inside the client web browser's local storage memory"
+      },
+      {
+        "id": "B",
+        "text": "Inside `_jspService()` as local stack variables recreated on every HTTP request"
+      },
+      {
+        "id": "C",
+        "text": "Outside `_jspService()` as class members of the Servlet (shared across requests)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Because `<%! ... %>` creates class-level fields, mutating them without synchronization is not thread-safe across concurrent user requests, unlike local variables in `<% ... %>`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q32",
+    "question": "Why must a 'JSP Expression Tag (`<%= user.getName() %>`)' NOT end with a semicolon (`;`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Container translates `<%= expr %>` into `out.print(expr);`, so `;` causes a syntax error"
+      },
+      {
+        "id": "B",
+        "text": "Semicolons delete the HTML page from the Apache Tomcat web server"
+      },
+      {
+        "id": "C",
+        "text": "Semicolons are illegal everywhere in the Java programming language"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`<%= x + 1 %>` becomes `out.print(x + 1);`—adding `;` inside the tag would produce invalid `out.print(x + 1;);`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q33",
+    "question": "How do 'JSP Hidden Comments (`<%-- comment --%>`)' and 'HTML Comments (`<!-- comment -->`)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "JSP comments are stripped during translation; HTML comments are sent to the browser"
+      },
+      {
+        "id": "B",
+        "text": "Both comment styles behave completely identically in all browsers"
+      },
+      {
+        "id": "C",
+        "text": "JSP comments appear as bold headings on the web page; HTML comments crash Tomcat"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Use `<%-- ... --%>` for server-side developer notes that should never leak into client HTML source.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q34",
+    "question": "What is 'JSP Expression Language (EL)' (`${expression}`) and what is its main benefit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compiles C++ templates into native x86 assembly machine instructions"
+      },
+      {
+        "id": "B",
+        "text": "Replaces relational SQL databases with flat comma-separated spreadsheets"
+      },
+      {
+        "id": "C",
+        "text": "Concise scriptless syntax (`${user.city}`) to access attributes/beans without Java scriptlets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "JSP EL (`${...}`) and JSTL (`<c:if>`, `<c:forEach>`) enable clean, scriptless JSP views with automatic null-safe property lookup.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q35",
+    "question": "In what default lookup order does JSP Expression Language (`${attrName}`) search the four attribute scopes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`applicationScope` -> `sessionScope` -> `requestScope` -> `pageScope`"
+      },
+      {
+        "id": "B",
+        "text": "`sessionScope` -> `pageScope` -> `applicationScope` -> `requestScope`"
+      },
+      {
+        "id": "C",
+        "text": "`pageScope` -> `requestScope` -> `sessionScope` -> `applicationScope`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`pageContext.findAttribute()` searches from narrowest scope (`page`) outward to `request`, `session`, and `application`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q36",
+    "question": "Which 'JSTL (JSP Standard Tag Library)' core tags perform conditional processing and collection iteration cleanly without Java scriptlets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`<jsp:scriptlet>`, `<jsp:declaration>`, and `<jsp:expression>`"
+      },
+      {
+        "id": "B",
+        "text": "`<sql:drop>`, `<sql:format>`, and `<sql:shutdown>`"
+      },
+      {
+        "id": "C",
+        "text": "`<c:if>`, `<c:choose>`/`<c:when>`/`<c:otherwise>`, and `<c:forEach>`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "JSTL Core (`uri=\"http://java.sun.com/jsp/jstl/core\"`) provides `<c:if>`, `<c:choose>`, `<c:forEach>`, `<c:set>`, and `<c:out>` (with XSS XML escaping).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q37",
+    "question": "How are declarative 'JSP Error Pages' configured across JSP pages?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wrap every HTML tag inside a Java `System.exit(0)` shutdown call"
+      },
+      {
+        "id": "B",
+        "text": "Set `errorPage=\"error.jsp\"` on normal pages and `isErrorPage=\"true\"` on `error.jsp`"
+      },
+      {
+        "id": "C",
+        "text": "Disable all Java exception handling inside `WEB-INF/web.xml`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When an uncaught exception occurs in a JSP specifying `errorPage`, the container forwards the request and `exception` object to that error page.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q38",
+    "question": "What are the four 'Attribute Scopes' for sharing data in JSP/Servlet web applications, from shortest lifetime to longest lifetime?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`browser` -> `harddisk` -> `router` -> `satellite`"
+      },
+      {
+        "id": "B",
+        "text": "`page` -> `request` -> `session` -> `application`"
+      },
+      {
+        "id": "C",
+        "text": "`application` -> `session` -> `request` -> `page`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Choosing the narrowest appropriate scope (`page`, `request`, `session`, or `application` / `ServletContext`) prevents memory leaks and concurrency bugs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q39",
+    "question": "Which scope should be used to store a logged-in user's shopping cart or authentication profile across multiple page visits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`page` scope (`PageContext`)"
+      },
+      {
+        "id": "B",
+        "text": "`request` scope (`HttpServletRequest`)"
+      },
+      {
+        "id": "C",
+        "text": "`session` scope (`HttpSession`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`session` scope (`session.setAttribute(\"user\", userObj)`) persists user-specific state across multiple HTTP requests until logout or session timeout.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q40",
+    "question": "Which scope should be used to share global read-only configuration settings or a site-wide visitor counter across ALL users of a web application?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`request` scope (`HttpServletRequest`)"
+      },
+      {
+        "id": "B",
+        "text": "`page` scope (`PageContext`)"
+      },
+      {
+        "id": "C",
+        "text": "`application` scope (`ServletContext`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "There is one `ServletContext` (`application` implicit object) per web application, shared among all Servlets, JSPs, and active users.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q41",
+    "question": "Since HTTP is a stateless protocol, what mechanisms does a Servlet/JSP container use to track an `HttpSession` across requests?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static IPv4 subnet masks stored in the client display monitor"
+      },
+      {
+        "id": "B",
+        "text": "`JSESSIONID` cookie by default, or URL rewriting (`encodeURL()`) if cookies are disabled"
+      },
+      {
+        "id": "C",
+        "text": "48-bit Ethernet MAC addresses embedded inside HTML `<title>` tags"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The container issues a unique `JSESSIONID` cookie on first session creation (or appends `;jsessionid=...` via URL rewriting).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q42",
+    "question": "How do 'Cookies' and '`HttpSession`' differ in where user session data is stored?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cookies store small text on client browser; `HttpSession` stores Java objects on server"
+      },
+      {
+        "id": "B",
+        "text": "Cookies store Java objects on server; `HttpSession` stores SQL tables inside browser"
+      },
+      {
+        "id": "C",
+        "text": "Both Cookies and `HttpSession` store data exclusively inside CPU registers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`HttpSession` keeps sensitive data on the server while sending only an opaque `JSESSIONID` token to the browser.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q43",
+    "question": "Which `<jsp:useBean scope=\"...\">` value shares a JavaBean instance across multiple pages visited by the SAME user?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`scope=\"request\"`"
+      },
+      {
+        "id": "B",
+        "text": "`scope=\"page\"`"
+      },
+      {
+        "id": "C",
+        "text": "`scope=\"session\"`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "`<jsp:useBean id=\"cart\" class=\"com.shop.CartBean\" scope=\"session\" />` binds the bean to the user's `HttpSession`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q44",
+    "question": "What is the recommended architectural best practice for 'Database Access' in a JSP-based web application?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Embed database root passwords inside client-side HTML comments"
+      },
+      {
+        "id": "B",
+        "text": "Run JDBC inside DAO classes via a Servlet, pass beans to JSP for rendering"
+      },
+      {
+        "id": "C",
+        "text": "Write raw JDBC `DriverManager.getConnection()` and SQL `DELETE` directly in JSP scriptlets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Keeping JDBC code in DAO classes (called from Servlets) rather than JSP scriptlets avoids resource leaks, improves security, and preserves MVC separation.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q45",
+    "question": "Which deployment descriptor file located in `WEB-INF/web.xml` configures Servlets, URL mappings, session timeouts, and error pages?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`web.xml` (Web Application Deployment Descriptor)"
+      },
+      {
+        "id": "B",
+        "text": "`pom.xml`"
+      },
+      {
+        "id": "C",
+        "text": "`MANIFEST.MF`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`WEB-INF/web.xml` (alongside `@WebServlet` annotations in Servlet 3.0+) defines servlet mappings, filters, listeners, welcome files, and error handlers.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q46",
+    "question": "Which `<c:out value=\"${userInput}\" />` JSTL feature helps prevent 'Cross-Site Scripting (XSS)' attacks when displaying user data in JSP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypts the client user's hard drive using SHA-512"
+      },
+      {
+        "id": "B",
+        "text": "Blocks all incoming TCP connections on HTTPS port 443"
+      },
+      {
+        "id": "C",
+        "text": "Escapes HTML/XML special characters (`<`, `>`, `&`, `\"`, `'`) by default"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Unlike raw `<%= userInput %>`, `<c:out>` escapes `<script>` tags into `&lt;script&gt;`, neutralizing stored/reflected XSS.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q47",
+    "question": "In JDBC, what does `try (Connection con = ...; PreparedStatement ps = ...; ResultSet rs = ...)` ('try-with-resources') guarantee?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doubles the maximum number of columns allowed in a database table"
+      },
+      {
+        "id": "B",
+        "text": "Automatically closes `ResultSet`, `PreparedStatement`, and `Connection` upon exiting block"
+      },
+      {
+        "id": "C",
+        "text": "Automatically commits SQL transactions even when a `SQLException` occurs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because `Connection`, `Statement`, and `ResultSet` implement `AutoCloseable`, try-with-resources guarantees deterministic cleanup even if exceptions occur.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q48",
+    "question": "What is a 'Servlet Filter' (`javax.servlet.Filter`) used for in JSP/Servlet web applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Filters physical dust particles out of server rack cooling fans"
+      },
+      {
+        "id": "B",
+        "text": "Sorts SQL query rows alphabetically without an `ORDER BY` clause"
+      },
+      {
+        "id": "C",
+        "text": "Intercepts requests/responses before/after Servlet/JSP for auth, logging, and encoding"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Filters form a chain (`FilterChain.doFilter()`) ideal for centralized login checks, CORS headers, compression, and request auditing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q49",
+    "question": "What happens when `session.invalidate()` is called in a Servlet or JSP (e.g., during user logout)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unbinds all attributes in that `HttpSession` and destroys the session on the server"
+      },
+      {
+        "id": "B",
+        "text": "Shuts down the Apache Tomcat web server for all active users"
+      },
+      {
+        "id": "C",
+        "text": "Deletes all rows from the backend relational MySQL database"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`session.invalidate()` cleanly terminates the user's authenticated session on logout.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M13_C02_Q50",
+    "question": "What is the 'Post/Redirect/Get (PRG)' web design pattern used for in Servlet/JSP form processing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replaces JSP web pages with standalone desktop Java Swing windows"
+      },
+      {
+        "id": "B",
+        "text": "Prevents duplicate form submissions on browser refresh via `sendRedirect()` to a `GET` URL"
+      },
+      {
+        "id": "C",
+        "text": "Forces every HTTP `GET` request to carry a binary file attachment"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "After processing a `POST` and saving to DB, redirecting (`302`) to a `GET` confirmation URL ensures pressing F5/Refresh only reloads the `GET` view safely.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

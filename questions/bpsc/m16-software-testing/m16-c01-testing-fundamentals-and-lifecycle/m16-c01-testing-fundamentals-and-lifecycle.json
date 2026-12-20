@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "M16_C01_Q01",
+    "question": "How do 'Error (Mistake)', 'Defect (Fault/Bug)', and 'Failure' differ in Software Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Error is a human mistake; Defect is a code flaw; Failure is runtime deviation"
+      },
+      {
+        "id": "B",
+        "text": "Error is hardware fault; Defect is network lag; Failure is database backup"
+      },
+      {
+        "id": "C",
+        "text": "Error is runtime crash; Defect is user complaint; Failure is syntax warning"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A human Error introduces a Defect in code, which may cause a Failure when executed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q02",
+    "question": "Which ISTQB General Testing Principle states that testing can prove defects exist, but cannot prove zero defects remain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Testing shows the presence of defects, not their absence"
+      },
+      {
+        "id": "B",
+        "text": "Exhaustive testing is impossible for non-trivial software"
+      },
+      {
+        "id": "C",
+        "text": "Defect clustering follows the Pareto 80-20 distribution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Testing reduces undetected defect risk but never mathematically proves 100% bug-free software.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q03",
+    "question": "Why is 'Exhaustive Testing' (testing all input combinations and preconditions) practically impossible except for trivial cases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compilers forbid executing more than one thousand test assertions"
+      },
+      {
+        "id": "B",
+        "text": "Combinatorial explosion makes time and resource costs prohibitive"
+      },
+      {
+        "id": "C",
+        "text": "Operating systems automatically erase test logs after every execution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Risk analysis and test design techniques prioritize subsets instead of exhaustive combinations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q04",
+    "question": "Which testing principle advises starting test activities as early as possible (such as reviewing requirements and design) because fixing defects later is far costlier?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Testing is context dependent across different domains"
+      },
+      {
+        "id": "B",
+        "text": "Pesticide paradox requires regularly updating test cases"
+      },
+      {
+        "id": "C",
+        "text": "Early testing saves time and money (Shift-Left approach)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Defects found during requirements/design cost a fraction to fix compared to post-release production.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q05",
+    "question": "What does the 'Defects Cluster Together' principle (Pareto Principle in testing) state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A small number of modules usually contain most pre-release defects"
+      },
+      {
+        "id": "B",
+        "text": "Defects occur only inside user interface CSS styling stylesheets"
+      },
+      {
+        "id": "C",
+        "text": "Defects distribute uniformly across every source file in a project"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Roughly 80% of defects often cluster in 20% of complex or frequently changed modules.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q06",
+    "question": "What is the 'Pesticide Paradox' in Software Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Running automated tests slows down production database queries"
+      },
+      {
+        "id": "B",
+        "text": "Fixing one bug automatically resolves all remaining system defects"
+      },
+      {
+        "id": "C",
+        "text": "Repeating identical tests eventually stops finding new defects"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Test suites must be regularly reviewed, revised, and expanded to uncover fresh defects.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q07",
+    "question": "Which principle states that safety-critical aviation software is tested very differently from an e-commerce website?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Testing is context dependent"
+      },
+      {
+        "id": "B",
+        "text": "Absence-of-errors is a fallacy"
+      },
+      {
+        "id": "C",
+        "text": "Early testing saves time and money"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Test rigor, techniques, and exit criteria depend on the domain, risk, and lifecycle model.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q08",
+    "question": "What does the 'Absence-of-Errors Fallacy' mean?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skipping unit testing reduces total project delivery timelines"
+      },
+      {
+        "id": "B",
+        "text": "Zero compiler warnings guarantee complete functional correctness"
+      },
+      {
+        "id": "C",
+        "text": "Fixing all defects is useless if the system fails user needs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A bug-free system that does not meet business requirements or usability goals still fails.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q09",
+    "question": "What is the correct sequence of activities in the ISTQB 'Fundamental Test Process'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Planning -> Analysis -> Design -> Implementation -> Execution -> Completion"
+      },
+      {
+        "id": "B",
+        "text": "Design -> Execution -> Planning -> Closure -> Analysis -> Maintenance"
+      },
+      {
+        "id": "C",
+        "text": "Execution -> Coding -> Planning -> Deployment -> Design -> Completion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The fundamental test process runs from Test Planning through Analysis, Design, Implementation, Execution, and Completion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q10",
+    "question": "During which activity of the Fundamental Test Process are 'Test Conditions' derived from the test basis (such as SRS)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Test Closure"
+      },
+      {
+        "id": "B",
+        "text": "Test Execution"
+      },
+      {
+        "id": "C",
+        "text": "Test Analysis"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Test Analysis answers 'what to test' by identifying testable conditions from requirements.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q11",
+    "question": "What is 'Entry Criteria' versus 'Exit Criteria (Definition of Done)' in Test Planning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Entry defines prerequisites to start testing; Exit defines conditions to stop"
+      },
+      {
+        "id": "B",
+        "text": "Entry lists production deployment steps; Exit lists initial coding guidelines"
+      },
+      {
+        "id": "C",
+        "text": "Entry measures memory leaks; Exit measures network packet latency"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Entry criteria verify readiness to begin a test phase, while exit criteria determine completion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q12",
+    "question": "What is 'Test Traceability' (Bi-directional Traceability Matrix)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linking test basis requirements to test conditions, test cases, and defects"
+      },
+      {
+        "id": "B",
+        "text": "Encrypting sensitive test data credentials inside version control"
+      },
+      {
+        "id": "C",
+        "text": "Tracking CPU clock cycles consumed by each unit test assertion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Traceability verifies requirement coverage and assesses the impact of requirement changes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q13",
+    "question": "What is 'Confirmation Bias' in the Psychology of Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tendency to rewrite every test script in multiple programming languages"
+      },
+      {
+        "id": "B",
+        "text": "Tendency to seek evidence confirming beliefs and overlook disconfirming flaws"
+      },
+      {
+        "id": "C",
+        "text": "Tendency to execute regression tests only on dedicated staging servers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Developers often struggle to test their own code objectively due to confirmation bias.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q14",
+    "question": "How do the 'Mindset of a Developer' and the 'Mindset of a Tester' differ constructively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Developers focus on hardware assembly; Testers focus on network cabling"
+      },
+      {
+        "id": "B",
+        "text": "Developers focus on writing user manuals; Testers focus on database backups"
+      },
+      {
+        "id": "C",
+        "text": "Developers focus on building solutions; Testers focus on finding failures"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A constructive, curious tester mindset anticipates edge cases to improve product quality.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q15",
+    "question": "What is the highest level of 'Test Independence'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Testing by a peer developer within the exact same scrum sub-team"
+      },
+      {
+        "id": "B",
+        "text": "Testing by the original programmer who wrote the code module"
+      },
+      {
+        "id": "C",
+        "text": "Testing by an external independent organization or third-party test team"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Independence rises from author -> peer -> dedicated internal QA team -> external test team.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q16",
+    "question": "How should defects be communicated between testers and developers to avoid interpersonal friction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Report objective, neutral facts and steps to reproduce without blaming authors"
+      },
+      {
+        "id": "B",
+        "text": "Submit vague bug summaries without environment details or logs"
+      },
+      {
+        "id": "C",
+        "text": "Escalate every minor UI alignment bug directly to executive management"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Collaborative, objective defect reporting keeps focus on improving the software artifact.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q17",
+    "question": "What is 'Testware' in the Fundamental Test Process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hardware oscilloscopes used to measure motherboard bus voltages"
+      },
+      {
+        "id": "B",
+        "text": "Commercial antivirus utilities installed on production web servers"
+      },
+      {
+        "id": "C",
+        "text": "Work products created during testing (test plans, cases, scripts, data, logs)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Testware includes all test artifacts produced and maintained under configuration management.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q18",
+    "question": "In the 'V-Model (Verification and Validation Model)', how do development stages map to test levels?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Each development stage maps directly to a corresponding test level"
+      },
+      {
+        "id": "B",
+        "text": "Coding and unit testing are skipped in favor of production monitoring"
+      },
+      {
+        "id": "C",
+        "text": "All testing occurs strictly after final user acceptance sign-off"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Requirements -> Acceptance, System Design -> System, Architecture -> Integration, Component -> Unit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q19",
+    "question": "How do 'Verification' and 'Validation' differ in Software Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Verification checks 'building the product right'; Validation checks 'right product'"
+      },
+      {
+        "id": "B",
+        "text": "Verification executes live code; Validation reviews static design documents only"
+      },
+      {
+        "id": "C",
+        "text": "Verification is done by end users; Validation is done solely by compilers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Verification evaluates conformance to specs, while Validation confirms fitness for user needs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q20",
+    "question": "What is the primary objective of 'Unit (Component) Testing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Testing individual modules, functions, or classes in isolation"
+      },
+      {
+        "id": "B",
+        "text": "Testing end-to-end business workflows across external payment gateways"
+      },
+      {
+        "id": "C",
+        "text": "Testing system throughput under ten thousand concurrent virtual users"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unit testing verifies isolated code components, typically written by developers using frameworks like JUnit/pytest.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q21",
+    "question": "What are 'Test Drivers' and 'Test Stubs' in Unit and Integration Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Drivers call the module under test (bottom-up); Stubs simulate called sub-modules (top-down)"
+      },
+      {
+        "id": "B",
+        "text": "Drivers simulate called sub-modules (top-down); Stubs call the main module (bottom-up)"
+      },
+      {
+        "id": "C",
+        "text": "Drivers measure network bandwidth; Stubs compress database backup archives"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Drivers replace missing callers in bottom-up testing; Stubs replace missing callees in top-down testing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q22",
+    "question": "What is the primary focus of 'Integration Testing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exposing defects in interfaces and interactions between integrated components/systems"
+      },
+      {
+        "id": "B",
+        "text": "Validating whether business ROI targets match market forecasts"
+      },
+      {
+        "id": "C",
+        "text": "Verifying syntax rules of single isolated private helper functions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Component integration tests module interfaces; system integration tests external APIs/microservices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q23",
+    "question": "How do 'Big-Bang Integration' and 'Incremental Integration (Top-Down / Bottom-Up)' compare?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Big-Bang requires writing extensive stubs; Incremental requires zero test cases"
+      },
+      {
+        "id": "B",
+        "text": "Big-Bang combines all modules at once (hard fault isolation); Incremental integrates gradually"
+      },
+      {
+        "id": "C",
+        "text": "Big-Bang tests only UI screens; Incremental tests only database schemas"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Incremental integration isolates interface defects far more easily than Big-Bang integration.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q24",
+    "question": "What is the scope of 'System Testing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Testing the complete, integrated system end-to-end against functional and non-functional specs"
+      },
+      {
+        "id": "B",
+        "text": "Reviewing variable naming conventions during an informal peer walkthrough"
+      },
+      {
+        "id": "C",
+        "text": "Testing a single C++ class constructor before committing to Git"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "System testing evaluates the behavior of the whole system in an environment mirroring production.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q25",
+    "question": "How do 'Alpha Testing' and 'Beta Testing' differ within User Acceptance Testing (UAT)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha is done by external customers; Beta is done solely by automated compilers"
+      },
+      {
+        "id": "B",
+        "text": "Alpha tests hardware cables; Beta tests database SQL indexes"
+      },
+      {
+        "id": "C",
+        "text": "Alpha is done at developer's site by internal staff; Beta is done at customer sites by real users"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Alpha occurs in a controlled developer environment, whereas Beta gathers real-world field feedback.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q26",
+    "question": "Which acceptance test types verify legal compliance and system administrator readiness before go-live?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unit Component Testing and White-Box Statement Coverage Testing"
+      },
+      {
+        "id": "B",
+        "text": "Contract/Regulatory Acceptance Testing and Operational Acceptance Testing (OAT)"
+      },
+      {
+        "id": "C",
+        "text": "Static Desk Checking and Informal Peer Code Walkthroughs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "OAT checks backup/restore, disaster recovery, user management, and maintenance tasks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q27",
+    "question": "How do 'Functional Testing' and 'Non-Functional Testing' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Functional tests system speed; Non-functional tests business calculation rules"
+      },
+      {
+        "id": "B",
+        "text": "Functional uses black-box methods; Non-functional uses compiler syntax checks"
+      },
+      {
+        "id": "C",
+        "text": "Functional tests WHAT the system does; Non-functional tests HOW WELL it performs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Functional testing checks features/logic, while non-functional tests performance, usability, security, and reliability.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q28",
+    "question": "Which of the following are classified as 'Non-Functional Test Types'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Performance, Load, and Stress Testing"
+      },
+      {
+        "id": "B",
+        "text": "Usability and Accessibility Testing"
+      },
+      {
+        "id": "C",
+        "text": "Reliability, Portability, and Maintainability Testing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All listed categories evaluate quality attributes (ISO 25010) rather than specific functional behaviors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q29",
+    "question": "How do 'Load Testing' and 'Stress Testing' differ within Performance Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Load tests behavior under expected peak traffic; Stress pushes beyond limits to find breaking points"
+      },
+      {
+        "id": "B",
+        "text": "Load disconnects network cables; Stress formats solid-state storage drives"
+      },
+      {
+        "id": "C",
+        "text": "Load tests single-user UI colors; Stress tests database table normalization rules"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Load testing validates SLA performance under normal/peak load; Stress testing checks extreme overload and recovery.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q30",
+    "question": "How do 'Confirmation Testing (Re-testing)' and 'Regression Testing' differ after a defect fix?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Confirmation verifies the specific defect is fixed; Regression checks unchanged areas for side effects"
+      },
+      {
+        "id": "B",
+        "text": "Confirmation tests new features only; Regression deletes old automated test scripts"
+      },
+      {
+        "id": "C",
+        "text": "Confirmation runs before coding begins; Regression replaces user acceptance testing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Confirmation proves the bug fix works; Regression ensures the change did not break existing features.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q31",
+    "question": "How do 'Smoke Testing' and 'Sanity Testing' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Smoke tests hardware temperature; Sanity tests developer typing accuracy"
+      },
+      {
+        "id": "B",
+        "text": "Smoke occurs after release; Sanity occurs before requirements gathering"
+      },
+      {
+        "id": "C",
+        "text": "Smoke is broad shallow testing of build stability; Sanity is narrow deep testing of specific fixes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Smoke testing verifies a new build is stable enough for further testing; Sanity verifies a specific area after minor changes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q32",
+    "question": "What is 'Shift-Left Testing' in Agile and DevOps lifecycles?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Delaying all QA execution until the final week before production release"
+      },
+      {
+        "id": "B",
+        "text": "Moving testing activities earlier into requirements, design, and continuous integration"
+      },
+      {
+        "id": "C",
+        "text": "Moving test servers physically to the left side of the data center"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Shift-left integrates static reviews, TDD, and automated CI checks early to catch defects cheaply.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q33",
+    "question": "Which triggers require 'Maintenance Testing' on an already deployed operational system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Initial brainstorming before writing the first line of source code"
+      },
+      {
+        "id": "B",
+        "text": "Replacing a defective office keyboard on a developer's workstation"
+      },
+      {
+        "id": "C",
+        "text": "Modifications/enhancements, platform/data migration, and system retirement"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Maintenance testing covers updates, migrations (e.g., OS/DB upgrades), and archiving during retirement.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q34",
+    "question": "What is 'Impact Analysis' in Maintenance Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluating how a change affects existing modules to determine regression test scope"
+      },
+      {
+        "id": "B",
+        "text": "Measuring financial ROI of purchasing new automated testing licenses"
+      },
+      {
+        "id": "C",
+        "text": "Calculating CPU cache miss rates during matrix multiplication"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Impact analysis identifies dependent components affected by a patch or migration.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q35",
+    "question": "In Agile / Test-Driven Development (TDD), what is the 'Red-Green-Refactor' cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deploy to production (Red) -> log user crashes (Green) -> delete test cases (Refactor)"
+      },
+      {
+        "id": "B",
+        "text": "Compile code (Red) -> run SQL queries (Green) -> format disk (Refactor)"
+      },
+      {
+        "id": "C",
+        "text": "Write failing test (Red) -> write minimal code to pass (Green) -> clean up code (Refactor)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "TDD writes unit tests before production code, driving modular design and regression safety.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q36",
+    "question": "How do 'Static Testing' and 'Dynamic Testing' differ fundamentally?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static runs on production servers; Dynamic runs only on printed paper"
+      },
+      {
+        "id": "B",
+        "text": "Static finds runtime memory leaks; Dynamic finds spelling typos in SRS"
+      },
+      {
+        "id": "C",
+        "text": "Static examines work products without executing code; Dynamic executes running software"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Static testing (reviews, static analysis) finds defects directly without running the program; dynamic testing observes failures during execution.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q37",
+    "question": "Which defects are typically easier and cheaper to find via 'Static Testing' than Dynamic Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Multi-threaded race conditions under heavy network load spikes"
+      },
+      {
+        "id": "B",
+        "text": "Requirements ambiguities, unreachable dead code, and coding standard violations"
+      },
+      {
+        "id": "C",
+        "text": "Real-time GPU frame rate drops during 3D texture rendering"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Static reviews and linters catch specification gaps and structural code flaws before code is even runnable.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q38",
+    "question": "What is 'Static Analysis' (using tools like SonarQube, ESLint, or compiler warnings)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Automated evaluation of source code or models without execution for syntax, complexity, and security flaws"
+      },
+      {
+        "id": "B",
+        "text": "Manual execution of user stories by beta testers on mobile devices"
+      },
+      {
+        "id": "C",
+        "text": "Load testing web APIs with simulated concurrent HTTP requests"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Static analysis tools compute metrics like Cyclomatic Complexity and flag uninitialized variables or SQLi sinks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q39",
+    "question": "What is the correct order of phases in a 'Formal Review Process'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fixing/Reporting -> Execution -> Planning -> Deployment -> Closure"
+      },
+      {
+        "id": "B",
+        "text": "Planning -> Initiate Review -> Individual Review -> Issue Communication/Analysis -> Fixing/Reporting"
+      },
+      {
+        "id": "C",
+        "text": "Individual Review -> Coding -> Compilation -> Unit Testing -> Sign-off"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Structured reviews follow planning, kickoff/initiation, individual preparation, review meeting, and rework/exit.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q40",
+    "question": "How are the four standard 'Review Types' ordered from least formal to most formal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Walkthrough -> Inspection -> Informal Review -> Technical Review"
+      },
+      {
+        "id": "B",
+        "text": "Inspection -> Technical Review -> Walkthrough -> Informal Review"
+      },
+      {
+        "id": "C",
+        "text": "Informal Review -> Walkthrough -> Technical Review -> Inspection"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Formality increases from Informal buddy checks to author-led Walkthroughs, peer Technical Reviews, and metric-driven Inspections.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q41",
+    "question": "Who typically leads a 'Walkthrough' versus a formal 'Inspection (Fagan Inspection)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Walkthrough is led by the DBA; Inspection is led by the Network Admin"
+      },
+      {
+        "id": "B",
+        "text": "Walkthrough is led by the Author; Inspection is led by a trained Moderator"
+      },
+      {
+        "id": "C",
+        "text": "Walkthrough is led by end Customers; Inspection is led by the Compiler"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In a walkthrough, the author guides participants through the artifact; in an inspection, an independent moderator enforces checklists and entry/exit criteria.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q42",
+    "question": "What defines a 'Technical Review'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A documented peer-led review by technical experts to achieve consensus on technical soundness"
+      },
+      {
+        "id": "B",
+        "text": "An automated stress test measuring database query throughput"
+      },
+      {
+        "id": "C",
+        "text": "An unstructured hallway chat between two developers without notes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Technical reviews involve peers and specialists evaluating design or code against standards without management attendance.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q43",
+    "question": "Which features distinguish a formal 'Inspection' from all other review types?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Live execution of automated Selenium browser scripts in production"
+      },
+      {
+        "id": "B",
+        "text": "Zero preparation time, no written defect log, and author acting as moderator"
+      },
+      {
+        "id": "C",
+        "text": "Trained Moderator, formal Entry/Exit criteria, Checklist-based reading, and defect metrics"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Fagan Inspections are the most rigorous static technique, collecting defect metrics to improve both the product and process.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q44",
+    "question": "In a Formal Review, what is the primary responsibility of the 'Moderator (Facilitator)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Writes the original source code and fixes all logged defects alone"
+      },
+      {
+        "id": "B",
+        "text": "Approves annual departmental QA budgets and hires new staff"
+      },
+      {
+        "id": "C",
+        "text": "Leads the review meeting, mediates discussions, enforces time/pace, and tracks exit criteria"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The moderator ensures the meeting remains constructive, focused on defects rather than criticizing the author.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q45",
+    "question": "In a Formal Review, what is the role of the 'Scribe (Recorder)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Executes performance load scripts against the staging database"
+      },
+      {
+        "id": "B",
+        "text": "Configures firewall access rules for external beta testers"
+      },
+      {
+        "id": "C",
+        "text": "Documents all defects, issues, and decisions identified during the review meeting"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The scribe records clear, actionable defect logs during the issue communication meeting.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q46",
+    "question": "In a Formal Review, what is the role of the 'Author'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chairs the inspection meeting and evaluates reviewer performance"
+      },
+      {
+        "id": "B",
+        "text": "Creates the work product under review, answers questions, and fixes confirmed defects"
+      },
+      {
+        "id": "C",
+        "text": "Signs off final production release without fixing logged bugs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The author provides context during preparation/meetings and resolves defects during rework.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q47",
+    "question": "In a Formal Review, what is the responsibility of 'Reviewers (Inspectors)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Examine the work product individually using checklists/perspectives to identify potential defects"
+      },
+      {
+        "id": "B",
+        "text": "Compile the source code into binary executables for deployment"
+      },
+      {
+        "id": "C",
+        "text": "Manage sprint velocity charts and customer billing invoices"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Reviewers prepare before the meeting using role-based, scenario-based, or checklist-based techniques.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q48",
+    "question": "In a Formal Review, what is the role of the 'Review Leader'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Writes all unit test assertions for the database persistence layer"
+      },
+      {
+        "id": "B",
+        "text": "Takes overall responsibility for the review, deciding who will be involved and scheduling it"
+      },
+      {
+        "id": "C",
+        "text": "Monitors live server CPU temperature during stress testing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The review leader organizes the review logistics, people, time, and place.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q49",
+    "question": "Why is 'Checklist-Based Reading' effective during Individual Review preparation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Automatically compiles code without needing a syntax parser"
+      },
+      {
+        "id": "B",
+        "text": "Helps reviewers systematically check common defect categories and avoid missing key items"
+      },
+      {
+        "id": "C",
+        "text": "Eliminates the need for any dynamic system or acceptance testing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Checklists focus reviewer attention on historically frequent defect areas and standards compliance.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q50",
+    "question": "Which review technique assigns different viewpoints (such as End User, Tester, Security Architect, or Maintainer) to different reviewers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perspective-Based Reading (Role-Based Reviewing)"
+      },
+      {
+        "id": "B",
+        "text": "Random Equivalence Partitioning"
+      },
+      {
+        "id": "C",
+        "text": "Ad-hoc Unstructured Reading"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Perspective-based reading avoids duplicate findings by having each reviewer inspect the artifact from a distinct stakeholder angle.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q51",
+    "question": "What is 'Quality Assurance (QA)' versus 'Quality Control (QC / Testing)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "QA is process-oriented defect prevention; QC is product-oriented defect detection"
+      },
+      {
+        "id": "B",
+        "text": "QA is product-oriented bug hunting; QC is process-oriented staff training"
+      },
+      {
+        "id": "C",
+        "text": "QA applies only to hardware; QC applies only to network cables"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "QA improves development processes to prevent defects; QC/Testing evaluates artifacts to detect defects.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q52",
+    "question": "What is 'Configuration Management' support for Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uniquely identifying, versioning, and controlling test items, testware, and environments"
+      },
+      {
+        "id": "B",
+        "text": "Tuning router BGP routing tables for lower packet latency"
+      },
+      {
+        "id": "C",
+        "text": "Encrypting database backups with asymmetric RSA certificates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Configuration management ensures testers know the exact build version and environment under test.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q53",
+    "question": "What is a 'Test Basis'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The documents or work products (such as SRS, design specs, code) from which test cases are derived"
+      },
+      {
+        "id": "B",
+        "text": "The final summary report signed after production deployment"
+      },
+      {
+        "id": "C",
+        "text": "The physical server rack housing QA testing virtual machines"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Every test condition and test case traces back to its authoritative test basis.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q54",
+    "question": "What is 'Pair Programming' (an Agile Extreme Programming practice) in relation to Static Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continuous informal code review where two developers collaborate at one workstation"
+      },
+      {
+        "id": "B",
+        "text": "Formal Fagan inspection involving six managers and a scribe"
+      },
+      {
+        "id": "C",
+        "text": "Automated static bytecode analysis run nightly on a build server"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In pair programming, the 'navigator' continuously reviews the 'driver's' code in real time.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C01_Q55",
+    "question": "Which factor is critical for making any Static Review process successful in an organization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Management support, clear objectives, trained participants, and a blame-free culture"
+      },
+      {
+        "id": "B",
+        "text": "Reviewing thousands of pages in a single eight-hour marathon session"
+      },
+      {
+        "id": "C",
+        "text": "Evaluating developer salary appraisals based on review defect counts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Using review defect counts against authors destroys trust; short, focused reviews with management backing succeed.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

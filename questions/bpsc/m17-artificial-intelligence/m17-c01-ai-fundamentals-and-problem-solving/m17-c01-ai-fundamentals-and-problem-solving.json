@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "M17_C01_Q01",
+    "question": "Who is widely regarded as the 'Father of Artificial Intelligence' for coining the term at the 1956 Dartmouth Conference?",
+    "options": [
+      {
+        "id": "A",
+        "text": "John McCarthy"
+      },
+      {
+        "id": "B",
+        "text": "Marvin Minsky"
+      },
+      {
+        "id": "C",
+        "text": "Alan Turing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "John McCarthy coined the term 'Artificial Intelligence' in 1956 at the Dartmouth Workshop and also invented LISP.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q02",
+    "question": "Which of the following are major subfields and applications of Artificial Intelligence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Machine Learning and Deep Learning"
+      },
+      {
+        "id": "B",
+        "text": "Natural Language Processing (NLP) and Computer Vision"
+      },
+      {
+        "id": "C",
+        "text": "Robotics and Expert Systems"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Machine Learning, NLP, Computer Vision, Robotics, and Expert Systems are all core subfields/applications of AI.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q03",
+    "question": "What is the primary purpose of the 'Turing Test' (Imitation Game) proposed by Alan Turing in 1950?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluating whether a machine exhibits human-like conversational intelligence"
+      },
+      {
+        "id": "B",
+        "text": "Verifying whether a database transaction satisfies ACID isolation rules"
+      },
+      {
+        "id": "C",
+        "text": "Measuring the peak floating-point arithmetic clock speed of a processor"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In the Turing Test, if a human interrogator cannot reliably distinguish the machine's text responses from a human's, the machine passes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q04",
+    "question": "Which capabilities must a computer possess to pass a 'Total Turing Test' (including physical interaction)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary Arithmetic, Cache Mapping, Page Replacement, and Disk Scheduling"
+      },
+      {
+        "id": "B",
+        "text": "NLP, Knowledge Representation, Reasoning, Learning, Vision, and Robotics"
+      },
+      {
+        "id": "C",
+        "text": "SQL Normalization, Relational Algebra, Schema Indexing, and Log Recovery"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Standard Turing Test requires NLP, Knowledge Representation, Reasoning, and Learning; Total Turing Test adds Computer Vision and Robotics.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q05",
+    "question": "How are the four historical approaches to defining Artificial Intelligence categorized by Russell & Norvig?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Batch Processing, Time Sharing, Real-Time Control, Distributed Systems"
+      },
+      {
+        "id": "B",
+        "text": "Lexical Analysis, Syntax Analysis, Semantic Analysis, Code Generation"
+      },
+      {
+        "id": "C",
+        "text": "Thinking Humanly, Thinking Rationally, Acting Humanly, Acting Rationally"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Modern AI primarily adopts the 'Acting Rationally' (Rational Agent) approach because rationality is mathematically well-defined.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q06",
+    "question": "How does an 'Intelligent Agent' interact with its environment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compiles source code through Lexers and executes through Linkers"
+      },
+      {
+        "id": "B",
+        "text": "Routes packets through Switches and filters through Firewalls"
+      },
+      {
+        "id": "C",
+        "text": "Perceives environment through Sensors and acts through Actuators"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "An agent maps its percept sequence (`Percepts -> Agent Function -> Actions`) via sensors and actuators.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q07",
+    "question": "In AI Agent design, what does the acronym 'PEAS' stand for when specifying a task environment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Planning, Execution, Abstraction, and Synchronization"
+      },
+      {
+        "id": "B",
+        "text": "Performance measure, Environment, Actuators, and Sensors"
+      },
+      {
+        "id": "C",
+        "text": "Perception, Encoding, Addressing, and Scheduling"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "PEAS defines the complete task environment specification before designing an intelligent agent.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q08",
+    "question": "How does 'Rationality' differ from 'Omniscience' in Rational Agent theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rationality maximizes expected outcome from percepts; Omniscience knows actual outcomes"
+      },
+      {
+        "id": "B",
+        "text": "Rationality applies only to physical robots; Omniscience applies only to board games"
+      },
+      {
+        "id": "C",
+        "text": "Rationality requires infinite memory capacity; Omniscience uses zero sensor inputs"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A rational agent makes the best expected decision given its percept history and knowledge, without needing clairvoyance.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q09",
+    "question": "Which of the following is the correct order of 'Agent Architectures' from simplest to most sophisticated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Utility-Based -> Goal-Based -> Model-Based Reflex -> Simple Reflex"
+      },
+      {
+        "id": "B",
+        "text": "Goal-Based -> Simple Reflex -> Utility-Based -> Model-Based Reflex"
+      },
+      {
+        "id": "C",
+        "text": "Simple Reflex -> Model-Based Reflex -> Goal-Based -> Utility-Based"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Simple reflex acts on current percepts (`if-then`), model-based tracks internal state, goal-based plans toward goals, and utility-based optimizes preferences.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q10",
+    "question": "How is the task environment of a classic 'Chess Game' (with a clock) classified in AI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partially Observable, Stochastic, Episodic, Dynamic, Continuous, Single-Agent"
+      },
+      {
+        "id": "B",
+        "text": "Fully Observable, Deterministic, Sequential, Static, Discrete, Multi-Agent"
+      },
+      {
+        "id": "C",
+        "text": "Partially Observable, Deterministic, Episodic, Dynamic, Discrete, Single-Agent"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Both players see the entire board (fully observable), moves have exact outcomes (deterministic), and turns alternate cleanly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q11",
+    "question": "What are the four core components of an AI 'Production System'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Program Counter, Instruction Register, Accumulator, and Control Unit"
+      },
+      {
+        "id": "B",
+        "text": "Production Rules, Working Memory, Control Strategy, and Rule Applier"
+      },
+      {
+        "id": "C",
+        "text": "Primary Key, Foreign Key, Candidate Key, and Integrity Constraint"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Production systems model problem solving using `IF condition THEN action` rules applied to a global state database.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q12",
+    "question": "Which data structures manage the frontier (open list) in 'Breadth-First Search (BFS)' and 'Depth-First Search (DFS)' respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LIFO Stack for BFS; FIFO Queue for DFS"
+      },
+      {
+        "id": "B",
+        "text": "FIFO Queue for BFS; LIFO Stack for DFS"
+      },
+      {
+        "id": "C",
+        "text": "Priority Queue for BFS; Hash Table for DFS"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "BFS explores shallowest nodes level-by-level via a Queue, whereas DFS plunges deepest first via a Stack.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q13",
+    "question": "In uninformed tree search with branching factor `b` and shallowest goal depth `d`, what are the time and space complexities of 'Breadth-First Search (BFS)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Time: `O(b^d)` and Space: `O(b * d)`"
+      },
+      {
+        "id": "B",
+        "text": "Time: `O(b^d)` and Space: `O(b^d)`"
+      },
+      {
+        "id": "C",
+        "text": "Time: `O(d log b)` and Space: `O(1)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "BFS is complete and optimal for uniform step costs, but its exponential `O(b^d)` memory usage is its biggest bottleneck.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q14",
+    "question": "What is the primary advantage of 'Depth-First Search (DFS)' over 'Breadth-First Search (BFS)' regarding complexity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Guaranteed optimality even when edge costs vary arbitrarily"
+      },
+      {
+        "id": "B",
+        "text": "Linear space complexity `O(b * m)` instead of exponential memory"
+      },
+      {
+        "id": "C",
+        "text": "Guaranteed completeness inside infinite-depth state spaces"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "DFS stores only the single path from root to current node plus unexpanded siblings (`O(bm)` space), though it is neither complete in infinite trees nor optimal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q15",
+    "question": "How does 'Iterative Deepening Depth-First Search (IDDFS)' combine the strengths of BFS and DFS?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uses heuristic distance estimates to prune every non-goal subtree"
+      },
+      {
+        "id": "B",
+        "text": "Achieves `O(1)` time complexity by skipping intermediate tree levels"
+      },
+      {
+        "id": "C",
+        "text": "Achieves BFS completeness/optimality with DFS linear `O(bd)` memory"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "IDDFS repeatedly runs depth-limited DFS with increasing limits `0, 1, 2, ...`, making it the preferred uninformed search when search depth is unknown.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q16",
+    "question": "Which uninformed search algorithm expands the node with the lowest cumulative path cost `g(n)` and is optimal for positive step costs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Depth-First Search (DFS)"
+      },
+      {
+        "id": "B",
+        "text": "Uniform-Cost Search (UCS)"
+      },
+      {
+        "id": "C",
+        "text": "Simple Hill Climbing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Uniform-Cost Search (Dijkstra's variant) uses a min-priority queue ordered by path cost `g(n)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q17",
+    "question": "How does 'Hill Climbing' operate as a local search algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stores all explored states in a FIFO queue to guarantee optimality"
+      },
+      {
+        "id": "B",
+        "text": "Moves continually to a better neighbor until no neighbor improves"
+      },
+      {
+        "id": "C",
+        "text": "Backtracks exhaustively through every visited dead-end tree branch"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Hill climbing is greedy local search using `O(1)` memory—it keeps only the current state and looks only at immediate neighbors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q18",
+    "question": "What are the three classic problems where 'Hill Climbing' gets stuck without finding the global optimum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Local Maxima, Plateaus, and Ridges"
+      },
+      {
+        "id": "B",
+        "text": "Stack Overflow, Thrashing, and Fragmentation"
+      },
+      {
+        "id": "C",
+        "text": "Deadlock, Starvation, and Priority Inversion"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because hill climbing never moves downhill and lacks lookahead, it halts at local peaks, flat plateaus, or narrow ridges.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q19",
+    "question": "How do 'Simple Hill Climbing' and 'Steepest-Ascent Hill Climbing' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simple uses a priority queue; Steepest uses a LIFO recursion stack"
+      },
+      {
+        "id": "B",
+        "text": "Simple searches backward from goal; Steepest searches randomly without heuristics"
+      },
+      {
+        "id": "C",
+        "text": "Simple picks FIRST better neighbor; Steepest evaluates ALL and picks best"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Steepest-ascent examines every successor state to choose the steepest uphill move, whereas simple hill climbing takes the first improvement found.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q20",
+    "question": "How does 'Simulated Annealing' overcome the Local Maxima trap of standard Hill Climbing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Expands all nodes breadth-first up to depth 100 before scoring"
+      },
+      {
+        "id": "B",
+        "text": "Accepts downhill moves with probability decreasing as temperature `T` cools"
+      },
+      {
+        "id": "C",
+        "text": "Rejects all neighbors unless their heuristic score doubles immediately"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Inspired by metallurgy, high initial 'temperature' allows escaping local maxima, gradually cooling into greedy convergence.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q21",
+    "question": "How does 'Bidirectional Search' find a path between Start and Goal states?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Runs DFS twice from the Start node in opposite alphabetical order"
+      },
+      {
+        "id": "B",
+        "text": "Searches forward from Start and backward from Goal simultaneously (`O(b^(d/2))`)"
+      },
+      {
+        "id": "C",
+        "text": "Alternates between Hill Climbing and Simulated Annealing every second"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Meeting halfway reduces `O(b^d)` search effort to `O(b^(d/2))` when goal states are explicit and operators are reversible.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q22",
+    "question": "What is a 'Heuristic Function `h(n)`' in Informed Search?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Estimated cost of the cheapest path from node `n` to a goal state"
+      },
+      {
+        "id": "B",
+        "text": "Exact actual cost incurred along the path from start to node `n`"
+      },
+      {
+        "id": "C",
+        "text": "Total number of child nodes connected directly below node `n`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Heuristics inject domain-specific problem knowledge (such as straight-line Euclidean or Manhattan distance) to guide search toward the goal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q23",
+    "question": "How do 'Greedy Best-First Search' and 'A* Search' differ in their evaluation functions `f(n)`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Greedy Best-First uses `f(n) = g(n)`; A* uses `f(n) = g(n) - h(n)`"
+      },
+      {
+        "id": "B",
+        "text": "Greedy Best-First uses `f(n) = h(n)`; A* uses `f(n) = g(n) + h(n)`"
+      },
+      {
+        "id": "C",
+        "text": "Greedy Best-First uses `f(n) = g(n) * h(n)`; A* uses `f(n) = h(n)`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Greedy Best-First ignores past cost `g(n)` (fast but non-optimal), while A* balances actual cost `g(n)` + estimated remaining cost `h(n)`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q24",
+    "question": "When is a heuristic function `h(n)` called 'Admissible' in A* Search?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When `h(n)` NEVER overestimates true minimum cost `h*(n)` (`0 <= h(n) <= h*(n)`)"
+      },
+      {
+        "id": "B",
+        "text": "When `h(n)` equals zero for intermediate states and infinity at the goal"
+      },
+      {
+        "id": "C",
+        "text": "When `h(n)` always exceeds true remaining cost to the goal (`h(n) > h*(n)`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An admissible (optimistic) heuristic guarantees that A* Tree Search finds an optimal lowest-cost path.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q25",
+    "question": "What condition defines a 'Consistent (Monotonic)' heuristic `h(n)` (guaranteeing optimality in A* Graph Search)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Square inequality: `h(n) >= c(n, a, n') * h(n')` for every step `n -> n'`"
+      },
+      {
+        "id": "B",
+        "text": "Equality condition: `h(n) == g(n)` at every visited frontier node"
+      },
+      {
+        "id": "C",
+        "text": "Triangle inequality: `h(n) <= c(n, a, n') + h(n')` for every step `n -> n'`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Every consistent heuristic is automatically admissible, ensuring `f(n)` is non-decreasing along any path.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q26",
+    "question": "In the classic '8-Puzzle' problem, which two standard heuristics are both admissible and consistent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Misplaced tiles (`h1`) and Manhattan distance (`h2`, where `h2 >= h1`)"
+      },
+      {
+        "id": "B",
+        "text": "Factorial of board size (`8!`) and Random coin-flip distance (`0` or `100`)"
+      },
+      {
+        "id": "C",
+        "text": "Euclidean distance squared and Total moves already taken (`g(n)`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Manhattan distance (`h2 >= h1`) dominates misplaced tiles, meaning A* expands fewer nodes while remaining optimal.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q27",
+    "question": "How is a 'Constraint Satisfaction Problem (CSP)' formally defined in AI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Triple `(X, D, C)` of Variables `X`, Domains `D`, and Constraints `C`"
+      },
+      {
+        "id": "B",
+        "text": "Pair `(V, E)` of weighted graph vertices and directed edges"
+      },
+      {
+        "id": "C",
+        "text": "Tuple `(Q, Sigma, delta, q0, F)` of finite states and transitions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "CSPs (such as Map Coloring, Sudoku, N-Queens, and Timetabling) solve states using factored variable-domain representations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q28",
+    "question": "Which standard heuristics improve 'Backtracking Search' in Constraint Satisfaction Problems (CSPs)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FIFO Page Replacement, Belady's Anomaly, and Disk SCAN"
+      },
+      {
+        "id": "B",
+        "text": "SJF (Shortest Job First), Round Robin, and Banker's Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "MRV (Minimum Remaining Values), Degree Heuristic, and LCV"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "MRV ('fail-first') picks the variable with fewest legal values left, while LCV picks the value leaving maximum flexibility for neighbors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q29",
+    "question": "What do 'Forward Checking' and 'Arc Consistency (AC-3)' accomplish in CSPs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prune inconsistent domain values early via constraint propagation"
+      },
+      {
+        "id": "B",
+        "text": "Sort integer arrays into ascending order in `O(n log n)` time"
+      },
+      {
+        "id": "C",
+        "text": "Encrypt network packets between web clients and backend servers"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Forward checking removes conflicting values from unassigned neighbors, while AC-3 enforces binary arc consistency across all variable pairs.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q30",
+    "question": "How does 'Means-End Analysis (MEA)' (introduced by Newell & Simon in GPS) solve problems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluates random leaf nodes in a two-player zero-sum game tree"
+      },
+      {
+        "id": "B",
+        "text": "Measures current-to-goal difference and picks operators reducing that difference"
+      },
+      {
+        "id": "C",
+        "text": "Expands every state blindly in breadth-first order until memory overflows"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Means-End Analysis recursively reduces sub-differences using operator preconditions, forming the foundation of classical AI planning.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q31",
+    "question": "What is 'AO* Search' used for in Heuristic Problem Solving?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Finding optimal solution subgraphs in 'AND-OR Graphs'"
+      },
+      {
+        "id": "B",
+        "text": "Compressing lossless grayscale bitmap image files"
+      },
+      {
+        "id": "C",
+        "text": "Sorting linked lists in `O(n log n)` worst-case time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "While A* searches OR-graphs (choosing one branch), AO* handles AND-OR graphs where all AND-branches must be solved.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q32",
+    "question": "What is 'Beam Search' in Heuristic Search?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Game-playing algorithm designed exclusively for hidden-card poker"
+      },
+      {
+        "id": "B",
+        "text": "Uninformed search expanding all nodes at every level without heuristics"
+      },
+      {
+        "id": "C",
+        "text": "Memory-bounded Best-First Search keeping only the `k` best nodes per level"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Beam search trades completeness/optimality for fixed `O(k)` memory efficiency (widely used in NLP decoding).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q33",
+    "question": "In Adversarial Game Playing (Chess, Tic-Tac-Toe), how do 'MAX' and 'MIN' players choose moves in the 'Minimax Algorithm'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MAX minimizes utility score; MIN maximizes MAX's utility score"
+      },
+      {
+        "id": "B",
+        "text": "MAX maximizes utility score; MIN minimizes MAX's utility score"
+      },
+      {
+        "id": "C",
+        "text": "Both MAX and MIN select moves using uniform random coin flips"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Minimax assumes optimal adversarial play in deterministic, two-player, turn-taking, zero-sum games.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q34",
+    "question": "Which tree traversal strategy does the 'Minimax Algorithm' use to compute backed-up values from terminal leaves to the root?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Breadth-First Search (BFS) level-order evaluation with `O(b^m)` space"
+      },
+      {
+        "id": "B",
+        "text": "Depth-First Search (DFS) post-order evaluation with `O(b * m)` space"
+      },
+      {
+        "id": "C",
+        "text": "Random walk sampling without visiting terminal game leaf states"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Minimax performs a depth-first traversal down to terminal states (or cutoff depth) and backs up utility values recursively.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q35",
+    "question": "How does 'Alpha-Beta Pruning' improve the standard Minimax Algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prunes irrelevant branches while returning the EXACT same optimal move"
+      },
+      {
+        "id": "B",
+        "text": "Converts two-player zero-sum games into single-agent linear programs"
+      },
+      {
+        "id": "C",
+        "text": "Approximates Minimax with suboptimal moves in `O(1)` constant time"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Alpha-beta pruning eliminates provably irrelevant subtrees without changing the root minimax value.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q36",
+    "question": "In 'Alpha-Beta Pruning', what do the parameters `alpha` and `beta` represent along a search path?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`alpha` = tree branching factor; `beta` = maximum search depth limit"
+      },
+      {
+        "id": "B",
+        "text": "`alpha` = best lowest value for MIN; `beta` = best highest value for MAX"
+      },
+      {
+        "id": "C",
+        "text": "`alpha` = best highest value for MAX; `beta` = best lowest value for MIN"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Initially `alpha = -infinity` and `beta = +infinity`; pruning occurs whenever `alpha >= beta`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q37",
+    "question": "What is the exact pruning condition in 'Alpha-Beta Pruning'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`alpha == 0`"
+      },
+      {
+        "id": "B",
+        "text": "`alpha >= beta`"
+      },
+      {
+        "id": "C",
+        "text": "`alpha < beta`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "When `alpha >= beta`, the opponent already has a strictly better option earlier in the tree and will never allow play to reach this node.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q38",
+    "question": "With optimal move ordering (best moves examined first), how does 'Alpha-Beta Pruning' reduce the effective branching factor `b`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduces `b` to `1` (achieving linear `O(m)` search time)"
+      },
+      {
+        "id": "B",
+        "text": "Increases `b` to `b^2` (halving searchable tree depth)"
+      },
+      {
+        "id": "C",
+        "text": "Reduces `b` to `sqrt(b)` (doubling searchable depth in same time)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Best-case move ordering cuts time complexity from `O(b^m)` down to `O(b^(m/2))`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q39",
+    "question": "Why do practical game-playing engines (like Chess AI) use a 'Cutoff Test + Heuristic Evaluation Function `EVAL(s)`' instead of searching to terminal leaves?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha-beta pruning only works when tree depth is strictly less than two"
+      },
+      {
+        "id": "B",
+        "text": "Minimax cannot evaluate terminal win, loss, or draw game leaf states"
+      },
+      {
+        "id": "C",
+        "text": "Full game trees are far too deep to reach terminal leaves within move clocks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Depth-limited Minimax applies a static heuristic evaluation function at the cutoff horizon.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M17_C01_Q40",
+    "question": "What is the 'Horizon Effect' in depth-limited Game Tree Search?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reaching a draw after repeating the exact same board state three times"
+      },
+      {
+        "id": "B",
+        "text": "Pushing an unavoidable loss just past the search depth so it looks avoided"
+      },
+      {
+        "id": "C",
+        "text": "Displaying horizontal scan lines on a monitor during 3D rendering"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Quiescence search extends search past the fixed depth on volatile moves (like captures) to mitigate the horizon effect.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "M16_C02_Q01",
+    "question": "What is the primary goal of 'Test Design Techniques' in Software Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deriving a small, effective subset of high-yield test cases systematically"
+      },
+      {
+        "id": "B",
+        "text": "Converting functional requirement documents into compiled binary programs"
+      },
+      {
+        "id": "C",
+        "text": "Executing every possible input combination across production environments"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since exhaustive testing is impossible, test design techniques systematically select test cases maximizing defect detection.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q02",
+    "question": "In the 'Test Development Process', what is the sequence from specifications to executable tests?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Test Conditions -> Test Summary -> Test Basis -> Test Procedures"
+      },
+      {
+        "id": "B",
+        "text": "Test Basis -> Test Conditions -> Test Cases -> Test Procedures"
+      },
+      {
+        "id": "C",
+        "text": "Test Procedures -> Test Execution -> Test Basis -> Test Conditions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Test conditions ('what to test') are derived from the test basis, refined into test cases ('input + expected output'), and sequenced into test procedures.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q03",
+    "question": "What distinguishes 'Black-Box (Specification-Based) Testing' from White-Box Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluates source code syntax statically without executing the software"
+      },
+      {
+        "id": "B",
+        "text": "Derives test cases from internal control-flow branches and loop paths"
+      },
+      {
+        "id": "C",
+        "text": "Derives test cases from external specifications without viewing source code"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Black-box testing treats the software as an opaque box, testing inputs and expected outputs against requirements.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q04",
+    "question": "What is the core assumption behind 'Equivalence Partitioning (EP)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All values within the same equivalence partition are processed identically"
+      },
+      {
+        "id": "B",
+        "text": "Only boundary edge values require expected-result validation checks"
+      },
+      {
+        "id": "C",
+        "text": "Each input value inside a partition follows a distinct execution branch"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Because all members of an equivalence class behave equivalently, testing one representative value per valid and invalid partition suffices.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q05",
+    "question": "An input field accepts integer exam marks strictly from `0` to `100` inclusive. How many standard 'Equivalence Partitions' (valid + invalid) exist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 partitions: `< 0` (invalid), `0 to 100` (valid), and `> 100` (invalid)"
+      },
+      {
+        "id": "B",
+        "text": "2 partitions: `0 to 50` (valid) and `51 to 100` (invalid)"
+      },
+      {
+        "id": "C",
+        "text": "4 partitions: `< 0`, `0 to 49`, `50 to 100`, and `> 100`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A bounded numeric range splits into one valid partition (`0..100`) and two invalid partitions (`< 0` and `> 100`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q06",
+    "question": "Why is 'Boundary Value Analysis (BVA)' paired with Equivalence Partitioning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equivalence partitioning applies exclusively to non-numeric string inputs"
+      },
+      {
+        "id": "B",
+        "text": "Boundary values eliminate the need to test any interior valid partitions"
+      },
+      {
+        "id": "C",
+        "text": "Defects frequently cluster at partition edges due to off-by-one operators"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Programmers commonly make relational operator mistakes (`<` instead of `<=`) right at minimum and maximum partition boundaries.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q07",
+    "question": "Using '2-Value Boundary Value Analysis' for an integer input valid in `[1, 50]`, which set of boundary test values is selected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`0, 1, 50, 51`"
+      },
+      {
+        "id": "B",
+        "text": "`1, 25, 50, 51`"
+      },
+      {
+        "id": "C",
+        "text": "`-1, 0, 50, 52`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "2-value BVA tests each boundary edge (`1` and `50`) plus its immediate invalid neighbor (`0` and `51`), yielding 4 values.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q08",
+    "question": "Using '3-Value Boundary Value Analysis' for an integer input valid in `[10, 20]`, which test values are selected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`9, 10, 11, 19, 20, 21`"
+      },
+      {
+        "id": "B",
+        "text": "`8, 10, 12, 18, 20, 22`"
+      },
+      {
+        "id": "C",
+        "text": "`9, 10, 15, 20, 21`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "3-value BVA tests `min-1, min, min+1` and `max-1, max, max+1` (6 values), catching both `<=` and `<` boundary errors.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q09",
+    "question": "For a system with `n` independent input variables tested using standard BVA (`4n + 1` nominal approach), how many test cases are generated for `n = 3` variables?",
+    "options": [
+      {
+        "id": "A",
+        "text": "13 test cases (`4 * 3 + 1`)"
+      },
+      {
+        "id": "B",
+        "text": "27 test cases (`3^3`)"
+      },
+      {
+        "id": "C",
+        "text": "9 test cases (`3 * 3`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Standard single-fault BVA holds `n - 1` variables at nominal while varying 1 variable across 4 boundary points, plus 1 all-nominal case (`4n + 1`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q10",
+    "question": "When is 'Decision Table Testing' the most appropriate black-box test design technique?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When measuring branch coverage across nested conditional loop structures"
+      },
+      {
+        "id": "B",
+        "text": "When verifying sequential state transitions across multi-step workflows"
+      },
+      {
+        "id": "C",
+        "text": "When complex business rules combine multiple conditions into actions"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Decision tables systematically map combinations of input conditions (causes) to resulting system actions (effects).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q11",
+    "question": "In a 'Full (Limited-Entry) Decision Table' with `N` independent Boolean (True/False) conditions, how many rule columns exist before collapsing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`N^2` rules"
+      },
+      {
+        "id": "B",
+        "text": "`2^N` rules"
+      },
+      {
+        "id": "C",
+        "text": "`2 * N` rules"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each binary condition doubles the combinations (`2^N`), which can then be simplified using 'Don't Care (`-`)' entries.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q12",
+    "question": "What are the four quadrants of a standard 'Decision Table'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Initial States, Guard Conditions, Trigger Events, and Final States"
+      },
+      {
+        "id": "B",
+        "text": "Entry Criteria, Exit Criteria, Test Conditions, and Test Procedures"
+      },
+      {
+        "id": "C",
+        "text": "Condition Stubs, Condition Entries, Action Stubs, and Action Entries"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Top-left lists conditions, top-right lists T/F rule entries, bottom-left lists actions, and bottom-right marks triggered actions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q13",
+    "question": "When is 'State Transition Testing' most effective?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When testing stateless mathematical functions with independent input ranges"
+      },
+      {
+        "id": "B",
+        "text": "When evaluating static code metrics without executing the application"
+      },
+      {
+        "id": "C",
+        "text": "When system behavior depends on both current input and prior state history"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "State transition testing models states, events/triggers, guard conditions, transitions, and actions (e.g., ATM PIN retries, order lifecycle).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q14",
+    "question": "What is a 'State Table' used for in State Transition Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Listing states versus events to expose invalid transitions explicitly"
+      },
+      {
+        "id": "B",
+        "text": "Listing input conditions versus actions to collapse redundant boolean rules"
+      },
+      {
+        "id": "C",
+        "text": "Listing requirements versus test cases to track verification coverage"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unlike state diagrams which show valid paths, a State Table reveals every `(State, Event)` cell, highlighting invalid transitions for negative testing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q15",
+    "question": "What is '0-Switch Coverage' versus '1-Switch Coverage' in State Transition Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0-Switch covers single valid transitions; 1-Switch covers valid transition pairs"
+      },
+      {
+        "id": "B",
+        "text": "0-Switch covers invalid events only; 1-Switch covers valid guard conditions"
+      },
+      {
+        "id": "C",
+        "text": "0-Switch covers initial states only; 1-Switch covers final states only"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "0-switch (all-transitions) exercises each individual transition at least once, while 1-switch tests consecutive two-transition sequences.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q16",
+    "question": "How does 'Use Case Testing' derive test scenarios?",
+    "options": [
+      {
+        "id": "A",
+        "text": "From actor-system workflows covering Main, Alternative, and Exception flows"
+      },
+      {
+        "id": "B",
+        "text": "From boundary edge partitions covering minimum and maximum input values"
+      },
+      {
+        "id": "C",
+        "text": "From internal control-flow graphs covering statements and decision branches"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Use case testing is ideal for System and Acceptance testing, verifying real user workflows including error/exception paths.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q17",
+    "question": "What is 'Pairwise (All-Pairs) Testing' in combinatorial black-box test design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Testing only parameters grouped into two valid equivalence partitions"
+      },
+      {
+        "id": "B",
+        "text": "Executing two identical test suites in parallel across staging servers"
+      },
+      {
+        "id": "C",
+        "text": "Covering every pair of values across any two parameters in minimal tests"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Since most configuration bugs involve interactions between at most two parameters, orthogonal/pairwise testing drastically reduces test counts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q18",
+    "question": "Which black-box test design technique is best suited for testing an ATM card workflow (`Idle -> Card Inserted -> PIN Entry -> Locked after 3 failures`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boundary Value Analysis"
+      },
+      {
+        "id": "B",
+        "text": "State Transition Testing"
+      },
+      {
+        "id": "C",
+        "text": "Equivalence Partitioning"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "State transition testing directly models states, transitions, and invalid transition limits (such as 3 wrong PINs).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q19",
+    "question": "In 'Equivalence Partitioning', how do 'Valid Equivalence Partitions' and 'Invalid Equivalence Partitions' differ during test case combination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Invalid partitions always combine together; Valid partitions test separately"
+      },
+      {
+        "id": "B",
+        "text": "Both valid and invalid partitions are combined into a single test case"
+      },
+      {
+        "id": "C",
+        "text": "Valid partitions can combine in one test; Invalid partitions test separately"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Testing two invalid inputs together may cause the first validation check to reject early, masking bugs in the second check.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q20",
+    "question": "What is 'Cause-Effect Graphing' in Black-Box Test Design?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boolean modeling of input causes and output effects to derive Decision Tables"
+      },
+      {
+        "id": "B",
+        "text": "Control-flow modeling of code nodes and edges to calculate path complexity"
+      },
+      {
+        "id": "C",
+        "text": "State-machine modeling of user events and transitions to find dead states"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cause-effect graphs capture boolean relationships (`AND`, `OR`, `NOT`) and constraints among inputs to construct compact decision tables.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q21",
+    "question": "What is 'Negative Testing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Providing invalid or unexpected inputs to verify graceful error handling"
+      },
+      {
+        "id": "B",
+        "text": "Executing only valid happy-path scenarios under normal load conditions"
+      },
+      {
+        "id": "C",
+        "text": "Measuring structural statement coverage across error-handling catch blocks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Negative testing ensures robustness against malformed inputs, boundary violations, and unauthorized actions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q22",
+    "question": "Which black-box technique is derived directly from UML 'Use Case Diagrams' and textual preconditions/postconditions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "State Transition Testing"
+      },
+      {
+        "id": "B",
+        "text": "Decision Table Testing"
+      },
+      {
+        "id": "C",
+        "text": "Use Case Testing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Use case testing exercises end-to-end transactions between external actors and the system.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q23",
+    "question": "What is 'White-Box (Structure-Based / Glass-Box) Testing'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deriving test cases solely from tester intuition and past defect checklists"
+      },
+      {
+        "id": "B",
+        "text": "Deriving test cases from internal code structure, control flow, and data flow"
+      },
+      {
+        "id": "C",
+        "text": "Deriving test cases from external functional specs without reading code"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "White-box testing measures structural code coverage (statements, branches, conditions, paths).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q24",
+    "question": "How is 'Statement Coverage' calculated in White-Box Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`(Passed test cases / Total executed test cases) * 100%`"
+      },
+      {
+        "id": "B",
+        "text": "`(Executed statements / Total executable statements) * 100%`"
+      },
+      {
+        "id": "C",
+        "text": "`(Executed branches / Total conditional decision outcomes) * 100%`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "100% statement coverage ensures every executable line of code runs at least once during testing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q25",
+    "question": "How does 'Decision (Branch) Coverage' differ from 'Statement Coverage'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decision coverage is strictly weaker than statement coverage on conditionals"
+      },
+      {
+        "id": "B",
+        "text": "Decision coverage requires every branch outcome (`True` and `False`) to run"
+      },
+      {
+        "id": "C",
+        "text": "Decision coverage executes every sequential line without checking branches"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Consider `if (x > 0) { y = 1; }` without an `else`: one test with `x = 1` gives 100% statement coverage, but only 50% branch coverage (`False` branch untested).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q26",
+    "question": "Which subsumption relationship holds between 'Decision (Branch) Coverage' and 'Statement Coverage'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "100% Statement Coverage guarantees 100% Path Coverage (not vice versa)"
+      },
+      {
+        "id": "B",
+        "text": "100% Statement Coverage guarantees 100% Decision Coverage (not vice versa)"
+      },
+      {
+        "id": "C",
+        "text": "100% Decision Coverage guarantees 100% Statement Coverage (not vice versa)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Executing both True and False outcomes of every decision necessarily executes every reachable statement inside those branches.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q27",
+    "question": "What is 'Condition Coverage' versus 'Modified Condition/Decision Coverage (MC/DC)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Condition tests full execution paths; MC/DC tests only single sequential statements"
+      },
+      {
+        "id": "B",
+        "text": "Condition tests atomic booleans; MC/DC shows each condition independently affects outcome"
+      },
+      {
+        "id": "C",
+        "text": "Condition requires `N + 1` tests; MC/DC requires `2^N` exponential combinations"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MC/DC (mandated by DO-178C for avionics) achieves thorough boolean logic verification with linear `N + 1` tests instead of exponential `2^N`.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q28",
+    "question": "What is 'Path Coverage' in White-Box Testing, and why is 100% path coverage often impractical?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Covers every boolean condition; linear functions create factorial path counts"
+      },
+      {
+        "id": "B",
+        "text": "Covers every route from entry to exit; loops create infinite/exponential paths"
+      },
+      {
+        "id": "C",
+        "text": "Covers every statement once; conditional branches prevent reaching exit nodes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Unbounded loops create virtually infinite execution paths, so Basis Path Testing selects linearly independent paths using Cyclomatic Complexity.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q29",
+    "question": "In a Control Flow Graph (CFG) with `E = 10` edges, `N = 8` nodes, and `P = 1` connected component, what is McCabe's 'Cyclomatic Complexity `V(G)`'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`4` (`V(G) = E - N + 2P`)"
+      },
+      {
+        "id": "B",
+        "text": "`18` (`V(G) = E + N`)"
+      },
+      {
+        "id": "C",
+        "text": "`2` (`V(G) = E - N`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cyclomatic Complexity `V(G) = E - N + 2P` gives the exact number of linearly independent basis paths (also equal to `Decision Nodes + 1`).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q30",
+    "question": "What is 'Mutation Testing' in White-Box Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Refactoring duplicated code modules to lower cyclomatic complexity scores"
+      },
+      {
+        "id": "B",
+        "text": "Generating random boundary inputs to measure statement execution percentages"
+      },
+      {
+        "id": "C",
+        "text": "Injecting small artificial faults ('mutants') to check if test suites detect them"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A high 'Mutation Score' (`Killed Mutants / Total Non-Equivalent Mutants`) proves the test suite has strong fault-detection sensitivity.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q31",
+    "question": "What is 'Data-Flow Testing' in Structure-Based Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tracking variable definitions (`def`) and uses (`use`) to catch definition anomalies"
+      },
+      {
+        "id": "B",
+        "text": "Tracking network packets across endpoints to measure throughput bottlenecks"
+      },
+      {
+        "id": "C",
+        "text": "Tracking requirement changes across releases to update traceability matrices"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Data-flow coverage (all-defs, all-uses, all-du-paths) catches uninitialized variables and unused assignments.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q32",
+    "question": "Which code construct requires TWO test cases for 100% Decision Coverage: `if (A && B) { doX(); } else { doY(); }`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One test where `(A && B)` is `True`, and one test where `(A && B)` is `False`"
+      },
+      {
+        "id": "B",
+        "text": "Four tests covering all combinations `(T,T), (T,F), (F,T), (F,F)` of `A` and `B`"
+      },
+      {
+        "id": "C",
+        "text": "One test where `A = True` and `B = True` to execute the `if` statement block"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Decision coverage exercises the overall `True` and `False` branches of the `if` statement (2 tests), whereas Multiple Condition Coverage tests all `2^2 = 4` combinations.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q33",
+    "question": "Which coverage hierarchy correctly orders White-Box coverage criteria from weakest to strongest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Path <= MC/DC <= Decision (Branch) <= Condition/Decision <= Statement"
+      },
+      {
+        "id": "B",
+        "text": "Statement <= Decision (Branch) <= Condition/Decision <= MC/DC <= Path"
+      },
+      {
+        "id": "C",
+        "text": "Decision (Branch) <= Statement <= Path <= Condition/Decision <= MC/DC"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Stronger white-box criteria subsume weaker ones: Path > MC/DC > Decision/Branch > Statement.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q34",
+    "question": "What are the three primary 'Experience-Based Test Design Techniques'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Error Guessing, Exploratory Testing, and Checklist-Based Testing"
+      },
+      {
+        "id": "B",
+        "text": "Equivalence Partitioning, Boundary Value Analysis, and Decision Tables"
+      },
+      {
+        "id": "C",
+        "text": "Statement Coverage, Branch Coverage, and Basis Path Testing"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Experience-based techniques leverage tester intuition, domain knowledge, and past defect patterns alongside formal techniques.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q35",
+    "question": "What is 'Error Guessing' in Software Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measuring cyclomatic complexity to determine minimum independent basis paths"
+      },
+      {
+        "id": "B",
+        "text": "Executing formal state-transition diagrams to cover all valid transition pairs"
+      },
+      {
+        "id": "C",
+        "text": "Anticipating plausible defects from tester intuition and past failure patterns"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Experienced testers instinctively probe classic failure points like division by zero, null pointers, leap years, and special characters.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q36",
+    "question": "What is 'Exploratory Testing' (and Session-Based Test Management)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Automated static code analysis checking coding standards before compilation"
+      },
+      {
+        "id": "B",
+        "text": "Simultaneous learning, test design, and test execution guided by a test charter"
+      },
+      {
+        "id": "C",
+        "text": "Sequential execution of pre-written regression scripts without any deviation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Exploratory testing excels when specifications are incomplete/time-pressured or to complement scripted tests.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q37",
+    "question": "When is 'Checklist-Based Testing' most valuable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calculating exact `4n + 1` boundary test combinations for numeric parameters"
+      },
+      {
+        "id": "B",
+        "text": "Proving 100% MC/DC boolean condition coverage in safety-critical avionics"
+      },
+      {
+        "id": "C",
+        "text": "Providing consistent high-level reminders when detailed test scripts are absent"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Checklists capture institutional testing wisdom and ensure consistent coverage across releases.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q38",
+    "question": "How do the responsibilities of a 'Test Manager (Test Leader)' and a 'Tester' differ in Test Organization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Test Manager plans, estimates, and monitors; Tester designs and executes tests"
+      },
+      {
+        "id": "B",
+        "text": "Test Manager writes unit test scripts; Tester approves project release budgets"
+      },
+      {
+        "id": "C",
+        "text": "Test Manager executes exploratory charters; Tester defines company QA policies"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Test Leaders coordinate strategy, resources, metrics, and risk; Testers analyze test bases, build testware, execute tests, and log defects.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q39",
+    "question": "What are the pros and cons of an 'Independent Test Team' versus developers testing their own code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pros: unbiased defect detection; Cons: potential isolation or communication friction"
+      },
+      {
+        "id": "B",
+        "text": "Pros: faster unit debugging; Cons: higher confirmation bias during execution"
+      },
+      {
+        "id": "C",
+        "text": "Pros: zero test planning required; Cons: inability to run automated regression"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Independent testers avoid author confirmation bias, though teams must collaborate closely to prevent an 'us vs them' bottleneck.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q40",
+    "question": "Which international standard defines software testing documentation templates (such as Test Plan, Test Design Spec, and Test Summary Report)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ISO/IEC/IEEE 29119 (superseding IEEE 829)"
+      },
+      {
+        "id": "B",
+        "text": "IEEE 12207 (Software Lifecycle Processes)"
+      },
+      {
+        "id": "C",
+        "text": "ISO/IEC 25010 (superseding ISO 9126)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "IEEE 829 and its modern successor ISO/IEC/IEEE 29119 standardize test planning, specification, and reporting artifacts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q41",
+    "question": "How do a 'Test Strategy' and a 'Master Test Plan' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Test Strategy tracks daily defect triage; Test Plan defines corporate HR policies"
+      },
+      {
+        "id": "B",
+        "text": "Test Strategy lists individual boundary values; Test Plan lists source code loops"
+      },
+      {
+        "id": "C",
+        "text": "Test Strategy sets organization-wide approach; Test Plan tailors project execution"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Test Strategy sets overarching principles (e.g., analytical, model-based, methodical, consultative), while a Test Plan operationalizes them for a release.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q42",
+    "question": "What are the two main categories of 'Test Effort Estimation Techniques'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static Techniques (Reviews) and Dynamic Techniques (Execution)"
+      },
+      {
+        "id": "B",
+        "text": "Metrics-Based (historical data/models) and Expert-Based (Planning Poker/Delphi)"
+      },
+      {
+        "id": "C",
+        "text": "Specification-Based (Black-Box) and Structure-Based (White-Box)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Estimating test effort combines historical empirical metrics with domain expert consensus techniques like Planning Poker.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q43",
+    "question": "Which factors belong to 'Exit Criteria (Definition of Done)' in Test Planning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Target coverage %, open critical defect limits, schedule, and budget thresholds"
+      },
+      {
+        "id": "B",
+        "text": "Test environment readiness, test data availability, and build stability checks"
+      },
+      {
+        "id": "C",
+        "text": "Requirement traceability mapping, equivalence partitions, and boundary values"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Exit criteria define objective thresholds (e.g., 100% requirement coverage, zero open Severity-1 bugs) required to conclude a test level.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q44",
+    "question": "How do 'Test Monitoring' and 'Test Control' differ during test execution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monitoring designs new test cases; Control archives closed defect reports"
+      },
+      {
+        "id": "B",
+        "text": "Monitoring tracks progress metrics vs plan; Control takes corrective actions"
+      },
+      {
+        "id": "C",
+        "text": "Monitoring sets initial entry criteria; Control writes final summary reports"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Monitoring tracks KPIs (pass/fail rates, defect trends), while Control reprioritizes tests, reallocates staff, or adjusts schedules.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q45",
+    "question": "How is 'Defect Removal Efficiency (DRE)' calculated to evaluate testing effectiveness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`Defects found pre-release / (Pre-release + Post-release defects) * 100%`"
+      },
+      {
+        "id": "B",
+        "text": "`Passed test cases / Total executed test cases * 100%`"
+      },
+      {
+        "id": "C",
+        "text": "`Confirmed defects / Total lines of executable source code * 100%`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "High DRE (e.g., > 95%) demonstrates that QA and reviews caught nearly all defects before customers encountered them.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q46",
+    "question": "What is 'Defect Density' in Test Metrics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Failed test cases divided by total planned test execution hours"
+      },
+      {
+        "id": "B",
+        "text": "Open critical defects divided by total assigned QA team members"
+      },
+      {
+        "id": "C",
+        "text": "Confirmed defects divided by component size (e.g., defects per KLOC or FP)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Defect density helps identify high-risk modules ('defect clusters') needing extra testing or refactoring.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q47",
+    "question": "What is the primary purpose of 'Configuration Management (CM)' in Software Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uniquely identifying, versioning, and controlling testware, builds, and environments"
+      },
+      {
+        "id": "B",
+        "text": "Prioritizing high-risk product features based on likelihood and business impact"
+      },
+      {
+        "id": "C",
+        "text": "Estimating remaining sprint testing effort using daily burn-down velocity charts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "CM ensures every test result and defect report maps to an exact build version, test script revision, and environment state.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q48",
+    "question": "How do 'Project Risks' and 'Product Risks' differ in Risk-Based Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Project risks threaten software correctness; Product risks threaten staff hiring"
+      },
+      {
+        "id": "B",
+        "text": "Project risks threaten schedule/budget/resources; Product risks threaten quality"
+      },
+      {
+        "id": "C",
+        "text": "Project risks occur only post-release; Product risks occur only during planning"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Supplier delays or tester shortages are Project Risks; calculation errors, crashes, or security flaws are Product Risks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q49",
+    "question": "How is 'Risk Level' determined in Risk-Based Testing to prioritize test execution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Combining Entry Criteria readiness and Exit Criteria completion dates"
+      },
+      {
+        "id": "B",
+        "text": "Combining Likelihood of occurrence and Impact of potential failure"
+      },
+      {
+        "id": "C",
+        "text": "Combining Statement Coverage percentage and Cyclomatic Complexity score"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Risk-Based Testing runs tests covering the highest-risk (`High Likelihood x High Impact`) features first.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q50",
+    "question": "How do 'Defect Severity' and 'Defect Priority' differ in Incident/Defect Management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Severity measures defect reproduction steps; Priority measures code module size"
+      },
+      {
+        "id": "B",
+        "text": "Severity measures technical system impact; Priority measures business fix urgency"
+      },
+      {
+        "id": "C",
+        "text": "Severity measures business fix urgency; Priority measures technical system impact"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A typo in a company logo on the home page has Low Severity (no crash) but High Priority (urgent brand impact), whereas a rare admin crash may be High Severity / Low Priority.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q51",
+    "question": "What is the standard 'Defect (Incident) Lifecycle' state sequence for a valid bug?",
+    "options": [
+      {
+        "id": "A",
+        "text": "New -> Deferred -> Closed -> Reopened -> Rejected"
+      },
+      {
+        "id": "B",
+        "text": "New -> Assigned/Open -> Fixed -> Retested/Verified -> Closed"
+      },
+      {
+        "id": "C",
+        "text": "Assigned -> Closed -> Fixed -> Verified -> New"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "After a developer marks a defect Fixed, a tester performs confirmation retesting before moving it to Closed (or Reopened if it fails).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q52",
+    "question": "What is a 'False Positive' versus a 'False Negative' in Test Execution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "False Positive passes valid tests; False Negative blocks environment setup"
+      },
+      {
+        "id": "B",
+        "text": "False Positive flags a non-existent bug; False Negative misses a real bug"
+      },
+      {
+        "id": "C",
+        "text": "False Positive misses a real bug; False Negative flags a non-existent bug"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Brittle test scripts often produce false positives (wasting triage time), while weak assertions cause false negatives (escaped bugs).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q53",
+    "question": "What is a 'Test Summary Report (Test Completion Report)' produced at the end of a test phase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defines high-level organizational test policies, roles, and risk frameworks"
+      },
+      {
+        "id": "B",
+        "text": "Evaluates execution results, coverage, residual defects, and exit criteria status"
+      },
+      {
+        "id": "C",
+        "text": "Lists step-by-step input values and preconditions for individual test scripts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Test Summary Report provides stakeholders objective evidence for release go/no-go decisions.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q54",
+    "question": "What is 'Defect Triage' in Test Management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regression test execution run after migrating databases to a new server"
+      },
+      {
+        "id": "B",
+        "text": "Team review meeting to evaluate, prioritize, and assign newly logged defects"
+      },
+      {
+        "id": "C",
+        "text": "Automated static analysis pass that flags unreachable code and syntax warnings"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Defect triage brings QA, developers, and product owners together to validate severity/priority and target release fixes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q55",
+    "question": "What is a 'Test Environment (Test Bed)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metrics dashboard tracking daily burn-down velocity and defect removal rates"
+      },
+      {
+        "id": "B",
+        "text": "Authoritative requirements and design documents used to derive test conditions"
+      },
+      {
+        "id": "C",
+        "text": "Configured hardware, software, network, data, and tools needed to execute tests"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Accurate test environments mirror production configurations so environment mismatches do not distort test outcomes.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q56",
+    "question": "What is a 'Test Oracle' in Software Testing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Automated tool used to inject code mutants and compute mutation scores"
+      },
+      {
+        "id": "B",
+        "text": "Trusted source or mechanism used to determine expected output for a test"
+      },
+      {
+        "id": "C",
+        "text": "Configuration baseline used to version test scripts and build artifacts"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Test oracles include specifications, legacy systems, mathematical models, or human domain experts.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q57",
+    "question": "How do 'Preventive', 'Reactive', 'Analytical', and 'Methodical' Test Approaches differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preventive designs early; Reactive tests dynamically; Analytical is risk-based; Methodical uses checklists"
+      },
+      {
+        "id": "B",
+        "text": "Preventive runs post-release; Reactive runs pre-coding; Analytical tests UI; Methodical tests hardware"
+      },
+      {
+        "id": "C",
+        "text": "Preventive skips planning; Reactive writes code; Analytical tracks budgets; Methodical manages builds"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Most projects blend analytical (risk-based) and methodical (checklist) approaches with reactive exploratory testing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q58",
+    "question": "What essential information must a high-quality 'Defect (Incident) Report' include?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Test strategy, effort estimation models, entry/exit criteria, and budget allocation"
+      },
+      {
+        "id": "B",
+        "text": "ID, summary, build/environment, reproduction steps, expected vs actual, severity/priority"
+      },
+      {
+        "id": "C",
+        "text": "Equivalence partitions, boundary values, decision table rules, and state diagrams"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Clear reproduction steps, environment details, and expected vs actual behavior enable rapid developer diagnosis.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q59",
+    "question": "What is a 'Test Burn-Down Chart' tracking in Agile Test Management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Percentage of statement and branch coverage achieved across unit test suites"
+      },
+      {
+        "id": "B",
+        "text": "Remaining test effort or unexecuted tests plotted over sprint days toward zero"
+      },
+      {
+        "id": "C",
+        "text": "Cumulative confirmed defects plotted against module lines of source code"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Burn-down charts give visual daily visibility into whether testing will finish within the sprint timebox.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M16_C02_Q60",
+    "question": "Why is 'Test Data Management' (including synthetic/masked data) critical in Test Management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eliminates the need for configuration management and environment version control"
+      },
+      {
+        "id": "B",
+        "text": "Ensures realistic edge-case coverage while protecting sensitive PII under privacy laws"
+      },
+      {
+        "id": "C",
+        "text": "Replaces black-box test design techniques with random production log replays"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Proper test data covers valid, invalid, boundary, and volume scenarios without exposing real customer PII.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]

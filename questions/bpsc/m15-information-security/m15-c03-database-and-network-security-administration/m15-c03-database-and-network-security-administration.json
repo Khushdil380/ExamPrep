@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "M15_C03_Q01",
+    "question": "What are the four core security requirements of a 'Database Management System (DBMS)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Packet Routing, Frame Framing, Session Multiplexing, and Port Addressing"
+      },
+      {
+        "id": "B",
+        "text": "Physical/Logical Integrity, Access Control, Inference Control, and Auditability"
+      },
+      {
+        "id": "C",
+        "text": "Schema Normalization, Query Indexing, View Materialization, and Locking"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Database security protects confidentiality, integrity, and availability at fine granularity (tables, rows, columns, and views).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q02",
+    "question": "How do 'Database Reliability' and 'Database Integrity' differ in Database Security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reliability enforces primary key rules; Integrity schedules periodic disk backups"
+      },
+      {
+        "id": "B",
+        "text": "Reliability restricts column visibility; Integrity balances server query loads"
+      },
+      {
+        "id": "C",
+        "text": "Reliability ensures continuous uptime and recovery; Integrity ensures data accuracy"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Reliability means the database is available and recoverable after crashes, while integrity guarantees valid, uncorrupted records.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q03",
+    "question": "Which SQL DCL (Data Control Language) commands assign and revoke user access privileges on database tables and views?",
+    "options": [
+      {
+        "id": "A",
+        "text": "`GRANT` and `REVOKE`"
+      },
+      {
+        "id": "B",
+        "text": "`INSERT` and `DELETE`"
+      },
+      {
+        "id": "C",
+        "text": "`COMMIT` and `ROLLBACK`"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "`GRANT SELECT, UPDATE ON Employees TO user1` assigns permissions, while `REVOKE` withdraws them.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q04",
+    "question": "How do 'SQL Views' enhance Database Confidentiality for 'Sensitive Data'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypt all primary key values automatically using symmetric block ciphers"
+      },
+      {
+        "id": "B",
+        "text": "Restrict user access to authorized columns and rows without exposing base tables"
+      },
+      {
+        "id": "C",
+        "text": "Terminate database sessions whenever an aggregate query is executed by users"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Creating a view omitting sensitive columns (e.g., `SSN` or `Salary`) hides confidential attributes from general users.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q05",
+    "question": "What is an 'Inference Attack' in Database Security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Overwriting database buffer memory using oversized string input parameters"
+      },
+      {
+        "id": "B",
+        "text": "Deducing restricted values indirectly by combining permitted aggregate queries"
+      },
+      {
+        "id": "C",
+        "text": "Intercepting unencrypted SQL login packets across a local area network"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For example, querying `AVG(Salary)` for a department where `COUNT(*) = 1` reveals that single employee's exact salary.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q06",
+    "question": "Which database security controls prevent 'Inference Attacks' in statistical and sensitive databases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two-phase locking, timestamp ordering, and shadow paging recovery"
+      },
+      {
+        "id": "B",
+        "text": "Role-based table partitioning, view indexing, and transaction log archiving"
+      },
+      {
+        "id": "C",
+        "text": "Query-set size restrictions, noise perturbation, and query-history tracking"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Rejecting aggregate queries that match too few rows (e.g., `COUNT < k`) prevents isolating individual records.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q07",
+    "question": "What is 'Multilevel Security (MLS)' in a relational database?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replicating database tables across multiple geographic cloud data centers"
+      },
+      {
+        "id": "B",
+        "text": "Assigning security clearance labels to rows or attributes across user levels"
+      },
+      {
+        "id": "C",
+        "text": "Requiring multi-factor authentication tokens before executing DDL commands"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MLS databases enforce Mandatory Access Control (MAC) at tuple or element granularity across multiple security levels.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q08",
+    "question": "What is 'Polyinstantiation' in Multilevel Secure (MLS) Databases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Creating multiple secondary indexes on a single foreign key attribute column"
+      },
+      {
+        "id": "B",
+        "text": "Allowing multiple tuples with the same primary key at different security levels"
+      },
+      {
+        "id": "C",
+        "text": "Splitting a normalized relation into vertical fragments across network nodes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "If a low-clearance user inserts a key already used by a hidden Top-Secret row, polyinstantiation stores both rows at their respective security levels instead of leaking existence via a key-conflict error.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q09",
+    "question": "What is 'SQL Injection (SQLi)' and what is its primary defense?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Injecting malicious SQL via untrusted input; prevented by Parameterized Queries"
+      },
+      {
+        "id": "B",
+        "text": "Modifying cached query results; prevented by Read-Only Materialized Views"
+      },
+      {
+        "id": "C",
+        "text": "Flooding database ports with packets; prevented by Stateful Packet Firewalls"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Parameterized queries separate SQL code from user-supplied data parameters, neutralizing `' OR '1'='1` injection payloads.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q10",
+    "question": "What is 'Data Masking' used for when protecting 'Sensitive Data' (such as credit card or Aadhaar numbers)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replacing sensitive characters with obscured symbols or synthetic values in views"
+      },
+      {
+        "id": "B",
+        "text": "Removing duplicate tuples from a relation to enforce entity integrity rules"
+      },
+      {
+        "id": "C",
+        "text": "Hashing primary keys with SHA-256 to accelerate B+ tree index lookups"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Data masking protects PII (Personally Identifiable Information) during display, analytics, and software testing.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q11",
+    "question": "Which of the following are common 'Network Security Threats'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Packet Sniffing and IP/ARP Spoofing"
+      },
+      {
+        "id": "B",
+        "text": "Denial of Service (DoS) and DNS Poisoning"
+      },
+      {
+        "id": "C",
+        "text": "Session Hijacking and Man-in-the-Middle attacks"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All of these—sniffing, spoofing, DoS/DDoS, DNS poisoning, session hijacking, and MitM—are major network-layer and transport/application threats.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q12",
+    "question": "What is the primary function of a 'Firewall' in Network Security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Issues X.509 digital certificates to authenticate public web server domains"
+      },
+      {
+        "id": "B",
+        "text": "Filters incoming and outgoing network traffic between zones using security rules"
+      },
+      {
+        "id": "C",
+        "text": "Monitors internal system calls to detect hidden kernel-level rootkit processes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Firewalls act as security choke points enforcing allow/deny policies on packets, connections, and application traffic.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q13",
+    "question": "How do a 'Stateless Packet-Filtering Firewall' and a 'Stateful Inspection Firewall' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stateless blocks outbound traffic; Stateful permits all inbound traffic by default"
+      },
+      {
+        "id": "B",
+        "text": "Stateless inspects HTTP payloads; Stateful filters only Layer-2 MAC addresses"
+      },
+      {
+        "id": "C",
+        "text": "Stateless checks each packet independently; Stateful tracks active session state"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Stateful firewalls remember established outbound sessions and automatically permit legitimate return traffic while blocking unsolicited inbound packets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q14",
+    "question": "What is a 'DMZ (Demilitarized Zone)' in enterprise firewall architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypted VPN tunnel linking two branch office routers over the Internet"
+      },
+      {
+        "id": "B",
+        "text": "Isolated sandbox environment used for analyzing suspicious email attachments"
+      },
+      {
+        "id": "C",
+        "text": "Screened subnetwork isolating public-facing servers from the internal LAN"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "If a public web server in the DMZ is compromised, dual firewalls still isolate and protect the internal corporate LAN.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q15",
+    "question": "How do an 'IDS (Intrusion Detection System)' and an 'IPS (Intrusion Prevention System)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IDS blocks malicious packets inline; IPS passively logs network traffic only"
+      },
+      {
+        "id": "B",
+        "text": "IDS passively monitors and alerts; IPS sits inline and actively blocks attacks"
+      },
+      {
+        "id": "C",
+        "text": "IDS operates at the physical layer; IPS operates solely on local file systems"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "IDS is a passive detective control (out-of-band alerting), whereas IPS is an active preventive control placed inline.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q16",
+    "question": "How do 'Signature-Based IDS' and 'Anomaly-Based IDS' detect intrusions differently?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Signature matches known attack patterns; Anomaly flags baseline deviations"
+      },
+      {
+        "id": "B",
+        "text": "Signature inspects encrypted payloads; Anomaly checks hardware port voltages"
+      },
+      {
+        "id": "C",
+        "text": "Signature learns normal user baselines; Anomaly matches known malware hashes"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Signature-based IDS has low false positives for known attacks, whereas anomaly-based IDS can detect novel zero-day attacks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q17",
+    "question": "What is a 'Honeypot' in Network Security?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hardware security module used to store root certificate authority private keys"
+      },
+      {
+        "id": "B",
+        "text": "Decoy system deployed to lure attackers, detect intrusions, and study tactics"
+      },
+      {
+        "id": "C",
+        "text": "Bastion host configured to relay authenticated external SMTP mail traffic"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because no legitimate user has reason to access a honeypot, any connection to it immediately signals unauthorized reconnaissance or intrusion.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q18",
+    "question": "Which two major cryptographic standards provide end-to-end 'Secure E-mail' (Confidentiality, Authentication, and Integrity)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IMAP (Internet Message Access) and MIME"
+      },
+      {
+        "id": "B",
+        "text": "PGP (Pretty Good Privacy) and S/MIME"
+      },
+      {
+        "id": "C",
+        "text": "SMTP (Simple Mail Transfer) and POP3"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "PGP (using Web of Trust) and S/MIME (using X.509 CA certificates) sign and encrypt email messages end-to-end.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q19",
+    "question": "Which email authentication protocols prevent 'Email Spoofing' and 'Phishing' by verifying sender domain authorization and integrity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IPsec, L2TP, and PPTP"
+      },
+      {
+        "id": "B",
+        "text": "SMTP, POP3, and IMAP"
+      },
+      {
+        "id": "C",
+        "text": "SPF, DKIM, and DMARC"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "SPF lists authorized sending mail servers in DNS, DKIM cryptographically signs emails, and DMARC enforces alignment and reporting.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q20",
+    "question": "What is a 'VPN (Virtual Private Network)' and which protocol suite provides network-layer VPN security (`AH` and `ESP`)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Private VLAN segmentation on switches; IEEE 802.1Q and STP"
+      },
+      {
+        "id": "B",
+        "text": "Application-layer web proxy cache; HTTP/2 and QUIC"
+      },
+      {
+        "id": "C",
+        "text": "Encrypted tunnel over public networks; IPsec (`AH` and `ESP`)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "IPsec VPNs (alongside TLS/WireGuard VPNs) protect confidentiality and integrity of IP packets traversing untrusted networks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q21",
+    "question": "What is an 'Organizational Security Policy'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Automated audit report listing daily failed user authentication attempts"
+      },
+      {
+        "id": "B",
+        "text": "Technical configuration script defining router ACLs and firewall port rules"
+      },
+      {
+        "id": "C",
+        "text": "Formal management document defining security rules, goals, and responsibilities"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A security policy states WHAT must be protected and WHY, guiding technical standards, procedures, and employee compliance.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q22",
+    "question": "In 'Risk Analysis', how are 'Asset', 'Threat', 'Vulnerability', and 'Risk' defined and related?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Threat arises when an Asset patches a Vulnerability inside a Security Policy"
+      },
+      {
+        "id": "B",
+        "text": "Risk arises when a Threat exploits a Vulnerability in a valuable Asset"
+      },
+      {
+        "id": "C",
+        "text": "Vulnerability arises when a Risk eliminates a Threat across network assets"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Risk management identifies critical assets, assesses threats and vulnerabilities, and selects cost-effective controls.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q23",
+    "question": "In 'Quantitative Risk Analysis', what are the formulas for 'SLE (Single Loss Expectancy)' and 'ALE (Annualized Loss Expectancy)'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SLE = Asset Value * Exposure Factor; ALE = SLE * Annual Rate of Occurrence"
+      },
+      {
+        "id": "B",
+        "text": "SLE = Exposure Factor - Asset Value; ALE = SLE / Annual Rate of Occurrence"
+      },
+      {
+        "id": "C",
+        "text": "SLE = Asset Value / Exposure Factor; ALE = SLE + Annual Rate of Occurrence"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ALE estimates expected annual financial loss from a risk (`ALE = AV * EF * ARO`), helping justify whether a security control's cost is worthwhile.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q24",
+    "question": "What are the four standard 'Risk Treatment (Risk Response)' strategies in Security Management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mitigation, Avoidance, Transference, and Acceptance"
+      },
+      {
+        "id": "B",
+        "text": "Identification, Authentication, Authorization, and Auditing"
+      },
+      {
+        "id": "C",
+        "text": "Prevention, Detection, Deterrence, and Recovery"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Organizations reduce risk with controls, avoid risky activities, transfer financial impact via insurance/outsourcing, or formally accept low residual risk.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q25",
+    "question": "How do 'BCP (Business Continuity Planning)' and 'DRP (Disaster Recovery Planning)' differ in Security Planning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "BCP restores crashed database servers; DRP drafts employee acceptable-use policies"
+      },
+      {
+        "id": "B",
+        "text": "BCP sustains overall business operations; DRP restores IT systems after outages"
+      },
+      {
+        "id": "C",
+        "text": "BCP handles minor password resets; DRP manages routine software patch updates"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "DRP is the IT-focused technical recovery subset of the broader organizational Business Continuity Plan.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q26",
+    "question": "In Disaster Recovery Planning, what do 'RTO (Recovery Time Objective)' and 'RPO (Recovery Point Objective)' measure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RTO = maximum tolerable data-loss window; RPO = maximum tolerable downtime"
+      },
+      {
+        "id": "B",
+        "text": "RTO = total backup storage capacity; RPO = peak network restoration bandwidth"
+      },
+      {
+        "id": "C",
+        "text": "RTO = maximum tolerable downtime; RPO = maximum tolerable data-loss window"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "If an organization can tolerate at most 1 hour of lost transactions (`RPO = 1 hr`) and must be back online within 4 hours (`RTO = 4 hrs`), backups must run at least hourly.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q27",
+    "question": "Which of the following are essential 'Physical Security' controls for protecting server rooms and data centers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biometric/smart-card access doors, mantraps, and CCTV surveillance"
+      },
+      {
+        "id": "B",
+        "text": "UPS (Uninterruptible Power Supply), backup generators, and HVAC cooling"
+      },
+      {
+        "id": "C",
+        "text": "Fire suppression systems and off-site locked backup storage"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Physical security protects hardware and facilities against theft, tampering, power outages, overheating, and fire.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q28",
+    "question": "What is 'Defense in Depth (Layered Security)' in Security Administration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deploying multiple independent layers of administrative, technical, and physical controls"
+      },
+      {
+        "id": "B",
+        "text": "Encrypting all internal network packets twice using the exact same AES key"
+      },
+      {
+        "id": "C",
+        "text": "Consolidating all security rules onto a single high-throughput perimeter firewall"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Defense in depth combines perimeter firewalls, IDS/IPS, endpoint antivirus, encryption, access controls, and physical locks.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q29",
+    "question": "How do 'Copyright', 'Patent', and 'Trade Secret' differ in legally protecting computer programs and intellectual property?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Copyright protects novel inventions; Patent protects confidential secrets; Trade Secret protects code expression"
+      },
+      {
+        "id": "B",
+        "text": "Copyright protects hardware trademarks; Patent protects brand logos; Trade Secret protects public patents"
+      },
+      {
+        "id": "C",
+        "text": "Copyright protects code expression; Patent protects inventions; Trade Secret protects confidential info"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Software code is protected primarily by Copyright (and licensing), novel technical inventions by Patents, and undisclosed formulas/code by Trade Secrets.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q30",
+    "question": "How do 'Copyleft Open-Source Licenses (e.g., GNU GPL)' and 'Permissive Open-Source Licenses (e.g., MIT/BSD)' differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Copyleft allows closed-source derivatives; Permissive requires sharing all source code"
+      },
+      {
+        "id": "B",
+        "text": "Copyleft requires derivatives to stay open-source; Permissive allows proprietary reuse"
+      },
+      {
+        "id": "C",
+        "text": "Copyleft forbids commercial distribution; Permissive prohibits modifying source code"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "GPL enforces reciprocal open sharing ('copyleft'), whereas MIT/Apache allow proprietary commercial integration with attribution.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q31",
+    "question": "Which landmark Indian legislation provides legal recognition for electronic records and digital signatures, and defines cybercrime offenses in India?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Indian Evidence Act, 1872 (amended in 1995)"
+      },
+      {
+        "id": "B",
+        "text": "Indian Telegraph Act, 1885 (amended in 2003)"
+      },
+      {
+        "id": "C",
+        "text": "Information Technology Act, 2000 (amended in 2008)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "India's IT Act, 2000 (and IT Amendment Act, 2008) governs e-commerce validity, digital signatures, data protection, and cybercrimes (Sections 43, 65, 66, 66C, 66D, etc.).",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q32",
+    "question": "What is 'Digital Forensics' in Cyber Law and Incident Response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preserving, analyzing, and presenting digital evidence with a valid Chain of Custody"
+      },
+      {
+        "id": "B",
+        "text": "Erasing decommissioned hard drives securely using multi-pass data wiping"
+      },
+      {
+        "id": "C",
+        "text": "Scanning production web servers for unpatched SQL injection vulnerabilities"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Maintaining a strict 'Chain of Custody' and cryptographic bit-stream hashes (`SHA-256`) ensures digital evidence remains untampered and admissible in court.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q33",
+    "question": "What is 'Responsible Disclosure (Coordinated Vulnerability Disclosure)' in Ethical Hacking?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Selling zero-day vulnerability details to third-party brokers on private forums"
+      },
+      {
+        "id": "B",
+        "text": "Publishing exploit proof-of-concept code immediately before notifying the vendor"
+      },
+      {
+        "id": "C",
+        "text": "Reporting flaws privately to vendors first, allowing time to patch before disclosure"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Responsible disclosure protects end users by giving vendors time to patch vulnerabilities before attackers exploit them.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q34",
+    "question": "What are data privacy regulations such as 'GDPR' and India's 'DPDP Act, 2023' primarily designed to protect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Telecom spectrum allocation and cross-border submarine fiber-optic routing"
+      },
+      {
+        "id": "B",
+        "text": "Proprietary software source code copyrights against unauthorized reverse engineering"
+      },
+      {
+        "id": "C",
+        "text": "Personal data privacy rights, lawful consent, data minimization, and breach notice"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Modern privacy laws (such as EU GDPR and India's Digital Personal Data Protection Act, 2023) regulate collection, storage, and consent for personal data.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  },
+  {
+    "id": "M15_C03_Q35",
+    "question": "What are the 'Ten Commandments of Computer Ethics' primarily aimed at promoting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Optimal coding standards—enforcing indentation, naming rules, and unit testing"
+      },
+      {
+        "id": "B",
+        "text": "Network administration—mandating firewall rules, subnetting, and patch schedules"
+      },
+      {
+        "id": "C",
+        "text": "Ethical computing—forbidding harm, snooping, data theft, and IP infringement"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Computer ethics guide professionals and users to respect privacy, intellectual property, accuracy, and social impact.",
+    "source": "BPSC TRE 4.0 CS (PGT)"
+  }
+]
