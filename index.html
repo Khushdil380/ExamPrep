@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/preloader.css">
   <link rel="stylesheet" href="css/exam.css">
+  <link rel="stylesheet" href="css/test-pause.css">
   <link rel="stylesheet" href="css/settings.css">
   <link rel="stylesheet" href="css/results.css">
   <link rel="stylesheet" href="css/practice/practice.css">
@@ -143,6 +144,9 @@
     </div>
     <div class="header-center" id="examLabel">Loading…</div>
     <div class="header-right">
+      <button id="btnPauseTest" class="pause-test-btn" type="button"
+              onclick="TestPause.toggle()" aria-label="Pause test"
+              aria-pressed="false" hidden>⏸ Pause</button>
       <div id="timerBox" class="timer" style="display:none"></div>
     </div>
   </header>
@@ -153,6 +157,12 @@
 
   <div class="exam-body">
     <div class="question-panel">
+      <div id="testPauseBanner" class="test-pause-banner" role="status"
+           aria-live="polite" hidden>
+        <span>Test paused — timer stopped</span>
+        <button id="btnResumeBanner" class="btn btn-primary" type="button"
+                onclick="TestPause.resume()">▶ Resume</button>
+      </div>
       <div class="question-meta" id="qMeta"></div>
       <p class="question-counter" id="qCounter"></p>
       <div class="mobile-question-tools">
@@ -289,6 +299,7 @@
 <script src="js/storage.js"></script>
 <script src="js/ui.js"></script>
 <script src="js/data.js"></script>
+<script src="js/test-pause.js"></script>
 <script src="js/exam.js"></script>
 <script src="js/results.js"></script>
 <script src="js/settings.js"></script>

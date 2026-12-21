@@ -4,6 +4,7 @@
 const Exam = (() => {
   let _qs = [], _idx = 0, _responses = {}, _marked = {}, _visited = {};
   let _mode = 'practice', _timer = null, _secs = 0, _startTime = 0, _label = '';
+  let _pausedDuration = 0, _pauseStartedAt = 0;
 
   function _setPaletteOpen(open) {
     const isMobile = window.matchMedia('(max-width: 768px)').matches;
@@ -27,7 +28,10 @@ const Exam = (() => {
   function start({ questions, mode, timerSeconds, label }) {
     _qs = questions; _idx = 0; _responses = {}; _marked = {}; _visited = {};
     _mode = mode || 'practice'; _label = label || ''; _startTime = Date.now();
+    _pausedDuration = 0; _pauseStartedAt = 0;
     clearInterval(_timer);
+    _timer = null;
+    TestPause.stop();
     closePalette();
     _visited[_qs[0]?.id] = true;
 
@@ -40,6 +44,11 @@ const Exam = (() => {
       box.style.display = 'block';
       _drawTimer();
       _timer = setInterval(_tick, 1000);
+      TestPause.start({
+        enabled: true,
+        onPause: _pauseTimer,
+        onResume: _resumeTimer,
+      });
     } else {
       document.getElementById('timerBox').style.display = 'none';
     }
@@ -51,6 +60,18 @@ const Exam = (() => {
     _secs--;
     _drawTimer();
     if (_secs <= 0) { clearInterval(_timer); UI.toast('Time up! Auto-submitting…', 'error'); setTimeout(submit, 800); }
+  }
+  function _pauseTimer() {
+    clearInterval(_timer);
+    _timer = null;
+    _pauseStartedAt = Date.now();
+  }
+  function _resumeTimer() {
+    if (_pauseStartedAt) {
+      _pausedDuration += Date.now() - _pauseStartedAt;
+      _pauseStartedAt = 0;
+    }
+    if (_timer === null && _secs > 0) _timer = setInterval(_tick, 1000);
   }
   function _drawTimer() {
     const box = document.getElementById('timerBox');
@@ -182,7 +203,13 @@ const Exam = (() => {
   function _promptSubmit() {
     const un = _qs.length - Object.keys(_responses).length;
     UI.confirm(un ? `${un} question(s) unanswered. Submit anyway?` : 'Submit the test?',
-      () => { clearInterval(_timer); Results.show(_qs, _responses, _mode, Math.round((Date.now()-_startTime)/1000), _label); });
+      () => {
+        clearInterval(_timer);
+        _timer = null;
+        TestPause.stop();
+        const elapsed = Math.round((Date.now() - _startTime - _pausedDuration) / 1000);
+        Results.show(_qs, _responses, _mode, Math.max(0, elapsed), _label);
+      });
   }
 
   /* ── Palette ── */

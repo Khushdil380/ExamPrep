@@ -1,0 +1,64 @@
+/* Test pause overlay and header control. */
+
+.pause-test-btn {
+  min-width: 72px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--white);
+  color: var(--gray-700);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.pause-test-btn:hover {
+  background: var(--gray-100);
+}
+
+.pause-test-btn[aria-pressed="true"] {
+  color: var(--blue);
+  border-color: var(--blue);
+  background: var(--blue-light);
+}
+
+.test-pause-banner {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 20px;
+  border-bottom: 1px solid var(--blue);
+  background: var(--blue-light);
+  color: var(--blue-dark);
+  font-size: 0.86rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.test-pause-banner[hidden] {
+  display: none;
+}
+
+.test-pause-banner .btn {
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 380px) {
+  .pause-test-btn {
+    min-width: 66px;
+    padding: 6px 7px;
+    font-size: 0.72rem;
+  }
+
+  .test-pause-banner {
+    padding: 9px 16px;
+    font-size: 0.8rem;
+  }
+}
