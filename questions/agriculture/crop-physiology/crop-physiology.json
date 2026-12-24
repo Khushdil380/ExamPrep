@@ -1,141 +1,141 @@
 [
   {
     "id": "crop-physiology-001",
-    "question": "What is the primary CO₂-fixing enzyme and the first stable product formed in C₃ plants (such as Rice, Wheat, Soybean, and Potato)?",
+    "question": "Which enzyme and first stable product characterize CO₂ fixation in C₃ plants?",
     "options": [
       {
         "id": "A",
-        "text": "RuBisCO; 3-Phosphoglyceric acid (3-PGA, a 3-carbon compound)"
+        "text": "RuBisCO and 3-PGA (3-carbon)"
       },
       {
         "id": "B",
-        "text": "PEP Carboxylase; Oxaloacetic acid (OAA, a 4-carbon compound)"
+        "text": "PEP carboxylase and OAA (4-carbon)"
       },
       {
         "id": "C",
-        "text": "RuBisCO; Malic acid (a 4-carbon compound)"
+        "text": "PEP carboxylase and 3-PGA (3-carbon)"
       },
       {
         "id": "D",
-        "text": "Nitrogenase; Pyruvic acid (a 3-carbon compound)"
+        "text": "RuBisCO and malic acid (4-carbon)"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "In C₃ plants (Calvin cycle), RuBisCO fixes CO₂ with RuBP to form 3-Phosphoglyceric acid (3-PGA), a 3-carbon compound. In C₄ plants, PEP carboxylase fixes CO₂ to form Oxaloacetic acid (OAA), a 4-carbon compound.",
+    "explanation": "In C₃ crops (rice, wheat, soybean, potato), RuBisCO fixes CO₂ with RuBP into 3-phosphoglyceric acid (3-PGA), a 3-carbon compound. In C₄ crops, PEP carboxylase first forms oxaloacetic acid (OAA), a 4-carbon compound.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-002",
-    "question": "Which characteristic leaf anatomy is uniquely present in C₄ plants (such as Maize, Sorghum, Pearl Millet, and Sugarcane) that minimizes photorespiration and boosts photosynthetic efficiency under high temperature?",
+    "question": "Which leaf anatomy enables C₄ crops like maize and sugarcane to curb photorespiration?",
     "options": [
       {
         "id": "A",
-        "text": "Kranz anatomy (vascular bundles surrounded by a wreath of large bundle-sheath cells surrounded by mesophyll cells)"
+        "text": "Spongy mesophyll only"
       },
       {
         "id": "B",
-        "text": "Aerenchyma tissue with large air cavities in submerged stems"
+        "text": "Aerenchyma tissue"
       },
       {
         "id": "C",
-        "text": "Sunken stomata present exclusively on the upper epidermis"
+        "text": "Kranz anatomy"
       },
       {
         "id": "D",
-        "text": "Complete absence of chloroplasts in leaf tissues"
+        "text": "Sunken stomata"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Kranz ('wreath') anatomy separates initial CO₂ fixation by PEP carboxylase in mesophyll cells from the Calvin cycle (RuBisCO) inside thick-walled bundle-sheath cells, concentrating CO₂ around RuBisCO and virtually eliminating photorespiration.",
+    "correctAnswer": "C",
+    "explanation": "In Kranz ('wreath') anatomy, large bundle-sheath cells ring each vascular bundle inside mesophyll cells. PEP carboxylase captures CO₂ in mesophyll cells and pumps C₄ acids into bundle-sheath cells, concentrating CO₂ around RuBisCO.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-003",
-    "question": "How does 'Photorespiration' (C₂ cycle) affect C₃ crops like Wheat and Rice during hot, bright sunny days?",
+    "question": "During hot, bright days in C₃ crops, 'Photorespiration' occurs when RuBisCO binds:",
     "options": [
       {
         "id": "A",
-        "text": "It generates extra ATP and doubles grain yield"
+        "text": "N₂ instead of CO₂, making protein"
       },
       {
         "id": "B",
-        "text": "It is a wasteful process where RuBisCO binds with O₂ instead of CO₂, consuming ATP and releasing fixed CO₂ without producing sugar"
+        "text": "CO₂ rapidly, doubling ATP gain"
       },
       {
         "id": "C",
-        "text": "It fixes atmospheric nitrogen directly into leaf proteins"
+        "text": "O₂ instead of CO₂, wasting ATP"
       },
       {
         "id": "D",
-        "text": "It occurs only in C₄ and CAM plants during midnight"
+        "text": "H₂O directly, releasing glucose"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Photorespiration occurs in chloroplasts, peroxisomes, and mitochondria of C₃ plants when RuBisCO acts as an oxygenase at high temperature/O₂ concentration, reducing net photosynthetic efficiency by 25–30%.",
+    "correctAnswer": "C",
+    "explanation": "Photorespiration (C₂ cycle) spans chloroplasts, peroxisomes, and mitochondria when RuBisCO acts as an oxygenase under high temperature and O₂. It consumes ATP and releases fixed CO₂, cutting net C₃ photosynthesis by roughly 25–30%.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-004",
-    "question": "Where do the 'Light Reaction' (Hill reaction / Photophosphorylation) and 'Dark Reaction' (Calvin Cycle) of photosynthesis occur inside a plant cell?",
+    "question": "Where do the Light Reaction and Dark Reaction (Calvin cycle) occur in chloroplasts?",
     "options": [
       {
         "id": "A",
-        "text": "Light reaction: Stroma of chloroplast; Dark reaction: Grana/Thylakoids of chloroplast"
+        "text": "Matrix and Cristae respectively"
       },
       {
         "id": "B",
-        "text": "Light reaction: Grana/Thylakoid membranes of chloroplast; Dark reaction: Stroma of chloroplast"
+        "text": "Grana and Stroma respectively"
       },
       {
         "id": "C",
-        "text": "Light reaction: Mitochondria; Dark reaction: Cytoplasm"
+        "text": "Stroma and Grana respectively"
       },
       {
         "id": "D",
-        "text": "Both occur exclusively inside the cell nucleus"
+        "text": "Cytosol and Grana respectively"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "The light-dependent reactions (splitting of water/photolysis, O₂ evolution, ATP & NADPH synthesis) take place on the thylakoid membranes (grana), while enzymatic CO₂ reduction (Calvin cycle) occurs in the fluid-filled stroma.",
+    "explanation": "Light-dependent reactions (photolysis of water, O₂ release, ATP and NADPH formation) occur on thylakoid membranes (grana). Enzymatic CO₂ fixation via the Calvin cycle takes place in the fluid-filled stroma.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-005",
-    "question": "In aerobic cellular respiration, where do 'Glycolysis' (EMP pathway) and the 'Krebs Cycle' (Citric Acid / TCA cycle) occur respectively?",
+    "question": "In aerobic respiration, Glycolysis and the Krebs cycle occur in:",
     "options": [
       {
         "id": "A",
-        "text": "Glycolysis: Cytoplasm (Cytosol); Krebs Cycle: Mitochondrial matrix"
+        "text": "Cytosol and Mitochondrial matrix"
       },
       {
         "id": "B",
-        "text": "Glycolysis: Mitochondrial matrix; Krebs Cycle: Cytoplasm"
+        "text": "Cell wall and Mitochondrial matrix"
       },
       {
         "id": "C",
-        "text": "Glycolysis: Chloroplast stroma; Krebs Cycle: Ribosomes"
+        "text": "Chloroplast stroma and Ribosomes"
       },
       {
         "id": "D",
-        "text": "Both occur on the outer cell wall"
+        "text": "Mitochondrial matrix and Cytosol"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Glycolysis breaks down glucose into two molecules of pyruvate in the cytoplasm (requires no O₂), whereas the Krebs cycle and Electron Transport Chain occur inside mitochondria in the presence of oxygen.",
+    "explanation": "Glycolysis (EMP pathway) splits glucose into two pyruvate molecules inside the cytosol without requiring O₂. Pyruvate then enters the mitochondrial matrix for the Krebs (TCA) cycle and electron transport chain.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-006",
-    "question": "What is the 'Respiratory Quotient' (RQ = Volume of CO₂ evolved / Volume of O₂ consumed) when Carbohydrates (e.g., glucose) are completely oxidized during respiration?",
+    "question": "What is the Respiratory Quotient (RQ) when carbohydrates are completely oxidized?",
     "options": [
       {
         "id": "A",
-        "text": "1.0"
+        "text": "1.33"
       },
       {
         "id": "B",
@@ -143,47 +143,47 @@
       },
       {
         "id": "C",
-        "text": "1.33"
+        "text": "0.5"
       },
       {
         "id": "D",
-        "text": "Zero"
+        "text": "1.0"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "For carbohydrates (C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O), RQ = 6/6 = 1.0. For fats/oils (germinating oilseeds), RQ is ~0.7 (<1); for organic acids, RQ is >1 (~1.33); and for anaerobic respiration, RQ is infinity.",
+    "correctAnswer": "D",
+    "explanation": "RQ equals CO₂ evolved divided by O₂ consumed. Complete oxidation of glucose (C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O) gives RQ = 1.0, whereas fats/oilseeds average ~0.7 and organic acids average ~1.3–1.4.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-007",
-    "question": "How does 'Guttation' differ from 'Transpiration' in plants?",
+    "question": "Liquid xylem sap exuded from leaf margins at dawn via hydathodes is called:",
     "options": [
       {
         "id": "A",
-        "text": "Transpiration is the loss of water as pure vapor through stomata/cuticle during the day, whereas Guttation is the exudation of liquid water droplets (containing dissolved salts/sugars) through specialized leaf-tip pores called 'Hydathodes' usually at night or early morning due to positive root pressure"
+        "text": "Evaporation"
       },
       {
         "id": "B",
-        "text": "Transpiration occurs only through roots, whereas Guttation occurs only through flowers"
+        "text": "Transpiration"
       },
       {
         "id": "C",
-        "text": "Transpiration occurs only in desert cacti, whereas Guttation occurs only in tall pine trees"
+        "text": "Guttation"
       },
       {
         "id": "D",
-        "text": "Both processes release pure liquid water through stomata during hot afternoons"
+        "text": "Bleeding"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Transpiration releases pure water vapor mainly via stomata (driven by transpirational pull), while Guttation exudes liquid xylem sap via hydathodes along leaf margins (commonly seen on grass/rice/tomato leaf tips at dawn when root pressure is high and transpiration is low).",
+    "correctAnswer": "C",
+    "explanation": "Guttation releases liquid water droplets containing dissolved salts and sugars through hydathodes when root pressure is high and transpiration is low (common in rice, grasses, and tomato at dawn). Transpiration loses pure water vapor mainly via stomata.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-008",
-    "question": "Which essential mineral ion plays the primary osmotic role in regulating the opening and closing of 'Stomata' by moving into and out of Guard Cells?",
+    "question": "Which mineral ion drives osmotic opening and closing of stomata in guard cells?",
     "options": [
       {
         "id": "A",
@@ -191,111 +191,111 @@
       },
       {
         "id": "B",
-        "text": "Iron (Fe²⁺)"
+        "text": "Molybdenum (Mo)"
       },
       {
         "id": "C",
-        "text": "Boron (B)"
+        "text": "Iron (Fe²⁺)"
       },
       {
         "id": "D",
-        "text": "Molybdenum (Mo)"
+        "text": "Boron (B)"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Influx of Potassium ions (K⁺) into guard cells lowers their water potential, drawing water in by osmosis so guard cells become turgid and stomata open. Efflux of K⁺ (triggered by Abscisic Acid during drought) causes guard cells to become flaccid and close.",
+    "explanation": "Potassium (K⁺) influx lowers guard-cell water potential so water enters by osmosis, making guard cells turgid and opening stomata. Under drought, ABA triggers K⁺ efflux, closing the stomatal pore.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-009",
-    "question": "Match the five classical Plant Growth Regulators (Phytohormones) with their signature physiological function:\n1. Auxin (IAA / IBA / NAA) – Apical dominance and adventitious root initiation in cuttings\n2. Gibberellin (GA₃) – Internode elongation (bolting) and breaking seed dormancy\n3. Cytokinin (Zeatin / Kinetin) – Cell division and delaying leaf senescence (Richmond-Lang effect)\n4. Abscisic Acid (ABA) – Stress hormone; induces stomatal closure and seed dormancy\n5. Ethylene – Gaseous hormone; promotes fruit ripening and leaf/flower abscission\nHow many of the above pairs are correctly matched?",
+    "question": "Which plant hormone delays leaf senescence (the Richmond–Lang effect)?",
     "options": [
       {
         "id": "A",
-        "text": "Only three"
+        "text": "Gibberellin"
       },
       {
         "id": "B",
-        "text": "Only four"
+        "text": "Auxin"
       },
       {
         "id": "C",
-        "text": "All five"
+        "text": "Cytokinin"
       },
       {
         "id": "D",
-        "text": "Only two"
+        "text": "Ethylene"
       }
     ],
     "correctAnswer": "C",
-    "explanation": "All five plant hormones and their primary agricultural roles are accurately matched. Auxins, Gibberellins, and Cytokinins are growth promoters, while ABA and Ethylene generally act as growth inhibitors/ripening agents.",
+    "explanation": "Cytokinins (such as zeatin and kinetin) promote cell division and slow chlorophyll breakdown to delay leaf senescence. Auxin governs apical dominance, gibberellin drives internode elongation, ABA induces stomatal closure, and ethylene promotes ripening.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-010",
-    "question": "Which synthetic auxin is widely used in horticultural nurseries as a rooting hormone to induce adventitious roots in stem cuttings, and which synthetic auxin acts as a selective broadleaf herbicide at higher concentrations?",
+    "question": "Which synthetic auxins serve as a nursery rooting hormone and a broadleaf herbicide?",
     "options": [
       {
         "id": "A",
-        "text": "Rooting hormone: IBA (Indole-3-butyric acid); Herbicide: 2,4-D (2,4-Dichlorophenoxyacetic acid)"
+        "text": "2,4-D and IAA"
       },
       {
         "id": "B",
-        "text": "Rooting hormone: GA₃; Herbicide: Cytokinin"
+        "text": "GA₃ and Kinetin"
       },
       {
         "id": "C",
-        "text": "Rooting hormone: Ethylene; Herbicide: Abscisic Acid"
+        "text": "IBA and 2,4-D"
       },
       {
         "id": "D",
-        "text": "Rooting hormone: 2,4-D; Herbicide: IAA"
+        "text": "Ethrel and ABA"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "IBA (Indole-3-butyric acid) is the most effective rooting hormone for stem cuttings, NAA (Naphthalene acetic acid) is used to prevent premature flower/fruit drop, and 2,4-D is a synthetic auxin used to kill dicot (broadleaf) weeds in cereal crops.",
+    "correctAnswer": "C",
+    "explanation": "Indole-3-butyric acid (IBA) stimulates adventitious root formation on stem cuttings, while 2,4-D acts as a selective broadleaf (dicot) herbicide in cereal fields at higher doses. NAA is commonly sprayed to reduce flower and fruit drop.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-011",
-    "question": "In plant tissue culture (Skoog and Miller's hormone ratio principle), how does the ratio of Auxin to Cytokinin regulate organogenesis in callus tissue?",
+    "question": "Per Skoog and Miller, a high Auxin-to-Cytokinin ratio in callus induces:",
     "options": [
       {
         "id": "A",
-        "text": "High Auxin : Low Cytokinin promotes root formation; Low Auxin : High Cytokinin promotes shoot formation"
+        "text": "Rapid callus senescence"
       },
       {
         "id": "B",
-        "text": "High Auxin : Low Cytokinin promotes shoot formation; Low Auxin : High Cytokinin promotes root formation"
+        "text": "Root formation (rhizogenesis)"
       },
       {
         "id": "C",
-        "text": "Both high Auxin and high Cytokinin kill the callus immediately"
+        "text": "Somatic embryo dormancy"
       },
       {
         "id": "D",
-        "text": "Hormone ratios have no influence on root or shoot differentiation"
+        "text": "Shoot formation (caulogenesis)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Skoog and Miller demonstrated that a high Auxin-to-Cytokinin ratio induces rooting (rhizogenesis), a high Cytokinin-to-Auxin ratio induces shooting (caulogenesis), and intermediate equal levels maintain undifferentiated callus proliferation.",
+    "correctAnswer": "B",
+    "explanation": "High auxin relative to cytokinin promotes rooting (rhizogenesis), whereas high cytokinin relative to auxin promotes shooting (caulogenesis). Balanced intermediate concentrations keep callus proliferating without differentiation.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-012",
-    "question": "Which growth retardant/anti-sprouting chemical is sprayed on Potato and Onion crops before harvest to prevent sprouting during storage?",
+    "question": "Which chemical is sprayed pre-harvest on onion and potato to stop storage sprouting?",
     "options": [
       {
         "id": "A",
-        "text": "Maleic Hydrazide (MH)"
+        "text": "Gibberellic acid (GA₃)"
       },
       {
         "id": "B",
-        "text": "Gibberellic Acid (GA₃)"
+        "text": "Kinetin"
       },
       {
         "id": "C",
@@ -303,203 +303,203 @@
       },
       {
         "id": "D",
-        "text": "Kinetin"
+        "text": "Maleic hydrazide (MH)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Maleic Hydrazide (MH) is a synthetic growth inhibitor applied as a pre-harvest foliar spray in onion and potato to suppress apical bud growth and prevent storage sprouting. Conversely, Thiourea or GA₃ breaks tuber dormancy.",
+    "correctAnswer": "D",
+    "explanation": "Maleic hydrazide (MH) inhibits cell division in buds and prevents sprouting during onion and potato storage. By contrast, GA₃ or thiourea is used when growers want to break tuber dormancy before planting.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-013",
-    "question": "What is 'Vernalization' in crop physiology?",
+    "question": "Promoting flowering in winter crops via chilling treatment (0–5°C) is called:",
     "options": [
       {
         "id": "A",
-        "text": "Promotion or acceleration of flowering in certain winter crops (like winter wheat, cabbage, carrot) by exposing hydrated seeds or seedlings to low chilling temperatures (0–5°C)"
+        "text": "Vernalization"
       },
       {
         "id": "B",
-        "text": "Induction of flowering by exposing plants to specific day/night lengths"
+        "text": "Phototropism"
       },
       {
         "id": "C",
-        "text": "Bending of plant shoots toward a unilateral light source"
+        "text": "Stratification"
       },
       {
         "id": "D",
-        "text": "Wilting of leaves during hot afternoon winds"
+        "text": "Photoperiodism"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Vernalization (term coined by Lysenko) is the cold temperature requirement to acquire competence to flower (perceived by the shoot apical meristem), whereas 'Photoperiodism' (discovered by Garner and Allard) is the flowering response to relative lengths of light and dark periods.",
+    "explanation": "Vernalization (term coined by Lysenko) uses low temperature perceived at the shoot apex to enable flowering in crops like winter wheat, cabbage, and carrot. Stratification also uses chilling, but breaks seed dormancy rather than triggering flowering.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-014",
-    "question": "Which of the following correctly classifies major crops based on their 'Photoperiodic' flowering response?",
+    "question": "Which group represents 'Short-Day Plants' requiring a critical dark period to flower?",
     "options": [
       {
         "id": "A",
-        "text": "Short-Day Plants (SDP): Rice, Soybean, Sugarcane; Long-Day Plants (LDP): Wheat, Barley, Oats; Day-Neutral Plants (DNP): Tomato, Maize, Cotton, Sunflower"
+        "text": "Tomato, maize, cotton"
       },
       {
         "id": "B",
-        "text": "Short-Day Plants: Wheat, Barley; Long-Day Plants: Rice, Soybean; Day-Neutral Plants: Sugarcane"
+        "text": "Rice, soybean, sugarcane"
       },
       {
         "id": "C",
-        "text": "All Kharif crops are Long-Day plants and all Rabi crops are Short-Day plants"
+        "text": "Wheat, barley, oats"
       },
       {
         "id": "D",
-        "text": "Photoperiodism depends strictly on soil nitrogen rather than night length"
+        "text": "Pea, sugarbeet, radish"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Short-Day Plants (which actually require an uninterrupted critical dark period) include Kharif crops like Rice, Soybean, Sorghum, and Sugarcane. Long-Day Plants include Rabi crops like Wheat, Barley, Pea, and Sugarbeet. Day-Neutral Plants (Tomato, Maize, Cotton) flower regardless of day length.",
+    "correctAnswer": "B",
+    "explanation": "Short-day plants include major Kharif crops such as rice, soybean, sorghum, and sugarcane. Long-day plants include Rabi crops like wheat, barley, and pea, while tomato, maize, cotton, and sunflower are day-neutral.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-015",
-    "question": "Which metal atom forms the central core of a 'Chlorophyll' molecule, and which two mineral elements are essential for its synthesis?",
+    "question": "Which metal occupies the central core of the chlorophyll porphyrin ring?",
     "options": [
       {
         "id": "A",
-        "text": "Central atom: Magnesium (Mg); Essential for synthesis: Iron (Fe) and Nitrogen (N)"
+        "text": "Magnesium (Mg)"
       },
       {
         "id": "B",
-        "text": "Central atom: Iron (Fe); Essential for synthesis: Calcium (Ca) and Boron (B)"
+        "text": "Calcium (Ca)"
       },
       {
         "id": "C",
-        "text": "Central atom: Zinc (Zn); Essential for synthesis: Copper (Cu) and Chlorine (Cl)"
+        "text": "Zinc (Zn)"
       },
       {
         "id": "D",
-        "text": "Central atom: Calcium (Ca); Essential for synthesis: Potassium (K) and Sodium (Na)"
+        "text": "Iron (Fe)"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Magnesium (Mg) sits at the center of the porphyrin ring of chlorophyll (along with four Nitrogen atoms), while Iron (Fe) acts as an essential cofactor/catalyst for chlorophyll biosynthesis (its deficiency causes interveinal chlorosis in young leaves).",
+    "explanation": "Magnesium (Mg) sits at the center of chlorophyll's porphyrin ring linked to four nitrogen atoms, so Mg deficiency causes interveinal chlorosis on older leaves. Iron is not part of the ring itself but is essential for chlorophyll synthesis.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-016",
-    "question": "In plant biochemistry, which polysaccharide is the most abundant structural component of plant cell walls, and which polysaccharide is the primary storage form of carbohydrates in seeds and tubers?",
+    "question": "Which pair gives the main cell-wall structural and seed-storage polysaccharides?",
     "options": [
       {
         "id": "A",
-        "text": "Structural: Starch; Storage: Cellulose"
+        "text": "Sucrose and Starch"
       },
       {
         "id": "B",
-        "text": "Structural: Cellulose (polymer of β-D-glucose); Storage: Starch (polymer of α-D-glucose: amylose and amylopectin)"
+        "text": "Glycogen and Chitin"
       },
       {
         "id": "C",
-        "text": "Structural: Glycogen; Storage: Chitin"
+        "text": "Starch and Cellulose"
       },
       {
         "id": "D",
-        "text": "Structural: Sucrose; Storage: Fructose"
+        "text": "Cellulose and Starch"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Cellulose is an unbranched β-1,4-linked polymer of D-glucose providing tensile strength to plant cell walls, while Starch (comprising linear amylose and branched amylopectin) stores energy in grains and tubers. Note: Sucrose is the primary transport sugar in phloem.",
+    "correctAnswer": "D",
+    "explanation": "Cellulose (unbranched β-1,4-D-glucose chains) provides rigid strength to plant cell walls, whereas starch (amylose plus amylopectin, α-linked glucose) stores energy in grains and tubers. Sucrose is the primary sugar moved in phloem.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-017",
-    "question": "Why are Cereal proteins generally deficient in the essential amino acid 'Lysine', whereas Pulse (legume) proteins are generally deficient in 'Methionine' (and Cysteine)?",
+    "question": "Which essential amino acids are typically limiting in cereals and pulses respectively?",
     "options": [
       {
         "id": "A",
-        "text": "Because cereals lack sulfur-containing amino acids, while pulses lack basic amino acids"
+        "text": "Proline and Lysine"
       },
       {
         "id": "B",
-        "text": "Cereals (rich in prolamins/glutelins) are low in Lysine and Tryptophan, while Pulses (rich in globulins) are low in sulfur-containing amino acids (Methionine and Cysteine), making a Cereal + Pulse diet nutritionally complementary"
+        "text": "Glycine and Alanine"
       },
       {
         "id": "C",
-        "text": "Neither cereals nor pulses contain any amino acids"
+        "text": "Methionine and Lysine"
       },
       {
         "id": "D",
-        "text": "Both cereals and pulses are completely deficient in all 20 amino acids"
+        "text": "Lysine and Methionine"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Cereals are limiting in Lysine (and Tryptophan in maize), whereas Legumes/Pulses are limiting in Methionine and Cysteine. Eating cereals and pulses together (e.g., Dal-Chawal or Roti-Dal) provides a complete balanced amino acid profile.",
+    "correctAnswer": "D",
+    "explanation": "Cereal proteins are low in lysine (and tryptophan in maize), whereas pulse proteins are low in sulfur-containing amino acids (methionine and cysteine). Combining cereals and pulses in a meal balances the amino acid profile.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-018",
-    "question": "In biochemistry, what are 'Enzymes' chemically, and how do they accelerate biochemical reactions inside living cells?",
+    "question": "How do enzymes speed up biochemical reactions inside living plant cells?",
     "options": [
       {
         "id": "A",
-        "text": "They are biological catalysts (mostly globular proteins, except ribozymes) that increase reaction rates by lowering the Activation Energy without being consumed in the reaction"
+        "text": "Lowering the activation energy barrier"
       },
       {
         "id": "B",
-        "text": "They are inorganic mineral salts that raise the temperature of the cell to 100°C"
+        "text": "Shifting the final reaction equilibrium"
       },
       {
         "id": "C",
-        "text": "They are steroid lipids that permanently alter the equilibrium constant of reactions"
+        "text": "Raising internal cell temperature sharply"
       },
       {
         "id": "D",
-        "text": "They are carbohydrates that get converted into glucose during reactions"
+        "text": "Being consumed as reaction substrates"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Enzymes are highly specific proteinaceous biocatalysts that lower the activation energy barrier of biochemical reactions without altering the overall free energy change (ΔG) or reaction equilibrium.",
+    "explanation": "Enzymes are specific biological catalysts (mostly globular proteins, aside from ribozymes) that lower activation energy without being used up or altering overall free energy change (ΔG).",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-019",
-    "question": "What is the key chemical difference between 'Saturated Fatty Acids' (predominant in animal fats/coconut oil) and 'Unsaturated Fatty Acids' (predominant in vegetable oils like sunflower, soybean, and mustard oil)?",
+    "question": "Unsaturated fatty acids in vegetable oils stay liquid at room temperature due to:",
     "options": [
       {
         "id": "A",
-        "text": "Saturated fatty acids have no double bonds between carbon atoms and are usually solid at room temperature, whereas unsaturated fatty acids contain one or more double bonds (C=C) and remain liquid at room temperature"
+        "text": "Phosphate rings replacing carboxyls"
       },
       {
         "id": "B",
-        "text": "Saturated fatty acids contain nitrogen, whereas unsaturated fatty acids contain phosphorus"
+        "text": "One or more C=C double bonds"
       },
       {
         "id": "C",
-        "text": "Saturated fatty acids are water-soluble sugars, whereas unsaturated fatty acids are proteins"
+        "text": "Bound nitrogen atoms in chains"
       },
       {
         "id": "D",
-        "text": "Saturated fatty acids occur only in leaves, whereas unsaturated fatty acids occur only in roots"
+        "text": "Absence of carbon double bonds"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Saturated fatty acids (e.g., palmitic, stearic acid) lack C=C double bonds and pack tightly (solid fats), whereas unsaturated fatty acids (e.g., oleic, linoleic, linolenic acid) have double bonds creating kinks, keeping vegetable oils liquid and heart-healthy.",
+    "correctAnswer": "B",
+    "explanation": "Cis C=C double bonds in oleic, linoleic, and linolenic acids bend the hydrocarbon chain so molecules cannot pack tightly, keeping oils liquid. Saturated fatty acids like palmitic and stearic acid lack double bonds and pack into solids.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-020",
-    "question": "Which enzyme in germinating cereal seeds (such as Barley and Rice) is synthesized in the aleurone layer in response to Gibberellic Acid (GA₃) to hydrolyze stored endosperm starch into maltose and glucose?",
+    "question": "Which enzyme is induced by GA₃ in the aleurone layer to digest cereal starch?",
     "options": [
       {
         "id": "A",
-        "text": "Alpha-amylase (α-amylase)"
+        "text": "Nitrogenase"
       },
       {
         "id": "B",
@@ -507,25 +507,25 @@
       },
       {
         "id": "C",
-        "text": "Nitrogenase"
+        "text": "Catalase"
       },
       {
         "id": "D",
-        "text": "Catalase"
+        "text": "Alpha-amylase"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "During cereal seed germination, the embryo releases GA₃ to the aleurone layer, triggering de novo synthesis of α-amylase, which breaks down starch reserves to nourish the growing embryo.",
+    "correctAnswer": "D",
+    "explanation": "During germination in barley, rice, and wheat, embryo-derived GA₃ signals the aleurone layer to synthesize α-amylase. This enzyme breaks endosperm starch into maltose and glucose to feed the growing seedling.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-021",
-    "question": "Which plant pigment is a blue-green chromoprotein that acts as a photoreceptor in plants to sense red (660 nm) and far-red (730 nm) light, regulating seed germination, shade avoidance, and flowering?",
+    "question": "Which photoreceptor pigment senses red (660 nm) and far-red (730 nm) light in plants?",
     "options": [
       {
         "id": "A",
-        "text": "Phytochrome"
+        "text": "Xanthophyll"
       },
       {
         "id": "B",
@@ -533,249 +533,249 @@
       },
       {
         "id": "C",
-        "text": "Xanthophyll"
+        "text": "Phytochrome"
       },
       {
         "id": "D",
         "text": "Leghemoglobin"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Phytochrome exists in two interconvertible forms: Pr (absorbs red light at 660 nm and converts to Pfr) and Pfr (biologically active form; absorbs far-red light at 730 nm and reverts to Pr). Anthocyanin gives red/purple color to fruits/flowers, and Leghemoglobin scavenges O₂ in legume root nodules.",
+    "correctAnswer": "C",
+    "explanation": "Phytochrome switches between Pr (absorbs red light at 660 nm to form active Pfr) and Pfr (absorbs far-red light at 730 nm to revert to Pr). It controls photoblastic seed germination, shade avoidance, and flowering.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-022",
-    "question": "In legume root nodules, what is the vital physiological function of the pink-colored protein 'Leghemoglobin'?",
+    "question": "What is the primary role of pink 'Leghemoglobin' inside legume root nodules?",
     "options": [
       {
         "id": "A",
-        "text": "It acts as an oxygen scavenger to protect the O₂-sensitive 'Nitrogenase' enzyme while supplying controlled oxygen for bacteroid respiration"
+        "text": "Fixing carbon inside root plastids"
       },
       {
         "id": "B",
-        "text": "It carries out photosynthesis inside underground roots"
+        "text": "Lysing pathogenic fungi in soil"
       },
       {
         "id": "C",
-        "text": "It digests fungal pathogens attacking the roots"
+        "text": "Oxidizing nitrate directly to urea"
       },
       {
         "id": "D",
-        "text": "It converts nitrate directly into urea"
+        "text": "Scavenging O₂ to shield nitrogenase"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Nitrogenase (the enzyme complex with Fe and Mo-Fe proteins that reduces N₂ to NH₃) is irreversibly inactivated by free oxygen. Leghemoglobin binds O₂ tightly, maintaining an anaerobic microenvironment for nitrogenase.",
+    "correctAnswer": "D",
+    "explanation": "Nitrogenase (Fe and Mo-Fe protein complex) is irreversibly damaged by free oxygen. Leghemoglobin binds O₂ tightly, keeping free oxygen low around nitrogenase while still feeding controlled O₂ to respiring bacteroids.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-023",
-    "question": "Which theory most widely explains the ascent of sap (upward movement of water from roots to the top of tall trees through xylem vessels)?",
+    "question": "Which theory explains upward water movement (ascent of sap) through xylem vessels?",
     "options": [
       {
         "id": "A",
-        "text": "Cohesion-Tension (Transpiration Pull) Theory proposed by Dixon and Joly"
+        "text": "Law of Limiting Factors (Blackman)"
       },
       {
         "id": "B",
-        "text": "Pressure-Flow (Mass Flow) Hypothesis proposed by Münch"
+        "text": "Cohesion-Tension theory (Dixon & Joly)"
       },
       {
         "id": "C",
-        "text": "Lock-and-Key Hypothesis proposed by Emil Fischer"
+        "text": "Pressure-Flow hypothesis (Münch)"
       },
       {
         "id": "D",
-        "text": "Law of Limiting Factors proposed by Blackman"
+        "text": "Lock-and-Key model (Fischer)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Dixon and Joly's Cohesion-Tension theory explains passive upward water transport in Xylem driven by transpirational pull and strong hydrogen bonding (cohesion/adhesion) of water molecules. Münch's Mass Flow hypothesis explains organic food (sucrose) translocation in Phloem.",
+    "correctAnswer": "B",
+    "explanation": "Dixon and Joly's Cohesion-Tension theory links leaf transpiration pull with strong hydrogen bonding (cohesion and adhesion) in xylem columns. Münch's pressure-flow model explains sucrose movement through phloem.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-024",
-    "question": "How do 'C₃' and 'C₄' plants compare in terms of their 'CO₂ Compensation Point' (the CO₂ concentration at which photosynthesis equals respiration)?",
+    "question": "What are the typical CO₂ compensation points of C₃ and C₄ plants respectively?",
     "options": [
       {
         "id": "A",
-        "text": "C₃ plants have a high CO₂ compensation point (40–100 ppm), whereas C₄ plants have a very low CO₂ compensation point (0–10 ppm)"
+        "text": "300–400 ppm and 50–100 ppm"
       },
       {
         "id": "B",
-        "text": "C₃ plants have a zero CO₂ compensation point, whereas C₄ plants require >500 ppm CO₂"
+        "text": "150–200 ppm and 150–200 ppm"
       },
       {
         "id": "C",
-        "text": "Both C₃ and C₄ plants have identical CO₂ compensation points"
+        "text": "0–10 ppm and 40–100 ppm"
       },
       {
         "id": "D",
-        "text": "C₄ plants cannot photosynthesize below 300 ppm CO₂"
+        "text": "40–100 ppm and 0–10 ppm"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Because PEP carboxylase has a much higher affinity for CO₂ (HCO₃⁻) than RuBisCO and lacks photorespiration, C₄ plants can continue net photosynthesis down to very low CO₂ levels (0–10 ppm).",
-    "difficulty": "hard",
+    "correctAnswer": "D",
+    "explanation": "Because PEP carboxylase has a very high affinity for bicarbonate (CO₂) and C₄ leaves suppress photorespiration, C₄ plants keep net photosynthesis positive down to 0–10 ppm CO₂, far below C₃ plants (40–100 ppm).",
+    "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-025",
-    "question": "What are 'Vitamins' in biochemistry, and which vitamins are classified as 'Fat-Soluble' versus 'Water-Soluble'?",
+    "question": "Which set consists strictly of 'Fat-Soluble Vitamins'?",
     "options": [
       {
         "id": "A",
-        "text": "Fat-soluble: Vitamins A, D, E, and K; Water-soluble: Vitamin B-complex and Vitamin C"
+        "text": "Vitamins A, D, E, and K"
       },
       {
         "id": "B",
-        "text": "Fat-soluble: Vitamin B and Vitamin C; Water-soluble: Vitamins A, D, E, and K"
+        "text": "Vitamins A, B₁₂, C, and K"
       },
       {
         "id": "C",
-        "text": "All vitamins are synthesized in large amounts by human bones"
+        "text": "Vitamins B₁, B₂, B₆, and C"
       },
       {
         "id": "D",
-        "text": "Vitamins provide 9 kcal/g of energy like fats"
+        "text": "Vitamins B-complex and E"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Vitamins are essential organic micronutrients (often functioning as enzyme cofactors) that do not yield energy directly. Vitamins A, D, E, K are fat-soluble (stored in liver/adipose tissue), while B-complex and C are water-soluble.",
+    "explanation": "Vitamins A, D, E, and K dissolve in lipids and are stored in liver and fatty tissues, whereas B-complex vitamins and vitamin C are water-soluble and must be supplied regularly in the diet.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-026",
-    "question": "What is 'Climacteric' vs. 'Non-Climacteric' fruit ripening in relation to Ethylene and respiration?",
+    "question": "Which group consists of 'Climacteric' fruits that show a ripening ethylene burst?",
     "options": [
       {
         "id": "A",
-        "text": "Climacteric fruits (e.g., Mango, Banana, Apple, Tomato) show a sharp burst in respiration and ethylene production during ripening and can ripen after harvest; Non-climacteric fruits (e.g., Citrus, Grape, Pineapple, Litchi) do not show a respiratory surge and must ripen on the plant"
+        "text": "Pomegranate, citrus, strawberry, grape"
       },
       {
         "id": "B",
-        "text": "Climacteric fruits never produce ethylene, whereas Non-climacteric fruits explode when exposed to ethylene"
+        "text": "Mango, banana, apple, tomato"
       },
       {
         "id": "C",
-        "text": "Climacteric fruits grow only in cold climates, whereas Non-climacteric fruits grow only in deserts"
+        "text": "Citrus, grape, pineapple, litchi"
       },
       {
         "id": "D",
-        "text": "Both types stop respiring completely before ripening"
+        "text": "Litchi, cherry, pineapple, citrus"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Climacteric fruits (Banana, Mango, Papaya, Apple, Tomato) respond dramatically to exogenous ethylene (e.g., Ethephon) and ripen post-harvest, whereas Non-climacteric fruits (Citrus, Grapes, Pomegranate, Strawberry) show gradual ripening without an autocatalytic ethylene burst.",
+    "correctAnswer": "B",
+    "explanation": "Climacteric fruits (mango, banana, apple, papaya, tomato) exhibit a sharp spike in respiration and ethylene synthesis and can ripen after harvest. Non-climacteric fruits (citrus, grape, litchi, pineapple) ripen gradually on the plant.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-027",
-    "question": "Which commercial liquid formulation releases Ethylene gas when sprayed on plants and is widely used in agriculture to induce uniform flowering in Pineapple, promote female flowers in Cucurbits, and ripen fruits?",
+    "question": "Which formulation releases ethylene gas inside tissues to ripen fruits uniformly?",
     "options": [
       {
         "id": "A",
-        "text": "Ethephon (Ethrel / 2-chloroethylphosphonic acid)"
+        "text": "Chlormequat chloride (CCC)"
       },
       {
         "id": "B",
-        "text": "Paclobutrazol (Cultar)"
+        "text": "Maleic hydrazide (MH)"
       },
       {
         "id": "C",
-        "text": "Chlormequat Chloride (Cycocel / CCC)"
+        "text": "Ethephon (Ethrel)"
       },
       {
         "id": "D",
-        "text": "Bordeaux mixture"
+        "text": "Paclobutrazol (Cultar)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Ethephon (Ethrel) breaks down inside plant tissues at neutral/alkaline pH to release ethylene gas. Paclobutrazol and Cycocel (CCC) are anti-gibberellin growth retardants used to control excessive vegetative growth and promote flowering/fruit set (e.g., Paclobutrazol in Mango).",
+    "correctAnswer": "C",
+    "explanation": "Ethephon (2-chloroethylphosphonic acid) decomposes at cellular pH to release ethylene gas, used for uniform fruit ripening, pineapple flowering, and promoting female flowers in cucurbits. Paclobutrazol and CCC are anti-gibberellin retardants.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-028",
-    "question": "In DNA and RNA nucleic acids, which nitrogenous base is present in RNA in place of Thymine (T), and what is the primary structural difference between their pentose sugars?",
+    "question": "Which nitrogenous base and pentose sugar are found in RNA instead of DNA?",
     "options": [
       {
         "id": "A",
-        "text": "Uracil (U) replaces Thymine in RNA; DNA contains Deoxyribose sugar (lacking an oxygen atom at the 2'-carbon), whereas RNA contains Ribose sugar"
+        "text": "Uracil and Ribose"
       },
       {
         "id": "B",
-        "text": "Cytosine replaces Guanine in RNA; DNA contains Glucose, whereas RNA contains Fructose"
+        "text": "Cytosine and Deoxyribose"
       },
       {
         "id": "C",
-        "text": "Adenine replaces Thymine in RNA; both contain Sucrose"
+        "text": "Uracil and Deoxyribose"
       },
       {
         "id": "D",
-        "text": "RNA has no nitrogenous bases at all"
+        "text": "Thymine and Ribose"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "DNA uses bases A, T, G, C with 2'-deoxyribose sugar (double-stranded helix), whereas RNA uses A, U (Uracil), G, C with ribose sugar (usually single-stranded).",
+    "explanation": "RNA pairs adenine with uracil (U) instead of thymine (T) and contains ribose sugar (with an –OH group at the 2'-carbon). DNA uses thymine and 2'-deoxyribose in a double-stranded helix.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-029",
-    "question": "What does 'Net Assimilation Rate' (NAR) measure in crop growth analysis?",
+    "question": "Which growth index measures dry-matter gain per unit leaf area per unit time?",
     "options": [
       {
         "id": "A",
-        "text": "The rate of increase in total dry weight of a plant per unit leaf area per unit time (g/m²/day)"
+        "text": "Harvest Index (HI)"
       },
       {
         "id": "B",
-        "text": "The ratio of total leaf area to the ground area occupied by the crop"
+        "text": "Net Assimilation Rate (NAR)"
       },
       {
         "id": "C",
-        "text": "The percentage of nitrogen absorbed from urea fertilizer"
+        "text": "Crop Growth Rate (CGR)"
       },
       {
         "id": "D",
-        "text": "The total weight of harvested seeds per hectare"
+        "text": "Leaf Area Index (LAI)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Net Assimilation Rate (NAR) measures the photosynthetic efficiency of leaves in producing dry matter per unit leaf area per unit time, whereas Leaf Area Index (LAI = Total leaf area / Ground area) measures canopy coverage.",
+    "correctAnswer": "B",
+    "explanation": "NAR (expressed in g/m²/day) reflects photosynthetic efficiency per unit leaf area. By contrast, LAI is leaf area divided by ground area, and CGR measures dry-matter gain per unit ground area per unit time.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "crop-physiology-030",
-    "question": "Why are 'Antioxidants' (such as Ascorbic acid/Vitamin C, Tocopherol/Vitamin E, and enzymes like Superoxide Dismutase & Catalase) crucial for crops experiencing abiotic stresses like drought, salinity, or heat?",
+    "question": "How do enzymes like SOD and catalase protect crops during heat or drought stress?",
     "options": [
       {
         "id": "A",
-        "text": "They scavenge toxic Reactive Oxygen Species (ROS / free radicals) generated during stress, preventing oxidative damage to cell membranes, proteins, and DNA"
+        "text": "Sealing stomata permanently after rain"
       },
       {
         "id": "B",
-        "text": "They increase soil salinity around the roots"
+        "text": "Scavenging toxic reactive oxygen species"
       },
       {
         "id": "C",
-        "text": "They permanently close all stomata even after rainfall"
+        "text": "Converting leaf chlorophyll to starch"
       },
       {
         "id": "D",
-        "text": "They convert chlorophyll into cellulose"
+        "text": "Lowering root-zone salt concentration"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Abiotic stresses cause overproduction of Reactive Oxygen Species (superoxide, H₂O₂, hydroxyl radicals) that cause lipid peroxidation of membranes. Antioxidant enzymes (SOD, CAT, APX) and metabolites neutralize ROS to protect cells.",
+    "correctAnswer": "B",
+    "explanation": "Drought, heat, and salinity trigger excess reactive oxygen species (superoxide, H₂O₂) that damage membrane lipids and proteins. Antioxidant enzymes (SOD, catalase, ascorbate peroxidase) and vitamins C and E detoxify them.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   }

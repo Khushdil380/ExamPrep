@@ -1,781 +1,781 @@
 [
   {
     "id": "pesticides-and-biocontrol-001",
-    "question": "Under the Insecticides Rules, 1971 in India, every pesticide container must display a diamond-shaped toxicity triangle divided into two halves. Which four colors are used in the lower half of the triangle in decreasing order of acute toxicity (from Extremely Toxic to Slightly Toxic)?",
+    "question": "Under the Insecticides Rules, 1971, which label color sequence runs from highest to lowest acute toxicity?",
     "options": [
       {
         "id": "A",
-        "text": "Bright Red → Bright Yellow → Bright Blue → Bright Green"
-      },
-      {
-        "id": "B",
         "text": "Bright Green → Bright Blue → Bright Yellow → Bright Red"
       },
       {
+        "id": "B",
+        "text": "Bright Red → Bright Blue → Bright Yellow → Bright Green"
+      },
+      {
         "id": "C",
-        "text": "Bright Yellow → Bright Red → Bright Green → Bright Blue"
+        "text": "Bright Red → Bright Yellow → Bright Blue → Bright Green"
       },
       {
         "id": "D",
-        "text": "Bright Blue → Bright Red → Bright Yellow → Bright Green"
+        "text": "Bright Yellow → Bright Red → Bright Blue → Bright Green"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Toxicity classification in India (decreasing toxicity): (1) Bright Red = Extremely Toxic (Oral LD₅₀: 1–50 mg/kg; signal word: 'POISON' with skull & crossbones), (2) Bright Yellow = Highly Toxic (LD₅₀: 51–500 mg/kg; 'POISON'), (3) Bright Blue = Moderately Toxic (LD₅₀: 501–5000 mg/kg; 'DANGER'), and (4) Bright Green = Slightly Toxic (LD₅₀: >5000 mg/kg; 'CAUTION').",
+    "correctAnswer": "C",
+    "explanation": "The lower half of the toxicity triangle uses Bright Red for extremely toxic (oral LD₅₀: 1–50 mg/kg, POISON), Bright Yellow for highly toxic (51–500 mg/kg, POISON), Bright Blue for moderately toxic (501–5000 mg/kg, DANGER), and Bright Green for slightly toxic (>5000 mg/kg, CAUTION).",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-002",
-    "question": "What does 'LD₅₀' (Median Lethal Dose) measure in pesticide toxicology, and how does a lower LD₅₀ value relate to toxicity?",
+    "question": "In pesticide toxicology, a lower oral LD₅₀ value (mg/kg body weight) indicates:",
     "options": [
       {
         "id": "A",
-        "text": "The single dose of a chemical (expressed in mg per kg of body weight) required to kill 50% of a test animal population; a LOWER LD₅₀ value indicates HIGHER toxicity"
+        "text": "Slower degradation in soil"
       },
       {
         "id": "B",
-        "text": "The dose required to protect 50% of crop plants; a HIGHER LD₅₀ value indicates HIGHER toxicity"
+        "text": "Higher active ingredient share"
       },
       {
         "id": "C",
-        "text": "The concentration of pesticide in air that kills 50% of weeds in 50 days"
+        "text": "Higher acute toxicity"
       },
       {
         "id": "D",
-        "text": "The percentage of active ingredient present in a wettable powder formulation"
+        "text": "Lower acute toxicity"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "LD₅₀ (mg/kg body weight) is inversely proportional to toxicity: a pesticide with LD₅₀ = 10 mg/kg (Red label) is far more lethal than one with LD₅₀ = 6,000 mg/kg (Green label). For gaseous fumigants/inhalation, LC₅₀ (Lethal Concentration) is used.",
+    "correctAnswer": "C",
+    "explanation": "LD₅₀ is the median lethal dose needed to kill 50% of a test population, so toxicity is inversely related to LD₅₀. A product with LD₅₀ of 10 mg/kg (Red label) is far more lethal than one with 6,000 mg/kg (Green label).",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-003",
-    "question": "Which group of synthetic insecticides—introduced after banning persistent Organochlorines (like DDT and BHC)—acts by inhibiting the 'Acetylcholinesterase' (AChE) enzyme at nerve synapses, causing continuous nerve firing and paralysis in insects?",
+    "question": "Which insecticide classes kill insects by inhibiting acetylcholinesterase (AChE) at nerve synapses?",
     "options": [
       {
         "id": "A",
-        "text": "Organophosphates (e.g., Malathion, Chlorpyrifos, Dimethoate) and Carbamates (e.g., Carbaryl, Carbofuran)"
+        "text": "Neonicotinoids and Avermectins"
       },
       {
         "id": "B",
-        "text": "Synthetic Pyrethroids (e.g., Cypermethrin, Deltamethrin)"
+        "text": "Organophosphates and Carbamates"
       },
       {
         "id": "C",
-        "text": "Neonicotinoids (e.g., Imidacloprid, Thiamethoxam)"
+        "text": "Synthetic pyrethroids and Neonicotinoids"
       },
       {
         "id": "D",
-        "text": "Triazines (e.g., Atrazine, Simazine)"
+        "text": "Organochlorines and Pyrethroids"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Organophosphates (irreversible inhibitors) and Carbamates (reversible inhibitors) block Acetylcholinesterase (AChE). Synthetic pyrethroids modulate voltage-gated sodium channels, while Neonicotinoids act as agonists on nicotinic acetylcholine receptors (nAChRs).",
+    "correctAnswer": "B",
+    "explanation": "Organophosphates (malathion, chlorpyrifos, dimethoate) irreversibly inhibit AChE, while carbamates (carbaryl, carbofuran) inhibit it reversibly, causing continuous nerve firing. Pyrethroids act on sodium channels and neonicotinoids on nicotinic acetylcholine receptors.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-004",
-    "question": "Which modern class of systemic insecticides—structurally modeled after natural nicotine (such as Imidacloprid, Thiamethoxam, and Acetamiprid)—is widely used as seed dressers and foliar sprays against sucking pests (aphids, whiteflies, jassids, BPH) at very low doses?",
+    "question": "Imidacloprid and thiamethoxam, widely used as seed dressers against sucking pests, belong to:",
     "options": [
       {
         "id": "A",
-        "text": "Neonicotinoids"
+        "text": "Carbamates"
       },
       {
         "id": "B",
-        "text": "Organochlorines"
+        "text": "Synthetic pyrethroids"
       },
       {
         "id": "C",
-        "text": "Dinitroanilines"
+        "text": "Organochlorines"
       },
       {
         "id": "D",
-        "text": "Bordeaux mixtures"
+        "text": "Neonicotinoids"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Neonicotinoids (Imidacloprid, Thiamethoxam, Clothianidin) exhibit strong xylem-systemic activity, making them ideal for seed treatment (e.g., Gaucho/Cruiser) to protect seedlings from early-season sucking pests.",
+    "correctAnswer": "D",
+    "explanation": "Modeled on natural nicotine, neonicotinoids move upward in xylem sap (acropetal systemic action), making them effective seed treatments against early-season aphids, jassids, whiteflies, and brown planthoppers.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-005",
-    "question": "What do the formulation suffixes 'EC', 'WP' (or 'WDP'), and 'GR' stand for on commercial pesticide labels?",
+    "question": "On pesticide containers, what do the formulation codes EC, WP, and GR stand for?",
     "options": [
       {
         "id": "A",
-        "text": "EC: Emulsifiable Concentrate; WP: Wettable Powder; GR: Granules"
+        "text": "Extra Concentrate, Wettable Paste, Gas Release"
       },
       {
         "id": "B",
-        "text": "EC: Extra Concentrated; WP: Water Pure; GR: Green Residue"
+        "text": "Emulsified Compound, Water Paste, Grain Residue"
       },
       {
         "id": "C",
-        "text": "EC: Environmental Control; WP: Weed Poison; GR: Gas Release"
+        "text": "Emulsifiable Concentrate, Water Powder, Gel Resin"
       },
       {
         "id": "D",
-        "text": "EC: Electrical Charge; WP: Wind Pressure; GR: Growth Regulator"
+        "text": "Emulsifiable Concentrate, Wettable Powder, Granules"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Common pesticide formulations: EC (Emulsifiable Concentrate—liquid dissolved in organic solvent + emulsifier, turns milky white when mixed with water), WP/WDP (Wettable/Water-Dispersible Powder—forms a suspension requiring agitation), SL (Soluble Liquid), SC (Suspension Concentrate), DP (Dustable Powder), and GR (Granules—applied directly to soil/whorl without water).",
+    "correctAnswer": "D",
+    "explanation": "EC formulations dissolve the active ingredient in an organic solvent with an emulsifier and turn milky in water. WP forms a suspension that needs tank agitation, while GR granules are applied dry to soil or leaf whorls.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-006",
-    "question": "What is 'Fumigation' in stored-grain pest control, and which solid fumigant tablet releases toxic Phosphine (PH₃) gas upon reacting with atmospheric moisture to kill all stages of storage insects inside airtight godowns?",
+    "question": "Which solid grain fumigant reacts with air moisture to release phosphine (PH₃) gas?",
     "options": [
       {
         "id": "A",
-        "text": "Aluminium Phosphide (Celphos)"
+        "text": "Aluminium phosphide"
       },
       {
         "id": "B",
-        "text": "Malathion dust"
+        "text": "Zinc phosphide bait"
       },
       {
         "id": "C",
-        "text": "Bordeaux paste"
+        "text": "Malathion 5% dust"
       },
       {
         "id": "D",
-        "text": "Neem cake"
+        "text": "Carbaryl wettable powder"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Fumigants act in the gaseous phase to penetrate grain stacks and kill internal feeders. Aluminium phosphide (e.g., Celphos) reacts with air moisture to release Phosphine (PH₃) gas; Ethylene dibromide (EDB) and Methyl bromide are other historical fumigants.",
+    "explanation": "Aluminium phosphide tablets release toxic phosphine (PH₃) gas that penetrates airtight grain stacks to kill eggs, larvae, pupae, and adults of storage pests. Zinc phosphide is an acute rodenticide bait rather than a fumigant.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-007",
-    "question": "Which botanical insecticide—extracted from the seeds/kernels of the Neem tree (Azadirachta indica)—acts as a powerful insect antifeedant, repellent, and Insect Growth Regulator (IGR) by disrupting ecdysone molting hormones?",
+    "question": "Which botanical insecticide from neem seed kernels acts as an antifeedant and molting disruptor?",
     "options": [
       {
         "id": "A",
-        "text": "Azadirachtin"
+        "text": "Rotenone"
       },
       {
         "id": "B",
-        "text": "Pyrethrin (extracted from Chrysanthemum flowers)"
+        "text": "Azadirachtin"
       },
       {
         "id": "C",
-        "text": "Rotenone (extracted from Derris roots)"
+        "text": "Nicotine sulphate"
       },
       {
         "id": "D",
-        "text": "Nicotine sulphate (extracted from Tobacco leaves)"
+        "text": "Pyrethrin"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Azadirachtin (a limonoid triterpenoid from Azadirachta indica) is safe for natural enemies and pollinators, causing feeding deterrence and molting failure in over 200 pest species.",
+    "correctAnswer": "B",
+    "explanation": "Azadirachtin (from Azadirachta indica) deters feeding and disrupts ecdysone-regulated molting while staying relatively safe for pollinators and predators. Pyrethrin comes from chrysanthemum flowers, rotenone from Derris roots, and nicotine from tobacco.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-008",
-    "question": "Which manually operated hydraulic sprayer—carried on the operator's back with a tank capacity of 13–16 liters and operated by pumping a side lever with one hand while directing the spray lance with the other—is the most common sprayer used by small and marginal farmers in India?",
+    "question": "Which back-carried 13–16 L manual sprayer is most common on small Indian farms?",
     "options": [
       {
         "id": "A",
-        "text": "Hydraulic Knapsack Sprayer"
+        "text": "Foot or pedal sprayer"
       },
       {
         "id": "B",
-        "text": "Foot / Pedal Sprayer"
+        "text": "Aero-blast mistblower"
       },
       {
         "id": "C",
-        "text": "Tractor-mounted Boom Sprayer"
+        "text": "Tractor-mounted boom sprayer"
       },
       {
         "id": "D",
-        "text": "Aero-blast Mistblower"
+        "text": "Hydraulic knapsack sprayer"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "The Hydraulic Knapsack Sprayer (lever-operated or battery-operated) is the workhorse sprayer for small Indian farms (covering ~0.4–0.5 ha/day), whereas a Foot/Pedal sprayer requires two operators (one pumping the pedal, one holding the lance) and suits orchards/tall trees.",
+    "correctAnswer": "D",
+    "explanation": "A single operator pumps the side lever of a hydraulic knapsack sprayer with one hand and guides the lance with the other, covering about 0.4–0.5 ha/day. Foot sprayers normally need two operators and reach taller orchard canopies.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-009",
-    "question": "Which type of spray 'Nozzle' produces a triangular/fan-shaped sheet of spray with uniform distribution across a swath (making it ideal for applying Herbicides on soil/weeds), versus the nozzle type preferred for applying Insecticides and Fungicides on crop foliage?",
+    "question": "Which spray nozzles are best suited for soil/weed herbicides and foliar insecticides respectively?",
     "options": [
       {
         "id": "A",
-        "text": "Herbicides: Flat-Fan Nozzle (or Flood-Jet Nozzle); Insecticides & Fungicides: Hollow-Cone Nozzle"
+        "text": "Hollow-cone and Flood-jet nozzles"
       },
       {
         "id": "B",
-        "text": "Herbicides: Hollow-Cone Nozzle; Insecticides & Fungicides: Flood-Jet Nozzle"
+        "text": "Flat-fan and Hollow-cone nozzles"
       },
       {
         "id": "C",
-        "text": "Both use open garden hose pipes without nozzles"
+        "text": "Hollow-cone and Flat-fan nozzles"
       },
       {
         "id": "D",
-        "text": "Flat-fan nozzles are used only for dry powder dusting"
+        "text": "Solid-stream and Flood-jet nozzles"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Flat-fan (and Flood-jet) nozzles deliver uniform, coarse-to-medium droplets across a flat band with minimal drift, ideal for herbicides. Hollow-cone nozzles produce fine droplets swirling at multiple angles for thorough penetration and coverage of underside leaf foliage in insecticide/fungicide sprays.",
+    "correctAnswer": "B",
+    "explanation": "Flat-fan (and flood-jet) nozzles spread uniform medium-to-coarse droplets across a band with low drift for herbicide spraying. Hollow-cone nozzles emit fine swirling droplets that coat both sides of crop leaves for insecticide and fungicide sprays.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-010",
-    "question": "How do 'High-Volume (HV)', 'Low-Volume (LV)', and 'Ultra-Low-Volume (ULV)' spraying techniques differ in terms of spray fluid volume applied per hectare?",
+    "question": "What spray volume per hectare defines Ultra-Low-Volume (ULV) application?",
     "options": [
       {
         "id": "A",
-        "text": "High-Volume: >400 L/ha; Low-Volume: 5–400 L/ha (e.g., motorized mistblower); Ultra-Low-Volume (ULV): <5 L/ha (undiluted/concentrated oil-based formulation dispersed as tiny droplets via spinning disc / CDA or drones)"
+        "text": "200 to 400 L/ha"
       },
       {
         "id": "B",
-        "text": "High-Volume: <1 L/ha; Low-Volume: 1,000 L/ha; Ultra-Low-Volume: 5,000 L/ha"
+        "text": "Less than 5 L/ha"
       },
       {
         "id": "C",
-        "text": "High-Volume uses dry dust, while ULV uses solid granules"
+        "text": "50 to 150 L/ha"
       },
       {
         "id": "D",
-        "text": "All three use exactly 100 L/ha of water"
+        "text": "More than 400 L/ha"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "HV spraying (>400 L/ha) wets foliage to the point of run-off using hydraulic sprayers; LV spraying (5–400 L/ha) uses air-blast mistblowers; ULV spraying (<5 L/ha) uses Controlled Droplet Application (CDA) rotary atomizers or Kisan Drones to save water and time.",
+    "correctAnswer": "B",
+    "explanation": "ULV spraying applies under 5 L/ha of concentrated oil-based formulation as fine droplets via spinning-disc CDA atomizers or drones. Low-volume spraying uses 5–400 L/ha, and high-volume spraying uses over 400 L/ha.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-011",
-    "question": "What is the key operational difference between a 'Sprayer' and a 'Duster' in plant protection equipment?",
+    "question": "How does a plant-protection duster differ from a hydraulic sprayer in operation?",
     "options": [
       {
         "id": "A",
-        "text": "A Sprayer atomizes liquid pesticide solutions/emulsions into fine droplets using hydraulic pressure or air blast, whereas a Duster uses a high-velocity air stream from a blower/bellows to disperse dry, finely ground pesticide powder (dust) onto plants"
+        "text": "Air stream blows dry powder formulation"
       },
       {
         "id": "B",
-        "text": "A Sprayer is used only at night, whereas a Duster is used only during heavy rain"
+        "text": "Gravity drops coated granules in whorls"
       },
       {
         "id": "C",
-        "text": "A Sprayer applies solid granules, whereas a Duster applies liquid emulsions"
+        "text": "Pump pressure atomizes liquid emulsion"
       },
       {
         "id": "D",
-        "text": "Dusters require 500 liters of water per hectare"
+        "text": "Heat vaporizes tablets inside sealed bins"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Dusters (plunger, rotary hand duster, power duster) apply dry dust formulations without water (useful in water-scarce drylands, though prone to wind drift), whereas Sprayers atomize liquid spray fluids.",
+    "explanation": "Dusters use a bellows or blower air stream to disperse dry dust formulations without water, which helps in water-scarce drylands but raises wind-drift risk. Sprayers break liquid mixtures into droplets.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-012",
-    "question": "What is 'Integrated Pest Management' (IPM)?",
+    "question": "What is the central goal of Integrated Pest Management (IPM)?",
     "options": [
       {
         "id": "A",
-        "text": "A sustainable, ecosystem-based strategy that combines cultural, mechanical, physical, biological, and host-plant resistance methods to keep pest populations below the Economic Threshold Level (ETL), using chemical pesticides only as a last resort"
+        "text": "Spraying tank-mixed insecticides every week"
       },
       {
         "id": "B",
-        "text": "Spraying five different chemical insecticides together every week regardless of pest presence"
+        "text": "Wiping out every insect species on the farm"
       },
       {
         "id": "C",
-        "text": "Complete eradication of every single insect species (including bees and spiders) from the farm"
+        "text": "Keeping pests below ETL using combined tools"
       },
       {
         "id": "D",
-        "text": "Relying exclusively on imported chemical fumigants"
+        "text": "Replacing cultural practices with fumigants"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "IPM emphasizes pest 'management' (maintaining pests below ETL) rather than total 'eradication', prioritizing safe non-chemical tactics first and resorting to selective, need-based chemical intervention only when ETL is crossed.",
+    "correctAnswer": "C",
+    "explanation": "IPM favors pest suppression below the Economic Threshold Level (ETL) rather than total eradication. It combines cultural, mechanical, biological, and resistant-variety tools first and reserves selective chemicals for need-based use.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-013",
-    "question": "Which biocontrol agent—supplied to farmers on small paper strips called 'Tricho-cards'—is an 'Egg Parasitoid' wasp (Trichogramma chilonis / T. japonicum) that lays its eggs inside the eggs of Lepidopteran pests (like Sugarcane borers, Rice stem borer, Cotton bollworms, and Maize stem borer), killing the pest before the destructive caterpillar even hatches?",
+    "question": "Which biocontrol agent supplied on paper 'Tricho-cards' parasitizes lepidopteran eggs?",
     "options": [
       {
         "id": "A",
-        "text": "Trichogramma spp. (minute wasp egg parasitoid)"
+        "text": "Beauveria bassiana"
       },
       {
         "id": "B",
-        "text": "Trichoderma viride (antagonistic soil fungus)"
+        "text": "Trichogramma chilonis"
       },
       {
         "id": "C",
-        "text": "Bacillus thuringiensis (entomopathogenic bacterium)"
+        "text": "Bacillus thuringiensis"
       },
       {
         "id": "D",
-        "text": "Nuclear Polyhedrosis Virus (NPV)"
+        "text": "Trichoderma viride"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Note the classic exam trap: 'Trichogramma' (an insect/wasp) is an EGG PARASITOID against borers and bollworms, whereas 'Trichoderma' (a fungus) is a BIO-FUNGICIDE against soil-borne plant pathogenic fungi! Do not confuse the two names.",
+    "correctAnswer": "B",
+    "explanation": "Trichogramma wasps (T. chilonis, T. japonicum) lay eggs inside eggs of sugarcane, rice, maize, and cotton borers before caterpillars hatch. Do not confuse them with Trichoderma, which is an antagonistic fungus used against soil-borne plant pathogens.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-014",
-    "question": "How do 'Parasitoids' (such as Trichogramma, Bracon, Campoletis chlorideae, and Encarsia formosa) differ from 'Predators' (such as Ladybird beetles, Green lacewings, and Spiders) in biological control?",
+    "question": "How does an insect parasitoid (e.g., Bracon) differ from a predator (e.g., ladybird)?",
     "options": [
       {
         "id": "A",
-        "text": "A Parasitoid develops on or inside a SINGLE host insect during its larval stage and eventually kills that host (while the adult is free-living), whereas a Predator is free-living throughout its life and kills and consumes MULTIPLE prey individuals"
+        "text": "Predator develops inside a single egg"
       },
       {
         "id": "B",
-        "text": "A Parasitoid eats only plants, whereas a Predator eats only fungi"
+        "text": "Adult eats many hosts; predator kills one"
       },
       {
         "id": "C",
-        "text": "A Parasitoid is larger than a tiger, whereas a Predator is microscopic"
+        "text": "Larva kills one host; predator eats many"
       },
       {
         "id": "D",
-        "text": "Parasitoids never kill their hosts, whereas Predators live inside a single host for years"
+        "text": "Parasitoid spares its host after feeding"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Unlike true parasites (like lice/ticks that usually keep their host alive), insect parasitoids always kill their single host upon completing larval development; predators (like Coccinella) consume dozens of prey daily.",
+    "correctAnswer": "C",
+    "explanation": "Unlike true parasites that usually keep their host alive, a parasitoid larva develops on or inside one host insect and kills it before pupating, while adults are free-living. Predators hunt and consume multiple prey throughout life.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-015",
-    "question": "What is 'NPV' (Nuclear Polyhedrosis Virus—such as HaNPV against Helicoverpa armigera and SlNPV against Spodoptera litura) in biological pest control?",
+    "question": "Caterpillars hanging inverted from plant tips ('tree-top disease') indicate infection by:",
     "options": [
       {
         "id": "A",
-        "text": "A host-specific insect-pathogenic Baculovirus ingested by caterpillars; infected larvae stop feeding, turn pinkish-white, climb to the top of the plant, and hang upside down by their prolegs ('Tree-top disease') before liquefying and releasing viral polyhedra"
+        "text": "Nuclear Polyhedrosis Virus (NPV)"
       },
       {
         "id": "B",
-        "text": "A plant virus that destroys wheat and rice crops"
+        "text": "Steinernema carpocapsae"
       },
       {
         "id": "C",
-        "text": "A synthetic chemical herbicide used in sugarcane"
+        "text": "Bacillus thuringiensis (Bt)"
       },
       {
         "id": "D",
-        "text": "A nitrogen-fixing virus applied to legume roots"
+        "text": "Metarhizium anisopliae"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "NPVs are double-stranded DNA Baculoviruses highly specific to Lepidopteran caterpillars (completely safe to humans, bees, and predators), causing characteristic 'tree-top disease' (larvae hang inverted from plant tips).",
+    "explanation": "NPVs (such as HaNPV for Helicoverpa armigera and SlNPV for Spodoptera litura) are host-specific Baculoviruses. Infected larvae climb to shoot tips, hang upside down by their prolegs, and liquefy to spread viral polyhedra.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-016",
-    "question": "How does the bio-insecticide 'Bacillus thuringiensis' (Bt) kill caterpillar pests (like Diamondback moth in cabbage or Bollworms in cotton) without harming humans or farm animals?",
+    "question": "Why is Bacillus thuringiensis (Bt) Cry protoxin harmless to humans and livestock?",
     "options": [
       {
         "id": "A",
-        "text": "Bt produces crystalline delta-endotoxin (Cry) protoxins that require an ALKALINE insect midgut pH (>8.5) and specific gut receptors to dissolve and become active toxins—mammalian stomachs are strongly acidic (pH ~1.5–2.0) and lack these receptors, so Bt is harmless to mammals"
+        "text": "Activation needs alkaline gut and receptors"
       },
       {
         "id": "B",
-        "text": "Bt suffocates insects by blocking their spiracles with heavy oil"
+        "text": "Cry crystals evaporate before swallowing"
       },
       {
         "id": "C",
-        "text": "Bt emits ultrasonic sound waves that burst insect eardrums"
+        "text": "Stomach acid turns Cry protein into sugar"
       },
       {
         "id": "D",
-        "text": "Bt turns leaves into solid wood"
+        "text": "Bt kills pests only by blocking spiracles"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Bt is a stomach poison specific to target insects because activation of Cry protoxin requires alkaline gut juice and specific midgut epithelial receptors.",
+    "explanation": "Bt delta-endotoxin crystals dissolve and activate only in the alkaline midgut (pH >8.5) of target larvae carrying matching gut receptors. Mammalian stomachs are strongly acidic (pH 1.5–2.0) and lack those receptors.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-017",
-    "question": "Which entomopathogenic fungi—often called 'Green Muscardine Fungus' and 'White Muscardine Fungus'—infect insects directly through their external cuticle and are commercially formulated as bio-pesticides against white grubs, borers, aphids, and caterpillars?",
+    "question": "Which fungi are known as Green Muscardine and White Muscardine fungi respectively?",
     "options": [
       {
         "id": "A",
-        "text": "Green Muscardine: Metarhizium anisopliae; White Muscardine: Beauveria bassiana (plus Verticillium / Lecanicillium lecanii against sucking pests)"
+        "text": "Beauveria bassiana and Metarhizium anisopliae"
       },
       {
         "id": "B",
-        "text": "Green Muscardine: Puccinia graminis; White Muscardine: Ustilago tritici"
+        "text": "Trichoderma viride and Beauveria bassiana"
       },
       {
         "id": "C",
-        "text": "Green Muscardine: Rhizobium; White Muscardine: Azotobacter"
+        "text": "Metarhizium anisopliae and Beauveria bassiana"
       },
       {
         "id": "D",
-        "text": "Green Muscardine: Agaricus; White Muscardine: Saccharomyces"
+        "text": "Metarhizium anisopliae and Lecanicillium lecanii"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Unlike Bt and NPV (which must be ingested), entomopathogenic fungi (Beauveria bassiana = white muscardine; Metarhizium anisopliae = green muscardine; Lecanicillium lecanii = white halo fungus) penetrate directly through the insect cuticle via mechanical pressure and chitinase/protease enzymes.",
+    "correctAnswer": "C",
+    "explanation": "Unlike Bt and NPV that act via ingestion, Metarhizium anisopliae (green muscardine) and Beauveria bassiana (white muscardine) penetrate directly through the insect cuticle using mechanical pressure and chitinase enzymes.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-018",
-    "question": "In 'Classical Biological Control', what is the world's most famous historic success story from 1888–1889, where an Australian predatory ladybird beetle was imported into California to save the citrus industry from Cottony Cushion Scale (Icerya purchasi)?",
+    "question": "Which imported ladybird beetle famously controlled Cottony Cushion Scale in citrus (1888)?",
     "options": [
       {
         "id": "A",
-        "text": "Vedalia Beetle (Rodolia cardinalis)"
+        "text": "Vedalia beetle (Rodolia cardinalis)"
       },
       {
         "id": "B",
-        "text": "Mexican Beetle (Zygogramma bicolorata)"
+        "text": "Seven-spot ladybird (Coccinella septempunctata)"
       },
       {
         "id": "C",
-        "text": "Khapra Beetle (Trogoderma granarium)"
+        "text": "Neochetina weevil (Neochetina bruchi)"
       },
       {
         "id": "D",
-        "text": "Rhinoceros Beetle (Oryctes rhinoceros)"
+        "text": "Mexican beetle (Zygogramma bicolorata)"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "The introduction of Vedalia beetle (Rodolia cardinalis) from Australia to California against Cottony Cushion Scale (and subsequently into India in the Nilgiris) established classical biological control as a scientific discipline.",
+    "explanation": "Importing Rodolia cardinalis from Australia against Icerya purchasi in California (and later into India's Nilgiris) became the landmark triumph of classical biological control.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-019",
-    "question": "What are the three main operational approaches in Biological Pest Control?",
+    "question": "Mass-rearing and releasing lab-grown Trichogramma cards each season is an example of:",
     "options": [
       {
         "id": "A",
-        "text": "Importation (Classical biocontrol of exotic pests), Augmentation (Inoculative and Inundative mass releases of lab-reared bio-agents), and Conservation (modifying farm practices/habitat to protect native natural enemies)"
+        "text": "Domestic quarantine"
       },
       {
         "id": "B",
-        "text": "Ploughing, Harrowing, and Leveling"
+        "text": "Augmentation"
       },
       {
         "id": "C",
-        "text": "Denaturation, Annealing, and Extension"
+        "text": "Classical importation"
       },
       {
         "id": "D",
-        "text": "Sowing, Weeding, and Harvesting"
+        "text": "Habitat conservation"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Biocontrol relies on: (1) Importation (introducing natural enemies from an invasive pest's native home), (2) Augmentation (mass rearing and releasing bio-agents like Trichogramma), and (3) Conservation (ecological engineering, avoiding broad-spectrum sprays).",
+    "correctAnswer": "B",
+    "explanation": "Biological control uses three pillars: importation (introducing exotic natural enemies for permanent establishment), augmentation (inoculative or inundative releases of reared agents), and conservation (protecting native beneficials).",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-020",
-    "question": "Which ICAR national institute—headquartered in Bengaluru, Karnataka—is the premier nodal institute for research, mass production protocols, and field deployment of biological control agents in India?",
+    "question": "Which ICAR bureau in Bengaluru leads research on agricultural biocontrol agents in India?",
     "options": [
       {
         "id": "A",
-        "text": "ICAR-NBAIR (National Bureau of Agricultural Insect Resources)"
+        "text": "ICAR-NBPGR"
       },
       {
         "id": "B",
-        "text": "ICAR-NDRI (National Dairy Research Institute)"
+        "text": "ICAR-NBSS&LUP"
       },
       {
         "id": "C",
-        "text": "ICAR-IIPR (Indian Institute of Pulses Research)"
+        "text": "ICAR-NDRI"
       },
       {
         "id": "D",
-        "text": "ICAR-CIFE (Central Institute of Fisheries Education)"
+        "text": "ICAR-NBAIR"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "ICAR-NBAIR (Bengaluru) is India's apex institute for insect taxonomy, biological control agents, and beneficial insects.",
+    "correctAnswer": "D",
+    "explanation": "The National Bureau of Agricultural Insect Resources (ICAR-NBAIR), Bengaluru, coordinates insect taxonomy, biocontrol agent strains, and mass-production protocols in India.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-021",
-    "question": "What is 'Waiting Period' (Pre-Harvest Interval / PHI) in chemical pesticide application?",
+    "question": "The minimum gap between the final pesticide spray and harvest is called the:",
     "options": [
       {
         "id": "A",
-        "text": "The minimum number of days that must elapse between the last pesticide spray and crop harvesting so that pesticide residues degrade below the legal Maximum Residue Limit (MRL) safe for human consumption"
+        "text": "Median lethal interval"
       },
       {
         "id": "B",
-        "text": "The time taken for a sprayer tank to fill with water"
+        "text": "Re-entry quarantine span"
       },
       {
         "id": "C",
-        "text": "The number of years a pesticide remains active in soil"
+        "text": "Economic Threshold Level"
       },
       {
         "id": "D",
-        "text": "The interval between two ploughing operations"
+        "text": "Waiting period (Pre-Harvest Interval)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Observing the Waiting Period (PHI) ensures harvested fruits and vegetables do not violate Maximum Residue Limits (MRLs) set by FSSAI/Codex.",
+    "correctAnswer": "D",
+    "explanation": "Respecting the waiting period (PHI) lets residues break down below the legal Maximum Residue Limit (MRL) before produce enters the market.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-022",
-    "question": "What is 'Pest Resurgence' in chemical pest control?",
+    "question": "A sharp rebound of brown planthopper after broad-spectrum spraying is known as:",
     "options": [
       {
         "id": "A",
-        "text": "An abnormal, rapid rebound of a target pest population to levels even higher than before spraying, caused because broad-spectrum insecticides killed the pest's natural predators and parasitoids while surviving pests multiplied unchecked"
+        "text": "Pest resurgence"
       },
       {
         "id": "B",
-        "text": "Complete permanent disappearance of all pests from a district"
+        "text": "Secondary pest replacement"
       },
       {
         "id": "C",
-        "text": "Conversion of harmful caterpillars into honeybees"
+        "text": "Cross-resistance shift"
       },
       {
         "id": "D",
-        "text": "Natural death of insects during winter frost"
+        "text": "Phase polyphenism"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Pest resurgence (e.g., Brown Planthopper resurgence in rice after indiscriminate synthetic pyrethroid sprays) occurs when natural enemies are wiped out or sub-lethal insecticide doses stimulate pest reproduction.",
+    "explanation": "Pest resurgence happens when non-selective sprays wipe out natural predators and parasitoids (or sub-lethal doses boost fecundity), allowing surviving target pests to multiply above pre-spray levels.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-023",
-    "question": "Which cultural/mechanical IPM practice uses a 'Trap Crop'—such as planting African Marigold (Tagetes erecta) along borders of Tomato or Cotton fields, or Indian Mustard around Cabbage—to protect the main crop?",
+    "question": "Growing marigold borders around tomato or mustard around cabbage exemplifies:",
     "options": [
       {
         "id": "A",
-        "text": "The trap crop is more attractive to the target pest (e.g., Helicoverpa / root-knot nematodes on Marigold; Diamondback moth on Mustard) for egg-laying, concentrating the pest on a small border area where it can be easily destroyed without spraying the entire main crop"
+        "text": "Augmenting cropping"
       },
       {
         "id": "B",
-        "text": "The trap crop physically blocks sunlight from reaching the main crop"
+        "text": "Trap cropping"
       },
       {
         "id": "C",
-        "text": "The trap crop absorbs all irrigation water so the main crop stays dry"
+        "text": "Alley cropping"
       },
       {
         "id": "D",
-        "text": "The trap crop fixes nitrogen into the air"
+        "text": "Relay intercropping"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Trap cropping (push-pull / border cropping) diverts pests away from the cash crop and simultaneously attracts natural predators/pollinators.",
+    "correctAnswer": "B",
+    "explanation": "Trap crops draw pests such as Helicoverpa (on marigold) or diamondback moth (on mustard) away from the main crop onto a narrow border strip where they can be managed with minimal spraying.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-024",
-    "question": "Which colored 'Sticky Traps' are standardly hung in greenhouses and vegetable fields to monitor and trap (1) Whiteflies, Aphids, and Leafminers, versus (2) Thrips?",
+    "question": "Which sticky trap colors are standard for whiteflies/aphids and thrips respectively?",
     "options": [
       {
         "id": "A",
-        "text": "Whiteflies & Aphids: Yellow sticky traps; Thrips: Blue sticky traps"
+        "text": "Yellow and Blue"
       },
       {
         "id": "B",
-        "text": "Whiteflies & Aphids: Black sticky traps; Thrips: Red sticky traps"
+        "text": "White and Black"
       },
       {
         "id": "C",
-        "text": "Both are trapped using clear invisible glass sheets"
+        "text": "Blue and Yellow"
       },
       {
         "id": "D",
-        "text": "Sticky traps are used only for catching snakes and rodents"
+        "text": "Yellow and Red"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Insects exhibit specific color phototaxis: Yellow sticky traps strongly attract whiteflies, aphids, fungus gnats, and leafminers, while Blue sticky traps are most attractive to thrips.",
+    "explanation": "Sucking pests show distinct color attraction: yellow sticky traps capture whiteflies, aphids, and leafminers effectively, whereas blue sticky traps attract thrips in polyhouses and vegetable plots.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-025",
-    "question": "What are 'Insect Growth Regulators' (IGRs—such as Diflubenzuron, Buprofezin, Novaluron, and Methoprene) used in modern selective pest management?",
+    "question": "How do Insect Growth Regulators (IGRs) like novaluron and buprofezin kill immature pests?",
     "options": [
       {
         "id": "A",
-        "text": "Biorational insecticides that interfere with insect-specific physiological processes—such as Chitin Synthesis Inhibition during molting or Juvenile Hormone mimicry—killing immature stages selectively with minimal toxicity to mammals and adult bees"
+        "text": "Inhibiting acetylcholinesterase at synapses"
       },
       {
         "id": "B",
-        "text": "Plant hormones sprayed to make maize stalks grow 20 feet tall"
+        "text": "Blocking EPSPS amino acid synthesis"
       },
       {
         "id": "C",
-        "text": "Fertilizers that increase grain weight by 50%"
+        "text": "Blocking chitin synthesis or molting"
       },
       {
         "id": "D",
-        "text": "Broad-spectrum nerve poisons banned worldwide"
+        "text": "Disrupting voltage-gated sodium channels"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "IGRs (Chitin synthesis inhibitors like Novaluron/Buprofezin and JH analogues like Pyriproxyfen) target molting and metamorphosis—processes unique to arthropods—making them ideal for IPM.",
+    "correctAnswer": "C",
+    "explanation": "IGRs disrupt arthropod-specific processes such as chitin synthesis during molting (novaluron, buprofezin, diflubenzuron) or juvenile hormone signaling (pyriproxyfen), sparing adult bees and mammals.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-026",
-    "question": "Which component of a Hydraulic Sprayer maintains uniform spray pressure and prevents pulsation of the spray liquid between pump strokes?",
+    "question": "Which part of a hydraulic sprayer evens out pressure and stops pulsing between strokes?",
     "options": [
       {
         "id": "A",
-        "text": "Pressure Chamber (Air Chamber)"
+        "text": "Suction strainer basket"
       },
       {
         "id": "B",
-        "text": "Trigger Cut-off Valve"
+        "text": "Nozzle swirl plate"
       },
       {
         "id": "C",
-        "text": "Strainer / Filter"
+        "text": "Trigger cut-off valve"
       },
       {
         "id": "D",
-        "text": "Shoulder Strap"
+        "text": "Air (pressure) chamber"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "The air/pressure chamber compresses trapped air during the pump stroke and pushes liquid continuously through the nozzle during the return stroke, ensuring steady pressure and uniform droplet size.",
+    "correctAnswer": "D",
+    "explanation": "Trapped air inside the pressure chamber compresses on the pump stroke and expands on the return stroke, keeping nozzle pressure and droplet size steady.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-027",
-    "question": "What is 'Sterile Insect Technique' (SIT), famously pioneered by E. F. Knipling to eradicate the Screwworm fly?",
+    "question": "In E. F. Knipling's Sterile Insect Technique (SIT), mass-reared males are sterilized using:",
     "options": [
       {
         "id": "A",
-        "text": "Mass-rearing target male insects in laboratories, sterilizing them with controlled Gamma radiation (without impairing their mating competitiveness), and releasing them in overwhelming numbers into the wild so wild females mate with sterile males and lay unfertilized, non-viable eggs"
+        "text": "High-temperature steam chambers"
       },
       {
         "id": "B",
-        "text": "Spraying boiling water over the entire forest"
+        "text": "Topical neem oil emulsions"
       },
       {
         "id": "C",
-        "text": "Growing crops in sterile glass jars only"
+        "text": "Controlled gamma radiation"
       },
       {
         "id": "D",
-        "text": "Fumigating soil with methyl bromide"
+        "text": "Sub-lethal organophosphate dips"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "SIT is an autocidal, species-specific genetic control method successfully used against fruit flies, screwworms, and tsetse flies.",
+    "correctAnswer": "C",
+    "explanation": "Gamma-irradiated males keep their mating vigor; releasing them in large numbers causes wild females to lay unfertilized eggs, suppressing pests such as screwworm and fruit flies.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-028",
-    "question": "Why should chemical fungicides (such as Carbendazim or Mancozeb) NOT be mixed directly in the same tank with bio-control agents like 'Trichoderma viride' or 'Beauveria bassiana'?",
+    "question": "Why should carbendazim or mancozeb not be tank-mixed with Trichoderma viride?",
     "options": [
       {
         "id": "A",
-        "text": "Because Trichoderma and Beauveria are living beneficial fungi, and chemical fungicides will kill the bio-agent spores, rendering them completely ineffective"
+        "text": "Fungicides kill living Trichoderma spores"
       },
       {
         "id": "B",
-        "text": "Because the mixture explodes immediately upon contact with air"
+        "text": "The tank mix ignites on air contact"
       },
       {
         "id": "C",
-        "text": "Because fungicides turn bio-agents into poisonous weeds"
+        "text": "Metal chelates clog flat-fan nozzles"
       },
       {
         "id": "D",
-        "text": "They can be mixed freely because fungicides never affect fungi"
+        "text": "Trichoderma breaks down into toxic gas"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Bio-pesticides like Trichoderma, Beauveria, and Metarhizium are living fungi, and Pseudomonas/Bt are living bacteria; chemical fungicides/bactericides inactivate them and must be applied separately with a safe interval.",
+    "explanation": "Trichoderma, Beauveria, and Metarhizium are live beneficial fungi, so chemical fungicides inactivate their spores. Apply chemical treatments and living bio-agents separately with a safe gap.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-029",
-    "question": "What are 'Entomopathogenic Nematodes' (EPNs—specifically belonging to the genera Steinernema and Heterorhabditis)?",
+    "question": "Which nematode genera are beneficial entomopathogenic nematodes (EPNs) against soil pests?",
     "options": [
       {
         "id": "A",
-        "text": "Beneficial soil-dwelling roundworms that penetrate soil-inhabiting insect pests (like white grubs, cutworms, and root weevils) and release symbiotic bacteria (Xenorhabdus / Photorhabdus) that kill the insect host within 24–48 hours"
+        "text": "Meloidogyne and Anguina"
       },
       {
         "id": "B",
-        "text": "Harmful root-knot nematodes that destroy tomato roots"
+        "text": "Steinernema and Heterorhabditis"
       },
       {
         "id": "C",
-        "text": "Parasitic weeds that grow on mango branches"
+        "text": "Anguina and Pratylenchus"
       },
       {
         "id": "D",
-        "text": "Viruses that infect honeybees"
+        "text": "Meloidogyne and Heterodera"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Unlike plant-parasitic nematodes (Meloidogyne), EPNs (Steinernema and Heterorhabditis) are potent bio-control agents against soil insect pests and are completely safe to plants and vertebrates.",
+    "correctAnswer": "B",
+    "explanation": "Steinernema and Heterorhabditis enter soil grubs and cutworms and release symbiotic bacteria (Xenorhabdus or Photorhabdus) that kill the insect within 24–48 hours. Meloidogyne, Heterodera, and Anguina are plant parasites.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   },
   {
     "id": "pesticides-and-biocontrol-030",
-    "question": "In pesticide safety, which single precaution is MOST important when spraying pesticides in the field to avoid inhalation and dermal exposure?",
+    "question": "Which field habit best cuts inhalation and skin exposure during pesticide spraying?",
     "options": [
       {
         "id": "A",
-        "text": "Always spray WITH (in the direction of) the wind (never against the wind), wear protective PPE (mask, gloves, full-sleeve clothing), and avoid spraying during peak midday heat or strong winds"
+        "text": "Blowing blocked nozzles clear by mouth"
       },
       {
         "id": "B",
-        "text": "Always walk directly into the wind so spray mist blows onto the operator's face"
+        "text": "Walking directly into oncoming wind"
       },
       {
         "id": "C",
-        "text": "Use mouth suction to clear a clogged spray nozzle"
+        "text": "Spraying during peak midday gusts"
       },
       {
         "id": "D",
-        "text": "Reuse empty pesticide containers for storing drinking water after rinsing once"
+        "text": "Spraying downwind while wearing PPE"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Spraying perpendicular/downwind with proper PPE prevents drift inhalation and skin absorption; clogged nozzles must be cleaned with a soft bristle/water, never blown by mouth, and empty containers must be punctured/crushed and safely disposed of.",
+    "correctAnswer": "D",
+    "explanation": "Spraying with the wind (or crosswind) in full PPE keeps mist away from the operator's face and skin. Blocked nozzles should be cleared with clean water or a soft bristle, never by mouth.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 & Competitive Exam Practice"
   }

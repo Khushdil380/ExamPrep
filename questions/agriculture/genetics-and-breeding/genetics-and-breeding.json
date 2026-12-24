@@ -1,15 +1,15 @@
 [
   {
     "id": "genetics-and-breeding-001",
-    "question": "Which of Gregor Mendel's laws is universally applicable without any exceptions, stating that allele pairs separate during gamete formation so that each gamete carries only one allele for each gene?",
+    "question": "Which law of Gregor Mendel applies universally without exception in normal meiosis?",
     "options": [
       {
         "id": "A",
-        "text": "Law of Dominance"
+        "text": "Law of Segregation"
       },
       {
         "id": "B",
-        "text": "Law of Segregation (Purity of Gametes)"
+        "text": "Law of Dominance"
       },
       {
         "id": "C",
@@ -20,178 +20,178 @@
         "text": "Law of Incomplete Dominance"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Mendel's Law of Segregation (First Law / Law of Purity of Gametes) has no known exceptions in normal meiosis. The Law of Dominance has exceptions (incomplete dominance, codominance), and the Law of Independent Assortment fails when genes are linked on the same chromosome.",
+    "correctAnswer": "A",
+    "explanation": "Mendel's Law of Segregation (Law of Purity of Gametes) holds universally in normal meiosis because paired alleles separate into different gametes. Dominance has exceptions like incomplete dominance, and independent assortment fails for linked genes.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-002",
-    "question": "In a standard Mendelian dihybrid cross between two heterozygous tall-round pea plants (TtRr × TtRr), what is the expected F₂ phenotypic ratio?",
+    "question": "What is the F₂ phenotypic ratio in a Mendelian dihybrid cross (TtRr × TtRr)?",
     "options": [
       {
         "id": "A",
-        "text": "3 : 1"
-      },
-      {
-        "id": "B",
-        "text": "1 : 2 : 1"
-      },
-      {
-        "id": "C",
         "text": "9 : 3 : 3 : 1"
       },
       {
-        "id": "D",
+        "id": "B",
+        "text": "3 : 1"
+      },
+      {
+        "id": "C",
         "text": "9 : 7"
+      },
+      {
+        "id": "D",
+        "text": "1 : 2 : 1"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "In a Mendelian dihybrid cross with complete dominance and independent assortment, the F₂ phenotypic ratio is 9 : 3 : 3 : 1. A 9 : 7 ratio occurs in complementary gene interaction (epistasis).",
+    "correctAnswer": "A",
+    "explanation": "Under complete dominance and independent assortment, two segregating traits yield a 9 : 3 : 3 : 1 F₂ phenotypic ratio. Modified ratios such as 9 : 7 arise from complementary epistasis between two gene loci.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-003",
-    "question": "What is a 'Test Cross' in genetics, and what phenotypic ratio does it yield for a monohybrid heterozygote (Tt × tt)?",
+    "question": "Crossing a monohybrid F₁ (Tt) with its homozygous recessive parent (tt) gives:",
     "options": [
       {
         "id": "A",
-        "text": "Crossing an F₁ hybrid with its homozygous dominant parent; yields 3 : 1"
+        "text": "3 : 1 phenotypic ratio"
       },
       {
         "id": "B",
-        "text": "Crossing an F₁ hybrid with its homozygous recessive parent; yields 1 : 1"
+        "text": "All dominant offspring"
       },
       {
         "id": "C",
-        "text": "Self-pollinating the F₁ hybrid; yields 1 : 2 : 1"
+        "text": "1 : 1 phenotypic ratio"
       },
       {
         "id": "D",
-        "text": "Crossing two pure-line parents; yields 100% dominant phenotype"
+        "text": "1 : 2 : 1 phenotypic ratio"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "A Test Cross is a specific type of backcross where an individual of unknown genotype (or F₁ hybrid) is crossed with a homozygous recessive parent (tt) to determine its zygosity, yielding a 1 : 1 ratio in a monohybrid.",
+    "correctAnswer": "C",
+    "explanation": "A test cross pairs an F₁ or unknown dominant plant with a homozygous recessive tester (tt) to reveal its genotype. For a monohybrid heterozygote (Tt × tt), half the progeny are Tt and half are tt (1 : 1).",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-004",
-    "question": "During which stage of Meiosis-I does 'Crossing Over' (exchange of genetic segments between non-sister chromatids of homologous chromosomes) take place?",
+    "question": "In which substage of Prophase-I of meiosis does 'Crossing Over' take place?",
     "options": [
       {
         "id": "A",
-        "text": "Leptotene"
-      },
-      {
-        "id": "B",
-        "text": "Zygotene"
-      },
-      {
-        "id": "C",
         "text": "Pachytene"
       },
       {
-        "id": "D",
+        "id": "B",
         "text": "Diakinesis"
+      },
+      {
+        "id": "C",
+        "text": "Leptotene"
+      },
+      {
+        "id": "D",
+        "text": "Zygotene"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "In Prophase-I of Meiosis: Leptotene (chromatin condensation), Zygotene (synapsis/pairing of homologous chromosomes), Pachytene (crossing over/recombination), Diplotene (chiasmata visible), and Diakinesis (terminalization).",
+    "correctAnswer": "A",
+    "explanation": "Non-sister chromatids of homologous chromosomes exchange segments during pachytene. In sequence: leptotene condenses chromatin, zygotene pairs homologs (synapsis), pachytene crosses over, diplotene reveals chiasmata, and diakinesis completes terminalization.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-005",
-    "question": "How does 'Mitosis' fundamentally differ from 'Meiosis' in plant cells?",
+    "question": "What are the daughter cells produced at the end of one normal meiotic division?",
     "options": [
       {
         "id": "A",
-        "text": "Mitosis produces four haploid daughter cells, while meiosis produces two diploid daughter cells"
+        "text": "Four identical diploid cells"
       },
       {
         "id": "B",
-        "text": "Mitosis is an equational division occurring in somatic cells producing two genetically identical diploid cells, while meiosis is a reductional division occurring in reproductive cells producing four haploid gametes"
+        "text": "Four haploid reproductive cells"
       },
       {
         "id": "C",
-        "text": "Mitosis involves crossing over, while meiosis has no DNA replication"
+        "text": "Two identical diploid cells"
       },
       {
         "id": "D",
-        "text": "Mitosis occurs only in pollen grains, while meiosis occurs only in root tips"
+        "text": "Two genetically varied haploid cells"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Mitosis maintains the chromosome number (2n → 2n) for growth and repair in somatic tissues, whereas Meiosis halves the chromosome number (2n → n) and creates genetic variation during gamete formation.",
+    "explanation": "Meiosis is a reductional division (2n → n) in reproductive cells that produces four haploid cells with genetic recombination. Mitosis is an equational division (2n → 2n) in somatic cells yielding two identical daughter cells.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-006",
-    "question": "Who proposed the 'Pure Line Theory' in 1903 while working on Princess variety of French bean (Phaseolus vulgaris)?",
+    "question": "Who proposed the 'Pure Line Theory' in 1903 using French bean (Phaseolus vulgaris)?",
     "options": [
       {
         "id": "A",
-        "text": "Wilhelm Johannsen"
-      },
-      {
-        "id": "B",
-        "text": "G. H. Shull"
-      },
-      {
-        "id": "C",
         "text": "Hugo de Vries"
       },
       {
-        "id": "D",
+        "id": "B",
+        "text": "Wilhelm Johannsen"
+      },
+      {
+        "id": "C",
         "text": "N. I. Vavilov"
+      },
+      {
+        "id": "D",
+        "text": "G. H. Shull"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Wilhelm Johannsen (1903) formulated the Pure Line Theory (and coined the terms 'gene', 'genotype', and 'phenotype'), proving that selection within a pure line is ineffective because all variation is purely environmental.",
+    "correctAnswer": "B",
+    "explanation": "Wilhelm Johannsen proposed the Pure Line Theory on the Princess variety of French bean and coined the terms gene, genotype, and phenotype. He showed that selection inside a pure line fails because remaining variation is purely environmental.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-007",
-    "question": "Why is 'Pure Line Selection' applicable only to self-pollinated crops (like wheat, rice, chickpea) and not to cross-pollinated crops?",
+    "question": "Why is 'Pure Line Selection' suited only to self-pollinated crops?",
     "options": [
       {
         "id": "A",
-        "text": "Because cross-pollinated crops do not produce viable seeds"
+        "text": "Cross-pollinated crops form sterile seeds"
       },
       {
         "id": "B",
-        "text": "Because a pure line is the progeny of a single homozygous self-pollinated plant, whereas cross-pollinated crops are naturally heterozygous and suffer from inbreeding depression upon continuous selfing"
+        "text": "Pure lines require embryo rescue labs"
       },
       {
         "id": "C",
-        "text": "Because self-pollinated crops have no genetic variation at all"
+        "text": "Selfed crops lack heritable variation"
       },
       {
         "id": "D",
-        "text": "Because pure line selection requires tissue culture laboratories"
+        "text": "Selfed crops stay homozygous and uniform"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Self-pollinated crops naturally maintain homozygosity, allowing single-plant progenies to remain uniform ('pure lines'). Cross-pollinated crops (like maize, pearl millet) rely on heterozygosity and lose vigor if inbred.",
+    "correctAnswer": "D",
+    "explanation": "A pure line is the progeny of a single homozygous self-pollinated plant, so its offspring remain uniform across generations. Cross-pollinated crops are naturally heterozygous and suffer inbreeding depression under continuous selfing.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-008",
-    "question": "Which breeding method is most suitable for transferring a single, easily identifiable, dominant or recessive trait (such as disease resistance) from a donor parent into an otherwise superior, high-yielding commercial variety?",
+    "question": "Which breeding method transfers a single disease-resistance gene into an elite variety?",
     "options": [
       {
         "id": "A",
-        "text": "Mass selection"
+        "text": "Backcross method"
       },
       {
         "id": "B",
-        "text": "Backcross method"
+        "text": "Clonal selection"
       },
       {
         "id": "C",
@@ -199,43 +199,43 @@
       },
       {
         "id": "D",
-        "text": "Clonal selection"
+        "text": "Mass selection"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "In the Backcross method, the F₁ hybrid is repeatedly crossed back to the elite 'Recurrent Parent' while selecting for the target gene (e.g., rust resistance), recovering ~99% of the recurrent parent's genome by BC₆.",
+    "correctAnswer": "A",
+    "explanation": "The backcross method repeatedly crosses selected progeny back to the adapted recurrent parent while keeping the target trait from the donor parent. By BC₆, roughly 99% of the recurrent parent's genome is recovered.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-009",
-    "question": "What is 'Heterosis' (Hybrid Vigor), a term coined by G. H. Shull in 1914?",
+    "question": "What does 'Heterosis' (a term coined by G. H. Shull in 1914) describe?",
     "options": [
       {
         "id": "A",
-        "text": "The loss of vigor and fertility observed when cross-pollinated plants are selfed repeatedly"
+        "text": "Vigor loss after repeated selfing"
       },
       {
         "id": "B",
-        "text": "The superiority of an F₁ hybrid over both of its parents (or the better parent) in traits like yield, vigor, and adaptability"
+        "text": "Superiority of F₁ hybrid over parents"
       },
       {
         "id": "C",
-        "text": "The sudden heritable change in DNA sequence induced by X-rays"
+        "text": "Failure of fertile pollen on own stigma"
       },
       {
         "id": "D",
-        "text": "The inability of fertile pollen to fertilize ovules of the same flower"
+        "text": "Sudden DNA change caused by X-rays"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Heterosis (hybrid vigor) is the phenomenon where F₁ hybrids outperform their parents (especially better-parent heterosis / heterobeltiosis). Its opposite is Inbreeding Depression.",
+    "explanation": "Heterosis (hybrid vigor) is the improved vigor, yield, or adaptability of an F₁ hybrid over the mid-parent or better parent (heterobeltiosis). Its opposite is inbreeding depression caused by rising homozygosity.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-010",
-    "question": "In hybrid seed production, which type of Male Sterility is controlled by both mitochondrial (cytoplasmic) genes and nuclear fertility-restorer (Rf) genes, making it the most widely used system in crops like Maize, Sorghum, Bajra, and Rice?",
+    "question": "Which three-line male sterility system (A, B, R lines) dominates hybrid seed production?",
     "options": [
       {
         "id": "A",
@@ -243,285 +243,285 @@
       },
       {
         "id": "B",
-        "text": "Cytoplasmic Male Sterility (CMS)"
+        "text": "Chemically Induced Male Sterility"
       },
       {
         "id": "C",
-        "text": "Cytoplasmic-Genetic Male Sterility (CGMS)"
+        "text": "Cytoplasmic Male Sterility (CMS)"
       },
       {
         "id": "D",
-        "text": "Chemically Induced Male Sterility"
+        "text": "Cytoplasmic-Genetic Male Sterility (CGMS)"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "CGMS uses three lines: A-line (male-sterile female parent), B-line (maintainer line to multiply A-line), and R-line (restorer line with dominant nuclear Rf genes to restore fertility in the F₁ hybrid crop).",
+    "correctAnswer": "D",
+    "explanation": "CGMS combines cytoplasmic sterility genes with nuclear fertility-restorer (Rf) genes, making it ideal for grain crops like maize, sorghum, bajra, and rice. The A-line is male-sterile, the B-line maintains it, and the R-line restores fertility in F₁.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-011",
-    "question": "What is 'Emasculation' in artificial hybridization of bisexual flowers?",
+    "question": "Removing immature anthers from a bisexual flower before pollen shed is called:",
     "options": [
       {
         "id": "A",
-        "text": "Covering the pollinated flower with a butter paper bag to prevent unwanted pollen"
+        "text": "Emasculation"
       },
       {
         "id": "B",
-        "text": "Removal of immature anthers/stamens from the female parent flower before anther dehiscence to prevent self-pollination"
+        "text": "Tagging"
       },
       {
         "id": "C",
-        "text": "Dusting viable pollen from the male parent onto the receptive stigma"
+        "text": "Selfing"
       },
       {
         "id": "D",
-        "text": "Treating seeds with colchicine to double chromosome number"
+        "text": "Bagging"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Emasculation is the removal of stamens/anthers (or killing pollen via hot water/alcohol) before pollen shedding in bisexual flowers so they act strictly as female parents during controlled crossing.",
+    "correctAnswer": "A",
+    "explanation": "Emasculation removes stamens (or inactivates pollen with hot water or alcohol) before anther dehiscence so the flower acts purely as a female parent. Bagging then shields the stigma from stray pollen.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-012",
-    "question": "What is 'Self-Incompatibility' in flowering plants (commonly observed in Brassica/Mustard, Radish, and Cabbage)?",
+    "question": "Which feature defines 'Self-Incompatibility' in crops like mustard and radish?",
     "options": [
       {
         "id": "A",
-        "text": "Production of non-viable, shriveled, sterile pollen grains"
+        "text": "Anthers and stigma maturing apart"
       },
       {
         "id": "B",
-        "text": "The inability of a plant with functional, fertile pollen and ovules to set seed upon self-pollination"
+        "text": "Fertile pollen failing to set self seed"
       },
       {
         "id": "C",
-        "text": "Maturation of anthers and stigma at completely different times"
+        "text": "Shriveled, non-viable pollen grains"
       },
       {
         "id": "D",
-        "text": "Failure of seeds to germinate even under ideal moisture and temperature"
+        "text": "Dormant seeds failing to germinate"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Unlike male sterility (where pollen is absent or non-functional), in Self-Incompatibility both pollen and ovules are completely fertile, yet biochemical recognition (controlled by S-alleles) blocks self-fertilization, enforcing outcrossing.",
+    "explanation": "Unlike male sterility, both pollen and ovules are functional in self-incompatibility, yet S-allele recognition blocks self-pollen germination or tube growth. This physiological barrier enforces cross-pollination.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-013",
-    "question": "Which chemical agent is most widely used in plant breeding to induce 'Polyploidy' (chromosome doubling) by inhibiting spindle fiber formation during cell division?",
+    "question": "Which chemical induces polyploidy by blocking spindle fiber formation at mitosis?",
     "options": [
       {
         "id": "A",
-        "text": "Ethyl Methane Sulphonate (EMS)"
-      },
-      {
-        "id": "B",
         "text": "Colchicine"
       },
       {
+        "id": "B",
+        "text": "Ethyl Methane Sulphonate (EMS)"
+      },
+      {
         "id": "C",
-        "text": "Gibberellic Acid (GA₃)"
+        "text": "Sodium azide"
       },
       {
         "id": "D",
-        "text": "2,4-D"
+        "text": "Gibberellic Acid (GA₃)"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Colchicine (an alkaloid extracted from Colchicum autumnale) arrests mitosis at metaphase by preventing spindle formation, resulting in chromosome doubling (polyploidy). EMS is a chemical mutagen.",
+    "correctAnswer": "A",
+    "explanation": "Colchicine (from Colchicum autumnale) inhibits spindle assembly at metaphase so divided chromosomes remain inside one nucleus, doubling ploidy. EMS and sodium azide are chemical mutagens that cause point mutations.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-014",
-    "question": "Triticale, the first successful man-made cereal crop developed by Rimpu, is an 'Allopolyploid' (Amphidiploid) synthesized by crossing which two crops?",
+    "question": "Triticale, the first man-made cereal, is an allopolyploid developed by crossing:",
     "options": [
       {
         "id": "A",
-        "text": "Wheat (Triticum) × Rye (Secale)"
+        "text": "Rice × Maize"
       },
       {
         "id": "B",
-        "text": "Rice (Oryza) × Maize (Zea)"
+        "text": "Sorghum × Pearl millet"
       },
       {
         "id": "C",
-        "text": "Barley (Hordeum) × Oat (Avena)"
+        "text": "Wheat × Rye"
       },
       {
         "id": "D",
-        "text": "Sorghum (Sorghum) × Pearl Millet (Pennisetum)"
+        "text": "Barley × Oat"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Triticale is an intergeneric allopolyploid produced by crossing Wheat (Triticum aestivum or T. durum) with Rye (Secale cereale), combining wheat's grain quality with rye's disease resistance and hardiness.",
+    "correctAnswer": "C",
+    "explanation": "Synthesized by crossing Triticum (wheat) with Secale cereale (rye) followed by chromosome doubling, Triticale combines wheat's grain yield and quality with rye's winter hardiness and disease tolerance.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-015",
-    "question": "Why are 'Autotriploids' (3x), such as commercial Banana and Seedless Watermelon, typically seedless?",
+    "question": "Autotriploid crops (3x) such as commercial banana and seedless watermelon are seedless due to:",
     "options": [
       {
         "id": "A",
-        "text": "They do not produce any flowers"
+        "text": "Insect feeding inside young ovaries"
       },
       {
         "id": "B",
-        "text": "Irregular chromosome pairing during meiosis produces unbalanced, sterile gametes, leading to seedlessness"
+        "text": "Total absence of floral buds"
       },
       {
         "id": "C",
-        "text": "Their seeds are eaten by soil insects before maturity"
+        "text": "Lack of chlorophyll in ovule coats"
       },
       {
         "id": "D",
-        "text": "They lack chlorophyll in their ovules"
+        "text": "Irregular meiosis forming sterile gametes"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Odd-numbered polyploids like triploids (3x) cannot form balanced bivalents during meiosis, resulting in high gametic sterility and seedless fruits (maintained vegetatively in banana or via 4x × 2x crosses in watermelon).",
+    "correctAnswer": "D",
+    "explanation": "Three chromosome sets cannot pair evenly into bivalents during meiosis, producing aneuploid, sterile gametes and seedless fruit. Banana is propagated vegetatively, while triploid watermelon seed comes from 4x × 2x crosses.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-016",
-    "question": "What is 'Mutation Breeding', and which physical or chemical mutagens are commonly used to induce genetic variability?",
+    "question": "Which agent pair is widely used to induce variability in 'Mutation Breeding'?",
     "options": [
       {
         "id": "A",
-        "text": "Crossing two wild species; uses Urea and Potash"
+        "text": "Urea and Zinc sulphate"
       },
       {
         "id": "B",
-        "text": "Inducing sudden heritable changes in DNA using physical mutagens (Gamma rays, X-rays) or chemical mutagens (EMS, Sodium azide) to develop improved varieties"
+        "text": "Gamma rays and EMS"
       },
       {
         "id": "C",
-        "text": "Selecting naturally tall plants from a farmer's field; uses Rhizobium"
+        "text": "Colchicine and GA₃"
       },
       {
         "id": "D",
-        "text": "Growing embryos in test tubes; uses Agar-agar"
+        "text": "Rhizobium and Agar-agar"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Mutation breeding utilizes ionizing radiation (Gamma rays from Cobalt-60, X-rays) or chemical mutagens (EMS, MMS, Sodium azide) to create novel alleles. Famous Indian mutant varieties include Jagannath (rice) and Sharbati Sonora (wheat).",
+    "explanation": "Mutation breeding uses physical mutagens (gamma rays from Co-60, X-rays) or chemical mutagens (EMS, MMS, sodium azide) to create new alleles. Well-known Indian mutant varieties include Jagannath (rice) and Sharbati Sonora (wheat).",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-017",
-    "question": "What is the key difference between a 'Synthetic Variety' and a 'Composite Variety' in cross-pollinated crops like Maize?",
+    "question": "How does a 'Synthetic Variety' differ from a 'Composite Variety' in maize?",
     "options": [
       {
         "id": "A",
-        "text": "Synthetic varieties are developed from inbred lines tested for General Combining Ability (GCA), whereas Composite varieties are developed by mixing seeds of phenotypically outstanding lines without testing for GCA"
+        "text": "Seed is produced by transgenic editing"
       },
       {
         "id": "B",
-        "text": "Synthetic varieties are produced using GM technology, while Composite varieties are organic"
+        "text": "Parental lines are tested for GCA"
       },
       {
         "id": "C",
-        "text": "Synthetic varieties are strictly self-pollinated, while Composite varieties are vegetatively propagated"
+        "text": "Saved seed fails in the next season"
       },
       {
         "id": "D",
-        "text": "Synthetic varieties cannot be saved by farmers for next season, while hybrids can"
+        "text": "Flowers are strictly self-pollinated"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Both synthetics and composites exploit heterosis and allow farmers to reuse saved seed for 3–4 years, but a Synthetic variety is constituted from parental lines specifically tested for General Combining Ability (GCA), while Composites do not undergo GCA testing.",
-    "difficulty": "hard",
+    "correctAnswer": "B",
+    "explanation": "Both synthetics and composites allow farmers to reuse saved seed for 3–4 years. However, a synthetic variety combines inbreds specifically tested for General Combining Ability (GCA), whereas composites blend promising lines without GCA testing.",
+    "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-018",
-    "question": "What is 'Clonal Selection' primarily used for in plant breeding?",
+    "question": "For which group of crops is 'Clonal Selection' primarily used?",
     "options": [
       {
         "id": "A",
-        "text": "Seed-propagated cereals like Wheat and Barley"
+        "text": "Cross-pollinated oilseeds like mustard"
       },
       {
         "id": "B",
-        "text": "Asexually/vegetatively propagated crops like Potato, Sugarcane, Banana, and Mango"
+        "text": "Seed-propagated pulses like lentil"
       },
       {
         "id": "C",
-        "text": "Cross-pollinated oilseeds like Sunflower and Mustard"
+        "text": "Vegetatively propagated crops like potato"
       },
       {
         "id": "D",
-        "text": "Pulse crops like Chickpea and Lentil"
+        "text": "Self-pollinated cereals like wheat"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "A clone is the progeny of a single vegetatively propagated plant; all members of a clone are genetically identical (though often heterozygous), so selecting superior clones preserves hybrid vigor indefinitely.",
+    "correctAnswer": "C",
+    "explanation": "A clone descends asexually from one parent plant (potato, sugarcane, banana, mango), keeping all plants genetically identical. Selecting superior clones fixes heterozygosity and hybrid vigor permanently without segregation.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-019",
-    "question": "Which two pedigree-based breeding methods are most commonly used to handle segregating generations (F₂ onwards) following hybridization in self-pollinated crops?",
+    "question": "Which method handles segregating generations (F₂–F₆) after crossing self-pollinated crops?",
     "options": [
       {
         "id": "A",
-        "text": "Pedigree method and Bulk method (along with Single Seed Descent)"
+        "text": "Pedigree and Bulk methods"
       },
       {
         "id": "B",
-        "text": "Mass selection and Clonal selection"
+        "text": "Grafting and Air layering"
       },
       {
         "id": "C",
-        "text": "Synthetic breeding and Polycross method"
+        "text": "Synthetic and Polycross methods"
       },
       {
         "id": "D",
-        "text": "Grafting and Air layering"
+        "text": "Mass and Clonal selection"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "After crossing two pure lines in self-pollinated crops, segregating generations (F₂–F₆) are handled via Pedigree method (maintaining parent-progeny records), Bulk method (growing in bulk until homozygosity), or Single Seed Descent (SSD).",
+    "explanation": "Following hybridization in self-pollinated crops, segregating generations are advanced using the pedigree method (keeping parent-progeny records), bulk method (natural selection in bulk), or single seed descent (SSD).",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-020",
-    "question": "What does 'Epistasis' mean in genetics?",
+    "question": "In genetics, 'Epistasis' refers to interaction between:",
     "options": [
       {
         "id": "A",
-        "text": "Interaction between two alleles at the same gene locus (like dominance)"
+        "text": "Two alleles at the same locus"
       },
       {
         "id": "B",
-        "text": "Interaction between genes at different loci where one gene masks or modifies the phenotypic expression of another non-allelic gene"
+        "text": "Multiple chromosome sets in a cell"
       },
       {
         "id": "C",
-        "text": "The presence of multiple sets of chromosomes in a single nucleus"
+        "text": "Homologs failing to part at anaphase"
       },
       {
         "id": "D",
-        "text": "The failure of homologous chromosomes to separate during anaphase"
+        "text": "Non-allelic genes at different loci"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Dominance is an intra-allelic interaction (same locus), whereas Epistasis (coined by Bateson) is an inter-allelic / non-allelic interaction where one gene locus suppresses or alters the expression of another locus.",
+    "correctAnswer": "D",
+    "explanation": "Coined by Bateson, epistasis is an inter-genic interaction where one gene locus masks or alters the expression of a gene at another locus. Dominance, by contrast, is an intra-allelic interaction at the same locus.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-021",
-    "question": "Which term describes a single gene influencing multiple, seemingly unrelated phenotypic traits simultaneously?",
+    "question": "When a single gene affects multiple distinct traits simultaneously, it is called:",
     "options": [
       {
         "id": "A",
@@ -529,253 +529,253 @@
       },
       {
         "id": "B",
-        "text": "Pleiotropy"
-      },
-      {
-        "id": "C",
         "text": "Codominance"
       },
       {
-        "id": "D",
+        "id": "C",
         "text": "Linkage"
+      },
+      {
+        "id": "D",
+        "text": "Pleiotropy"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Pleiotropy occurs when one gene affects multiple traits (e.g., a gene affecting flower color also affecting seed coat color and leaf axil pigmentation). Conversely, Polygenic inheritance is when many genes control a single quantitative trait like yield or height.",
+    "correctAnswer": "D",
+    "explanation": "Pleiotropy occurs when one gene shapes several traits at once, such as flower, seed coat, and leaf-axil color together. Polygenic inheritance is the reverse: many minor genes jointly govern one quantitative trait like yield.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-022",
-    "question": "What is 'Plant Introduction' in plant breeding, and which national bureau in India is the nodal agency for importing and conserving plant genetic resources?",
+    "question": "Which ICAR bureau in New Delhi serves as India's nodal agency for plant introduction and germplasm?",
     "options": [
       {
         "id": "A",
-        "text": "ICAR-NBPGR (National Bureau of Plant Genetic Resources), New Delhi"
+        "text": "ICAR-IISS"
       },
       {
         "id": "B",
-        "text": "ICAR-NDRI (National Dairy Research Institute), Karnal"
+        "text": "ICAR-CRRI"
       },
       {
         "id": "C",
-        "text": "ICAR-CRRI (Central Rice Research Institute), Cuttack"
+        "text": "ICAR-NBPGR"
       },
       {
         "id": "D",
-        "text": "ICAR-IISS (Indian Institute of Soil Science), Bhopal"
+        "text": "ICAR-NDRI"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Plant introduction is bringing a genotype/variety into a new environment where it was not grown earlier (e.g., Mexican dwarf wheats, IR-8 rice). ICAR-NBPGR in New Delhi is the nodal agency for germplasm exchange, quarantine, and gene banking.",
+    "correctAnswer": "C",
+    "explanation": "ICAR-National Bureau of Plant Genetic Resources (NBPGR), New Delhi, manages plant introduction, quarantine screening, and ex-situ seed gene banking. Classic introductions include semi-dwarf Mexican wheats and IR-8 rice.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-023",
-    "question": "In floral biology, what are 'Dichogamy' (Protandry and Protogyny) and 'Cleistogamy'?",
+    "question": "Which floral mechanism enforces strict self-pollination because flowers never open?",
     "options": [
       {
         "id": "A",
-        "text": "Dichogamy promotes cross-pollination (anthers and stigma mature at different times); Cleistogamy enforces strict self-pollination (flowers never open)"
+        "text": "Dichogamy"
       },
       {
         "id": "B",
-        "text": "Dichogamy enforces self-pollination; Cleistogamy promotes wind pollination"
+        "text": "Protandry"
       },
       {
         "id": "C",
-        "text": "Both are forms of vegetative propagation through roots"
+        "text": "Cleistogamy"
       },
       {
         "id": "D",
-        "text": "Both occur only in gymnosperms like Pine"
+        "text": "Protogyny"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Dichogamy (Protandry in maize/sunflower where anthers mature first; Protogyny in pearl millet where stigma matures first) promotes cross-pollination. Cleistogamy (closed flowers, e.g., in wheat, barley, lettuce) ensures 100% self-pollination.",
+    "correctAnswer": "C",
+    "explanation": "Cleistogamous flowers remain closed during pollination and fertilization (seen in wheat, barley, and lettuce), guaranteeing self-pollination. Dichogamy—protandry (maize, sunflower) and protogyny (pearl millet)—promotes cross-pollination.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-024",
-    "question": "What is 'Heritability' (in the broad sense) in quantitative genetics?",
+    "question": "Broad-sense 'Heritability' (H²) is defined as the ratio of:",
     "options": [
       {
         "id": "A",
-        "text": "The ratio of Environmental Variance (Ve) to Phenotypic Variance (Vp)"
+        "text": "Environmental variance to phenotypic variance"
       },
       {
         "id": "B",
-        "text": "The proportion of total phenotypic variance (Vp) that is attributable to genetic variance (Vg = Vg/Vp)"
+        "text": "Phenotypic variance to genetic variance"
       },
       {
         "id": "C",
-        "text": "The total number of chromosomes in a somatic cell"
+        "text": "Additive variance to dominance variance"
       },
       {
         "id": "D",
-        "text": "The percentage of seeds that germinate in a lab test"
+        "text": "Genetic variance to phenotypic variance"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Broad-sense heritability (H² = Vg / Vp) measures how much of the observed variation in a trait is due to genetics versus environment. High heritability means selection based on phenotype will be very effective.",
+    "correctAnswer": "D",
+    "explanation": "Broad-sense heritability (H² = Vg / Vp) measures the share of total observed variation controlled by genetics rather than environment. Narrow-sense heritability (h² = Va / Vp) isolates the additive portion passed predictably to offspring.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-025",
-    "question": "What is 'Ideotype Breeding', a concept introduced by C. M. Donald in 1968?",
+    "question": "Who introduced the concept of 'Crop Ideotype' breeding in 1968?",
     "options": [
       {
         "id": "A",
-        "text": "Breeding solely for ornamental flower fragrance"
+        "text": "G. H. Shull"
       },
       {
         "id": "B",
-        "text": "Designing a theoretical biological model plant with ideal morphological and physiological traits (e.g., erect leaves, short sturdy stem, high harvest index) for maximum yield in a specific environment"
+        "text": "C. M. Donald"
       },
       {
         "id": "C",
-        "text": "Selecting plants randomly without measuring any yield traits"
+        "text": "N. E. Borlaug"
       },
       {
         "id": "D",
-        "text": "Crossing plants exclusively with wild weed relatives"
+        "text": "W. Johannsen"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Crop Ideotype (Donald, 1968) is a model plant architecture expected to give maximum economic yield—for instance, semi-dwarf, lodging-resistant, erect-leaved wheat and rice varieties of the Green Revolution.",
+    "explanation": "C. M. Donald (1968) defined an ideotype as a model plant with ideal morphological and physiological traits—such as short sturdy stems, erect leaves, and high harvest index—to maximize yield in a target environment.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-026",
-    "question": "Why must farmers purchase fresh F₁ hybrid seeds every season instead of saving seeds from their harvested hybrid crop?",
+    "question": "Why should farmers buy fresh F₁ hybrid seed each season instead of saving F₂ seed?",
     "options": [
       {
         "id": "A",
-        "text": "F₁ hybrid seeds are completely sterile and never produce grains"
+        "text": "Saving farm seed is banned for all crops"
       },
       {
         "id": "B",
-        "text": "In the F₂ generation, genetic segregation occurs, resulting in a sharp decline in vigor, yield, and uniformity"
+        "text": "F₂ segregates, lowering yield and uniformity"
       },
       {
         "id": "C",
-        "text": "It is illegal under all Indian laws to plant saved seeds of any crop"
+        "text": "F₂ seeds lose endosperm starch in storage"
       },
       {
         "id": "D",
-        "text": "F₂ seeds lose all their endosperm starch during storage"
+        "text": "F₁ plants produce completely sterile grain"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "F₁ hybrids are uniformly heterozygous and express peak heterosis. When F₁ plants self-pollinate to produce F₂ seed, alleles segregate according to Mendelian laws, breaking up favorable gene combinations and reducing yield.",
+    "explanation": "Peak heterosis occurs in the uniform heterozygous F₁ generation. Replanting harvested F₂ seed triggers Mendelian segregation, splitting favorable gene combinations and lowering both yield and field uniformity.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-027",
-    "question": "Which phenomenon occurs when two genes located close together on the same chromosome tend to be inherited together rather than assorting independently?",
+    "question": "Genes lying close together on the same chromosome tend to be inherited together due to:",
     "options": [
       {
         "id": "A",
-        "text": "Genetic Linkage"
+        "text": "Euploidy"
       },
       {
         "id": "B",
-        "text": "Independent Assortment"
+        "text": "Independent assortment"
       },
       {
         "id": "C",
-        "text": "Polyploidy"
+        "text": "Genetic linkage"
       },
       {
         "id": "D",
         "text": "Cytoplasmic inheritance"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Genetic Linkage (discovered by Bateson and Punnett, and explained by T. H. Morgan) occurs when genes reside closely on the same chromosome, reducing recombinant frequency (<50%).",
+    "correctAnswer": "C",
+    "explanation": "Discovered by Bateson and Punnett and explained by T. H. Morgan, genetic linkage keeps nearby loci on the same chromosome together during meiosis, holding recombination frequency below 50%.",
     "difficulty": "easy",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-028",
-    "question": "What is 'Vertical Resistance' vs. 'Horizontal Resistance' to plant diseases in resistance breeding (a concept given by Van der Plank)?",
+    "question": "Per Van der Plank, 'Horizontal Resistance' in crop breeding is characterized as:",
     "options": [
       {
         "id": "A",
-        "text": "Vertical resistance is controlled by one or a few major genes (race-specific, high level, easily broken down by new pathogen races), while Horizontal resistance is polygenic (race-non-specific, durable, moderate level)"
+        "text": "Oligogenic and short-lived"
       },
       {
         "id": "B",
-        "text": "Vertical resistance protects only tall trees, while Horizontal resistance protects only creeping grasses"
+        "text": "Cytoplasmic and non-heritable"
       },
       {
         "id": "C",
-        "text": "Vertical resistance is inherited through cytoplasm, while Horizontal resistance is non-heritable"
+        "text": "Polygenic and race-non-specific"
       },
       {
         "id": "D",
-        "text": "Vertical resistance is durable forever, while Horizontal resistance breaks down in one season"
+        "text": "Monogenic and race-specific"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Vertical (oligogenic/major-gene) resistance gives strong immunity against specific pathogen races but can fail when the pathogen mutates ('boom and bust cycle'). Horizontal (polygenic/minor-gene) resistance provides broad, long-lasting protection against all races.",
-    "difficulty": "hard",
+    "correctAnswer": "C",
+    "explanation": "Horizontal resistance is governed by many minor genes (polygenic), giving moderate yet durable protection against all pathogen races. Vertical resistance relies on one or a few major genes and can break down quickly when new races evolve.",
+    "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-029",
-    "question": "What is a 'Multiline Variety' in self-pollinated crops like Wheat?",
+    "question": "A 'Multiline Variety' in wheat is formed by blending seeds of several:",
     "options": [
       {
         "id": "A",
-        "text": "A mechanical mixture of seeds of several phenotypically similar 'isogenic lines' that carry different genes for disease resistance"
+        "text": "F₂ progenies from an unscreened bulk plot"
       },
       {
         "id": "B",
-        "text": "A single pure line grown in multiple rows across different states"
+        "text": "Autotriploid clones grown under shade"
       },
       {
         "id": "C",
-        "text": "A cross between four different botanical species"
+        "text": "Unrelated species from four plant genera"
       },
       {
         "id": "D",
-        "text": "A variety grown exclusively under multi-storeyed agroforestry"
+        "text": "Near-isogenic lines with distinct resistance genes"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Developed by N. E. Borlaug, a multiline variety blends several near-isogenic lines (uniform in height, maturity, and grain quality, but differing in rust-resistance genes) to buffer against sudden disease epidemics.",
+    "correctAnswer": "D",
+    "explanation": "Proposed by N. E. Borlaug, a multiline variety mixes phenotypically uniform near-isogenic lines (matching height, maturity, and grain quality) carrying different rust-resistance genes to slow disease epidemics.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   },
   {
     "id": "genetics-and-breeding-030",
-    "question": "What is 'Apomixis' in plants, and why is it of immense interest to modern plant breeders?",
+    "question": "Asexual seed formation without fertilization, useful for fixing hybrid vigor, is called:",
     "options": [
       {
         "id": "A",
-        "text": "Production of seeds without fertilization (asexual seed formation), which allows F₁ hybrid vigor to be fixed and propagated indefinitely through seeds"
+        "text": "Apomixis"
       },
       {
         "id": "B",
-        "text": "Formation of seedless fruits without pollination"
+        "text": "Vivipary"
       },
       {
         "id": "C",
-        "text": "Complete absence of flower buds in perennial trees"
+        "text": "Parthenocarpy"
       },
       {
         "id": "D",
-        "text": "Germination of seeds while still attached to the mother plant"
+        "text": "Amphimixis"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Apomixis is asexual reproduction through seed (embryo develops without meiosis/fertilization, producing maternal clones). Introducing apomixis into hybrid crops would allow farmers to save and replant hybrid seeds without losing heterosis.",
+    "explanation": "In apomixis, embryos develop without meiosis or fertilization so seeds are genetic clones of the mother plant, fixing F₁ heterosis. Parthenocarpy forms seedless fruits without fertilization, and vivipary is germination on the mother plant.",
     "difficulty": "medium",
     "source": "ICAR Technical T-3/T-4 Practice"
   }
